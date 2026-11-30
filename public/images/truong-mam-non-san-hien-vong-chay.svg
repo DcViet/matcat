@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#b4472e"/></marker>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Sân ở giữa, hiên bao quanh, đường đi thành vòng</text>
+
+  <!-- dải lớp trên và dưới -->
+  <rect x="40" y="60" width="106" height="45" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <rect x="146" y="60" width="107" height="45" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <rect x="253" y="60" width="107" height="45" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <rect x="40" y="245" width="106" height="45" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <rect x="146" y="245" width="107" height="45" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <rect x="253" y="245" width="107" height="45" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <g text-anchor="middle" fill="#5f5b53" font-size="12">
+    <text x="93" y="88">lớp</text><text x="199.5" y="88">lớp</text><text x="306.5" y="88">lớp</text>
+    <text x="93" y="273">lớp</text><text x="199.5" y="273">lớp</text><text x="306.5" y="273">lớp</text>
+  </g>
+
+  <!-- sân giữa -->
+  <rect x="110" y="125" width="180" height="100" fill="#f3f1ec" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="200" y="180" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">sân</text>
+
+  <!-- mép hiên có mái -->
+  <rect x="104" y="108" width="192" height="134" fill="none" stroke="#b4472e" stroke-width="1.25" stroke-dasharray="5 4"/>
+
+  <!-- vòng đi -->
+  <path d="M75 116 H325 V234 H75 Z" fill="none" stroke="#b4472e" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- chú giải -->
+  <g fill="#1c1b19">
+    <text x="410" y="78" font-weight="600">Lớp</text>
+    <text x="410" y="96" font-size="12" fill="#5f5b53">mở ra hiên, không mở ra hành lang kín</text>
+    <text x="410" y="124" font-weight="600">Hiên (nét đứt)</text>
+    <text x="410" y="142" font-size="12" fill="#5f5b53">có mái, nửa trong nửa ngoài,</text>
+    <text x="410" y="160" font-size="12" fill="#5f5b53">trẻ đi và chơi cùng lúc</text>
+    <text x="410" y="188" font-weight="600" fill="#b4472e">Vòng (mũi tên)</text>
+    <text x="410" y="206" font-size="12" fill="#5f5b53">đi hết một đoạn thì về chỗ cũ,</text>
+    <text x="410" y="224" font-size="12" fill="#5f5b53">không có ngõ cụt</text>
+    <text x="410" y="252" font-weight="600">Sân</text>
+    <text x="410" y="270" font-size="12" fill="#5f5b53">mọi lớp cùng nhìn vào</text>
+  </g>
+
+  <text x="24" y="336" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Đây là ý niệm của người viết,</text>
+  <text x="24" y="354" font-size="11.5" fill="#5f5b53">không phải bản vẽ của công trình nào.</text>
+</svg>
