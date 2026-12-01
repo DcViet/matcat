@@ -135,9 +135,14 @@
   }
 
   /* Cột phải thấp hơn cột trái, như lưới so le của MONOLITH. */
-  .pf-luoi > li:nth-child(even) {
+  .pf-luoi:not(.pf-dang-loc) > li:nth-child(even),
+  .pf-luoi > li.pf-chan {
     margin-top: clamp(64px, 12vw, 200px);
   }
+}
+
+.pf-luoi > li[hidden] {
+  display: none;
 }
 
 .pf-the {
@@ -287,7 +292,7 @@
 
   .pf-ben {
     position: sticky;
-    top: 32px;
+    top: 80px;
     align-self: start;
   }
 }
@@ -868,5 +873,424 @@
   .pf-lien-he {
     grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
     gap: clamp(40px, 6vw, 96px);
+  }
+}
+
+/* ======================================================================
+   Tối ưu trải nghiệm: tiêu điểm bàn phím, bộ lọc, mục lục dính, xem ảnh lớn
+   ====================================================================== */
+
+html:has(.pf) {
+  scroll-padding-top: 64px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.pf) {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Vòng tiêu điểm rõ cho người dùng bàn phím (trước đây a:hover còn bị tắt màu). */
+.pf a:focus-visible,
+.pf button:focus-visible,
+.pf-lb button:focus-visible {
+  outline: 2px solid var(--pf-dong-chu);
+  outline-offset: 3px;
+}
+
+.pf-hero a:focus-visible {
+  outline-color: var(--pf-giay);
+}
+
+.pf-lien-ket a:hover,
+.pf-lien-ket-nho:hover {
+  color: var(--pf-ink);
+}
+
+/* ---------- Bộ lọc ở trang danh sách ---------- */
+
+.pf-thanh-loc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin: 0 0 clamp(32px, 4vw, 56px);
+}
+
+.pf-thanh-loc .pf-dem {
+  margin: 0;
+}
+
+.pf-loc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pf-loc[hidden] {
+  display: none;
+}
+
+.pf-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 16px;
+  border: 1px solid rgb(23 25 22 / 0.28);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--pf-ink);
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, border-color 0.25s;
+}
+
+.pf-chip span {
+  color: rgb(23 25 22 / 0.55);
+}
+
+.pf-chip:hover {
+  border-color: var(--pf-ink);
+}
+
+.pf-chip[aria-pressed='true'] {
+  background: var(--pf-ink);
+  border-color: var(--pf-ink);
+  color: var(--pf-giay);
+}
+
+.pf-chip[aria-pressed='true'] span {
+  color: rgb(245 243 238 / 0.7);
+}
+
+/* Thẻ dự án: dòng "Xem dự án" hiện khi rê chuột hoặc đưa bàn phím tới. */
+.pf-the-xem {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--pf-dong-chu);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+@media (hover: hover) {
+  .pf-the-xem {
+    opacity: 0;
+    transform: translateX(-6px);
+    transition: opacity 0.3s, transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
+  }
+
+  .pf-the:hover .pf-the-xem,
+  .pf-the:focus-visible .pf-the-xem {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Trang dự án: dấu cuộn xuống, mục lục dính ---------- */
+
+.pf-cuon {
+  display: inline-block;
+  margin-top: clamp(24px, 3vw, 40px);
+  padding: 6px 0;
+  color: var(--pf-giay);
+  border-bottom: 1px solid rgb(245 243 238 / 0.5);
+  opacity: 0.9;
+}
+
+.pf-cuon span {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pf-cuon span {
+    animation: pf-nhun 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes pf-nhun {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+.pf-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgb(245 243 238 / 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--pf-ke);
+}
+
+.pf-nav-trong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.pf-nav-ds {
+  display: flex;
+  gap: clamp(16px, 3vw, 40px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.pf-nav-ds::-webkit-scrollbar {
+  display: none;
+}
+
+.pf-nav-ds a,
+.pf-nav-lenxuong {
+  display: inline-block;
+  padding: 16px 0;
+  white-space: nowrap;
+  color: rgb(23 25 22 / 0.62);
+  border-bottom: 2px solid transparent;
+  transition: color 0.25s, border-color 0.25s;
+}
+
+.pf-nav-ds a span {
+  color: var(--pf-dong-chu);
+  margin-right: 4px;
+}
+
+.pf-nav-ds a:hover,
+.pf-nav-lenxuong:hover {
+  color: var(--pf-ink);
+}
+
+.pf-nav-ds a[aria-current='true'] {
+  color: var(--pf-ink);
+  border-bottom-color: var(--pf-dong-chu);
+}
+
+.pf-nav-lenxuong {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .pf-nav-lenxuong {
+    display: inline-block;
+    border-bottom: 0;
+  }
+}
+
+.pf-nav-tien {
+  height: 2px;
+  background: transparent;
+}
+
+.pf-nav-tien i {
+  display: block;
+  height: 100%;
+  background: var(--pf-dong);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.pf-muc {
+  scroll-margin-top: 56px;
+}
+
+/* ---------- Ảnh bấm được ---------- */
+
+.pf-zoom,
+.pf-qt-anh a,
+.pf-luoi-phu a {
+  cursor: zoom-in;
+}
+
+.pf-zoom {
+  display: block;
+}
+
+.pf-tv-rong .pf-zoom {
+  text-align: center;
+}
+
+.pf-tv a img {
+  transition: opacity 0.3s;
+}
+
+.pf-zoom:hover img {
+  opacity: 0.92;
+}
+
+/* ---------- Liên kết dự án trước ---------- */
+
+.pf-truoc-khung {
+  padding-top: clamp(24px, 4vw, 48px);
+  padding-bottom: clamp(24px, 4vw, 48px);
+  border-top: 1px solid var(--pf-ke);
+}
+
+.pf-truoc {
+  display: inline-block;
+  padding: 8px 0;
+  color: rgb(23 25 22 / 0.7);
+  max-width: 100%;
+  transition: color 0.25s;
+}
+
+.pf-truoc:hover {
+  color: var(--pf-dong-chu);
+}
+
+.pf-tiep {
+  border-top: 1px solid var(--pf-ke);
+}
+
+/* ---------- Hộp xem ảnh lớn ---------- */
+
+.pf-khoa-cuon {
+  overflow: hidden;
+}
+
+.pf-lb {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 64px;
+  align-items: center;
+  background: rgb(14 15 13 / 0.97);
+  color: #f5f3ee;
+  animation: pf-lb-vao 0.25s ease-out;
+}
+
+.pf-lb[hidden] {
+  display: none;
+}
+
+@keyframes pf-lb-vao {
+  from {
+    opacity: 0;
+  }
+}
+
+.pf-lb-khung {
+  grid-column: 2;
+  margin: 0;
+  height: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 56px 0 28px;
+}
+
+.pf-lb-khung img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 140px);
+  max-height: calc(100dvh - 140px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: rgb(255 255 255 / 0.04);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.pf-lb-khung img.pf-lb-xong {
+  opacity: 1;
+}
+
+.pf-lb-khung figcaption {
+  color: rgb(245 243 238 / 0.7);
+  text-align: center;
+}
+
+.pf-lb-nut {
+  appearance: none;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(245 243 238 / 0.3);
+  border-radius: 50%;
+  background: rgb(14 15 13 / 0.5);
+  color: #f5f3ee;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.25s, border-color 0.25s;
+}
+
+.pf-lb-nut:hover {
+  background: rgb(245 243 238 / 0.14);
+  border-color: rgb(245 243 238 / 0.7);
+}
+
+.pf-lb-truoc {
+  grid-column: 1;
+  justify-self: center;
+}
+
+.pf-lb-sau {
+  grid-column: 3;
+  justify-self: center;
+}
+
+.pf-lb-dong {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1;
+}
+
+@media (max-width: 700px) {
+  .pf-lb {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pf-lb-khung {
+    grid-column: 1;
+    padding: 64px 12px 76px;
+  }
+
+  .pf-lb-truoc,
+  .pf-lb-sau {
+    position: absolute;
+    bottom: 16px;
+    grid-column: auto;
+  }
+
+  .pf-lb-truoc {
+    left: calc(50% - 64px);
+  }
+
+  .pf-lb-sau {
+    left: calc(50% + 16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pf-lb,
+  .pf-lb-khung img {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Mục lục dính trên màn hình hẹp: mờ dần ở mép phải để báo còn mục phía sau. */
+@media (max-width: 700px) {
+  .pf-nav-ds {
+    position: relative;
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent);
+    mask-image: linear-gradient(to right, #000 88%, transparent);
+    padding-right: 24px;
   }
 }

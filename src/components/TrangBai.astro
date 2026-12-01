@@ -4,6 +4,7 @@ import sharp from 'sharp';
 import { join } from 'node:path';
 import Base from '../layouts/Base.astro';
 import DanhSachBai from './DanhSachBai.astro';
+import BanLuan from './BanLuan.astro';
 import { baiLienQuan, coBanDich, duong, duongNgon, ngayThang, tatCaBai, timKhu } from '../lib/khu';
 import { CHU, type Lang } from '../lib/i18n';
 
@@ -152,6 +153,8 @@ const thongSo = [
       <Content />
     </div>
   </article>
+
+  <BanLuan lang={lang} tieuDe={d.title} diaChi={diaChiBai} />
 
   {
     docThem.length > 0 && (

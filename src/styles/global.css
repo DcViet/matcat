@@ -957,3 +957,229 @@ html {
   z-index: 1;
   background: transparent;
 }
+
+/* ---------- Chia sẻ và bàn luận cuối bài ---------- */
+
+.chia-se,
+.ban-luan {
+  max-width: var(--rong-doc);
+  margin: 56px 0 0;
+}
+
+.chia-se h2,
+.ban-luan h2 {
+  font-family: var(--chu-de);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muc-nhat);
+  margin: 0 0 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--net);
+}
+
+.chia-se-nut {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chia-se-nut a,
+.chia-se-nut button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--net);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muc);
+  font-family: var(--chu-de);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.chia-se-nut a:hover,
+.chia-se-nut button:hover {
+  border-color: var(--do-gach);
+  color: var(--do-gach);
+  background: var(--giay-dam);
+}
+
+.chia-se-nut a:focus-visible,
+.chia-se-nut button:focus-visible {
+  outline: 2px solid var(--do-gach);
+  outline-offset: 3px;
+}
+
+.chia-se-trang {
+  min-height: 1.5em;
+  margin: 10px 0 0;
+  font-family: var(--chu-de);
+  font-size: 13.5px;
+  color: var(--muc-nhat);
+}
+
+.ban-luan-moi {
+  margin: 0 0 18px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.ban-luan-thanh {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 20px;
+}
+
+.ban-luan-thich,
+.ban-luan-nut {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid var(--net);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muc);
+  font-family: var(--chu-de);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.ban-luan-nut {
+  background: var(--muc);
+  border-color: var(--muc);
+  color: var(--giay);
+}
+
+.ban-luan-thich:hover,
+.ban-luan-thich.da-thich {
+  border-color: var(--do-gach);
+  color: var(--do-gach);
+  background: var(--giay-dam);
+}
+
+.ban-luan-nut:hover:not(:disabled) {
+  background: var(--do-gach);
+  border-color: var(--do-gach);
+}
+
+.ban-luan-nut:disabled,
+.ban-luan-thich:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.ban-luan-thich:focus-visible,
+.ban-luan-nut:focus-visible,
+.ban-luan-lien-ket:focus-visible,
+.ban-luan-hop textarea:focus-visible {
+  outline: 2px solid var(--do-gach);
+  outline-offset: 3px;
+}
+
+.ban-luan-so,
+.ban-luan-trang {
+  font-family: var(--chu-de);
+  font-size: 13.5px;
+  color: var(--muc-nhat);
+}
+
+.ban-luan-khung {
+  min-height: 80px;
+}
+
+.ban-luan-hop textarea {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--net);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--muc);
+  font-family: var(--chu-than);
+  font-size: 16px;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.ban-luan-ai {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--chu-de);
+  font-size: 14px;
+}
+
+.ban-luan-ai img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ban-luan-ai time {
+  color: var(--muc-nhat);
+  font-size: 13px;
+}
+
+.ban-luan-lien-ket {
+  margin-left: auto;
+  padding: 4px 2px;
+  border: 0;
+  background: none;
+  color: var(--muc-nhat);
+  font-family: var(--chu-de);
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ban-luan-lien-ket:hover {
+  color: var(--do-gach);
+}
+
+.ban-luan-loi {
+  margin: 8px 0 0;
+  min-height: 1.4em;
+  color: var(--do-gach);
+  font-family: var(--chu-de);
+  font-size: 13.5px;
+}
+
+.ban-luan-ds {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+}
+
+.ban-luan-muc {
+  padding: 18px 0;
+  border-top: 1px solid var(--net);
+}
+
+.ban-luan-noi-dung {
+  margin: 8px 0 0;
+  font-size: 16.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.ban-luan-ghi {
+  margin: 16px 0 0;
+  font-family: var(--chu-de);
+  font-size: 13px;
+  color: var(--muc-nhat);
+}

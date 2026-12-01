@@ -3,6 +3,9 @@ title: "Chống nóng bằng vỏ nhà: trước khi mua máy lạnh, nhìn mái
 description: "Mái, tường phía tây và cửa kính quyết định nhà nóng đến đâu. Bài này đi qua các lớp của vỏ nhà, cách che nắng, mái xanh và khoảng đệm, trước khi nghĩ tới máy điều hòa."
 date: 2026-11-30
 draft: false
+cover: "/images/chong-nong-bang-vo-nha-metavale.jpg"
+coverAlt: "Ảnh đen trắng một ngôi nhà gỗ ở Queensland khoảng năm 1910: mái chái lợp tôn, hiên rộng chạy quanh nhà với mái hiên cong thấp che hết mặt tường."
+coverCredit: "Queensland State Archives, phạm vi công cộng, qua Openverse"
 tags: ["chống nóng", "vỏ nhà", "mái", "che nắng", "nhà nhiệt đới", "khí hậu"]
 ---
 <!--

@@ -3,6 +3,9 @@ title: "Keeping Cool with the Building Shell: Check the Roof and Walls Before Yo
 description: "The roof, the west wall and the glass decide how hot a house gets. This piece goes through the layers of the shell, shading, green roofs and buffer spaces before you think about an air conditioner."
 date: 2026-11-30
 draft: false
+cover: "/images/chong-nong-bang-vo-nha-metavale.jpg"
+coverAlt: "Black and white photo of a timber house in Queensland around 1910: a hipped iron roof and a wide veranda wrapping the house under a low curved awning that shades the walls."
+coverCredit: "Queensland State Archives, public domain, via Openverse"
 lang: "en"
 tags: ["keeping cool", "building shell", "roof", "shading", "tropical house", "climate"]
 ---

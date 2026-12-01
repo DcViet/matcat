@@ -1,0 +1,39 @@
+rules_version = '2';
+// Dán nội dung này vào Firebase Console > Firestore Database > Rules, rồi bấm Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Lượt thích: mỗi người một lượt cho mỗi bài (tên tài liệu chính là mã người dùng).
+    match /bai/{baiId}/thich/{uid} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.auth.uid == uid
+        && baiId.size() < 200
+        && request.resource.data.keys().hasOnly(['ngay'])
+        && request.resource.data.ngay == request.time;
+      allow update: if false;
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Bình luận: ai đăng nhập cũng viết được; chỉ xóa được bình luận của chính mình.
+    // Muốn ẩn một bình luận xấu: mở nó trong Firebase Console và đặt an = true.
+    match /bai/{baiId}/binhluan/{id} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && baiId.size() < 200
+        && request.resource.data.keys().hasOnly(['uid', 'ten', 'anh', 'noiDung', 'ngay', 'an'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.ten is string
+        && request.resource.data.ten.size() >= 1
+        && request.resource.data.ten.size() <= 80
+        && (request.resource.data.anh == null || (request.resource.data.anh is string && request.resource.data.anh.size() <= 500))
+        && request.resource.data.noiDung is string
+        && request.resource.data.noiDung.size() >= 1
+        && request.resource.data.noiDung.size() <= 2000
+        && request.resource.data.ngay == request.time
+        && request.resource.data.an == false;
+      allow update: if false;
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+  }
+}

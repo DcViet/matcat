@@ -1,0 +1,322 @@
+---
+// Chia sẻ và bàn luận cuối mỗi bài.
+// Bình luận và lượt thích dùng Firebase: đăng nhập Google, lưu ở Firestore (luật ở firestore.rules).
+// Chỉ hiện khi src/cauhinh-ban-luan.json đặt "nhaCungCap": "firebase" và điền cấu hình.
+import cauHinh from '../cauhinh-ban-luan.json';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  tieuDe: string;
+  diaChi: string;
+}
+const { lang, tieuDe, diaChi } = Astro.props;
+const chu = CHU[lang];
+const fb = cauHinh.firebase;
+const coBinhLuan = cauHinh.nhaCungCap === 'firebase' && !!fb.apiKey && !!fb.projectId && !!fb.appId;
+const u = encodeURIComponent(diaChi);
+const t = encodeURIComponent(tieuDe);
+const lienKetFb = `https://www.facebook.com/sharer/sharer.php?u=${u}`;
+const lienKetX = `https://twitter.com/intent/tweet?url=${u}&text=${t}`;
+const nhan = {
+  dangNhap: chu.dangNhapGoogle,
+  dangXuat: chu.dangXuat,
+  viet: chu.viet,
+  gui: chu.gui,
+  dangGui: chu.dangGui,
+  xoa: chu.xoa,
+  chua: chu.chuaCoBinhLuan,
+  loiTai: chu.loiTai,
+  loiGui: chu.loiGui,
+  mot: chu.nBinhLuan(1),
+  nhieu: chu.nBinhLuan(2),
+};
+---
+
+<section class="chia-se" aria-labelledby="chia-se-tieu-de" data-url={diaChi} data-tieu-de={tieuDe} data-da-chep={chu.daChep}>
+  <h2 id="chia-se-tieu-de">{chu.chiaSe}</h2>
+  <ul class="chia-se-nut">
+    <li><a href={lienKetFb} target="_blank" rel="noopener noreferrer">{chu.chiaSeFacebook}</a></li>
+    <li><a href={lienKetX} target="_blank" rel="noopener noreferrer">{chu.chiaSeX}</a></li>
+    <li><button type="button" data-sao-chep>{chu.saoChep}</button></li>
+    <li><button type="button" data-chia-se hidden>{chu.chiaSeNgay}</button></li>
+  </ul>
+  <p class="chia-se-trang" role="status" aria-live="polite"></p>
+</section>
+
+{
+  coBinhLuan && (
+    <section
+      class="ban-luan"
+      aria-labelledby="ban-luan-tieu-de"
+      data-lang={lang}
+      data-bai={new URL(diaChi).pathname}
+      data-firebase={JSON.stringify(fb)}
+      data-nhan={JSON.stringify(nhan)}
+    >
+      <h2 id="ban-luan-tieu-de">{chu.banLuan}</h2>
+      <p class="ban-luan-moi">{chu.banLuanMoi}</p>
+      <div class="ban-luan-thanh">
+        <button type="button" class="ban-luan-thich" aria-pressed="false" data-thich>
+          <span aria-hidden="true" data-thich-tim>♡</span> {chu.thich} · <span data-thich-so>0</span>
+        </button>
+        <span class="ban-luan-so" data-so-binh-luan />
+      </div>
+      <div class="ban-luan-khung" data-khung>
+        <p class="ban-luan-trang">{chu.dangTai}</p>
+      </div>
+      <p class="ban-luan-ghi">{chu.banLuanDangNhap}</p>
+    </section>
+  )
+}
+
+<script>
+  const chiaSe = document.querySelector<HTMLElement>('.chia-se');
+  if (chiaSe) {
+    const url = chiaSe.dataset.url ?? location.href;
+    const tieuDe = chiaSe.dataset.tieuDe ?? document.title;
+    const trang = chiaSe.querySelector<HTMLElement>('.chia-se-trang');
+    const bao = (chu: string) => {
+      if (!trang) return;
+      trang.textContent = chu;
+      window.setTimeout(() => (trang.textContent = ''), 2500);
+    };
+    chiaSe.querySelector('[data-sao-chep]')?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(url);
+        bao(chiaSe.dataset.daChep ?? '');
+      } catch {
+        window.prompt('', url);
+      }
+    });
+    // Điện thoại có bảng chia sẻ của máy (Zalo, Messenger, Notes...): hiện nút gọi nó.
+    const nutMay = chiaSe.querySelector<HTMLButtonElement>('[data-chia-se]');
+    if (nutMay && typeof navigator.share === 'function') {
+      nutMay.hidden = false;
+      nutMay.addEventListener('click', () => {
+        navigator.share({ title: tieuDe, url }).catch(() => {});
+      });
+    }
+  }
+
+  // Bình luận: nạp Firebase khi người đọc cuộn gần tới, để trang vẫn nhẹ với người chỉ đọc bài.
+  const khu = document.querySelector<HTMLElement>('.ban-luan');
+  if (khu) {
+    const bai = khu.dataset.bai ?? location.pathname;
+    const cauHinh = JSON.parse(khu.dataset.firebase ?? '{}');
+    const nhan = JSON.parse(khu.dataset.nhan ?? '{}') as Record<string, string>;
+    const lang = khu.dataset.lang === 'en' ? 'en-US' : 'vi-VN';
+    const khung = khu.querySelector<HTMLElement>('[data-khung]')!;
+    const nutThich = khu.querySelector<HTMLButtonElement>('[data-thich]')!;
+    const soThich = khu.querySelector<HTMLElement>('[data-thich-so]')!;
+    const timThich = khu.querySelector<HTMLElement>('[data-thich-tim]')!;
+    const soBinhLuan = khu.querySelector<HTMLElement>('[data-so-binh-luan]')!;
+    // Tên tài liệu của bài trong Firestore: đường dẫn trang, đổi dấu gạch chéo thành hai gạch dưới.
+    const maBai = bai.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'trang-chu';
+    const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
+    let daNap = false;
+
+    const the = (ten: string, lop?: string, chu?: string) => {
+      const e = document.createElement(ten);
+      if (lop) e.className = lop;
+      if (chu !== undefined) e.textContent = chu;
+      return e;
+    };
+    const nutBam = (lop: string, chu: string, viec: () => void) => {
+      const n = the('button', lop, chu);
+      n.setAttribute('type', 'button');
+      n.addEventListener('click', viec);
+      return n;
+    };
+    const anhNguoi = (src: string, lazy: boolean) => {
+      const a = document.createElement('img');
+      a.src = src;
+      a.alt = '';
+      a.width = 28;
+      a.height = 28;
+      a.referrerPolicy = 'no-referrer';
+      if (lazy) a.loading = 'lazy';
+      return a;
+    };
+
+    const nap = async () => {
+      if (daNap) return;
+      daNap = true;
+      try {
+        const [{ initializeApp }, A, F] = await Promise.all([
+          import(/* @vite-ignore */ SDK + 'firebase-app.js'),
+          import(/* @vite-ignore */ SDK + 'firebase-auth.js'),
+          import(/* @vite-ignore */ SDK + 'firebase-firestore.js'),
+        ]);
+        const app = initializeApp(cauHinh);
+        const auth = A.getAuth(app);
+        const db = F.getFirestore(app);
+        const thich = F.collection(db, 'bai', maBai, 'thich');
+        const binhLuan = F.collection(db, 'bai', maBai, 'binhluan');
+        let nguoi: any = null;
+        let daThich = false;
+
+        const dangNhap = async () => {
+          try {
+            await A.signInWithPopup(auth, new A.GoogleAuthProvider());
+          } catch (e: any) {
+            if (e?.code === 'auth/popup-blocked') await A.signInWithRedirect(auth, new A.GoogleAuthProvider());
+          }
+        };
+
+        const veSoThich = async () => {
+          try {
+            const c = await F.getCountFromServer(thich);
+            soThich.textContent = String(c.data().count);
+          } catch {
+            // không đọc được thì giữ số cũ
+          }
+        };
+        const veTrangThaiThich = async () => {
+          daThich = false;
+          if (nguoi) {
+            try {
+              daThich = (await F.getDoc(F.doc(thich, nguoi.uid))).exists();
+            } catch {
+              daThich = false;
+            }
+          }
+          nutThich.setAttribute('aria-pressed', String(daThich));
+          nutThich.classList.toggle('da-thich', daThich);
+          timThich.textContent = daThich ? '♥' : '♡';
+        };
+        nutThich.addEventListener('click', async () => {
+          if (!nguoi) return dangNhap();
+          nutThich.disabled = true;
+          try {
+            if (daThich) await F.deleteDoc(F.doc(thich, nguoi.uid));
+            else await F.setDoc(F.doc(thich, nguoi.uid), { ngay: F.serverTimestamp() });
+          } catch {
+            // lỗi mạng hoặc luật: số liệu bên dưới sẽ đọc lại đúng trạng thái
+          }
+          await Promise.all([veSoThich(), veTrangThaiThich()]);
+          nutThich.disabled = false;
+        });
+
+        const hop = the('div', 'ban-luan-hop');
+        const ds = the('ol', 'ban-luan-ds');
+        ds.appendChild(the('li', 'ban-luan-trang', khung.textContent?.trim() ?? ''));
+        khung.replaceChildren(hop, ds);
+
+        const veHop = () => {
+          hop.replaceChildren();
+          if (!nguoi) {
+            hop.appendChild(nutBam('ban-luan-nut', nhan.dangNhap, dangNhap));
+            return;
+          }
+          const dau = the('div', 'ban-luan-ai');
+          if (nguoi.photoURL) dau.appendChild(anhNguoi(nguoi.photoURL, false));
+          dau.appendChild(the('strong', undefined, nguoi.displayName || ''));
+          dau.appendChild(nutBam('ban-luan-lien-ket', nhan.dangXuat, () => A.signOut(auth)));
+          const o = document.createElement('textarea');
+          o.maxLength = 2000;
+          o.rows = 3;
+          o.placeholder = nhan.viet;
+          o.setAttribute('aria-label', nhan.viet);
+          const loi = the('p', 'ban-luan-loi');
+          loi.setAttribute('role', 'alert');
+          const gui = nutBam('ban-luan-nut', nhan.gui, async () => {
+            const noiDung = o.value.trim();
+            if (!noiDung) return;
+            gui.disabled = true;
+            gui.textContent = nhan.dangGui;
+            loi.textContent = '';
+            try {
+              await F.addDoc(binhLuan, {
+                uid: nguoi.uid,
+                ten: (nguoi.displayName || 'Ẩn danh').slice(0, 80),
+                anh: nguoi.photoURL || null,
+                noiDung,
+                ngay: F.serverTimestamp(),
+                an: false,
+              });
+              o.value = '';
+              await veDanhSach();
+            } catch {
+              loi.textContent = nhan.loiGui;
+            }
+            gui.disabled = false;
+            gui.textContent = nhan.gui;
+          });
+          hop.append(dau, o, gui, loi);
+        };
+
+        const veDanhSach = async () => {
+          try {
+            // Quá 12 giây không có phản hồi (mạng chập chờn hoặc luật chặn) thì báo lỗi thay vì để trống.
+            const kq = await Promise.race([
+              F.getDocs(F.query(binhLuan, F.orderBy('ngay', 'desc'), F.limit(100))),
+              new Promise((_, tu) => window.setTimeout(() => tu(new Error('het-gio')), 12000)),
+            ]);
+            const muc = kq.docs.filter((d: any) => d.data().an !== true);
+            ds.replaceChildren();
+            soBinhLuan.textContent = muc.length === 0 ? '' : muc.length === 1 ? nhan.mot : nhan.nhieu.replace('2', String(muc.length));
+            if (muc.length === 0) {
+              ds.appendChild(the('li', 'ban-luan-trang', nhan.chua));
+              return;
+            }
+            for (const d of muc) {
+              const v = d.data();
+              const li = the('li', 'ban-luan-muc');
+              const dau = the('div', 'ban-luan-ai');
+              if (v.anh) dau.appendChild(anhNguoi(String(v.anh), true));
+              dau.appendChild(the('strong', undefined, String(v.ten || '')));
+              const ngay = v.ngay?.toDate ? v.ngay.toDate() : null;
+              if (ngay) {
+                const t = document.createElement('time');
+                t.dateTime = ngay.toISOString();
+                t.textContent = ngay.toLocaleDateString(lang, { day: 'numeric', month: 'numeric', year: 'numeric' });
+                dau.appendChild(t);
+              }
+              if (nguoi && v.uid === nguoi.uid) {
+                dau.appendChild(
+                  nutBam('ban-luan-lien-ket', nhan.xoa, async () => {
+                    try {
+                      await F.deleteDoc(d.ref);
+                      await veDanhSach();
+                    } catch {
+                      // không xóa được thì giữ nguyên
+                    }
+                  }),
+                );
+              }
+              li.append(dau, the('p', 'ban-luan-noi-dung', String(v.noiDung || '')));
+              ds.appendChild(li);
+            }
+          } catch {
+            ds.replaceChildren(the('li', 'ban-luan-trang', nhan.loiTai));
+          }
+        };
+
+        A.onAuthStateChanged(auth, async (u: any) => {
+          nguoi = u;
+          veHop();
+          await Promise.all([veTrangThaiThich(), veDanhSach()]);
+        });
+        veSoThich();
+      } catch {
+        khung.replaceChildren(the('p', 'ban-luan-trang', nhan.loiTai));
+      }
+    };
+
+    if ('IntersectionObserver' in window) {
+      const q = new IntersectionObserver(
+        (c) => {
+          if (c.some((m) => m.isIntersecting)) {
+            nap();
+            q.disconnect();
+          }
+        },
+        { rootMargin: '600px 0px' },
+      );
+      q.observe(khu);
+    } else {
+      nap();
+    }
+  }
+</script>
