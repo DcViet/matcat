@@ -16,7 +16,7 @@ tags: ["màu sắc", "nhà ở", "ánh sáng", "nhiệt độ màu", "hướng n
 (5) Chỗ chưa chắc: vault không ghi số trang của sơ đồ cảm nhận kích thước phòng (chỉ ghi nguồn là Nutsch và Rasmussen), nên bài không nêu trang cho phần này; số trang tr. 13–20 chỉ áp cho phần màu và chất liệu; ghi chú của vault dặn mô tả hướng ánh sáng là cho vĩ độ ôn đới; ghi chú về Barragán không có tông màu cụ thể; phần tả cảm xúc từng màu trong sách Nutsch là ước lệ phương Tây; quy ước thị giác của Nutsch phụ thuộc ánh sáng và văn hóa; vault không ghi Vermeer vẽ bức nào ở phòng hướng bắc, nên bài không nói ảnh bìa là phòng hướng nào.
 -->
 
-Thử hình dung thế này. Bạn cầm một tấm mẫu sơn xám ấm về nhà, áp lên tường phòng khách và thấy nó hơi xanh. Chiều đến, cũng tấm mẫu ấy lại ngả vàng. Ví dụ này là của mình, không phải chuyện của riêng ai, nhưng gần như người nào từng sơn nhà cũng gặp một bản của nó.
+Thử hình dung thế này. Bạn cầm một tấm mẫu sơn xám ấm về nhà, áp lên tường phòng khách và thấy nó hơi xanh. Chiều đến, cũng tấm mẫu ấy lại ngả vàng. Ví dụ này là của mình, nhưng gần như người nào từng sơn nhà cũng gặp một bản của nó.
 
 Chuyện xảy ra vì ta hay nghĩ màu thuộc về bức tường. Các sách mình đọc nói ngược lại: màu thuộc về ánh sáng chiếu lên tường. Nên khi chọn màu cho nhà ở, hãy hỏi "căn phòng này đang nhận thứ ánh sáng nào" trước, rồi mới tới chuyện mình thích màu gì.
 

@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the vault gives only chapter 12 for the Hanoi part, no page numbers; it does not say whether the 179.9 to 376 m2 figure is per unit or for the whole model house; "Lin" in the wind shaft note is not identified in the vault; real wind shaft performance depends on temperature difference and needs measuring; the 13.5 to 15 m and 6 to 12 m figures are quoted by Tan and Robson, and the book says they need checking; the cover is a row of houses on Koon Seng Road, not Jalan Elok.
 -->
 
-This example is one I made up, not anyone's memory. Picture a town house with a front about five or six meters wide and shared walls on both sides. You push open the door: living room up front, stairs in the middle, kitchen at the very back. At noon, both ends of the house get some daylight, but the middle needs a lamp. The smell of braised fish downstairs crawls up the stairs to the top floor.
+This example is one I made up: a town house with a front about five or six meters wide and shared walls on both sides. You push open the door: living room up front, stairs in the middle, kitchen at the very back. At noon, both ends of the house get some daylight, but the middle needs a lamp. The smell of braised fish downstairs crawls up the stairs to the top floor.
 
 Plenty of narrow town houses are laid out this way, because everyone assumes guests sit in front and the kitchen goes behind. In Singapore, an architect tried flipping that whole order. I'll describe the house, then set it beside the Vietnamese tube house to see what each can teach the other.
 

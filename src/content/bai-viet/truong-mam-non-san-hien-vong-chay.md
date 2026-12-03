@@ -16,7 +16,7 @@ tags: ["trường mầm non", "sân chơi", "hiên", "tỉ lệ trẻ em", "màu
 (5) Chỗ chưa chắc: catalogue là giới thiệu của kiến trúc sư, chưa có đánh giá sau sử dụng; ý nghĩa tâm lý của từng màu là diễn giải của kiến trúc sư; hiệu quả thông gió và chống nắng phụ thuộc khí hậu, phần lớn ví dụ ở ôn đới và Địa Trung Hải; mô tả ảnh bìa lấy từ chú thích của Wikimedia Commons (trường mầm non của thành phố ở quận Linnanmaa, Oulu, hoàn thành năm 1995).
 -->
 
-Mình tưởng tượng một ví dụ thế này, không phải chuyện có thật. Một cậu bé bốn tuổi bước vào trường lúc bảy giờ rưỡi sáng. Cánh cửa nặng gần bằng người cậu. Hành lang dài, đèn sáng trắng, ô cửa sổ nằm cao quá đầu, nên cậu chỉ thấy trần nhà. Vào lớp, cậu cởi áo khoác ở đâu, để cặp ở đâu, cô giáo nhìn thấy cậu từ chỗ nào, chẳng ai nghĩ trước. Đến giờ chơi mà trời mưa, cả trường dồn vào một phòng, cái sân đẹp bên ngoài đứng yên.
+Đây là ví dụ mình nghĩ ra. Một cậu bé bốn tuổi bước vào trường lúc bảy giờ rưỡi sáng. Cánh cửa nặng gần bằng người cậu. Hành lang dài, đèn sáng trắng, ô cửa sổ nằm cao quá đầu, nên cậu chỉ thấy trần nhà. Vào lớp, cậu cởi áo khoác ở đâu, để cặp ở đâu, cô giáo nhìn thấy cậu từ chỗ nào, chẳng ai nghĩ trước. Đến giờ chơi mà trời mưa, cả trường dồn vào một phòng, cái sân đẹp bên ngoài đứng yên.
 
 Trường nào trong ví dụ ấy cũng có thể "đạt chuẩn". Nhưng nó được vẽ cho người lớn đi qua, còn đứa trẻ thì chỉ bị đặt vào. Bài này mình đi một vòng qua trường mầm non để xem người ta gỡ chuyện đó thế nào.
 

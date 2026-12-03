@@ -20,7 +20,7 @@ tags: ["Luis Barragán", "color", "light", "enclosed garden", "Mexican architect
 (5) Uncertain points: the vault has no color chart or paint specification, so the piece names no color of any specific building; the "pink wall" appears only in a low-reliability student slide, so it is not used; sources disagree on the year he moved to Mexico City (1935 or 1936), the year of his own house in Tacubaya (1947 or 1948), Casa Gilardi (1974 or 1976), the Paris exhibition (1924 or 1925), so the piece says "around"; the first European trip is dated 1924 in the thesis and 1920 in another source; the cover is the pool at Casa Gilardi, a building the vault only names; that he is the only Mexican Pritzker laureate comes from the vault note and was not rechecked.
 -->
 
-Picture a backyard with walls on all four sides, taller than a person. Standing in the middle, you can't see the neighbors or the street. You see a square of sky and the tops of a few trees. People seem to start talking more quietly there. This example is mine, not anyone's memory. But it takes me to the place where Luis Barragán liked to work most.
+Picture a backyard with walls on all four sides, taller than a person. Standing in the middle, you can't see the neighbors or the street. You see a square of sky and the tops of a few trees. People seem to start talking more quietly there. This example is mine, but it takes me to the place where Luis Barragán liked to work most.
 
 He was born in 1902 in Guadalajara, trained as an engineer, and became an architect without an architecture degree. He moved to Mexico City around 1935–36, received the Pritzker Prize in 1980, and died in 1988. To this day, he remains the only Mexican to win that prize.
 

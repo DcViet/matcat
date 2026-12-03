@@ -16,7 +16,7 @@ tags: ["children", "creativity", "home", "loose parts", "play space"]
 (5) Uncertain: the theory comes with no measurement of results; Rasmussen's examples are personal observation; the cover is a den in a wood, only an illustration of "built from loose parts".
 -->
 
-Here is a rainy afternoon I imagined. It is my own example, not something that happened. A five-year-old has two things in front of them. On one side is a plastic toy kitchen, still in its box. On the other is a heap of old things: two chairs, a blanket, a few cardboard boxes. The child plays with the kitchen for ten minutes and is done. The heap becomes a den, then a ship, then a bookshop. At dinner time it still has not come down.
+This example is my own: a rainy afternoon, and a five-year-old with two things in front of them. On one side is a plastic toy kitchen, still in its box. On the other is a heap of old things: two chairs, a blanket, a few cardboard boxes. The child plays with the kitchen for ten minutes and is done. The heap becomes a den, then a ship, then a bookshop. At dinner time it still has not come down.
 
 The kitchen is not at fault. It has one way to be played with, and the person who made it chose that way. Chairs, a blanket and boxes have no one choosing for the child.
 

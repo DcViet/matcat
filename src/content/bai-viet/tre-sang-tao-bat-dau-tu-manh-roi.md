@@ -16,7 +16,7 @@ tags: ["trẻ em", "sáng tạo", "nhà ở", "mảnh rời", "không gian chơi
 (5) Chỗ chưa chắc: lý thuyết chưa đi kèm phép đo nào về hiệu quả; ví dụ của Rasmussen là quan sát cá nhân; hình bìa là một cái hang ngoài rừng, chỉ minh họa ý "dựng từ mảnh rời".
 -->
 
-Mình tưởng tượng một chiều mưa thế này, đây là ví dụ của mình chứ không phải chuyện có thật. Một bé năm tuổi có hai thứ trước mặt. Một bên là bộ bếp nhựa liền khối còn nguyên hộp. Bên kia là đống đồ cũ: hai chiếc ghế, một tấm chăn, vài cái hộp giấy. Bé chơi bộ bếp mười phút là thôi. Còn đống đồ cũ thì bé dựng thành hang, rồi thành tàu, rồi thành cửa hàng bán sách. Đến giờ ăn cơm vẫn chưa chịu dỡ.
+Ví dụ này là của mình: một chiều mưa, một bé năm tuổi có hai thứ trước mặt. Một bên là bộ bếp nhựa liền khối còn nguyên hộp. Bên kia là đống đồ cũ: hai chiếc ghế, một tấm chăn, vài cái hộp giấy. Bé chơi bộ bếp mười phút là thôi. Còn đống đồ cũ thì bé dựng thành hang, rồi thành tàu, rồi thành cửa hàng bán sách. Đến giờ ăn cơm vẫn chưa chịu dỡ.
 
 Bộ bếp không có lỗi gì. Nó chỉ có một cách chơi, và cách ấy được người làm ra nó chọn sẵn. Còn ghế, chăn, hộp giấy thì không ai chọn gì thay bé.
 

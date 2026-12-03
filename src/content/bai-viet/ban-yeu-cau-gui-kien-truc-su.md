@@ -16,7 +16,7 @@ tags: ["bản yêu cầu", "brief", "kiến trúc sư", "nhà ở", "Kahn", "Fre
 (5) Chỗ chưa chắc: ý "trả lại không gian từ diện tích" là cách ghi chú tóm lại tư tưởng của Kahn trong tuyển tập 2003, chưa đối chiếu lại câu chữ gốc. Chuyện Salk mời Picasso lấy từ ghi chú, chưa đối chiếu trang. Ảnh bìa là bản vẽ mặt bằng tầng trệt ngôi nhà nông thôn khoảng năm 1781, chưa rõ kiến trúc sư và chủ nhà, nên không nêu tên. Bản dịch Frederick có diễn giải nên có thể lệch bản gốc ở vài câu.
 -->
 
-Hai vợ chồng kia đi gặp kiến trúc sư với một câu nói ngắn: "Nhà ba tầng, ba phòng ngủ, bếp rộng, thoáng." Đây là ví dụ của mình, không phải chuyện có thật. Ba tuần sau họ nhận bản vẽ. Phòng khách nằm ở góc tối nhất, bếp kín như cái hộp, còn phòng ngủ thứ ba chỉ vừa kê một chiếc giường. Không ai làm sai cả. Câu nói ban đầu chỉ có bấy nhiêu, và kiến trúc sư đã lấp phần trống bằng những điều hợp lý nhất mà họ biết.
+Hai vợ chồng kia đi gặp kiến trúc sư với một câu nói ngắn: "Nhà ba tầng, ba phòng ngủ, bếp rộng, thoáng." Đây là ví dụ của mình. Ba tuần sau họ nhận bản vẽ. Phòng khách nằm ở góc tối nhất, bếp kín như cái hộp, còn phòng ngủ thứ ba chỉ vừa kê một chiếc giường. Không ai làm sai cả. Câu nói ban đầu chỉ có bấy nhiêu, và kiến trúc sư đã lấp phần trống bằng những điều hợp lý nhất mà họ biết.
 
 Bản yêu cầu là tờ giấy ghi sẵn những điều ấy trước khi ai đó vẽ. Nó không dài, không phải văn bản pháp lý, và chỉ cần cả hai bên đọc được.
 

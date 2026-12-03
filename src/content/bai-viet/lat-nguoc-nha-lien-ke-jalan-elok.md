@@ -16,7 +16,7 @@ tags: ["nhà liền kề", "nhà ống", "Jalan Elok", "giếng trời", "nhà n
 (5) Chỗ chưa chắc: vault chỉ ghi chương 12 cho phần Hà Nội, chưa có số trang; vault không nói rõ con số sàn 179,9 lên 376 m2 là của một đơn vị hay cả nhà mẫu; "Lin" trong ghi chú giếng gió không được vault nói rõ là ai; hiệu quả thật của giếng gió tùy chênh nhiệt, cần đo; các con số khuyến nghị 13,5 đến 15 m và 6 đến 12 m là do Tan và Robson trích, sách ghi cần đối chiếu; ảnh bìa là dãy nhà phố ở Koon Seng Road, không phải Jalan Elok.
 -->
 
-Ví dụ này mình tự nghĩ ra, không phải kỷ niệm của ai. Hình dung một căn nhà phố mặt tiền chừng năm sáu mét, hai bên là tường chung. Bạn đẩy cửa vào, phòng khách ở trước, cầu thang ở giữa, bếp nằm tận cuối nhà. Buổi trưa, hai đầu nhà còn có ánh sáng, riêng khúc giữa phải bật đèn. Mùi cá kho dưới bếp thì theo cầu thang bò lên tận tầng trên.
+Ví dụ này mình tự nghĩ ra: một căn nhà phố mặt tiền chừng năm sáu mét, hai bên là tường chung. Bạn đẩy cửa vào, phòng khách ở trước, cầu thang ở giữa, bếp nằm tận cuối nhà. Buổi trưa, hai đầu nhà còn có ánh sáng, riêng khúc giữa phải bật đèn. Mùi cá kho dưới bếp thì theo cầu thang bò lên tận tầng trên.
 
 Nhiều nhà phố hẹp đều xếp như vậy, vì ai cũng nghĩ khách ngồi trước, bếp ở sau. Ở Singapore có một kiến trúc sư thử lật cả trật tự ấy lại. Mình kể ngôi nhà đó, rồi đặt nó cạnh nhà ống Việt Nam xem hai bên học được gì của nhau.
 
