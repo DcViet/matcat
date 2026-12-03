@@ -37,7 +37,7 @@ Nhà thờ này dùng một vòm parabol bằng bê tông cốt thép, vừa là
 
 ![Sơ đồ khái niệm so sánh khung vuông gồm mái, dầm, cột với vỏ cong trong đó mái và tường là một tấm liền](/images/niemeyer-duong-cong-cua-brasilia.svg)
 
-Kỹ sư kết cấu Joaquim Cardozo được ghi lại là người coi việc gộp tường và mái thành một bộ phận ở nhà thờ này là điều mang tính cách mạng. Hình vẽ trên là mình vẽ cho gọn ý, không phải bản vẽ của nhà thờ.
+Kỹ sư kết cấu Joaquim Cardozo được ghi lại là người coi việc gộp tường và mái thành một bộ phận ở nhà thờ này là điều mang tính cách mạng.
 
 Bên trong, Candido Portinari vẽ mười bốn chặng Đàng Thánh Giá. Ngoài sân, Roberto Burle Marx lo cảnh quan. Có một chuyện nghe lạ nhưng có thật: suốt mười bốn năm, giới chức Giáo hội do tổng giám mục Antonio dos Santos Cabral đứng đầu cấm làm lễ ở đây. Tạp chí Time từng tường thuật rằng ông gọi nó là "hầm trú bom của quỷ". Nhà thờ chỉ được làm lễ thánh hiến vào tháng Tư năm 1959. Đến năm 2016, nó cùng cả quần thể Pampulha được UNESCO ghi vào danh sách di sản thế giới.
 

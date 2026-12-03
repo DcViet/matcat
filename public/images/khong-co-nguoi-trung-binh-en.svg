@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="380" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 364" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="364" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Which percentile depends on the task: reaching or clearing</text>
 
   <!-- Reach: 5th percentile -->
@@ -37,6 +37,5 @@
   <text x="380" y="302" text-anchor="middle" font-size="11.5" fill="#5f5b53">use it as the general dimension and half the group loses out;</text>
   <text x="380" y="318" text-anchor="middle" font-size="11.5" fill="#5f5b53">it only suits in-between cases, such as armrest height</text>
 
-  <text x="24" y="350" font-size="11.5" fill="#5f5b53">Conceptual diagram by the writer, after the percentile rules in Panero and Zelnik's book.</text>
-  <text x="24" y="366" font-size="11.5" fill="#5f5b53">Not a drawing of any building, and not plotted from measured data.</text>
+  <text x="24" y="350" font-size="11.5" fill="#5f5b53">After the percentile rules in Panero and Zelnik's book, not plotted from measured data.</text>
 </svg>

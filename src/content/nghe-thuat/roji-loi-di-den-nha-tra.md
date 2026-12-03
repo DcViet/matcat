@@ -30,7 +30,7 @@ Nếu bạn đã đọc bài [Ryōan-ji, ba cách đọc](/nghe-thuat/ryoan-ji-b
 
 ## Chuỗi đi ở vườn Omote Senke
 
-Nitschke tả roji qua khu vườn của nhà Omote Senke ở Kyoto. Mình sắp lại các chặng thành một sơ đồ ý niệm:
+Nitschke tả roji qua khu vườn của nhà Omote Senke ở Kyoto. Mình sắp lại các chặng thành một sơ đồ:
 
 ![Chín chặng trên roji, từ cổng lớn đến nhà trà: cổng zigzag, chậu nước và cổng chui được tô đậm vì làm người đi chậm lại hoặc thấp xuống](/images/roji-loi-di-den-nha-tra.svg)
 
@@ -50,7 +50,7 @@ Ba thứ dưới đây gánh phần việc chính của roji.
 
 **Chậu nước (*tsukubai*).** Tên gọi nghĩa là "chỗ phải cúi". Người ta đặt chậu thấp để ai muốn rửa tay phải khom mình. Quanh chậu có những viên đá phụ, như đá để ấm nước nóng, đá để đèn, đá đứng. Đèn đá thì hay được đặt ở chỗ ngoặt bất ngờ, gần cổng hoặc bên chậu nước.
 
-**Cổng chui (*nijiri-guchi*).** Cửa vào nhà trà chỉ khoảng 2 × 2 ft, tức chừng 60 cm mỗi chiều. Muốn qua, bạn phải cúi hẳn người, gần như bò. Có một điều mình thấy thú vị: cổng chui đổi tỉ lệ, nên lọt xuống gian ba chiếu bạn lại thấy nó rộng hơn. Mình đoán là vì thân người đã hạ thấp, thang đo của căn phòng đổi theo (đây là suy đoán của mình).
+**Cổng chui (*nijiri-guchi*).** Cửa vào nhà trà chỉ khoảng 2 × 2 ft, tức chừng 60 cm mỗi chiều. Muốn qua, bạn phải cúi hẳn người, gần như bò. Có một điều mình thấy thú vị: cổng chui đổi tỉ lệ, nên lọt xuống gian ba chiếu bạn lại thấy nó rộng hơn. Có lẽ vì thân người đã hạ thấp, thang đo của căn phòng đổi theo (đây là suy đoán của mình).
 
 Mình xếp ba thủ pháp này vào một nhóm: làm chậm, hạ thấp, thanh tẩy. Điều đáng học là thủ pháp, không phải hình thức. Cái nghi lễ Phật và Thiền đằng sau chúng là của một nền văn hóa, mình không dám bê nguyên sang một sân nhà ở Việt Nam. Nhưng chuyện làm cho khách chậm lại ở ngưỡng cửa thì nhà nào cũng thử được.
 

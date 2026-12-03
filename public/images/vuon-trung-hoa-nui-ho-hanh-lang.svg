@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
-  <rect width="760" height="470" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 458" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+  <rect width="760" height="458" fill="#ffffff"/>
   <text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Đi dọc hành lang chữ chi: mỗi chỗ rẽ lộ một cảnh khác</text>
   <path d="M40 130 L72 88 L100 112 L132 66 L164 104 L176 130" fill="#f1efe9" stroke="#a8a498" stroke-width="1.5"/>
   <text x="76" y="148" text-anchor="middle" fill="#5f5b53">núi giả</text>
@@ -33,5 +33,4 @@
   <text x="52" y="412" fill="#1c1b19">Chỗ rẽ thứ ba: chòi bên bờ hiện lên, đảo lùi về sau.</text>
   <circle cx="34" cy="428" r="8" fill="#b4472e"/><text x="34" y="432" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">4</text>
   <text x="52" y="432" fill="#1c1b19">Chỗ rẽ thứ tư: cành liễu sà sát, cảnh khép lại.</text>
-  <text x="24" y="460" font-size="11" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Đây là ý niệm của người viết, không phải mặt bằng của một khu vườn có thật.</text>
 </svg>

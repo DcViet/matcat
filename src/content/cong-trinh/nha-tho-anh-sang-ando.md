@@ -31,7 +31,7 @@ Trong *Architects' Drawings* (2005), Kendra Schank Smith chép lại cách chín
 
 ![Hai hình ý niệm của Nhà thờ Ánh sáng: mặt bằng một khối chữ nhật bị bức tường chéo cắt qua, và mặt tường tối có khe sáng chữ thập rạch từ sàn đến trần](/images/nha-tho-anh-sang-so-do.svg)
 
-Hai hình trên là mình vẽ lại cho gọn, theo đúng mô tả đó. Bên trái là mặt bằng: cái hộp và bức tường chéo. Bên phải là mặt tường có khe chữ thập, nhìn thẳng vào. Góc và vị trí bức tường trên hình chỉ để minh họa. Ngoài đời, bức tường ngăn gian nguyện với khu lối vào, và khách đi vào bằng cách lách giữa hai khối.
+Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Bên trái là mặt bằng: cái hộp và bức tường chéo. Bên phải là mặt tường có khe chữ thập, nhìn thẳng vào. Góc và vị trí bức tường trên hình chỉ để minh họa. Ngoài đời, bức tường ngăn gian nguyện với khu lối vào, và khách đi vào bằng cách lách giữa hai khối.
 
 ## Khe chữ thập
 

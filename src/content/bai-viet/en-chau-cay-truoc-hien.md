@@ -27,8 +27,6 @@ The book *Tropical Sustainable Architecture* (2006), edited by Bay Joo Hwa and O
 
 ![Conceptual diagram: a public corridor, a semi-open forecourt with plant pots, and then a room](/images/chau-cay-truoc-hien-en.svg)
 
-*Figure 1. A conceptual diagram, not to scale. The author drew it to illustrate the idea. It is not a drawing of any building.*
-
 ## Deep enough to sit in
 
 A pleasant forecourt is not enough. It must also be deep enough. The book gives a specific threshold: a forecourt about 2 metres deep, plus a corridor 1.4 metres wide, has room for chairs and children playing, and shade over about 57% of its area. A narrower one holds only a few pots, and people do not stay there long.

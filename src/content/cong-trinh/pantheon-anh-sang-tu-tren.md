@@ -58,7 +58,7 @@ Qua các bài nói của ông (Twombly, tr. 151, 220, 252), Kahn đọc căn ph�
 
 Kahn còn kể rằng hoàng đế Hadrian có thể đã định làm căn phòng rộng 300 foot, nhưng không có thợ làm nổi nên phải rút lại. Ông gọi đó là "kinh tế", theo nghĩa có người làm được hay không, chứ không phải tiền nhiều hay ít. Chuyện này là lời Kahn kể. Số đo thật của căn phòng chỉ khoảng 43 mét, và mình chưa biết nguồn sử học nào xác nhận ý định 300 foot, nên bạn đừng coi đó là điều đã kiểm chứng.
 
-Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sáng êm dịu, Kahn lại thấy nó "cắt". Mình đoán rằng một người đang nhìn cả căn phòng, còn người kia đang nói về đúng chỗ chùm nắng rơi xuống.
+Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sáng êm dịu, Kahn lại thấy nó "cắt". Có thể một người đang nhìn cả căn phòng, còn người kia đang nói về đúng chỗ chùm nắng rơi xuống.
 
 | Người đọc | Nhìn vào điều gì | Thấy gì ở Pantheon |
 |---|---|---|

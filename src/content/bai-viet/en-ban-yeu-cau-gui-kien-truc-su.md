@@ -62,7 +62,7 @@ Budgets often arrive as a bare figure. Nobody knows whether it includes furnitur
 
 ## Unwanted Things and Real Limits
 
-Unwanted things rarely appear in a client's brief, yet they are the most useful thing a designer can get. Limits belong on the list too: a steep plot, a narrow plot, an old wall you want to keep. Write them down from the start.
+Unwanted things rarely appear in a brief, yet they are the most useful thing a designer can get. Limits belong on the list too: a steep plot, a narrow plot, an old wall you want to keep. Write them down from the start.
 
 Frederick, writing about constraints (items 97-98, pp. 75-76), argues that a constraint can be material. A steep site that is hard to build on in the usual way can open a vertical connection through stairs or a ramp with a clear point of interest. An ugly old wall can become a frame for a view. Writing a limit down does not lose the plot. It gives the designer something to work with, instead of something to avoid.
 

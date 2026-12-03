@@ -35,7 +35,7 @@ Theo bài của Tan Beng Kiang và David Robson (PLEA 2006), tòa nhà này vố
 
 ![Sơ đồ ý niệm bốn cặp: điều thiết kế dự tính ở bên trái, điều xảy ra khi có người ở bên phải, kèm các cách sửa được đề xuất](/images/mahaweli-nguyen-tac-va-bai-hoc-su-dung.svg)
 
-Hình trên là mình vẽ cho gọn, từ mô tả trong bài PLEA. Cột bên trái là phần này; cột bên phải là phần sau. Ken Yeang gọi tòa nhà là ví dụ tốt về cao ốc biết phản ứng với khí hậu, nhưng đó là nhận xét định tính, chưa có số đo hiệu năng.
+Hình trên tóm gọn mô tả trong bài PLEA. Cột bên trái là phần này; cột bên phải là phần sau. Ken Yeang gọi tòa nhà là ví dụ tốt về cao ốc biết phản ứng với khí hậu, nhưng đó là nhận xét định tính, chưa có số đo hiệu năng.
 
 Một chi tiết nhỏ mình thích: mặt dốc và máng trên sàn đua xả nước vào ống sau cột chữ U, kèm rãnh trên mặt đứng để nước không để lại vệt đen. Nhà nhiệt đới nào cũng phải tính chuyện nước chảy và nấm mốc.
 

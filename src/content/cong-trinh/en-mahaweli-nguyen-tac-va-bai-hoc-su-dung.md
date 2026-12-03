@@ -37,7 +37,7 @@ According to the paper by Tan Beng Kiang and David Robson (PLEA 2006), the build
 
 ![A conceptual diagram of four pairs: what the design intended on the left, what happened once people lived in the building on the right, with the fixes the authors propose](/images/mahaweli-nguyen-tac-va-bai-hoc-su-dung-en.svg)
 
-I drew the diagram above to keep things short, based on the description in the PLEA paper. The left column is this section; the right column is the next one. Ken Yeang calls the building a good example of a high-rise that responds to climate, but that is a qualitative judgment, with no measured performance behind it.
+The diagram above condenses the description in the PLEA paper. The left column is this section; the right column is the next one. Ken Yeang calls the building a good example of a high-rise that responds to climate, but that is a qualitative judgment, with no measured performance behind it.
 
 One small detail I like: the sloped surface and gutter on the projecting slab drain into a pipe behind a U-shaped column, and grooves on the facade keep the water from leaving dark streaks. Any tropical building has to deal with running water and mold.
 

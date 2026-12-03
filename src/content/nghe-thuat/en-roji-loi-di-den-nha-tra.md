@@ -31,7 +31,7 @@ If you read [Ryoan-ji: Three Ways to Read a Gravel Courtyard](/en/nghe-thuat/ryo
 
 ## The Sequence at Omote Senke
 
-Nitschke describes the roji through the garden of the Omote Senke family in Kyoto. I rearranged its stages into a conceptual diagram:
+Nitschke describes the roji through the garden of the Omote Senke family in Kyoto. I rearranged its stages into a diagram:
 
 ![Nine stages of a roji, from the main gate to the tea house: the zigzag gate, the water basins and the crawl-in doors are highlighted because they slow you down or lower you](/images/roji-loi-di-den-nha-tra-en.svg)
 

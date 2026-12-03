@@ -56,13 +56,13 @@ Người sau cứ sửa người trước, mà không ai bỏ hẳn cái khung c
 
 ![Dòng thời gian của đền thờ Thánh Peter: mỗi hàng là một kiến trúc sư hay một nhóm, độ dài thanh theo số năm làm việc](/images/thanh-peter-nhieu-tay-mot-cong-trinh.svg)
 
-Sơ đồ trên là mình vẽ để nhìn một lượt ai giữ việc năm nào. Nhìn vào là thấy người nào giữ việc lâu, người nào chỉ kịp làm một việc.
+Sơ đồ trên cho một cái nhìn lượt qua ai giữ việc năm nào. Nhìn vào là thấy người nào giữ việc lâu, người nào chỉ kịp làm một việc.
 
 ## Bernini và cái vòng tay
 
 Cuối cùng là Bernini. Dưới thời Urban VIII, ông làm lọng đồng mạ vàng (baldacchino) cao khoảng 28 mét, với những cột xoắn mô phỏng cột xoắn của đền cũ, để cái cũ còn lại một dấu vết trong cái mới. Ông cũng làm ngai thánh Peter (1656–66), trong đó ánh sáng từ cửa sổ thành một phần của tác phẩm.
 
-Việc ai cũng biết hơn cả là quảng trường. Sau năm 1656, ông vẽ hàng cột bán nguyệt bao quanh một vòng elip, giữa là obelisk, bốn hàng cột sâu, ba lối đi: lối giữa cho xe, hai lối bên cho người. Cột xếp như nan hoa, nên khi bạn đứng ngay tâm elip chỉ thấy một hàng. Người ta ví nó như vòng tay của Giáo hội. Theo sách, hàng cột còn làm mặt tiền của Maderno trông cao lên, và mình đoán đó cũng là một cách chữa cho cái "quá rộng" kia. Còn obelisk thì Domenico Fontana dựng năm 1586, bằng 907 người và 75 con ngựa.
+Việc ai cũng biết hơn cả là quảng trường. Sau năm 1656, ông vẽ hàng cột bán nguyệt bao quanh một vòng elip, giữa là obelisk, bốn hàng cột sâu, ba lối đi: lối giữa cho xe, hai lối bên cho người. Cột xếp như nan hoa, nên khi bạn đứng ngay tâm elip chỉ thấy một hàng. Người ta ví nó như vòng tay của Giáo hội. Theo sách, hàng cột còn làm mặt tiền của Maderno trông cao lên, và có lẽ đó cũng là một cách chữa cho cái "quá rộng" kia. Còn obelisk thì Domenico Fontana dựng năm 1586, bằng 907 người và 75 con ngựa.
 
 ## Cái khung giữ mọi thứ lại
 

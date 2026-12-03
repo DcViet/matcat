@@ -38,7 +38,7 @@ Nhìn lại thì cách xếp ấy là một chuỗi cái đặc xen cái rỗng:
 
 ![Sơ đồ khái niệm mặt bằng và mặt cắt nhà ống: các khối nhà xen với sân trời](/images/nha-ong-pho-co-ha-noi-hep-ma-sau.svg)
 
-Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Hình không theo tỉ lệ. Thứ tự các phần theo nhà 87 Mã Mây, còn độ rộng từng phần chỉ để minh họa.
+Thứ tự các phần theo nhà 87 Mã Mây, còn độ rộng từng phần chỉ để minh họa.
 
 ## Sáng và gió đi xuống từ trên cao
 

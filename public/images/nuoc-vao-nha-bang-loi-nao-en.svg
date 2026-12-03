@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 543" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
   <defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker></defs>
-  <rect width="760" height="560" fill="#ffffff"/>
+  <rect width="760" height="543" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Where water gets into a house, and what stops it at each point</text>
   <polygon points="20,398 350,398 350,400 460,412 460,512 20,512" fill="#f1eee8"/>
   <line x1="350" y1="400" x2="460" y2="412" stroke="#5f5b53" stroke-width="1.5"/>
@@ -79,5 +79,4 @@
   <text x="520" y="516" font-size="11.5" fill="#5f5b53">barrier layer</text>
   <line x1="620" y1="512" x2="650" y2="512" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#m)"/>
   <text x="658" y="516" font-size="11.5" fill="#5f5b53">water path</text>
-  <text x="24" y="545" font-size="11.5" fill="#5f5b53">Conceptual diagram, not to scale. The author's idea sketch, not a drawing of a specific building.</text>
 </svg>

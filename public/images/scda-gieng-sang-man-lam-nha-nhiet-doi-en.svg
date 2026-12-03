@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
-<rect width="760" height="460" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 442" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="442" fill="#ffffff"/>
 <text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Light wells of different depths, a louvred screen and a route in a narrow terrace house</text>
 <rect x="240" y="120" width="60" height="230" fill="#b4472e" fill-opacity="0.08"/>
 <rect x="430" y="120" width="50" height="150" fill="#b4472e" fill-opacity="0.08"/>
@@ -60,6 +60,5 @@
 <text x="470" y="300" text-anchor="middle" font-size="11.5" fill="#5f5b53">dark</text>
 <text x="670" y="300" text-anchor="middle" font-size="11.5" fill="#5f5b53">bright</text>
 <text x="380" y="396" text-anchor="middle" font-weight="600" fill="#b4472e">route: dark then bright, squeezed then released</text>
-<text x="24" y="428" font-size="11" fill="#5f5b53">Concept diagram, not to scale. It is my own idea sketch, not a drawing of any actual building.</text>
-<text x="24" y="446" font-size="11" fill="#5f5b53">The deep and shallow wells and the set-off screen come from SCDA's shophouses and terraces in Singapore.</text>
+<text x="24" y="428" font-size="11" fill="#5f5b53">The deep and shallow wells and the set-off screen come from SCDA's shophouses and terraces in Singapore.</text>
 </svg>

@@ -26,8 +26,6 @@ Cuốn *Tropical Sustainable Architecture* (2006), do Bay Joo Hwa và Ong Boon L
 
 ![Sơ đồ khái niệm: hành lang công cộng, hiên bán mở có chậu cây, rồi đến phòng](/images/chau-cay-truoc-hien.svg)
 
-*Hình 1. Sơ đồ khái niệm, không theo tỉ lệ. Đây là hình của người viết để minh họa ý, không phải bản vẽ của công trình nào.*
-
 ## Hiên đủ sâu để ngồi
 
 Hiên đẹp chưa đủ, hiên còn phải đủ sâu. Sách nêu một ngưỡng cụ thể: hiên sâu từ khoảng 2 mét, cộng thêm hành lang rộng 1,4 mét, mới có chỗ cho ghế, cho trẻ chơi, và có khoảng 57% diện tích được che bóng. Hiên hẹp hơn thì chỉ đặt được vài chậu cây, và người ta không ở lại đó lâu.

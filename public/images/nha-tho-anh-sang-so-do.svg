@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="360" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 376" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="376" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Một cái hộp bê tông, một bức tường chéo, một khe sáng</text>
 
   <!-- Mặt bằng ý niệm -->
@@ -32,5 +32,6 @@
   <text x="570" y="302" text-anchor="middle" font-size="11.5" fill="#5f5b53">khe rạch từ sàn đến trần</text>
   <text x="570" y="318" text-anchor="middle" font-size="11.5" fill="#5f5b53">chấm nhỏ là lỗ bu-lông ván khuôn</text>
 
-  <text x="24" y="346" font-size="11.5" fill="#5f5b53">Sơ đồ ý niệm của tác giả bài viết từ mô tả trong sách; góc, vị trí, tỉ lệ chỉ để minh họa, không phải bản vẽ của công trình.</text>
+  <text x="24" y="346" font-size="11.5" fill="#5f5b53">Vẽ theo mô tả trong sách; góc, vị trí và tỉ lệ chỉ để minh họa.</text>
+  <text x="24" y="362" font-size="11.5" fill="#5f5b53">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
 </svg>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="330" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="346" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Ta thường thích thứ vừa đủ lạ: không quá quen, không quá rối</text>
 
   <!-- Trục -->
@@ -20,5 +20,6 @@
   <text x="640" y="172" text-anchor="middle" font-size="11.5" fill="#5f5b53">quá rối:</text>
   <text x="640" y="188" text-anchor="middle" font-size="11.5" fill="#5f5b53">không biết bám vào đâu</text>
 
-  <text x="24" y="314" font-size="11.5" fill="#5f5b53">Sơ đồ ý niệm theo giả thuyết của Berlyne (1971), không phải số liệu đo. Đỉnh đường cong dịch sang phải khi người xem quen dần.</text>
+  <text x="24" y="314" font-size="11.5" fill="#5f5b53">Theo giả thuyết của Berlyne (1971), không phải số liệu đo.</text>
+  <text x="24" y="330" font-size="11.5" fill="#5f5b53">Đỉnh đường cong dịch sang phải khi người xem quen dần.</text>
 </svg>

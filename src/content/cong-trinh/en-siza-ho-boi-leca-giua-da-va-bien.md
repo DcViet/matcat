@@ -43,7 +43,7 @@ I read the route in stages:
 
 It only shows that the route is most of the "design" in this building. The water was already there; architecture decides in what order you reach it.
 
-![Conceptual diagram, not to scale: four stops from the street down to the pool and then the sea, each lower than the last](/images/siza-ho-boi-leca-giua-da-va-bien-en.svg)
+![Diagram: four stops from the street down to the pool and then the sea, each lower than the last](/images/siza-ho-boi-leca-giua-da-va-bien-en.svg)
 
 ## Following the land means three concessions
 

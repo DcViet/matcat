@@ -1,5 +1,5 @@
-<svg viewBox="0 0 760 400" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, sans-serif">
-<rect width="760" height="400" fill="#fff"/>
+<svg viewBox="0 0 760 380" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="760" height="380" fill="#fff"/>
 <text x="190" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1b19">Khung vuông: mái, dầm, cột, mỗi thứ một việc</text>
 <text x="570" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1b19">Vỏ cong: một tấm làm cả hai việc</text>
 <line x1="380" y1="56" x2="380" y2="300" stroke="#a8a498" stroke-dasharray="4 4"/>
@@ -16,6 +16,5 @@
 <line x1="420" y1="270" x2="720" y2="270" stroke="#a8a498" stroke-width="3"/>
 <text x="570" y="298" text-anchor="middle" font-size="13" fill="#1c1b19">Mái và tường là một tấm liền</text>
 <text x="570" y="316" text-anchor="middle" font-size="12" fill="#5f5b53">Uốn cong để cứng, không cần dầm</text>
-<text x="380" y="356" text-anchor="middle" font-size="11.5" fill="#5f5b53">Hình vẽ khái niệm về cách nghĩ, không theo tỉ lệ và không phải bản vẽ của công trình nào.</text>
-<text x="380" y="376" text-anchor="middle" font-size="11.5" fill="#5f5b53">Vòm parabol ở nhà thờ Pampulha (1943) là kiểu vỏ thứ hai.</text>
+<text x="380" y="356" text-anchor="middle" font-size="11.5" fill="#5f5b53">Vòm parabol ở nhà thờ Pampulha (1943) là kiểu vỏ thứ hai.</text>
 </svg>

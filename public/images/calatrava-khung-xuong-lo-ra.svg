@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="500" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 532" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="532" fill="#ffffff"/>
   <text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Cầu Alamillo vẽ theo tỉ lệ: tháp 140 m nghiêng 32 độ, nhịp chính 200 m</text>
   <line x1="200" y1="400" x2="740" y2="400" stroke="#1c1b19" stroke-width="5"/>
   <line x1="54.5" y1="103.2" x2="240" y2="400" stroke="#1c1b19" stroke-width="9" stroke-linecap="butt"/>
@@ -22,7 +22,7 @@
   <line x1="240" y1="416" x2="240" y2="428" stroke="#5f5b53"/>
   <line x1="740.0" y1="416" x2="740.0" y2="428" stroke="#5f5b53"/>
   <text x="490.0" y="440" text-anchor="middle" font-size="11.5" fill="#5f5b53">nhịp chính 200 m</text>
-  <text x="44.5" y="95.2" text-anchor="end" font-size="11.5" fill="#5f5b53">tháp 140 m, nghiêng 32° so với phương đứng</text>
+  <text x="24" y="80" font-size="11.5" fill="#5f5b53">tháp 140 m, nghiêng 32° so với phương đứng</text>
   <text x="330" y="86" font-size="11.5" fill="#b4472e">13 cặp cáp (vẽ 13 dây đại diện)</text>
   <line x1="200" y1="400" x2="200" y2="395.75" stroke="#1c1b19" stroke-width="2"/>
   <text x="194" y="394" text-anchor="end" font-size="11" fill="#5f5b53">người 1,7 m</text>
@@ -30,5 +30,6 @@
   <text x="662.5" y="452" text-anchor="middle" font-size="11.5" fill="#1c1b19">50 m</text>
   <text x="24" y="478" font-size="11" fill="#5f5b53">Thanh tỉ lệ và các số đo lấy từ nguồn tổng quan về cầu. Một hệ số duy nhất 2,5 px cho mỗi mét được dùng cho mọi nét.</text>
   <text x="24" y="492" font-size="11" fill="#5f5b53">Bề dày tháp và dây cáp được vẽ đậm hơn tỉ lệ để nhìn rõ. Người 1,7 m ở tỉ lệ này chỉ cao vài pixel, nên chỉ đánh dấu bằng một vạch.</text>
-  <text x="24" y="506" font-size="11" fill="#5f5b53">Độ cao thật của mặt cầu không có trong nguồn đã đối chiếu, nên mặt cầu vẽ là đường nền. Đây là sơ đồ của người viết, không phải bản vẽ của công trình.</text>
+  <text x="24" y="506" font-size="11" fill="#5f5b53">Độ cao thật của mặt cầu không có trong nguồn đã đối chiếu, nên mặt cầu vẽ là đường nền.</text>
+  <text x="24" y="520" font-size="11" fill="#5f5b53">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
 </svg>

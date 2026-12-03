@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="330" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 312" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="312" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Cùng một tầng, hai dáng: ban ngày mở, buổi tối chia</text>
 
   <text x="170" y="82" text-anchor="middle" font-weight="600" fill="#1c1b19">Ban ngày</text>
@@ -17,7 +17,6 @@
   <line x1="633" y1="100" x2="633" y2="230" stroke="#b4472e" stroke-width="3"/>
   <text x="503.5" y="196" text-anchor="middle" font-size="12" fill="#5f5b53">ngủ</text><text x="590" y="196" text-anchor="middle" font-size="12" fill="#5f5b53">ngủ</text><text x="676.5" y="196" text-anchor="middle" font-size="12" fill="#5f5b53">ngồi</text>
 
-  <text x="24" y="276" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ: chỉ minh họa ý, không phải mặt bằng thật của tầng trên.</text>
+  <text x="24" y="276" font-size="11.5" fill="#5f5b53">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
   <text x="24" y="294" font-size="11.5" fill="#5f5b53">Số phòng và vị trí vách chỉ để minh họa; các nguồn đếm số phòng ngủ khác nhau.</text>
-  <text x="24" y="312" font-size="11.5" fill="#5f5b53">Hình do người viết vẽ, không phải bản vẽ của công trình.</text>
 </svg>

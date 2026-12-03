@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-<rect width="760" height="590" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="570" fill="#ffffff"/>
 <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Hai cách bày một khu vườn: theo trục, và theo đường uốn</text>
 <text x="24" y="64" font-weight="600" fill="#1c1b19">Bố cục cân xứng (kiểu Ý, Pháp)</text>
 <text x="394" y="64" font-weight="600" fill="#1c1b19">Bố cục tự do (kiểu vườn Anh)</text>
@@ -73,5 +73,4 @@
 <text x="400" y="484" font-size="11.5" fill="#5f5b53">d  Khóm cây không đều mà vẫn cân bằng</text>
 <text x="400" y="502" font-size="11.5" fill="#5f5b53">e  Điểm dừng nhìn cảnh</text>
 <text x="30" y="542" font-size="11.5" fill="#b4472e">Đường đỏ: trục chính, nối nhà với cuối vườn</text>
-<text x="24" y="572" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Sơ đồ ý niệm của người viết, không phải bản vẽ của một khu vườn cụ thể.</text>
 </svg>

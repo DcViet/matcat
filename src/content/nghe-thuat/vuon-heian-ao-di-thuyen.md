@@ -32,7 +32,7 @@ Có một điều nên biết trước khi đọc tiếp. Gần như không còn
 
 ## Ngôi nhà shinden nhìn ra ao
 
-Khu vườn này đi liền với một kiểu nhà, gọi là *shinden*. Mình vẽ lại các phần của nó thành một sơ đồ ý niệm:
+Khu vườn này đi liền với một kiểu nhà, gọi là *shinden*. Mình vẽ lại các phần của nó thành một sơ đồ:
 
 ![Mặt bằng ý niệm của một dinh thự shinden: nhà chính ở giữa, hai gian phụ hai bên, hai hành lang chạy xuống nhà câu cá và nhà suối sát mép ao, sân cát trắng ở phía Nam, đường nước màu đỏ vào từ Đông và ra ở Tây Nam](/images/vuon-heian-ao-di-thuyen.svg)
 

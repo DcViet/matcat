@@ -48,7 +48,7 @@ Năm 1930, Loos nói rằng kiến trúc của ông không bắt đầu từ nh�
 
 ![Sơ đồ khái niệm so sánh hai cách chia bên trong cùng một khối hộp: bên trái là ba tầng có chiều cao bằng nhau, bên phải là các phòng có chiều cao khác nhau, gối vào nhau](/images/loos-ngoi-nha-khong-trang-tri.svg)
 
-Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Hai hộp này không theo tỉ lệ, chỉ để so cách chia.
+Hai hộp này chỉ để so cách chia.
 
 ## Vậy Loos có tự mâu thuẫn không?
 

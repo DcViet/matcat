@@ -49,7 +49,7 @@ Mình sắp con đường ấy thành từng chặng:
 
 Paulo Martins Barata, trong bài luận đầu của cuốn sách (tr. 34 đến 35), gọi lối vào là một cuộc dạo bộ kiến trúc, theo chữ của Le Corbusier. Ông đọc cả bảo tàng như một bản tóm tắt những gì Siza từng làm: mặt đứng gợi lại hồ bơi Leça, vài ban công không ai bước ra được, một cầu thang không chạm sàn.
 
-![Sơ đồ khái niệm, không theo tỉ lệ: năm chặng đi từ cổng phố qua sân thứ nhất, sảnh vuông, hai cánh phòng tranh rồi ra vườn; Ngôi Nhà cũ nằm riêng, hai nhà không nhìn thấy nhau](/images/siza-serralves-bao-tang-trong-vuon.svg)
+![Sơ đồ: năm chặng đi từ cổng phố qua sân thứ nhất, sảnh vuông, hai cánh phòng tranh rồi ra vườn; Ngôi Nhà cũ nằm riêng, hai nhà không nhìn thấy nhau](/images/siza-serralves-bao-tang-trong-vuon.svg)
 
 ## Cái hộp trung tính và căn phòng có tính cách
 

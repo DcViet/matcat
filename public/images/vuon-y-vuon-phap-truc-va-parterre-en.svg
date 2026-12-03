@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-<rect width="760" height="590" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="570" fill="#ffffff"/>
 <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Two ways to lay out a garden: along an axis, or along a curve</text>
 <text x="24" y="64" font-weight="600" fill="#1c1b19">Formal layout (Italian, French)</text>
 <text x="394" y="64" font-weight="600" fill="#1c1b19">Free layout (English garden)</text>
@@ -73,5 +73,4 @@
 <text x="400" y="484" font-size="11.5" fill="#5f5b53">d  Uneven clumps of trees, still in balance</text>
 <text x="400" y="502" font-size="11.5" fill="#5f5b53">e  A place to stop and look</text>
 <text x="30" y="542" font-size="11.5" fill="#b4472e">Red line: the main axis, house to far end</text>
-<text x="24" y="572" font-size="11.5" fill="#5f5b53">Concept diagram, not to scale. The author's own idea sketch, not a drawing of any particular garden.</text>
 </svg>

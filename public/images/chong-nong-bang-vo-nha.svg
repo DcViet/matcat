@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="320" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 302" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="302" fill="#ffffff"/>
   <text x="24" y="28" font-size="15" font-weight="600" fill="#1c1b19">Bốn lớp từ ngoài vào trong, máy lạnh đứng cuối cùng</text>
 
   <!-- Hướng nhiệt đi vào -->
@@ -48,6 +48,5 @@
 
   <!-- Chú thích dưới hình -->
   <text x="24" y="236" font-size="13" fill="#1c1b19">Nhiệt từ ngoài đi vào qua từng lớp, và mỗi lớp giữ lại một phần.</text>
-  <text x="24" y="268" font-size="10.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Đây là sơ đồ ý niệm của người viết, không phải bản vẽ của công trình nào.</text>
-  <text x="24" y="286" font-size="10.5" fill="#5f5b53">Thứ tự các lớp là cách sắp xếp để dễ nhìn, không phải quy định kỹ thuật.</text>
+  <text x="24" y="268" font-size="10.5" fill="#5f5b53">Thứ tự các lớp chỉ để dễ nhìn, không phải quy định kỹ thuật.</text>
 </svg>

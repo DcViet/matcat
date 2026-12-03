@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 616" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="616" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 618" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="618" fill="#ffffff"/>
   <text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">The Pantheon in section, drawn to scale: a 43.3 m sphere fits the room exactly</text>
 
   <!-- Hình cầu trọn: tâm ở độ cao R, bán kính R -->
@@ -68,6 +68,6 @@
     <text x="570" y="556">patch of sun on the floor</text>
     <text x="24" y="578" font-size="10.5">Simplified section drawn to scale (1 m = 8 px) from the measurements in "The Dome"; the 10 m bar is at lower left.</text>
     <text x="24" y="592" font-size="10.5">The portico, door, wall niches and dome coffers are left out. The dome thickness is drawn as a steady taper for clarity.</text>
-    <text x="24" y="606" font-size="10.5">The direction and angle of the sun are only an example. This is the author's own figure, not a drawing of the building.</text>
+    <text x="24" y="606" font-size="10.5">The direction and angle of the sun are only an example. Illustrative drawing, not an actual drawing of the building.</text>
   </g>
 </svg>

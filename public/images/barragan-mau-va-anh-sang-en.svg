@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="404" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="396" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">A walled garden in section</text>
 
   <!-- Mặt đất -->
@@ -73,6 +73,5 @@
     <text x="350" y="326">plants grouped by color, low ground cover</text>
   </g>
 
-  <text x="24" y="384" font-size="11.5" fill="#5f5b53">Conceptual diagram by the author, based on the garden principles in the Casa Cristo thesis;</text>
-  <text x="24" y="398" font-size="11.5" fill="#5f5b53">not a drawing of any building.</text>
+  <text x="24" y="384" font-size="11.5" fill="#5f5b53">Based on the garden principles in the Casa Cristo thesis.</text>
 </svg>

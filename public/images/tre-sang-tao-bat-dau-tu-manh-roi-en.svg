@@ -46,5 +46,5 @@
     <rect x="604" y="260" width="96" height="32" rx="4" fill="none" stroke="#a8a498" stroke-width="1.2"/><text x="652" y="281">bridge</text>
   </g>
 
-  <text x="30" y="345" font-size="11.5" fill="#5f5b53">Conceptual diagram by the author, not to scale. The objects are examples only.</text>
+  <text x="30" y="345" font-size="11.5" fill="#5f5b53">The objects are examples only.</text>
 </svg>

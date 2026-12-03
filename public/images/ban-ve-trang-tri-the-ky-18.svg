@@ -46,6 +46,6 @@
   <text x="668" y="160" text-anchor="middle" font-size="11.5" fill="#5f5b53">Ví dụ: sách của</text>
   <text x="668" y="176" text-anchor="middle" font-size="11.5" fill="#5f5b53">Blondel</text>
 
-  <text x="24" y="250" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Thứ tự các chặng là cách mình sắp xếp để dễ nhìn.</text>
+  <text x="24" y="250" font-size="11.5" fill="#5f5b53">Thứ tự các chặng chỉ để dễ nhìn.</text>
   <text x="24" y="268" font-size="11.5" fill="#5f5b53">Các chặng này không cố định: một bản vẽ có thể đi qua một vài chặng, không nhất thiết đủ bốn.</text>
 </svg>

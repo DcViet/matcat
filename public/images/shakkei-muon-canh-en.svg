@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="340" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="325" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">The four planes of borrowed scenery, seen from above</text>
   <polygon points="70,160 736,137 736,183" fill="#b4472e" opacity="0.10"/>
   <line x1="70" y1="160" x2="736" y2="137" stroke="#b4472e" stroke-width="1" stroke-dasharray="5 4"/>
@@ -31,6 +31,5 @@
   <text x="470" y="276" text-anchor="middle" font-size="11" fill="#5f5b53">eaves</text>
   <text x="628" y="262" text-anchor="middle" font-size="11" fill="#5f5b53">the borrowed view:</text>
   <text x="628" y="276" text-anchor="middle" font-size="11" fill="#5f5b53">mountain, pagoda, gate</text>
-  <text x="24" y="308" font-size="11" fill="#5f5b53">The writer's concept diagram, based on the four planes Nitschke describes. Not to scale,</text>
-  <text x="24" y="323" font-size="11" fill="#5f5b53">and not a drawing of any particular garden.</text>
+  <text x="24" y="308" font-size="11" fill="#5f5b53">Based on the four planes Nitschke describes.</text>
 </svg>

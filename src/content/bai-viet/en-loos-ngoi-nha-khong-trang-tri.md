@@ -50,7 +50,7 @@ In 1930 Loos said his architecture did not start from floor plans but from volum
 
 ![Conceptual diagram comparing two ways to divide the inside of the same box: on the left three floors of equal height, on the right rooms of different heights fitting into one another](/images/loos-ngoi-nha-khong-trang-tri-en.svg)
 
-Illustrative drawing, not an actual drawing of the building. The two boxes are not to scale and only compare ways of dividing.
+The two boxes only compare ways of dividing.
 
 ## So Is Loos Contradicting Himself?
 

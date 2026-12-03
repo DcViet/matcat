@@ -75,7 +75,7 @@ Sách của AVA nói nhịp khoảng 42 mét, còn bảng trên ghi 45,5. Hai s�
 
 Có một chi tiết khiến mình dừng lại: theo Wikipedia, Brunelleschi không để lại bản vẽ hay sơ đồ nào giải thích cách ông dựng vòm. Điều này khớp với một ý trong cuốn *Architects' Drawings* (Kendra Schank Smith, 2005, tr. 6–23). Bà viết rằng thời Phục hưng, kiến trúc sư bắt đầu thoát khỏi vai người thợ, phải chịu trách nhiệm riêng, điều phối nhiều tay nghề và thuyết phục người bỏ tiền. Cũng trong sách ấy, Brunelleschi được nhắc là người tìm lại phép phối cảnh khoảng năm 1420, trùng với năm ông nhận công trình. Mình có bàn về chuyện bản vẽ giúp ta thấy gì ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
 
-Mình đoán thêm rằng với một công trình dài mười sáu năm, người dẫn đầu phải giải thích bằng lời, bằng mô hình và bằng việc có mặt ở công trường mỗi ngày, chứ bản vẽ không gánh nổi.
+Có lẽ với một công trình dài mười sáu năm, người dẫn đầu phải giải thích bằng lời, bằng mô hình và bằng việc có mặt ở công trường mỗi ngày, chứ bản vẽ không gánh nổi.
 
 Ông cũng không nhìn thấy công trình hoàn chỉnh. Vòm được làm lễ thánh hiến ngày 25 tháng 3 năm 1436. Cuộc thi thứ hai cho đèn lồng diễn ra cuối năm đó, và Brunelleschi lại thắng Ghiberti. Việc xây đèn lồng bắt đầu năm 1446, ông mất trong năm ấy, người khác làm xong khoảng 1461.
 

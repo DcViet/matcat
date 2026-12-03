@@ -68,7 +68,7 @@ In 1994, Powell talked with Bawa at Lunuganga, and then summed up ten attributes
 
 ![Concept section of a tropical house: a large pitched roof with wide eaves, a veranda on each side, a high room only one layer deep, and wind passing from the garden on one side to the garden on the other](/images/bawa-nha-nhiet-doi-di-xuyen-qua-en.svg)
 
-Illustrative drawing, not an actual drawing of the building. The section gathers a few items from the list; it is not any house by Bawa. As for why the gutters go, Powell does not explain, so I won't guess.
+The section gathers a few items from the list; it is not any house by Bawa. As for why the gutters go, Powell does not explain, so I won't guess.
 
 ## Reading With a Clear Head
 

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="330" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 333" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="333" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">We tend to like what is just strange enough: not too familiar, not too chaotic</text>
 
   <!-- Axes -->
@@ -20,6 +20,6 @@
   <text x="640" y="172" text-anchor="middle" font-size="11.5" fill="#5f5b53">too chaotic:</text>
   <text x="640" y="188" text-anchor="middle" font-size="11.5" fill="#5f5b53">no foothold</text>
 
-  <text x="24" y="306" font-size="11.5" fill="#5f5b53">Conceptual diagram after Berlyne's (1971) hypothesis, not measured data.</text>
+  <text x="24" y="306" font-size="11.5" fill="#5f5b53">After Berlyne's (1971) hypothesis, not measured data.</text>
   <text x="24" y="321" font-size="11.5" fill="#5f5b53">The peak of the curve shifts right as viewers grow used to what they see.</text>
 </svg>

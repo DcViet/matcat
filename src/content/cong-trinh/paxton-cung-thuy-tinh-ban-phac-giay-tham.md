@@ -39,7 +39,7 @@ Smith còn để ý vết mực thấm sâu vào giấy, và đọc ra rằng ô
 
 ![Sơ đồ khái niệm: một khoang mẫu gồm cột, dầm, khung kính, được lặp lại thành cả dãy công trình](/images/paxton-cung-thuy-tinh-ban-phac-giay-tham.svg)
 
-Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Hình không theo tỉ lệ: một khoang chuẩn, nhân lên, rồi lắp dần.
+Hình cho thấy một khoang chuẩn, nhân lên, rồi lắp dần.
 
 ## Những con số cho thấy bộ cấu kiện lớn cỡ nào
 

@@ -60,7 +60,7 @@ Ngân sách hay bị viết thành một con số trơ trọi. Người nghe kh�
 
 ## Điều không muốn và những giới hạn
 
-Điều không muốn ít khi có trong bản yêu cầu của người ta, nhưng với người vẽ, đó là thứ hữu ích nhất. Và những giới hạn của đất, như đất dốc, đất hẹp, hay một bức tường cũ không muốn bỏ, cũng nên viết ra từ đầu.
+Điều không muốn ít khi có trong bản yêu cầu, nhưng với người vẽ, đó là thứ hữu ích nhất. Và những giới hạn của đất, như đất dốc, đất hẹp, hay một bức tường cũ không muốn bỏ, cũng nên viết ra từ đầu.
 
 Frederick, khi bàn về giới hạn (mục 97-98, tr. 75-76), cho rằng giới hạn có thể là nguyên liệu. Một khu đất dốc, khó làm nhà kiểu thường, có thể mở ra một chiều đứng bằng cầu thang hay lối dốc có điểm nhấn. Một bức tường cũ xấu có thể thành khung nhìn. Viết giới hạn ra không làm mất đất. Nó cho người vẽ một điều để làm việc, thay vì một điều để tránh.
 

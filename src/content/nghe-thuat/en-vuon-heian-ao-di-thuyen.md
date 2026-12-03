@@ -33,7 +33,7 @@ One thing to know before reading on. Almost no Heian garden survives in its orig
 
 ## The Shinden House Facing the Pond
 
-This garden comes with a type of house, called *shinden*. I have redrawn its parts as a conceptual diagram:
+This garden comes with a type of house, called *shinden*. I have redrawn its parts as a diagram:
 
 ![Conceptual plan of a shinden residence: the main hall in the middle, two side halls, two corridors running down to a fishing pavilion and a spring pavilion at the edge of the pond, a white sand court to the south, and the water path in red entering from the east and leaving to the southwest](/images/vuon-heian-ao-di-thuyen-en.svg)
 

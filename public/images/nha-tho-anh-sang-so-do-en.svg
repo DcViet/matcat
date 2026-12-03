@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
-  <rect width="760" height="372" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 373" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="373" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">A concrete box, an angled wall, one slit of light</text>
 
   <!-- Plan (conceptual) -->
@@ -32,6 +32,6 @@
   <text x="570" y="302" text-anchor="middle" font-size="11.5" fill="#5f5b53">slit cut from floor to ceiling</text>
   <text x="570" y="318" text-anchor="middle" font-size="11.5" fill="#5f5b53">small dots are formwork bolt holes</text>
 
-  <text x="24" y="346" font-size="11.5" fill="#5f5b53">Conceptual diagram by the article's author, from descriptions in the books.</text>
-  <text x="24" y="361" font-size="11.5" fill="#5f5b53">Angle, position, and scale are illustrative only; this is not a drawing of the building.</text>
+  <text x="24" y="346" font-size="11.5" fill="#5f5b53">Drawn from descriptions in the books; angle, position and scale are illustrative only.</text>
+  <text x="24" y="361" font-size="11.5" fill="#5f5b53">Illustrative drawing, not an actual drawing of the building.</text>
 </svg>

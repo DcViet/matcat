@@ -57,7 +57,7 @@ Each person kept altering the last, and yet no one threw out the old frame entir
 
 ![Timeline of St. Peter's: each row is an architect or a group, and bar length follows the number of years they worked](/images/thanh-peter-nhieu-tay-mot-cong-trinh-en.svg)
 
-I drew the diagram above to see at a glance who held the work in which year. You can tell who held it for a long time and who only had time for one thing.
+The diagram above shows at a glance who held the work in which year. You can tell who held it for a long time and who only had time for one thing.
 
 ## Bernini and the Open Arms
 

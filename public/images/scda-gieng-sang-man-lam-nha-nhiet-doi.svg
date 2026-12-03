@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
-<rect width="760" height="460" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 442" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="442" fill="#ffffff"/>
 <text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Giếng sáng nhiều độ sâu, màn lam và tuyến đi trong một nhà phố hẹp</text>
 <rect x="240" y="120" width="60" height="230" fill="#b4472e" fill-opacity="0.08"/>
 <rect x="430" y="120" width="50" height="150" fill="#b4472e" fill-opacity="0.08"/>
@@ -60,6 +60,5 @@
 <text x="470" y="300" text-anchor="middle" font-size="11.5" fill="#5f5b53">tối</text>
 <text x="670" y="300" text-anchor="middle" font-size="11.5" fill="#5f5b53">sáng</text>
 <text x="380" y="396" text-anchor="middle" font-weight="600" fill="#b4472e">tuyến đi: tối rồi sáng, nén rồi mở</text>
-<text x="24" y="428" font-size="11" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Đây là sơ đồ ý niệm của người viết, không phải bản vẽ của công trình nào.</text>
-<text x="24" y="446" font-size="11" fill="#5f5b53">Ý giếng sáng nhiều độ sâu và màn lam tách khỏi mặt nhà lấy từ các nhà phố và nhà dãy của SCDA ở Singapore.</text>
+<text x="24" y="428" font-size="11" fill="#5f5b53">Ý giếng sáng nhiều độ sâu và màn lam tách khỏi mặt nhà lấy từ các nhà phố và nhà dãy của SCDA ở Singapore.</text>
 </svg>

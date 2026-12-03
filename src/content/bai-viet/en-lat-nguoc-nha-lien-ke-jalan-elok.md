@@ -30,7 +30,7 @@ Then he swapped the order. An open kitchen sits right at the entrance, behind th
 
 ![Conceptual diagram of two plans: the usual layout of a terrace house and the Jalan Elok layout](/images/lat-nguoc-nha-lien-ke-jalan-elok-en.svg)
 
-Illustrative drawing, not an actual drawing of the building. It keeps only what the book says. The cover photo is a row of town houses on Koon Seng Road in Singapore. I put it there so you can picture the street face of this kind of house; it is not Jalan Elok.
+The diagram keeps only what the book says. The cover photo is a row of town houses on Koon Seng Road in Singapore. I put it there so you can picture the street face of this kind of house; it is not Jalan Elok.
 
 ## Why This Layout Feels Airy
 

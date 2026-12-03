@@ -32,7 +32,7 @@ In *Architects' Drawings* (2005), Kendra Schank Smith relays how Ando himself de
 
 ![Two conceptual drawings of the Church of the Light: a plan of a rectangular block cut by an angled wall, and a dark wall with a cross-shaped slit of light running from floor to ceiling](/images/nha-tho-anh-sang-so-do-en.svg)
 
-Illustrative drawings, not actual drawings of the building. On the left is the plan: the box and the angled wall. On the right is the wall with the cross-shaped slit, seen head-on. The angle and position of the wall in the drawing are only illustrative. In the real building, the wall separates the chapel from the entrance area, and visitors enter by slipping between the two volumes.
+Illustrative drawing, not an actual drawing of the building. On the left is the plan: the box and the angled wall. On the right is the wall with the cross-shaped slit, seen head-on. The angle and position of the wall in the drawing are only illustrative. In the real building, the wall separates the chapel from the entrance area, and visitors enter by slipping between the two volumes.
 
 ## The Cross-Shaped Slit
 
