@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tám chặng làm nhà</title>
+<style>
+:root{--bg:#fbfaf7;--ink:#1c1b19;--muted:#5f5b53;--line:#a8a498;--accent:#b4472e;--panel:#f1eee7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a18;--ink:#ece8df;--muted:#a9a498;--line:#6b675d;--accent:#e08a6f;--panel:#262420;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1a18;--ink:#ece8df;--muted:#a9a498;--line:#6b675d;--accent:#e08a6f;--panel:#262420;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,Arial,sans-serif;padding:14px 16px 16px}
+h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative}
+.step{font:inherit;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px 8px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:64px}
+.step .n{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.step .t{font-weight:600;font-size:13.5px;line-height:1.25}
+.step[aria-pressed=true]{border-color:var(--accent);background:var(--panel)}
+.step[aria-pressed=true] .n{color:var(--accent);font-weight:600}
+.step.past{border-style:dashed}
+.step:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cost{margin:12px 0 4px}
+.bars{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;align-items:end;height:54px}
+.bars i{display:block;background:var(--line);border-radius:3px 3px 0 0;opacity:.55}
+.bars i.on{background:var(--accent);opacity:1}
+.cl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:4px}
+.panel{background:var(--panel);border-radius:8px;padding:12px 14px;margin-top:12px;display:grid;gap:10px}
+.panel h3{margin:0;font-size:16px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.k{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}
+.v{font-size:14px}
+.ask{border-left:3px solid var(--accent);padding-left:10px;font-style:italic}
+.nav{display:flex;flex-wrap:wrap;gap:8px}
+button.b{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+.note{font-size:12px;color:var(--muted)}
+@media (max-width:620px){.steps{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h2 id="hd"></h2>
+<div class="steps" id="steps" role="group"></div>
+<div class="cost"><div class="bars" id="bars" aria-hidden="true"></div><div class="cl"><span id="cEarly"></span><span id="cLate"></span></div></div>
+<div class="panel" aria-live="polite">
+  <h3 id="pt"></h3>
+  <div class="cols">
+    <div><div class="k" id="k1"></div><div class="v" id="v1"></div></div>
+    <div><div class="k" id="k2"></div><div class="v" id="v2"></div></div>
+    <div><div class="k" id="k3"></div><div class="v" id="v3"></div></div>
+    <div><div class="k" id="k4"></div><div class="ask v" id="v4"></div></div>
+  </div>
+  <div class="nav" id="nav"></div>
+</div>
+<p class="note" id="note"></p>
+<script>
+(()=>{
+const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'vi';
+document.documentElement.lang=lang;
+try{const t=parent.document.documentElement.dataset.theme;if(t)document.documentElement.dataset.theme=t;}catch(e){}
+const D={vi:{
+ hd:'Bấm vào từng chặng để xem ai làm gì',k:['Kiến trúc sư làm','Bạn làm','Điều được duyệt ở cuối chặng','Câu nên hỏi'],
+ back:'Quay lại chặng',next:'Chặng tiếp →',prev:'← Chặng trước',
+ early:'Đổi ý sớm: một tờ giấy nháp',late:'Đổi ý muộn: dự toán, hồ sơ, thợ làm lại',
+ note:'Tám chặng gộp từ các pha thiết kế và các bước dự án của Ching, đổi sang việc nhà ở. Độ cao các cột chỉ minh họa xu hướng, không phải số liệu. Thủ tục xin phép và nghiệm thu theo quy định hiện hành.',
+ S:[
+ ['Bản yêu cầu','Hỏi cách bạn sống và tóm lại thành một văn bản ngắn.','Viết ra nhu cầu trong ngày, ngân sách gồm những gì, điều không muốn.','Bạn duyệt bản yêu cầu.','"Anh chị hiểu nhà mình sống thế nào? Nói lại giúp em."',0],
+ ['Đo đạc, đọc đất','Đo, chụp ảnh, ghi nắng, gió, tiếng ồn, nhà bên cạnh.','Đưa giấy tờ đất, chỉ chỗ nắng gắt, chỗ ồn, chỗ muốn giữ.','Số đo được kiểm chéo.','"Số nào đã đo, số nào còn đoán?"',1],
+ ['Ý chính của nhà','Nêu ý chính bằng một câu và một sơ đồ đơn giản.','Kiểm xem ý có khớp bản yêu cầu không. Chưa bàn màu và vật liệu.','Bạn duyệt hướng đi.','"Ý chính của nhà này là gì, nói một câu được không?"',1],
+ ['Phương án','Vẽ hai đến ba cách bố trí khác nhau.','Đặt từng phương án cạnh bản yêu cầu, chọn một và nói lý do.','Chọn một phương án.','"Các phương án hơn kém nhau ở đâu?"',3],
+ ['Phát triển','Chốt kích thước, vật liệu, phối hợp kết cấu và điện nước.','Đi xem vật liệu thật, chốt lựa chọn.','Chốt thiết kế.','"Chỗ nào đổi sau này sẽ tốn?"',4],
+ ['Hồ sơ, dự toán, chọn thầu','Làm bản vẽ thi công, bảng khối lượng, giúp so báo giá.','Đọc kỹ, hỏi từng chỗ chưa hiểu, lo giấy phép theo quy định.','Chọn nhà thầu, ký hợp đồng.','"Phần nào nằm ngoài dự toán?"',5],
+ ['Thi công','Giám sát, giải đáp thắc mắc của thợ.','Quyết nhanh khi được hỏi, ghi lại mọi thay đổi.','Nghiệm thu theo quy định.','"Thay đổi này kéo theo những gì?"',5],
+ ['Bàn giao và ở thử','Bàn giao hồ sơ, hướng dẫn bảo hành.','Ở vài tháng, ghi chỗ dùng đúng ý và chỗ chưa đúng.','Danh sách việc còn lại.','"Chỗ nào ở thật khác với bản vẽ?"',1]]},
+en:{
+ hd:'Click a stage to see who does what',k:['The architect does','You do','What gets approved at the end','A question to ask'],
+ back:'Go back to stage',next:'Next stage →',prev:'← Previous stage',
+ early:'Changing your mind early: a sheet of scrap paper',late:'Changing it late: estimates, drawings, rework on site',
+ note:'The eight stages merge Ching\'s design phases and project steps, translated into housing. Bar heights only show the trend, not data. Permits and inspections follow current regulations.',
+ S:[
+ ['The brief','Asks how you live and sums it up in a short document.','Write down daily needs, what the budget covers, and what you do not want.','You approve the brief.','"How do you understand the way we live? Say it back to me."',0],
+ ['Measuring the site','Measures, photographs, notes sun, wind, noise, the neighbors.','Hand over the land papers, point out harsh sun, noise, what you want to keep.','The measurements are cross-checked.','"Which numbers were measured and which are guesses?"',1],
+ ['The central idea','States the central idea in one sentence with a simple diagram.','Check that the idea matches the brief. Leave colors and materials for later.','You approve the direction.','"What is the central idea of this house, in one sentence?"',1],
+ ['Options','Draws two or three different layouts.','Set each option beside the brief, pick one, and say why.','One option is chosen.','"Where do the options differ?"',3],
+ ['Development','Fixes dimensions and materials, coordinates structure and services.','Go and see real materials, then decide.','The design is frozen.','"What would be expensive to change later?"',4],
+ ['Drawings, estimate, builder','Produces construction drawings and quantities, helps compare quotes.','Read carefully, ask about anything unclear, handle permits as the rules require.','A builder is chosen and the contract signed.','"What is outside the estimate?"',5],
+ ['Construction','Supervises and answers the builders\' questions.','Decide quickly when asked, and record every change.','Inspection as required.','"What does this change drag along with it?"',5],
+ ['Handover and living in it','Hands over the documents and explains the warranty.','Live in it for a few months and note what works and what does not.','A list of remaining items.','"Where does living in it differ from the drawings?"',1]]}}[lang];
+const $=id=>document.getElementById(id);
+$('hd').textContent=D.hd;$('cEarly').textContent=D.early;$('cLate').textContent=D.late;$('note').textContent=D.note;
+D.k.forEach((t,i)=>$('k'+(i+1)).textContent=t);
+const H=[8,8,10,14,22,32,44,54];
+let cur=0;
+const steps=$('steps'),bars=$('bars');
+D.S.forEach((s,i)=>{
+ const b=document.createElement('button');b.type='button';b.className='step';
+ b.innerHTML=`<span class="n">${i+1}</span><span class="t">${s[0]}</span>`;
+ b.onclick=()=>go(i);steps.appendChild(b);
+ const bar=document.createElement('i');bar.style.height=H[i]+'px';bars.appendChild(bar);
+});
+function go(i){
+ cur=i;const s=D.S[i];
+ [...steps.children].forEach((b,j)=>{b.setAttribute('aria-pressed',j===i?'true':'false');b.classList.toggle('past',j<i)});
+ [...bars.children].forEach((b,j)=>b.classList.toggle('on',j===i));
+ $('pt').textContent=`${i+1}. ${s[0]}`;
+ $('v1').textContent=s[1];$('v2').textContent=s[2];$('v3').textContent=s[3];$('v4').textContent=s[4];
+ const nav=$('nav');nav.innerHTML='';
+ const mk=(t,f)=>{const b=document.createElement('button');b.type='button';b.className='b';b.textContent=t;b.onclick=f;nav.appendChild(b)};
+ if(i>0)mk(D.prev,()=>go(i-1));
+ if(i<7)mk(D.next,()=>go(i+1));
+ const back=s[5];if(back&&back!==i+1&&back<=i)mk(`${D.back} ${back}`,()=>go(back-1));
+}
+steps.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();go(Math.min(7,cur+1));steps.children[cur].focus()}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();go(Math.max(0,cur-1));steps.children[cur].focus()}});
+go(0);
+function fit(){try{parent.postMessage({matcatHeight:document.body.offsetHeight},'*')}catch(e){}}
+new ResizeObserver(fit).observe(document.body);
+})();
+</script>
+</body>
+</html>
