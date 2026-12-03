@@ -1,6 +1,8 @@
 ---
 // Chia sẻ và bàn luận cuối mỗi bài.
-// Bình luận và lượt thích dùng Firebase: đăng nhập Google, lưu ở Firestore (luật ở firestore.rules).
+// Bình luận và lượt thích dùng Firebase: không cần tài khoản hay email, người đọc chỉ điền tên hoặc biệt danh
+// (Firebase tạo một mã ẩn danh cho trình duyệt để mỗi người chỉ thích một lần và xóa được bình luận của mình).
+// Bình luận được lọc ở trình duyệt (src/lib/loc-binh-luan.ts) và ở luật Firestore (firestore.rules).
 // Chỉ hiện khi src/cauhinh-ban-luan.json đặt "nhaCungCap": "firebase" và điền cấu hình.
 import cauHinh from '../cauhinh-ban-luan.json';
 import { CHU, type Lang } from '../lib/i18n';
@@ -19,8 +21,12 @@ const t = encodeURIComponent(tieuDe);
 const lienKetFb = `https://www.facebook.com/sharer/sharer.php?u=${u}`;
 const lienKetX = `https://twitter.com/intent/tweet?url=${u}&text=${t}`;
 const nhan = {
-  dangNhap: chu.dangNhapGoogle,
-  dangXuat: chu.dangXuat,
+  ten: chu.tenHienThi,
+  loiTen: chu.loiTen,
+  loiLoc: chu.loiLoc,
+  loiLienKet: chu.loiLienKet,
+  loiChu: chu.loiChu,
+  loiNhanh: chu.loiNhanh,
   viet: chu.viet,
   gui: chu.gui,
   dangGui: chu.dangGui,
@@ -71,6 +77,8 @@ const nhan = {
 }
 
 <script>
+  import { kiemTraBinhLuan } from '../lib/loc-binh-luan';
+
   const chiaSe = document.querySelector<HTMLElement>('.chia-se');
   if (chiaSe) {
     const url = chiaSe.dataset.url ?? location.href;
@@ -128,17 +136,6 @@ const nhan = {
       n.addEventListener('click', viec);
       return n;
     };
-    const anhNguoi = (src: string, lazy: boolean) => {
-      const a = document.createElement('img');
-      a.src = src;
-      a.alt = '';
-      a.width = 28;
-      a.height = 28;
-      a.referrerPolicy = 'no-referrer';
-      if (lazy) a.loading = 'lazy';
-      return a;
-    };
-
     const nap = async () => {
       if (daNap) return;
       daNap = true;
@@ -156,12 +153,12 @@ const nhan = {
         let nguoi: any = null;
         let daThich = false;
 
+        // Mã ẩn danh chỉ được tạo khi người đọc thật sự thích hoặc gửi bình luận, không tạo cho người chỉ đọc.
         const dangNhap = async () => {
-          try {
-            await A.signInWithPopup(auth, new A.GoogleAuthProvider());
-          } catch (e: any) {
-            if (e?.code === 'auth/popup-blocked') await A.signInWithRedirect(auth, new A.GoogleAuthProvider());
-          }
+          if (nguoi) return nguoi;
+          const kq = await A.signInAnonymously(auth);
+          nguoi = kq.user;
+          return nguoi;
         };
 
         const veSoThich = async () => {
@@ -186,9 +183,9 @@ const nhan = {
           timThich.textContent = daThich ? '♥' : '♡';
         };
         nutThich.addEventListener('click', async () => {
-          if (!nguoi) return dangNhap();
           nutThich.disabled = true;
           try {
+            await dangNhap();
             if (daThich) await F.deleteDoc(F.doc(thich, nguoi.uid));
             else await F.setDoc(F.doc(thich, nguoi.uid), { ngay: F.serverTimestamp() });
           } catch {
@@ -203,16 +200,33 @@ const nhan = {
         ds.appendChild(the('li', 'ban-luan-trang', khung.textContent?.trim() ?? ''));
         khung.replaceChildren(hop, ds);
 
+        const TEN_NHO = 'matcat-ten';
+        const LAN_CUOI = 'matcat-binh-luan-luc';
+        const docNho = (k: string) => {
+          try {
+            return localStorage.getItem(k) || '';
+          } catch {
+            return '';
+          }
+        };
+        const ghiNho = (k: string, v: string) => {
+          try {
+            localStorage.setItem(k, v);
+          } catch {
+            // trình duyệt chặn lưu thì thôi
+          }
+        };
+
         const veHop = () => {
           hop.replaceChildren();
-          if (!nguoi) {
-            hop.appendChild(nutBam('ban-luan-nut', nhan.dangNhap, dangNhap));
-            return;
-          }
-          const dau = the('div', 'ban-luan-ai');
-          if (nguoi.photoURL) dau.appendChild(anhNguoi(nguoi.photoURL, false));
-          dau.appendChild(the('strong', undefined, nguoi.displayName || ''));
-          dau.appendChild(nutBam('ban-luan-lien-ket', nhan.dangXuat, () => A.signOut(auth)));
+          const oTen = document.createElement('input');
+          oTen.type = 'text';
+          oTen.maxLength = 30;
+          oTen.autocomplete = 'nickname';
+          oTen.placeholder = nhan.ten;
+          oTen.setAttribute('aria-label', nhan.ten);
+          oTen.className = 'ban-luan-ten';
+          oTen.value = docNho(TEN_NHO);
           const o = document.createElement('textarea');
           o.maxLength = 2000;
           o.rows = 3;
@@ -221,20 +235,37 @@ const nhan = {
           const loi = the('p', 'ban-luan-loi');
           loi.setAttribute('role', 'alert');
           const gui = nutBam('ban-luan-nut', nhan.gui, async () => {
+            const ten = oTen.value.replace(/\s+/g, ' ').trim();
             const noiDung = o.value.trim();
+            loi.textContent = '';
             if (!noiDung) return;
+            if (!ten) {
+              loi.textContent = nhan.loiTen;
+              oTen.focus();
+              return;
+            }
+            const kq = [kiemTraBinhLuan(ten), kiemTraBinhLuan(noiDung)].find((x) => x !== 'ok');
+            if (kq) {
+              loi.textContent = kq === 'lien-ket' ? nhan.loiLienKet : kq === 'lap-chu' ? nhan.loiChu : nhan.loiLoc;
+              return;
+            }
+            if (Date.now() - Number(docNho(LAN_CUOI) || 0) < 30000) {
+              loi.textContent = nhan.loiNhanh;
+              return;
+            }
             gui.disabled = true;
             gui.textContent = nhan.dangGui;
-            loi.textContent = '';
             try {
+              const nguoiNay = await dangNhap();
               await F.addDoc(binhLuan, {
-                uid: nguoi.uid,
-                ten: (nguoi.displayName || 'Ẩn danh').slice(0, 80),
-                anh: nguoi.photoURL || null,
+                uid: nguoiNay.uid,
+                ten,
                 noiDung,
                 ngay: F.serverTimestamp(),
                 an: false,
               });
+              ghiNho(TEN_NHO, ten);
+              ghiNho(LAN_CUOI, String(Date.now()));
               o.value = '';
               await veDanhSach();
             } catch {
@@ -243,7 +274,7 @@ const nhan = {
             gui.disabled = false;
             gui.textContent = nhan.gui;
           });
-          hop.append(dau, o, gui, loi);
+          hop.append(oTen, o, gui, loi);
         };
 
         const veDanhSach = async () => {
@@ -264,7 +295,6 @@ const nhan = {
               const v = d.data();
               const li = the('li', 'ban-luan-muc');
               const dau = the('div', 'ban-luan-ai');
-              if (v.anh) dau.appendChild(anhNguoi(String(v.anh), true));
               dau.appendChild(the('strong', undefined, String(v.ten || '')));
               const ngay = v.ngay?.toDate ? v.ngay.toDate() : null;
               if (ngay) {
@@ -295,9 +325,9 @@ const nhan = {
 
         A.onAuthStateChanged(auth, async (u: any) => {
           nguoi = u;
-          veHop();
           await Promise.all([veTrangThaiThich(), veDanhSach()]);
         });
+        veHop();
         veSoThich();
       } catch {
         khung.replaceChildren(the('p', 'ban-luan-trang', nhan.loiTai));

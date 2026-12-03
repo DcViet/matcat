@@ -1,9 +1,9 @@
 {
-  "nhaCungCap": "tat",
+  "nhaCungCap": "firebase",
   "firebase": {
-    "apiKey": "",
-    "authDomain": "",
-    "projectId": "",
-    "appId": ""
+    "apiKey": "AIzaSyDJLcnMyBAguL4W3e0NQW3n1x5AbxplDp8",
+    "authDomain": "matcat-binh-luan.firebaseapp.com",
+    "projectId": "matcat-binh-luan",
+    "appId": "1:787248757304:web:4dedfcb0277cbcd22b84cd"
   }
 }

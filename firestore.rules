@@ -1,9 +1,10 @@
 rules_version = '2';
 // Dán nội dung này vào Firebase Console > Firestore Database > Rules, rồi bấm Publish.
+// Không lưu email hay ảnh của ai: người đọc chỉ có một mã ẩn danh (Firebase Anonymous) và cái tên tự điền.
 service cloud.firestore {
   match /databases/{database}/documents {
 
-    // Lượt thích: mỗi người một lượt cho mỗi bài (tên tài liệu chính là mã người dùng).
+    // Lượt thích: mỗi trình duyệt một lượt cho mỗi bài (tên tài liệu chính là mã ẩn danh).
     match /bai/{baiId}/thich/{uid} {
       allow read: if true;
       allow create: if request.auth != null
@@ -15,23 +16,25 @@ service cloud.firestore {
       allow delete: if request.auth != null && request.auth.uid == uid;
     }
 
-    // Bình luận: ai đăng nhập cũng viết được; chỉ xóa được bình luận của chính mình.
-    // Muốn ẩn một bình luận xấu: mở nó trong Firebase Console và đặt an = true.
+    // Bình luận: viết được khi có mã ẩn danh; chỉ xóa được bình luận của chính mình.
+    // Máy chủ chặn thêm: đường dẫn, email và các từ nặng nhất (bộ lọc đầy đủ chạy ở trình duyệt).
+    // Muốn ẩn một bình luận xấu lọt qua: mở nó trong Firebase Console và đặt an = true.
     match /bai/{baiId}/binhluan/{id} {
       allow read: if true;
       allow create: if request.auth != null
         && baiId.size() < 200
-        && request.resource.data.keys().hasOnly(['uid', 'ten', 'anh', 'noiDung', 'ngay', 'an'])
+        && request.resource.data.keys().hasOnly(['uid', 'ten', 'noiDung', 'ngay', 'an'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.ten is string
         && request.resource.data.ten.size() >= 1
-        && request.resource.data.ten.size() <= 80
-        && (request.resource.data.anh == null || (request.resource.data.anh is string && request.resource.data.anh.size() <= 500))
+        && request.resource.data.ten.size() <= 30
         && request.resource.data.noiDung is string
         && request.resource.data.noiDung.size() >= 1
         && request.resource.data.noiDung.size() <= 2000
         && request.resource.data.ngay == request.time
-        && request.resource.data.an == false;
+        && request.resource.data.an == false
+        && !request.resource.data.ten.lower().matches('.*(http|www\\.|@|địt|lồn|cặc|buồi|fuck|vcl|dmm|dcm).*')
+        && !request.resource.data.noiDung.lower().matches('(?s).*(http|www\\.|@|\\.com|\\.vn|\\.net|t\\.me|bit\\.ly|địt|lồn|cặc|buồi|fuck|vcl|dmm|dcm).*');
       allow update: if false;
       allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
     }
