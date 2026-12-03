@@ -18,7 +18,7 @@ tags: ["vườn Nhật", "thời Heian", "shinden", "Sakutei-ki", "phong thủy"
 (5) Chỗ chưa chắc: ghi chú không nói nhà câu cá và nhà suối nằm bên nào, cũng không nói dòng nước có đổ vào ao hay không, sơ đồ vẽ theo cách mình hiểu; tác giả và niên đại Sakutei-ki chỉ là "được cho là"; bốn khái niệm là cách tóm của Tanaka mà Nitschke dẫn; ghi chú nhắc tên riêng và năm trong bản OCR của sách đôi chỗ lỗi; tên tranh cuộn và nội dung cảnh vẽ ở ảnh bìa lấy theo trang mô tả trên Commons, mình chưa đối chiếu nguồn khác, niên đại bức tranh không ghi vào bài.
 -->
 
-Ví dụ này là của mình, không phải kỷ niệm. Bạn vào một quán cà phê sân vườn có cái hồ sen khá rộng. Ngồi ở hiên nhìn ra, bạn thấy hồ như một tấm ảnh: bờ bên kia, hàng cây, vài bông sen. Rồi chủ quán cho mượn chiếc xuồng nhỏ. Chèo ra giữa hồ, bạn ngoái lại thì thấy chính cái hiên mình vừa ngồi, mái nhà và bóng nó in xuống nước. Vẫn cái hồ ấy, nhưng lúc này cảnh cứ trôi dần theo mũi xuồng, và ngôi nhà cũng thành một phần của cảnh.
+Bạn vào một quán cà phê sân vườn có cái hồ sen khá rộng. Ngồi ở hiên nhìn ra, bạn thấy hồ như một tấm ảnh: bờ bên kia, hàng cây, vài bông sen. Rồi chủ quán cho mượn chiếc xuồng nhỏ. Chèo ra giữa hồ, bạn ngoái lại thì thấy chính cái hiên mình vừa ngồi, mái nhà và bóng nó in xuống nước. Vẫn cái hồ ấy, nhưng lúc này cảnh cứ trôi dần theo mũi xuồng, và ngôi nhà cũng thành một phần của cảnh.
 
 Cách đây hơn một nghìn năm, giới quý tộc Nhật đã làm vườn cho đúng cái lúc ngồi trên xuồng ấy.
 
@@ -61,7 +61,7 @@ Từ đó mới có lời dặn về nước. Theo sách *Sakutei-ki*, nước n
 
 *Sakutei-ki*, nghĩa là "sách về việc làm vườn", là văn bản cổ nhất còn lại về nghề này. Người ta cho rằng nó được soạn vào nửa sau thế kỷ 11, và tác giả có thể là Tachibana no Toshitsuna, một quý tộc, con trai của Fujiwara no Yorimichi. Cả hai điều ấy đều chưa chắc. Sách gom những quy tắc vốn truyền miệng, kể cả các điều kiêng kỵ (tr. 55–60).
 
-Nitschke dẫn một học giả tên Tanaka, người tóm cuốn sách vào bốn khái niệm. Phần diễn nôm sau mỗi tên là của mình:
+Nitschke dẫn một học giả tên Tanaka, người tóm cuốn sách vào bốn khái niệm. Mình diễn nôm sau mỗi tên:
 
 - ***Shotoku no sansui*:** núi nước của thiên nhiên sống. Làm vườn thì nhìn núi thật, nước thật mà làm theo.
 - ***Kohan ni shitagau*:** nghe theo "yêu cầu" của tảng đá. Mỗi tảng đá có cá tính riêng, người làm vườn phải lặng lại mới nghe ra nó muốn nằm thế nào.

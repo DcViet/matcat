@@ -21,7 +21,7 @@ tags: ["Álvaro Siza", "hồ bơi", "địa hình", "bê tông", "Bồ Đào Nha
 
 Giả sử bạn đi dọc con đường ven biển ở miền Bắc Bồ Đào Nha, tay cầm điện thoại tìm "hồ bơi nổi tiếng". Bản đồ báo bạn đã tới nơi. Bạn nhìn quanh: một bức tường bê tông thấp, vài mỏm đá, biển. Không có cổng, không có mái nhà nào nhô lên. Bạn phải đi vài bước, nhìn xuống, mới thấy mặt nước xanh nằm dưới kia.
 
-Ví dụ này của mình, không phải kỷ niệm. Nhưng nó gần với cái người ta kể về hồ bơi thủy triều ở Leça da Palmeira, công trình của kiến trúc sư Álvaro Siza: một công trình mà thứ đầu tiên người ta nhận ra là đất đá và biển, còn kiến trúc đến sau.
+Nhưng nó gần với cái người ta kể về hồ bơi thủy triều ở Leça da Palmeira, công trình của kiến trúc sư Álvaro Siza: một công trình mà thứ đầu tiên người ta nhận ra là đất đá và biển, còn kiến trúc đến sau.
 
 ## Một cậu 26 tuổi và chỗ trũng bên bờ biển
 

@@ -18,7 +18,7 @@ tags: ["Venturi", "both-and", "mơ hồ", "Hiện đại", "lý thuyết kiến 
 
 Một ngôi nhà ba thế hệ sắp sửa lại cái bếp. Ông bà muốn bếp kín, để khói mắm và mùi chiên khỏi bay lên phòng khách. Con dâu muốn bếp mở, để vừa nấu vừa trông thằng bé đang chơi ngoài kia. Người thiết kế nghe xong thở dài: "Hai bên chọn một đi."
 
-Chuyện này mình nghĩ ra để làm ví dụ, không phải chuyện có thật. Nhưng cái câu "chọn một đi" thì ai cũng từng nghe, và có một thời kiến trúc coi đó là chuyện đương nhiên. Năm 1966, Robert Venturi viết một cuốn sách mỏng để nói điều ngược lại.
+Nhưng cái câu "chọn một đi" thì ai cũng từng nghe, và có một thời kiến trúc coi đó là chuyện đương nhiên. Năm 1966, Robert Venturi viết một cuốn sách mỏng để nói điều ngược lại.
 
 ## Hoặc-hoặc là thói quen của một thời
 
@@ -34,13 +34,13 @@ Mình thử đem ý ấy quay lại cái bếp ở đầu bài. Cách hoặc-ho�
 
 ![Hai cách nghĩ về một cái bếp: tách thành bếp và bàn ăn riêng, hoặc gộp thành một quầy có ghế](/images/venturi-ca-hai-va.svg)
 
-Ví dụ của mình gần với một khái niệm khác trong sách, "cấu kiện hai chức năng", tức một bộ phận làm hai việc. Hai thứ này khác nhau: cấu kiện hai chức năng nói về công dụng và kết cấu cụ thể, còn "cả hai và" nói về quan hệ giữa bộ phận với toàn thể, tức một thứ mang nghĩa kép.
+Ví dụ này gần với một khái niệm khác trong sách, "cấu kiện hai chức năng", tức một bộ phận làm hai việc. Hai thứ này khác nhau: cấu kiện hai chức năng nói về công dụng và kết cấu cụ thể, còn "cả hai và" nói về quan hệ giữa bộ phận với toàn thể, tức một thứ mang nghĩa kép.
 
 ## Mơ hồ không có nghĩa là lộn xộn
 
 Trong chương 3, Venturi dùng chữ *mơ hồ*, mượn từ thơ và hội họa (ông nhắc Eliot, Empson, và Josef Albers). Ông hỏi bằng chữ "hay?". Mặt bằng biệt thự Savoye vuông hay không vuông? Cái trụ áp tường ở Palazzo di Propaganda Fide là trụ nổi hay là phần tường lõm vào? Một tòa nhà là một khối bị cắt đôi hay hai khối ghép lại? (tr. 20-22)
 
-Có thể ví dụ đơn giản hơn. Nhà bạn có cái bậc thềm trước cửa: đó là bậc để bước lên, mà cũng là chỗ ngồi hóng mát buổi chiều. Ví dụ này của mình, không có trong sách. Cái hay là không ai phải chọn: bậc vẫn là bậc, ghế vẫn là ghế, và người ta nhận ra cả hai cùng lúc.
+Có thể ví dụ đơn giản hơn. Nhà bạn có cái bậc thềm trước cửa: đó là bậc để bước lên, mà cũng là chỗ ngồi hóng mát buổi chiều. Cái hay là không ai phải chọn: bậc vẫn là bậc, ghế vẫn là ghế, và người ta nhận ra cả hai cùng lúc.
 
 Nhưng Venturi không cổ vũ mơ hồ bừa bãi. Ông nhắc lại lời Empson rằng có mơ hồ tốt và mơ hồ xấu. Xấu là khi nó cho thấy người làm đang nghĩ lộn xộn. Tốt là khi nó sinh ra "căng thẳng", cái làm người xem phải dừng lại nhìn.
 

@@ -13,7 +13,7 @@ coverCredit: "Gerd Eichmann, CC BY-SA 4.0, via Wikimedia Commons"
 tags: ["Renzo Piano", "Pompidou", "materials", "the building trade", "high-tech"]
 ---
 
-This example is mine, not a true story. Say a craftsman takes on three jobs in the same year: a few huts in a coastal pine grove, a roof for a picture gallery in a country of harsh sun, and the cladding for a tower in the middle of a city. What happens if he carries the same set of drawings to all three? The huts will be stuffy, the gallery will glare, and the tower will look like it landed from somewhere else.
+Say a craftsman takes on three jobs in the same year: a few huts in a coastal pine grove, a roof for a picture gallery in a country of harsh sun, and the cladding for a tower in the middle of a city. What happens if he carries the same set of drawings to all three? The huts will be stuffy, the gallery will glare, and the tower will look like it landed from somewhere else.
 
 Renzo Piano took on jobs very much like these three, and he did not bring one set of drawings along. This piece is about why.
 
@@ -45,7 +45,7 @@ After the Pompidou, if he had simply repeated that white steel frame everywhere,
 - **Padre Pio church, Foggia.** Piano returns to stone. The dome is carried by a stone arch spanning 50 meters, said to be the longest stone span built as of 1998. He keeps asking what can be done with stone now.
 - **Potsdamer Platz, Berlin (from 1996).** Around 600,000 square meters of land for 40,000 people to live and work. The Daimler-Benz tower is clad in terracotta, a material Piano was reviving and used to tie the whole district together.
 
-Gathering these into one shared question is my own reading; the book does not put it that way. But set side by side, the idea is fairly clear: concrete in Houston, timber in Nouméa, stone in Foggia, terracotta in Berlin. The material changes with the place, and the question stays the same.
+The book does not gather these into one shared question. But set side by side, the idea is fairly clear: concrete in Houston, timber in Nouméa, stone in Foggia, terracotta in Berlin. The material changes with the place, and the question stays the same.
 
 ## The workshop and the people
 

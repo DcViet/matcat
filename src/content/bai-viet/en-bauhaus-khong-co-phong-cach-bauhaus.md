@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the journal's text is hard to read in places (especially Märten's part), so only the general idea is used; Meyer's birth year and the Bernau and Törten works come from web research (Bauhaus Kooperation, Wikipedia, UNESCO); sources differ on who dismissed Meyer (the city of Dessau or the state government), so the article says only that he left the post in August 1930.
 -->
 
-This example is mine, not a real memory. You walk into a furniture store and see a sign reading "Bauhaus style" hanging over a tubular steel chair and a round lamp. The salesperson is quite sure: Bauhaus means straight lines, square blocks, white paint and metal.
+You walk into a furniture store and see a sign reading "Bauhaus style" hanging over a tubular steel chair and a round lamp. The salesperson is quite sure: Bauhaus means straight lines, square blocks, white paint and metal.
 
 If the man who ran the Bauhaus school in 1929 heard that, he would probably wince. In the first issue of the journal *Bauhaus* that year, he wrote plainly that they were not looking for a Bauhaus style, and not chasing a Bauhaus fashion.
 

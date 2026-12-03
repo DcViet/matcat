@@ -19,7 +19,7 @@ tags: ["Geoffrey Bawa", "Mahaweli", "kiến trúc nhiệt đới", "thông gió 
 (5) Chỗ chưa chắc: vault không ghi tên kiến trúc sư phụ trách hay năm cải tạo; số liệu chỉ là quan sát và phỏng vấn, không có đo đạc; công trình đã bị sửa nên không coi là bằng chứng cho cả hai chiều; ghi chú nói nguyên tắc thiết kế "tiêu thụ ít hơn khoảng 30%" nhưng chỗ đó đang lẫn với một công trình khác nên bài không dùng con số này; bài Bay và Ong nói về nhà ở Singapore, không phải Mahaweli, nên chỉ dùng để so cách nghĩ.
 -->
 
-Ví dụ này là mình nghĩ ra, không phải một kỷ niệm. Một văn phòng nhỏ có hàng lỗ thông gió ngay trên mặt sàn, gió vào cả khi cửa đóng. Đến mùa mưa, nước tạt vào làm ướt chân bàn. Tuần đầu, có người lấy miếng bìa dán lỗ lại. Tuần sau, người khác thay miếng bìa bằng tấm ván. Chẳng ai ác ý cả, ai cũng chỉ muốn khô chân và làm việc cho xong.
+Một văn phòng nhỏ có hàng lỗ thông gió ngay trên mặt sàn, gió vào cả khi cửa đóng. Đến mùa mưa, nước tạt vào làm ướt chân bàn. Tuần đầu, có người lấy miếng bìa dán lỗ lại. Tuần sau, người khác thay miếng bìa bằng tấm ván. Chẳng ai ác ý cả, ai cũng chỉ muốn khô chân và làm việc cho xong.
 
 Chuyện tương tự đã xảy ra ở một tòa nhà thật, với quy mô lớn hơn nhiều: tòa Mahaweli ở Colombo, Sri Lanka. Ở [bài về Bawa](/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/), mình kể ông thích những ngôi nhà chỉ là mái và cột để gió đi qua. Bài này kể về tòa cao tầng duy nhất của ông, cao mười hai tầng.
 
@@ -75,7 +75,7 @@ Bài học họ chốt lại nghe giản dị: thông gió tự nhiên phải ki
 
 ## Mang về nhà mình
 
-Có vài điều mình nghĩ dùng được ngay, kể cả cho nhà rất nhỏ, và đây là ý riêng của mình. Ô gió nên có cách đóng lại khi mưa tạt, nếu không sớm muộn nó cũng bị bít bằng một thứ gì đó. Che nắng nên đặt ở ngoài cửa sổ, vì rèm trong nhà chặn được nắng nhưng chặn luôn cả gió và sáng. Còn vách cao dễ làm gió xuyên thành gió chết, nên mình sẽ chọn vách thấp hay chừa lỗ cao cho gió đi.
+Có vài điều mình nghĩ dùng được ngay, kể cả cho nhà rất nhỏ. Ô gió nên có cách đóng lại khi mưa tạt, nếu không sớm muộn nó cũng bị bít bằng một thứ gì đó. Che nắng nên đặt ở ngoài cửa sổ, vì rèm trong nhà chặn được nắng nhưng chặn luôn cả gió và sáng. Còn vách cao dễ làm gió xuyên thành gió chết, nên mình sẽ chọn vách thấp hay chừa lỗ cao cho gió đi.
 
 Bạn thử một việc nhé. Hôm nào trời nóng, đi quanh nhà hay phòng làm việc và đếm xem có bao nhiêu cái cửa, lỗ thông gió mà bạn đã tự đóng, bít hay che lại. Với từng cái, hỏi mình một câu: mình đóng vì lý do gì, bụi, ồn, mưa, nắng chói hay riêng tư? Nếu chữ "vì" ấy sửa được bằng một tấm chắn nhỏ, có khi cái cửa sẽ được mở lại.
 

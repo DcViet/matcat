@@ -25,13 +25,13 @@ I made this scene up as an example; it is not a memory. But you have probably st
 
 Koolhaas was born in 1944 in Rotterdam and worked as a journalist before he turned to architecture. He wrote *Delirious New York* (1978), then *S,M,L,XL* (Monacelli Press, 1995), and received the Pritzker Prize in 2000. His office, OMA, does the building, while its sister branch AMO does the research. The word Bigness comes from the second book.
 
-I should say up front how this piece reads the idea: through a set of 13 slides made as coursework by two students, Mark Alves and Harriet Webb, around 2011, which quote a few lines from the book. So it retells Bigness in their words, and wherever I add my own thinking, I will say so.
+I should say up front how this piece reads the idea: through a set of 13 slides made as coursework by two students, Mark Alves and Harriet Webb, around 2011, which quote a few lines from the book. So it retells Bigness in their words.
 
 ## Too Big to Be a Piece of the Street
 
 According to the slides, Bigness is the condition of a building so large that it no longer belongs to any pattern of streets. At best it puts up with what is around it; otherwise it ignores it altogether.
 
-Here is how I understand that sentence, and this reading is my own. An ordinary shophouse is a piece of its row: it stands about as tall as its neighbors, its door opens onto the sidewalk, and the people inside are one step away from the street. Put many of them side by side and you get a street. A building that takes up a whole block is a different thing: it has its own parking levels, its own walkways, even its own "plaza" tucked inside. The kind of life that, in [People Go Where People Are](/en/bai-viet/nguoi-den-noi-co-nguoi/), I described as happening on the sidewalk has now moved indoors. The street outside is left as a road for cars to arrive by.
+Here is how I understand that sentence. An ordinary shophouse is a piece of its row: it stands about as tall as its neighbors, its door opens onto the sidewalk, and the people inside are one step away from the street. Put many of them side by side and you get a street. A building that takes up a whole block is a different thing: it has its own parking levels, its own walkways, even its own "plaza" tucked inside. The kind of life that, in [People Go Where People Are](/en/bai-viet/nguoi-den-noi-co-nguoi/), I described as happening on the sidewalk has now moved indoors. The street outside is left as a road for cars to arrive by.
 
 ![Two conceptual drawings on the same street line: on the left, five small row houses, each with a door onto the sidewalk; on the right, one very big block with a single door, and inside it dashed boxes marked with question marks](/images/koolhaas-do-lon-en.svg)
 
@@ -71,7 +71,7 @@ My first doubt is about the source. Student slides are short on words and loosel
 
 My second doubt is about the threshold. How big does a building have to be before it counts as Bigness? The slides give no number. The two students seem unsure as well: they ask whether a huge kit home in the suburbs is a case of Bigness, and leave the question open.
 
-The third doubt is my own. The phrase "at best it puts up with its context" can easily turn into an excuse for the makers of big buildings to stop thinking about the neighbors. However big a building gets, its base still meets the sidewalk, and people on foot still have to walk around it every day.
+The phrase "at best it puts up with its context" can easily turn into an excuse for the makers of big buildings to stop thinking about the neighbors. However big a building gets, its base still meets the sidewalk, and people on foot still have to walk around it every day.
 
 ## Try It on a Big Building Near You
 

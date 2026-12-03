@@ -16,7 +16,7 @@ tags: ["đèn", "chiếu sáng nhà ở", "ánh sáng nhân tạo", "nhiệt đ�
 (5) Chỗ chưa chắc: Gordon viết theo chuẩn Mỹ và bóng đèn năm 2003, nên con số 1/3 chiều cao tường chỉ là điểm xuất phát, với đèn LED phải xem số liệu của hãng; nghiên cứu Flynn (thập niên 1970) ít mẫu; đường Kruithof (1941) là kinh nghiệm cũ; Richard Kelly là người Mỹ (1910–1977) lấy từ hiểu biết chung, sách chỉ dẫn tên; năm của nghiên cứu CALiPER 3.1 không nêu trong bài vì chưa kiểm được; ảnh bìa có hơn một phiên bản tranh cùng tên nên bài không nêu bảo tàng.
 -->
 
-Thử hình dung một phòng khách mới xây, trần thạch cao phẳng, mười hai chiếc đèn âm trần xếp thành ba hàng thẳng tắp. Bật công tắc, cả phòng sáng trưng như một văn phòng. Sàn nhà sáng, đỉnh đầu sáng, còn hốc mắt người ngồi thì tối, bốn bức tường xam xám, và không ai biết nên ngồi vào góc nào. Tắt hết đi, bật riêng một cây đèn đứng cạnh ghế sofa, căn phòng bỗng có chỗ để ngồi. Cảnh này mình dựng lên làm ví dụ, nhưng chắc bạn đã gặp ở đâu đó rồi.
+Thử hình dung một phòng khách mới xây, trần thạch cao phẳng, mười hai chiếc đèn âm trần xếp thành ba hàng thẳng tắp. Bật công tắc, cả phòng sáng trưng như một văn phòng. Sàn nhà sáng, đỉnh đầu sáng, còn hốc mắt người ngồi thì tối, bốn bức tường xam xám, và không ai biết nên ngồi vào góc nào. Tắt hết đi, bật riêng một cây đèn đứng cạnh ghế sofa, căn phòng bỗng có chỗ để ngồi. Chắc bạn đã gặp ở đâu đó rồi.
 
 Ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) mình nói về ánh sáng ngày. Bài này chỉ nói về đèn, viết cho bạn nào sắp ngồi với kiến trúc sư và thợ điện để chốt bản vẽ điện.
 
@@ -36,7 +36,7 @@ Ngay trang đầu, Gordon viết: "Selecting luminaires is the last step in the 
 | Nhấn (focal glow) | đống lửa trại, ô cửa sổ sáng đèn: chỉ cho ta nhìn vào đâu | đèn thả trên bàn ăn, đèn đọc sách, đèn rọi tranh |
 | Lấp lánh (sparkle) | ánh sao, nắng trên mặt suối: làm người ta tỉnh táo, vui mắt | ngọn nến, chùm pha lê, đồ kim loại bắt sáng |
 
-Cột cuối là của mình. Tỉ lệ giữa nền và nhấn quyết định căn phòng tương phản mạnh hay nhẹ. Chỉ có nền thì mọi vật mất khối, như một ngày u ám.
+Cột cuối cho thấy tỉ lệ giữa nền và nhấn quyết định căn phòng tương phản mạnh hay nhẹ. Chỉ có nền thì mọi vật mất khối, như một ngày u ám.
 
 ![Mặt cắt một căn phòng ví dụ: đèn rửa tường cách tường 0,9 m, đèn thả trên bàn ăn, một điểm sáng nhỏ trên tủ thấp, cạnh một người cao 1,7 m](/images/den-trong-nha-ba-lop-anh-sang.svg)
 
@@ -68,7 +68,7 @@ Chỉ số hoàn màu (CRI) chấm trên thang 100 xem một bóng đèn cho th�
 
 Gordon viết rằng mắt nhạy với thay đổi ở mức sáng thấp hơn ở mức sáng cao, và đèn sợi đốt khi giảm sáng thì ngả dần về cam đỏ, đúng kiểu người ta thích lúc đèn yếu (ch. 11, tr. 141–146). LED thì khác ở hai điểm, theo các báo cáo của Bộ Năng lượng Mỹ. Một là chữ "dimmable" trên hộp chưa có định nghĩa chung: đèn có giảm sáng êm hay không còn tùy nó đi với dimmer nào, ghép lệch thì đèn nhấp nháy. Hai là LED thường giữ nguyên màu khi giảm sáng; muốn nó ấm dần như sợi đốt thì phải chọn dòng "dim-to-warm".
 
-Vậy nên hãy nhờ thợ điện chọn dimmer theo danh sách tương thích của hãng đèn, và lắp thử một bộ trước khi mua cho cả nhà. Mỗi lớp ánh sáng cũng nên có công tắc riêng, để buổi tối tắt được lớp nền mà vẫn giữ lớp nhấn; đây là ý của mình.
+Vậy nên hãy nhờ thợ điện chọn dimmer theo danh sách tương thích của hãng đèn, và lắp thử một bộ trước khi mua cho cả nhà. Mỗi lớp ánh sáng cũng nên có công tắc riêng, để buổi tối tắt được lớp nền mà vẫn giữ lớp nhấn.
 
 Khi ngồi với kiến trúc sư, bạn có thể mang theo mấy câu hỏi này:
 

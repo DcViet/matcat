@@ -109,7 +109,7 @@ Nếu ba lý do này đúng, ta đoán được một điều có thể đem ra 
 
 Đọc từ giữa ra: cùng một bức ảnh, câu "cần cái thang" chỉ dẫn tới các loại thang, còn câu "cần với tới" tỏa ra bốn nhánh khác hẳn nhau.
 
-Bảng dưới thử làm lại phép đổi ấy với vài tình huống quen thuộc. Trừ chuyện thang máy lấy từ Wedell-Wedellsborg (2017), các dòng còn lại là ví dụ mình tự đặt.
+Bảng dưới thử làm lại phép đổi ấy với vài tình huống quen thuộc. Chuyện thang máy lấy từ Wedell-Wedellsborg (2017).
 
 | Câu nói ban đầu (một vật) | Đổi lại (một việc) | Những lối mới hiện ra |
 | --- | --- | --- |

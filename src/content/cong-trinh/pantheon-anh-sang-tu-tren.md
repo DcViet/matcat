@@ -21,7 +21,7 @@ tags: ["Pantheon", "La Mã", "ánh sáng", "mái vòm", "Rasmussen", "Louis Kahn
 
 Nhà ống ở mình hay có một cái giếng trời nằm giữa nhà. Gần trưa, nắng lọt qua ô kính trên mái, in thành một mảng sáng lên tường cầu thang, rồi cứ thế nhích đi từng chút một... Hai bên là nhà hàng xóm, chẳng mở được ô cửa sổ nào, vậy mà nhờ mảng nắng ấy, người ngồi tận tầng trệt vẫn biết ngoài kia trời đang nắng hay đang kéo mây.
 
-Ví dụ này là mình nghĩ ra, không phải một kỷ niệm. Mình kể vì ở Roma có một căn phòng làm đúng việc ấy, chỉ là lớn hơn nhiều và làm đến cùng: đền Pantheon. Tường kín vòng quanh, cả căn phòng tròn chỉ có một lỗ tròn trên đỉnh vòm nhìn thẳng lên trời.
+Mình kể vì ở Roma có một căn phòng làm đúng việc ấy, chỉ là lớn hơn nhiều và làm đến cùng: đền Pantheon. Tường kín vòng quanh, cả căn phòng tròn chỉ có một lỗ tròn trên đỉnh vòm nhìn thẳng lên trời.
 
 Ngôi đền ta thấy ngày nay là bản xây lại dưới thời hoàng đế Hadrian, khoảng năm 118 đến 128. Cuốn *The Fundamentals of Architecture* (AVA, 2007) xếp nó vào thời La Mã, khoảng 118–126. Chuyện ai thiết kế thì chưa ai chắc, mình kể ở phần về cái vòm.
 
@@ -58,7 +58,7 @@ Qua các bài nói của ông (Twombly, tr. 151, 220, 252), Kahn đọc căn ph�
 
 Kahn còn kể rằng hoàng đế Hadrian có thể đã định làm căn phòng rộng 300 foot, nhưng không có thợ làm nổi nên phải rút lại. Ông gọi đó là "kinh tế", theo nghĩa có người làm được hay không, chứ không phải tiền nhiều hay ít. Chuyện này là lời Kahn kể. Số đo thật của căn phòng chỉ khoảng 43 mét, và mình chưa biết nguồn sử học nào xác nhận ý định 300 foot, nên bạn đừng coi đó là điều đã kiểm chứng.
 
-Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sáng êm dịu, Kahn lại thấy nó "cắt". Mình đoán, và đây chỉ là ý riêng, rằng một người đang nhìn cả căn phòng, còn người kia đang nói về đúng chỗ chùm nắng rơi xuống.
+Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sáng êm dịu, Kahn lại thấy nó "cắt". Mình đoán rằng một người đang nhìn cả căn phòng, còn người kia đang nói về đúng chỗ chùm nắng rơi xuống.
 
 | Người đọc | Nhìn vào điều gì | Thấy gì ở Pantheon |
 |---|---|---|

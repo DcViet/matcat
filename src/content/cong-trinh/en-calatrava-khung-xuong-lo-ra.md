@@ -20,7 +20,7 @@ tags: ["Santiago Calatrava", "structure", "cable-stayed bridge", "steel", "maint
 (5) Uncertain: the pylon height is 140 m in the overview I checked, while another source gives 142 m; the start date is 1987 in one internal note and 1989 in the overview, so the article uses 1989-1992; the true deck height is not in the sources checked, so the diagram draws the deck as a ground line; the materials of the Oriente station differ between sources, so that station is not used as the main example; no public cost or maintenance figures were found.
 -->
 
-This example is mine, not a real event. You buy a bicycle with a steel frame, painted black, with the welds showing and the chain running bare. It looks good. Every time it rains, though, you think about rust, and once a month you spend an hour oiling it. The thing that makes the bike look good is also the thing that asks you to take care of it.
+You buy a bicycle with a steel frame, painted black, with the welds showing and the chain running bare. It looks good. Every time it rains, though, you think about rust, and once a month you spend an hour oiling it. The thing that makes the bike look good is also the thing that asks you to take care of it.
 
 With a house, the same trade-off is much bigger. Santiago Calatrava is the architect who makes it most visible.
 
@@ -48,7 +48,7 @@ That is why the bridge is beautiful, and also why it costs something. If you cov
 
 ## What the frame costs over time
 
-I could not find public figures for the cost or maintenance of this bridge. The points below are my reasoning from exposed steel and cable outdoors. Treat them as questions to put to the architect, not as numbers.
+I could not find public figures for the cost or maintenance of this bridge. From exposed steel and cable outdoors, I would add the points below. Treat them as questions to put to the architect, not as numbers.
 
 - **Maintenance.** Outdoor steel needs a paint or coating system that is inspected regularly. Parts where water collects, such as the base of a pylon, cable anchors and joints, need the closest checks. Night lighting, as in the cover photo, adds more work: replacing bulbs, cleaning fittings and paying the electricity.
 - **Cost.** A tall pylon and a long span need large cranes, custom steel and careful engineering, and the structure often takes a large share of the total budget. Do not judge the price from photos. Ask the structural engineer for the steel quantities.

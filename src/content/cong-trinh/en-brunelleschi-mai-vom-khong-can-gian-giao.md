@@ -15,7 +15,7 @@ tags: ["Brunelleschi", "dome", "Florence", "Renaissance", "structure"]
 
 Try building an arch out of a child's wooden blocks. The two sides go up easily. When you reach the block at the top, you have to hold it with your hand or slide a frame underneath, because until the keystone is in, the other blocks have nothing to lean on.
 
-That example is mine, not a memory. Now blow the arch up to more than forty meters across, set it 55 meters in the air, and close the whole circle. What wooden frame could hold it? That was the problem Filippo Brunelleschi took on in Florence.
+Now blow the arch up to more than forty meters across, set it 55 meters in the air, and close the whole circle. What wooden frame could hold it? That was the problem Filippo Brunelleschi took on in Florence.
 
 ## A hole that waited a generation
 
@@ -61,7 +61,7 @@ Millions of bricks and heavy stone also had to be lifted to that height. Brunell
 
 The figures come from Wikipedia, the Museo Galileo, and the *Finestre sull'Arte* article. The sources differ by a few meters on the dome's height, so I rounded.
 
-The AVA book says the span is about 42 meters, while the table says 45.5. They do not contradict each other. An octagon can be measured two ways: between opposite corners, or between opposite flat faces. When I multiply 45.5 by the cosine of 22.5 degrees, I get about 42 meters. That calculation is mine, not the book's.
+The AVA book says the span is about 42 meters, while the table says 45.5. They do not contradict each other. An octagon can be measured two ways: between opposite corners, or between opposite flat faces. When I multiply 45.5 by the cosine of 22.5 degrees, I get about 42 meters.
 
 In [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/cong-trinh/pantheon-anh-sang-tu-tren/), I wrote about the Roman room, 43.3 meters across. The dashed line below the figure is that width. The two domes are nearly the same size, but the Pantheon sits right on the ground, while the Florence dome had to be lifted 55 meters up.
 
@@ -69,7 +69,7 @@ In [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/co
 
 One detail made me stop. According to Wikipedia, Brunelleschi left no plans or diagrams explaining how he built the dome. That fits an idea in *Architects' Drawings* (Kendra Schank Smith, 2005, pp. 6–23). She writes that in the Renaissance, architects began to step out of the craftsman's role, take personal responsibility, coordinate many trades, and persuade whoever paid. The same book credits Brunelleschi with rediscovering perspective around 1420, the very year he took the job. I wrote about what drawings let us see in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
 
-I would guess, and this is only my own idea, that on a job lasting sixteen years the person in charge had to explain with words, models, and being on site every day, because drawings could not carry that load. The book does not say so.
+I would guess that on a job lasting sixteen years the person in charge had to explain with words, models, and being on site every day, because drawings could not carry that load.
 
 He did not see it finished, either. The dome was consecrated on March 25, 1436. A second competition, for the lantern, was held later that year, and Brunelleschi beat Ghiberti again. Work on the lantern began in 1446, the year he died, and others finished it around 1461.
 

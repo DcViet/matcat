@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the catalogue is the architects' own presentation, with no post-occupancy evaluation; the psychological meaning of each colour is the architects' interpretation; ventilation and shading depend on climate, and most examples are temperate or Mediterranean; the cover description comes from the Wikimedia Commons caption (a municipal kindergarten in the Linnanmaa district of Oulu, completed in 1995).
 -->
 
-Here is an example I made up. A four-year-old boy walks into school at half past seven. The door is nearly as heavy as he is. The corridor is long and lit white, and the windows sit above his head, so all he sees is ceiling. Where he takes off his jacket, where his bag goes, from which spot the teacher can see him: nobody planned any of it. When it rains at playtime, the whole school crowds into one room and the lovely yard outside stays empty.
+A four-year-old boy walks into school at half past seven. The door is nearly as heavy as he is. The corridor is long and lit white, and the windows sit above his head, so all he sees is ceiling. Where he takes off his jacket, where his bag goes, from which spot the teacher can see him: nobody planned any of it. When it rains at playtime, the whole school crowds into one room and the lovely yard outside stays empty.
 
 Every school in that example could be "up to code". But it was drawn for adults to pass through, and the child was simply put inside it. In this piece I walk a loop through the kindergarten to see how people have fixed that.
 

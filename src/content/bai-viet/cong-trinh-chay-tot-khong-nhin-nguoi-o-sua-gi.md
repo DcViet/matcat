@@ -16,7 +16,7 @@ tags: ["đánh giá sau sử dụng", "hiệu quả công trình", "Mahaweli", "
 (5) Chỗ chưa chắc: dữ liệu về Mahaweli là quan sát và phỏng vấn, không đo đạc, và công trình đã bị sửa nên khó coi là bằng chứng cả hai chiều (bài đã nói trong thân); ghi chú không nói rõ chi tiết "tầng thấp mở nhiều hơn" nên bài bỏ; vùng tiện nghi của Ching dựng trên khảo sát người Mỹ và Canada (bài đã nói); số liệu Singapore là thống kê tổng hợp theo loại căn, không chứng minh nhân quả từng hộ (bài đã nói); các ví dụ Aden và Texas trong Banham là lời kể của tác giả chưa đối chiếu nên bài không dùng; nhiều ví dụ của bài giảng Program chỉ còn tên và vài nhãn trong bản OCR.
 -->
 
-Có một phép thử rẻ tiền mà ai cũng làm được. Bước vào một căn nhà hay một quán cà phê đã dùng được vài tháng, rồi nhìn xem người ở đã tự sửa những gì. Cái ghế bị kéo ra khỏi chỗ ban đầu, tờ giấy dán lên kính chắn nắng, cánh cửa lúc nào cũng đóng dù ai cũng biết nó sinh ra để mở. Ví dụ này là của mình, không phải chuyện của một nơi cụ thể. Nhưng mỗi dấu sửa như thế là một lời nhận xét, và thường thật hơn mọi bản báo cáo.
+Có một phép thử rẻ tiền mà ai cũng làm được. Bước vào một căn nhà hay một quán cà phê đã dùng được vài tháng, rồi nhìn xem người ở đã tự sửa những gì. Cái ghế bị kéo ra khỏi chỗ ban đầu, tờ giấy dán lên kính chắn nắng, cánh cửa lúc nào cũng đóng dù ai cũng biết nó sinh ra để mở. Nhưng mỗi dấu sửa như thế là một lời nhận xét, và thường thật hơn mọi bản báo cáo.
 
 "Công trình này có hoạt động hiệu quả không" nghe như câu của kỹ sư, với máy đo và bảng số. Đọc mấy cuốn sách về đề tài này, mình thấy câu trả lời nằm ở hai chỗ: con số, và cách người ta dùng nó trong đời thật. Mình rút ra năm câu hỏi, và bạn có thể đem hỏi chính căn nhà của mình.
 
@@ -44,7 +44,7 @@ Cần nói thẳng một giới hạn. Số liệu trong bài của họ là qua
 
 Năm 1907, ở nhà máy tơ Huguet (Wayland, New York), Willis Carrier lần đầu bảo đảm hiệu năng của hệ điều hòa, thay vì chỉ bảo đảm chất lượng vật liệu và tay nghề. Ông hứa nhiệt độ và độ ẩm cụ thể ứng với điều kiện ngoài trời. Hợp đồng nêu cả dung sai, ví dụ giữ 70 độ F khi ngoài trời xuống âm 10 độ F, độ ẩm đến 85% (Banham, 1969, chương 12). Để dám hứa như vậy, ông phải biết cả cái máy lẫn môi trường nó phục vụ: lượng ẩm sinh ra, hoạt động bên trong, và lần đầu cả nhiệt từ nắng rọi lên kết cấu.
 
-Ở nhà ở, ta ít khi hứa bằng hợp đồng, nhưng vẫn có thể hỏi bằng số. Theo Ching (*Building Construction Illustrated*, 2008), tiện nghi nhiệt phụ thuộc bốn yếu tố: nhiệt độ không khí, độ ẩm tương đối, nhiệt độ của các bề mặt quanh người, và chuyển động của không khí. Với gió trong nhà, sách khuyên khoảng 0,05 đến 0,25 m/s để khỏi bị lùa. Vùng tiện nghi trong sách dựng trên khảo sát người Mỹ và Canada, nên chỉ nên coi là gợi ý. Nếu nhà thiết kế nói căn nhà sẽ mát, bạn có thể hỏi: mát là khoảng bao nhiêu độ, vào mùa nào, giờ nào? Câu hỏi này là của mình, không phải của sách.
+Ở nhà ở, ta ít khi hứa bằng hợp đồng, nhưng vẫn có thể hỏi bằng số. Theo Ching (*Building Construction Illustrated*, 2008), tiện nghi nhiệt phụ thuộc bốn yếu tố: nhiệt độ không khí, độ ẩm tương đối, nhiệt độ của các bề mặt quanh người, và chuyển động của không khí. Với gió trong nhà, sách khuyên khoảng 0,05 đến 0,25 m/s để khỏi bị lùa. Vùng tiện nghi trong sách dựng trên khảo sát người Mỹ và Canada, nên chỉ nên coi là gợi ý. Nếu nhà thiết kế nói căn nhà sẽ mát, bạn có thể hỏi: mát là khoảng bao nhiêu độ, vào mùa nào, giờ nào?
 
 ## Hỏi 3: người ở có quyền điều khiển không?
 
@@ -64,7 +64,7 @@ Quy tắc rút ra: hãy thiết kế "lý do mở cửa", gồm tầm nhìn, ri�
 
 Mahaweli chưa bao giờ được đánh giá sau khi sử dụng, và đó là chỗ thiếu lớn nhất của câu chuyện. Trong bài giảng về chương trình công trình (Steinmüller, 2010–2011), chương trình không còn là danh sách phòng cố định mà là hoạt động theo thời gian. UNStudio vẽ mặt cắt hoạt động 24 giờ cho đề dự thi ở New York năm 1997. Bài giảng còn nhiều ví dụ khác, nhưng mình chỉ kể ví dụ này.
 
-Một cách làm đơn giản mình nghĩ ra, không lấy từ sách: ba tháng sau khi dọn vào, đi một vòng quanh nhà và ghi ba thứ. Cái gì đã bị dời, che hay bít. Chỗ nào hầu như không ai đặt chân tới. Chỗ nào mọi người cứ tụ lại. Rồi hỏi nhà thiết kế, hoặc hỏi chính mình, vì sao.
+Một cách làm đơn giản: ba tháng sau khi dọn vào, đi một vòng quanh nhà và ghi ba thứ. Cái gì đã bị dời, che hay bít. Chỗ nào hầu như không ai đặt chân tới. Chỗ nào mọi người cứ tụ lại. Rồi hỏi nhà thiết kế, hoặc hỏi chính mình, vì sao.
 
 Tối nay bạn thử đi một vòng quanh nhà và đếm xem có bao nhiêu thứ đã không còn ở chỗ ban đầu. Mỗi thứ là một câu trả lời cho câu hỏi: căn nhà này đang làm đúng việc gì, và đang bị bắt làm thêm việc gì khác.
 

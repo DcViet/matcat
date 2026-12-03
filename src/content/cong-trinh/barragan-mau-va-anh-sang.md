@@ -19,7 +19,7 @@ tags: ["Luis Barragán", "màu sắc", "ánh sáng", "vườn kín", "kiến tr�
 (5) Chỗ chưa chắc: vault không có bảng màu hay loại sơn nên bài không nêu màu của công trình cụ thể nào; chuyện "tường hồng" chỉ có trong một slide sinh viên độ tin cậy thấp nên bài không dùng; các nguồn lệch nhau về năm dọn tới Mexico City (1935 hoặc 1936), năm làm nhà riêng ở Tacubaya (1947 hoặc 1948), năm Casa Gilardi (1974 hoặc 1976), năm triển lãm ở Paris (1924 hoặc 1925), nên bài chỉ ghi "khoảng"; chuyến châu Âu đầu tiên ghi 1924 ở luận văn, một nguồn khác ghi 1920; ảnh bìa là bể nước ở Casa Gilardi, một công trình vault chỉ nhắc tên; Barragán là người Mexico duy nhất đoạt Pritzker là theo ghi chú vault, chưa kiểm lại.
 -->
 
-Thử hình dung một cái sân sau, bốn bề là tường cao hơn đầu người. Đứng giữa sân, bạn không thấy hàng xóm, không thấy phố, chỉ thấy một mảng trời vuông vắn và vài ngọn cây thò lên. Hình như người ta tự nhiên nói khẽ đi. Ví dụ này là của mình, nhưng nó đưa mình tới đúng chỗ Luis Barragán thích làm việc nhất.
+Thử hình dung một cái sân sau, bốn bề là tường cao hơn đầu người. Đứng giữa sân, bạn không thấy hàng xóm, không thấy phố, chỉ thấy một mảng trời vuông vắn và vài ngọn cây thò lên. Hình như người ta tự nhiên nói khẽ đi. Nó đưa mình tới đúng chỗ Luis Barragán thích làm việc nhất.
 
 Ông sinh năm 1902 ở Guadalajara, học làm kỹ sư rồi trở thành kiến trúc sư mà không có bằng kiến trúc. Ông dọn lên Mexico City vào khoảng 1935–36, nhận giải Pritzker năm 1980 và mất năm 1988. Cho đến nay, ông vẫn là người Mexico duy nhất đoạt giải này.
 
@@ -76,7 +76,7 @@ Theo luận văn, tường và nước là hai "chữ ký" của ông. Tường 
 
 ## Mang về nhà mình
 
-Mình còn nghĩ thêm một điều, và đây chỉ là ý riêng của mình: ở xứ nóng ẩm, bức tường cao quanh sân phải tính cả gió. Một cái sân kín mà bí thì chẳng còn thanh thản nữa. Phần lớn thông tin về công trình ở trên đến từ một luận văn về Barragán, nên bạn đọc kèm một chút dè dặt.
+Mình còn nghĩ thêm một điều: ở xứ nóng ẩm, bức tường cao quanh sân phải tính cả gió. Một cái sân kín mà bí thì chẳng còn thanh thản nữa. Phần lớn thông tin về công trình ở trên đến từ một luận văn về Barragán, nên bạn đọc kèm một chút dè dặt.
 
 Thử một buổi chiều: ngồi ở chỗ có một bức tường bị nắng xiên rọi vào, và nhìn màu của nó đổi dần cho tới lúc nắng tắt. Mảng màu ấy thuộc về bức tường, hay thuộc về nắng?
 

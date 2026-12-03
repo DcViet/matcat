@@ -51,7 +51,7 @@ This also sustains itself. The household looks after its own plants, so no centr
 
 ## Townhouses and apartments in Vietnam
 
-This section is my own thinking, not something the book says. The book is about Singapore, an equatorial climate, and an estate with controlled entry. Hanoi has a cold season, so a forecourt there would need a sliding screen or curtain that closes in winter. Many apartment buildings in Vietnam have also enclosed their balconies with iron grilles or glass, and in those cases the space for pots disappears.
+The book is about Singapore, an equatorial climate, and an estate with controlled entry. Hanoi has a cold season, so a forecourt there would need a sliding screen or curtain that closes in winter. Many apartment buildings in Vietnam have also enclosed their balconies with iron grilles or glass, and in those cases the space for pots disappears.
 
 The book also offers a lesson about planning. Singapore's regulations from 1986 counted total floor area, so many later projects no longer kept wide forecourts as Bedok Court did. If you are designing a townhouse or an apartment in Vietnam, I think three things are worth doing:
 

@@ -27,7 +27,7 @@ Two white surfaces meet at the corner of a room. If they are lit equally, the li
 
 Gary Gordon, author of a textbook on interior lighting, arrives at the same place from another direction. According to him, we perceive the world through contrast, not through the amount of light entering the eye (*Interior Lighting for Designers*, 2003, ch. 1, pp. 3–10). A place where everything is equally bright feels like an overcast day, and tends to tire and depress people (ch. 2, pp. 11–24). He cites Flynn's experiments: changing nothing but the lighting is enough to change impressions of a room's spaciousness, clarity and comfort. There are not many experiments, so I treat this as a hypothesis rather than a law.
 
-Gordon also analyzes a restaurant: the table that is the focus is bright, the other tables recede into the background (ch. 2 and 13). The picture of an office with fluorescent tubes covering the ceiling, or a café with a single lamp over each table, is my own comparison.
+Gordon also analyzes a restaurant: the table that is the focus is bright, the other tables recede into the background (ch. 2 and 13). Picture an office with fluorescent tubes covering the ceiling, or a café with a single lamp over each table.
 
 ## Moving the window to the corner
 
@@ -35,7 +35,7 @@ Rasmussen observes that merely moving a window from the middle of a wall to the 
 
 A 17th-century Dutch house was narrow and deep because land was hard to come by, and received light only from the front and the back, so the window was divided into separate parts: a fixed pane of glass above, a shutter below. In good weather you open the lower shutter for the view. In bad weather the upper pane still gives enough light. In Vermeer's paintings, a long window runs along the left wall with a white wall behind it, and we sense the whole room through light reflected onto objects.
 
-I think our narrow, deep Vietnamese townhouses face exactly the same problem as the Dutch house; that is my own association, not Rasmussen's. Pulling the lower half of the curtain and leaving the upper half open for light is also my own comparison.
+I think our narrow, deep Vietnamese townhouses face exactly the same problem as the Dutch house. Pulling the lower half of the curtain and leaving the upper half open for light works the same way.
 
 ## Window height matters more than size
 
@@ -43,7 +43,7 @@ Gordon gives three compact points (ch. 5, pp. 51–62). One: the higher the wind
 
 ## When the sun is too harsh
 
-Gordon wrote for the temperate climate of the United States. In the tropics, shading has to come before admitting light; that is my own addition, not Gordon's. [Louis Kahn](/en/cong-trinh/kimbell-kahn/) met exactly this problem when designing the American Consulate in Luanda, Angola (1959–62, not built). In the essay "Discussion in Kahn's Office" (1961, beginning on p. 97 of *Essential Texts*), he noticed that a dark window surrounding a bright pane causes glare, and that wooden louvers or screens only add "glare points" against a dark background. The local people, for their part, work with their backs to the sun and take their light from the surface of the wall.
+Gordon wrote for the temperate climate of the United States. In the tropics, shading has to come before admitting light. [Louis Kahn](/en/cong-trinh/kimbell-kahn/) met exactly this problem when designing the American Consulate in Luanda, Angola (1959–62, not built). In the essay "Discussion in Kahn's Office" (1961, beginning on p. 97 of *Essential Texts*), he noticed that a dark window surrounding a bright pane causes glare, and that wooden louvers or screens only add "glare points" against a dark background. The local people, for their part, work with their backs to the sun and take their light from the surface of the wall.
 
 From this, Kahn placed a wall a few steps in front of the window and cut large openings in it so the view would not be lost. The face of the wall takes the sun and so reduces contrast. He tested it with a model, using a 500 W bulb. The weaknesses were also recorded: a separate wall is expensive, and Kahn himself thought the openings could be smaller.
 

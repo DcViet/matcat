@@ -59,7 +59,7 @@ In his talks (Twombly, pp. 151, 220, 252), Kahn read the room like this:
 
 Kahn also said that the emperor Hadrian may have intended a room 300 feet across, but no one could build it, so he pulled back. Kahn called that "economy," meaning whether someone is able to make the thing, not how much money there is. This is Kahn's telling. The room's real width is only about 43 meters, and I do not know of a historical source that confirms the 300-foot plan, so please do not treat it as verified.
 
-On one point the two men seem to say opposite things: Rasmussen finds the light gentle, and Kahn finds that it "cuts." My guess, and it is only mine, is that one of them is looking at the whole room while the other is talking about the exact spot where the beam lands.
+On one point the two men seem to say opposite things: Rasmussen finds the light gentle, and Kahn finds that it "cuts." My guess is that one of them is looking at the whole room while the other is talking about the exact spot where the beam lands.
 
 | Reader | What he looks at | What he sees in the Pantheon |
 |---|---|---|

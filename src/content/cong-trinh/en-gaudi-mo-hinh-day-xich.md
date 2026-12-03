@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Hold a necklace by both ends and let it sag between your hands. You don't have to draw anything. The curve appears on its own, every time. Now flip it over in your head: the sag becomes an upright arch.
 
-This example is mine, not anyone's memory. But it sits close to a real working method of Antoni Gaudí, who let a string find the shape of an arch for him instead of drawing one and guessing whether it would stand.
+But it sits close to a real working method of Antoni Gaudí, who let a string find the shape of an arch for him instead of drawing one and guessing whether it would stand.
 
 ## Hang the String, Add the Weights
 
@@ -34,7 +34,7 @@ His workshop in the basement of the Sagrada Familia, again according to Smith, h
 
 ## Why a Hanging String Becomes an Arch
 
-This part is my own explanation, not the book's. A string can only be pulled. When you hang it between two points and add weights, it settles into a curve where every stretch is pulled and none is bent. Flip that shape over and the pulling turns into squeezing. A stone arch, stone being good at squeezing, that follows exactly that curve has every stone pressed against its neighbors.
+A string can only be pulled. When you hang it between two points and add weights, it settles into a curve where every stretch is pulled and none is bent. Flip that shape over and the pulling turns into squeezing. A stone arch, stone being good at squeezing, that follows exactly that curve has every stone pressed against its neighbors.
 
 So the hanging model had already done the calculation: it gave the right load-bearing curve for the arches. The strings give the compressive structure but not the volume. Put another way: the strings give you the bones, and there is no flesh yet.
 

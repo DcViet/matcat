@@ -49,7 +49,7 @@ At the time Sri Lanka restricted imports, so the owners had to use local materia
 
 Robert Powell, writing about houses in Singapore, records a remark by Tay Kheng Soon: a tropical house should be designed in section more than in plan. The reason is the roof. It keeps off the sun and the monsoon rain, so it is usually the most important part of the house (*Singapore Houses*, pp. 12–16).
 
-Bawa has an example that takes this as far as it can go: the Polontalawa estate bungalow (1963–65), whose main roof rests on just two boulders. At the lecture hall of the Institute for Integral Education in Piliyandala, he opened three sides, set the seats back from the walls, and hung removable woven screens to block the southwest monsoon. To me this is close to Banham's "selective" kind of envelope, which I described in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/): let in wind and light, keep out rain and sun. That connection is mine.
+Bawa has an example that takes this as far as it can go: the Polontalawa estate bungalow (1963–65), whose main roof rests on just two boulders. At the lecture hall of the Institute for Integral Education in Piliyandala, he opened three sides, set the seats back from the walls, and hung removable woven screens to block the southwest monsoon. To me this is close to Banham's "selective" kind of envelope, which I described in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/): let in wind and light, keep out rain and sun.
 
 ## Ten Things Powell Wrote Down
 

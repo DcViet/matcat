@@ -23,7 +23,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a landscape painting hanging in a living room: a gently sloping lawn, a line of trees, a still lake in the distance. You stand in front of it, look for a while, then turn away and get on with your day. Now suppose someone says: I am going to build that painting for real, dozens of city blocks long, and invite the whole city to step inside and take a walk.
 
-That example is mine, not a memory. But it comes close to what Frederick Law Olmsted and Calvert Vaux did in New York in the middle of the 19th century. I read the story in Morrison Heckscher's *Creating Central Park* (2008), and one thing stayed with me: almost nothing in that park was already there.
+But it comes close to what Frederick Law Olmsted and Calvert Vaux did in New York in the middle of the 19th century. I read the story in Morrison Heckscher's *Creating Central Park* (2008), and one thing stayed with me: almost nothing in that park was already there.
 
 ## An Opening in a Grid of Straight Blocks
 

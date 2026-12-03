@@ -49,7 +49,7 @@ Nitschke uses three gardens to show how different dry gardens can be. I have gat
 | Daisen-in | A garden wrapping around all four sides of the main hall. Mount Horai made of clipped tea bushes, a white gravel "stream" that drops over a waterfall, two "rivers" flowing past a treasure-boat stone and a turtle stone moving upstream, and finally a sea of white gravel with two cones of gravel and a bodhi tree | Read as a story, from northeast to southwest, like the course of a life |
 | Shinju-an | A strip of moss with fifteen stones along a slightly curved axis, a clipped hedge standing in for a wall, in the proportion 7:5:3 | Modest, like notes of music laid on a frame of architecture |
 
-All three gardens use only stones and gravel, yet each speaks in its own way: one leaves a place empty for you to think in, one tells a story, one speaks softly. That grouping is mine.
+All three gardens use only stones and gravel, yet each speaks in its own way: one leaves a place empty for you to think in, one tells a story, one speaks softly.
 
 ## Emptiness Is Also a Kind of Beauty
 

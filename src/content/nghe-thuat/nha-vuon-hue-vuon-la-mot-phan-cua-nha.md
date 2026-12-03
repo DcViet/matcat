@@ -18,7 +18,7 @@ medium: "Vườn nhà ở"
 (5) Chỗ chưa chắc: số nhà vườn còn lại khác nhau giữa các nguồn (2.800 và khoảng 4.000); không tìm được số đo mặt bằng của một nhà vườn cụ thể nên sơ đồ không theo tỉ lệ; ảnh bìa chụp một khu vườn kiểu Huế hiện dùng làm nhà hàng, không phải nhà ở của một gia đình.
 -->
 
-Bạn thử làm một việc nhỏ này (ví dụ của mình): lấy tờ giấy, vẽ ranh một khu đất, rồi hỏi "nhà nằm ở đâu?". Ở nhiều thành phố, bạn sẽ vẽ ô nhà phủ gần kín đất, phần còn lại là mảnh sân. Với nhà vườn Huế, thứ tự đó đảo ngược. Khu đất rộng từ 1.000 đến 15.000 m², và ngôi nhà chỉ là một góc trong đó. Bài báo "Kiến trúc nhà vườn Huế" của VnExpress (2013) cho số đo này.
+Bạn thử làm một việc nhỏ này: lấy tờ giấy, vẽ ranh một khu đất, rồi hỏi "nhà nằm ở đâu?". Ở nhiều thành phố, bạn sẽ vẽ ô nhà phủ gần kín đất, phần còn lại là mảnh sân. Với nhà vườn Huế, thứ tự đó đảo ngược. Khu đất rộng từ 1.000 đến 15.000 m², và ngôi nhà chỉ là một góc trong đó. Bài báo "Kiến trúc nhà vườn Huế" của VnExpress (2013) cho số đo này.
 
 Vì thế mình muốn đọc nhà vườn bằng cách đi từ ngoài vào, như một người khách bước qua cổng.
 
@@ -46,7 +46,7 @@ Theo cách mình đọc bố cục ấy, mỗi phần vườn có một việc r
 
 Nhà chính là nhà rường bằng gỗ, chạm trổ kỹ, dùng để thờ cúng tổ tiên; bên cạnh có một nhà phụ cho sinh hoạt của gia đình. Nhà ở tách riêng khỏi nhà thờ, vì thế hai ngôi nhà cùng đứng giữa vườn, mỗi nhà một việc.
 
-Bản tóm tắt nghiên cứu kể trên ghi kiểu nhà rường phổ biến nhất là ba gian hai chái. Khung nhà làm bằng cột, kèo, xuyên, trến, xà, đòn tay ghép bằng mộng và chốt gỗ; cột kê trên tảng đá để tránh ẩm, mái dốc lợp ngói. Nhờ ghép mộng, khung nhà tháo ra được từng phần để thay chỗ hỏng. Mình đọc thêm một điều, và đây là ý riêng của mình: một ngôi nhà gỗ kê trên đá, mái thấp thì dễ hòa vào cây cối quanh nó, chứ không đứng lấn lên vườn.
+Bản tóm tắt nghiên cứu kể trên ghi kiểu nhà rường phổ biến nhất là ba gian hai chái. Khung nhà làm bằng cột, kèo, xuyên, trến, xà, đòn tay ghép bằng mộng và chốt gỗ; cột kê trên tảng đá để tránh ẩm, mái dốc lợp ngói. Nhờ ghép mộng, khung nhà tháo ra được từng phần để thay chỗ hỏng. Mình đọc thêm một điều: một ngôi nhà gỗ kê trên đá, mái thấp thì dễ hòa vào cây cối quanh nó, chứ không đứng lấn lên vườn.
 
 ## Vườn như một cách sống
 

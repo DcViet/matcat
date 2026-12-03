@@ -16,7 +16,7 @@ tags: ["nhà ống", "phố cổ Hà Nội", "giếng trời", "sân trong", "nh
 (5) Chỗ chưa chắc: kích thước nhà 87 Mã Mây (mặt tiền 5 m, dài hơn 28 m, 157,6 m2) lấy từ báo, chưa có số đo khảo sát; các báo ghi năm xây không thống nhất (đầu hay cuối thế kỷ XIX); số tầng của gian bếp; tên phố trong ảnh bìa là Hàng Bồ, không phải Mã Mây.
 -->
 
-Ví dụ này mình tự nghĩ ra. Bạn đứng ở vỉa hè một phố nghề, trước một cửa hàng chỉ rộng bằng hai sải tay dang. Bạn tưởng trong đó là một gian bán hàng nho nhỏ. Rồi người chủ chỉ tay: "Cứ đi thẳng vào". Bạn đi qua quầy hàng, ra một sân nhỏ có trời, qua một gian nhà nữa, qua một sân nữa, và tới gian bếp thì mới thấy mình đã đi sâu vào lòng khối phố cả một quãng dài. Phố cổ Hà Nội có rất nhiều ngôi nhà như vậy, người ta gọi là nhà ống.
+Bạn đứng ở vỉa hè một phố nghề, trước một cửa hàng chỉ rộng bằng hai sải tay dang. Bạn tưởng trong đó là một gian bán hàng nho nhỏ. Rồi người chủ chỉ tay: "Cứ đi thẳng vào". Bạn đi qua quầy hàng, ra một sân nhỏ có trời, qua một gian nhà nữa, qua một sân nữa, và tới gian bếp thì mới thấy mình đã đi sâu vào lòng khối phố cả một quãng dài. Phố cổ Hà Nội có rất nhiều ngôi nhà như vậy, người ta gọi là nhà ống.
 
 Mình muốn hiểu một điều nghe có vẻ ngây ngô: nhà bốn bề kín tường, chỉ hé một mặt ra phố, thì lấy sáng và lấy gió ở đâu?
 

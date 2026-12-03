@@ -21,7 +21,7 @@ tags: ["Soo Chan", "SCDA", "nhà phố", "giếng trời", "màn lam", "nhà nhi
 
 Thử hình dung một căn nhà ống bốn mét ngang, sâu hai chục mét, hai bên là tường nhà hàng xóm. Đứng ở phòng khách, bạn thấy mặt phố chói nắng sau lưng, còn phía trước là một khoảng tối hun hút dẫn vào bếp. Ban ngày vẫn phải bật đèn. Cửa sổ mặt tiền thì đóng rèm suốt, vì mở ra là bụi, là nắng chiều, là ánh mắt người đi đường.
 
-Đây là ví dụ mình tự đặt ra, nhưng nó quen với rất nhiều nhà phố ở Việt Nam. Và nó cũng gần với điều mà một kiến trúc sư ở Singapore đã loay hoay từ đầu những năm 1990: Soo Chan, người sau này lập văn phòng SCDA.
+Nó quen với rất nhiều nhà phố ở Việt Nam. Và nó cũng gần với điều mà một kiến trúc sư ở Singapore đã loay hoay từ đầu những năm 1990: Soo Chan, người sau này lập văn phòng SCDA.
 
 ## Một căn nhà phố rộng 5 mét
 

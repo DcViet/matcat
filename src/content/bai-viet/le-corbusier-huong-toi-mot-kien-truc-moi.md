@@ -16,7 +16,7 @@ tags: ["Le Corbusier", "Towards a New Architecture", "Modernism", "nhà ở", "c
 (5) Chỗ chưa chắc: số trang lấy từ ghi chú thư viện, mình chưa mở bản in; ghi chú đọc sách chỉ từ chữ quét (OCR), không thấy ảnh và sơ đồ trong sách; ảnh bìa là một ngôi nhà ở do Le Corbusier thiết kế ở khu Weissenhof, Stuttgart, ảnh của karaian trên Flickr (CC BY 2.0; đã đối chiếu giấy phép trên trang Flickr của ảnh), không phải ảnh có trong sách; bài không nói đây là căn nào trong khu vì tên ảnh chỉ ghi "Le Corbusier, Weissenhofsiedlung".
 -->
 
-Ví dụ này là của mình nghĩ ra. Bạn nhờ một bác thợ mộc đóng cái ghế. Bác không hỏi bạn thích kiểu cổ hay kiểu mới. Bác hỏi: ghế này để ăn cơm hay để ngồi đọc sách, ngồi lâu hay ngồi chốc lát? Trả lời xong, cái ghế đã có nửa hình dáng. Chân cao bao nhiêu, lưng tựa nghiêng thế nào, bạn sẽ thấy chúng tự hiện ra từ câu trả lời.
+Bạn nhờ một bác thợ mộc đóng cái ghế. Bác không hỏi bạn thích kiểu cổ hay kiểu mới. Bác hỏi: ghế này để ăn cơm hay để ngồi đọc sách, ngồi lâu hay ngồi chốc lát? Trả lời xong, cái ghế đã có nửa hình dáng. Chân cao bao nhiêu, lưng tựa nghiêng thế nào, bạn sẽ thấy chúng tự hiện ra từ câu trả lời.
 
 Le Corbusier muốn kiến trúc sư làm với ngôi nhà đúng như vậy. Câu của ông thì nổi tiếng hơn ý của ông: "ngôi nhà là cỗ máy để ở", trong sách *Vers une architecture* (1923), bản tiếng Anh *Towards a New Architecture*, ở trang 95 của bản dịch Etchells. Nghe qua thì có vẻ lạnh lùng thiếu tình cảm, nhưng bạn sẽ phải suy nghĩ lại khi đọc đến cuối bài.
 

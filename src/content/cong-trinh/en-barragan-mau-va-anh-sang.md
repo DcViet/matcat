@@ -20,7 +20,7 @@ tags: ["Luis Barragán", "color", "light", "enclosed garden", "Mexican architect
 (5) Uncertain points: the vault has no color chart or paint specification, so the piece names no color of any specific building; the "pink wall" appears only in a low-reliability student slide, so it is not used; sources disagree on the year he moved to Mexico City (1935 or 1936), the year of his own house in Tacubaya (1947 or 1948), Casa Gilardi (1974 or 1976), the Paris exhibition (1924 or 1925), so the piece says "around"; the first European trip is dated 1924 in the thesis and 1920 in another source; the cover is the pool at Casa Gilardi, a building the vault only names; that he is the only Mexican Pritzker laureate comes from the vault note and was not rechecked.
 -->
 
-Picture a backyard with walls on all four sides, taller than a person. Standing in the middle, you can't see the neighbors or the street. You see a square of sky and the tops of a few trees. People seem to start talking more quietly there. This example is mine, but it takes me to the place where Luis Barragán liked to work most.
+Picture a backyard with walls on all four sides, taller than a person. Standing in the middle, you can't see the neighbors or the street. You see a square of sky and the tops of a few trees. People seem to start talking more quietly there. It takes me to the place where Luis Barragán liked to work most.
 
 He was born in 1902 in Guadalajara, trained as an engineer, and became an architect without an architecture degree. He moved to Mexico City around 1935–36, received the Pritzker Prize in 1980, and died in 1988. To this day, he remains the only Mexican to win that prize.
 
@@ -65,7 +65,7 @@ My own association: a painted iron gate and a few pots arranged by color in fron
 
 ![Conceptual section of an enclosed courtyard: a wall with a painted gate of iron bars separates the street from the garden, plants are grouped by color, the house sits behind, and the sky is framed by wall and house](/images/barragan-mau-va-anh-sang-en.svg)
 
-The diagram above is a section I drew from those principles: someone outside gets only a glimpse of the garden through the gate, someone inside sees the street, and the patch of sky above is framed by the wall and the house.
+The diagram above is a section drawn from those principles: someone outside gets only a glimpse of the garden through the gate, someone inside sees the street, and the patch of sky above is framed by the wall and the house.
 
 ## A wall at Salk
 
@@ -77,7 +77,7 @@ According to the thesis, wall and water are his two "signatures." The wall bring
 
 ## Taking it home
 
-I would add one more thing, and it is only my own idea: in a hot, humid climate, a tall wall around a courtyard has to account for wind. A closed courtyard that is stuffy is no longer serene. Most of what I wrote above also comes from one thesis and two sets of student slides, so read it with a little caution.
+I would add one more thing: in a hot, humid climate, a tall wall around a courtyard has to account for wind. A closed courtyard that is stuffy is no longer serene. Most of what I wrote above also comes from one thesis and two sets of student slides, so read it with a little caution.
 
 Try this one afternoon: sit where a wall catches slanting sun, and watch its color change until the sun is gone. Does that patch of color belong to the wall, or to the sun?
 

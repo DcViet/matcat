@@ -21,7 +21,7 @@ tags: ["Souto de Moura", "granit", "tường đá", "vật liệu", "Bồ Đào 
 
 Hình dung một bức tường sân vườn ở quê, xây bằng đá hộc. Ta đi ngang và thấy từng viên: viên to, viên nhỏ, kẽ vữa chỗ rộng chỗ hẹp. Giờ trát vữa rồi quét vôi trắng lên đúng bức tường ấy. Nó vẫn là bức tường, vẫn che được gió, nhưng ta không còn đọc ra viên đá nào nữa.
 
-Ví dụ này của mình, không phải kỷ niệm. Nhưng nó giúp hiểu một điều trong cách làm của Eduardo Souto de Moura: ông muốn ta nhìn vào tường mà vẫn thấy đá.
+Nhưng nó giúp hiểu một điều trong cách làm của Eduardo Souto de Moura: ông muốn ta nhìn vào tường mà vẫn thấy đá.
 
 Souto de Moura sinh ở Porto năm 1952, học điêu khắc rồi chuyển sang kiến trúc. Ông làm với Álvaro Siza khoảng năm năm, rồi lập văn phòng riêng năm 1980, và nhận giải Pritzker năm 2011. Người ta hay gọi ông là "tân [Mies](/cong-trinh/neue-nationalgalerie-mies/)", còn ông chủ trương "tốt hơn là độc đáo".
 
@@ -63,7 +63,7 @@ Còn một chỗ nữa, ở Rua do Teatro, Porto: cột áp granit đứng cùng
 
 Ngoài Souto, mình còn nghĩ đến hai người khác cũng làm việc với bức tường. Với Tadao Ando, bức tường "câm", quá trơn để mang biểu tượng, nên chính vì câm mà biểu cảm. Với Luis Barragán, tường để che chở, để người ta thấy mình thuộc về không gian. Mình đọc [Nhà thờ Ánh sáng](/cong-trinh/nha-tho-anh-sang-ando/) và [Barragán](/cong-trinh/barragan-mau-va-anh-sang/) cũng theo hướng ấy.
 
-Ở Souto thì khác: tường của ông không hẳn che chở, cũng không câm. Điều sách nhấn là tường đá của ông có nguồn gốc: đá từ đâu ra, xếp thế nào, đặt cạnh gì. Nếu so thì mình chỉ dám nói thế này, và đây là ý riêng của mình: tường của Ando và Barragán gợi một cảm giác, còn tường của Souto khiến ta hỏi nó được làm bằng gì.
+Ở Souto thì khác: tường của ông không hẳn che chở, cũng không câm. Điều sách nhấn là tường đá của ông có nguồn gốc: đá từ đâu ra, xếp thế nào, đặt cạnh gì. Nếu so thì mình chỉ dám nói thế này: tường của Ando và Barragán gợi một cảm giác, còn tường của Souto khiến ta hỏi nó được làm bằng gì.
 
 ## Một việc nhỏ: ông sợ đục cửa
 
@@ -73,7 +73,7 @@ Cũng trong phỏng vấn, ông nói mình cố ý đưa vào những "lỗi" kh
 
 ## Mang về nhà mình
 
-Hai điều ông nhắc nhiều là bỏ bớt hơn thêm, và để vật liệu tự nói. Mình nghĩ thêm một điều, và đây chỉ là ý của mình: ở xứ ta, nơi tường gạch trát vữa quét sơn là chuyện quen, một mảng tường chừa lại gạch hay đá trần có thể là cách đơn giản nhất để học nhìn vật liệu. Cứ chừa thử một mảng nhỏ ở chỗ ít bị mưa hắt, rồi xem sau vài mùa nó đổi màu ra sao. Còn chuyện đá thấm nước, rêu mốc ở khí hậu nóng ẩm thì sách không bàn, nên mình chưa dám nói gì.
+Hai điều ông nhắc nhiều là bỏ bớt hơn thêm, và để vật liệu tự nói. Mình nghĩ thêm một điều: ở xứ ta, nơi tường gạch trát vữa quét sơn là chuyện quen, một mảng tường chừa lại gạch hay đá trần có thể là cách đơn giản nhất để học nhìn vật liệu. Cứ chừa thử một mảng nhỏ ở chỗ ít bị mưa hắt, rồi xem sau vài mùa nó đổi màu ra sao. Còn chuyện đá thấm nước, rêu mốc ở khí hậu nóng ẩm thì sách không bàn, nên mình chưa dám nói gì.
 
 Thử một buổi nhé: đi quanh nhà, tìm một bức tường mà bạn đã quen đến mức không còn nhìn nữa. Áp tay lên nó. Bạn đoán nó làm bằng gì dưới lớp sơn?
 

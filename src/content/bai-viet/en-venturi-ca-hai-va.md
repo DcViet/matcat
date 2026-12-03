@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a three-generation household about to redo its kitchen. The grandparents want it closed off, so the smell of fish sauce and frying oil stays out of the living room. The daughter-in-law wants it open, so she can cook and still watch the toddler playing out there. The designer hears both sides and sighs: "Pick one."
 
-I made this up as an example; it is not a true story. But "pick one" is something everyone has heard, and for a while architecture treated it as simply how things were done. In 1966 Robert Venturi wrote a slim book to say the opposite.
+"Pick one" is something everyone has heard, and for a while architecture treated it as simply how things were done. In 1966 Robert Venturi wrote a slim book to say the opposite.
 
 ## Either-Or Was the Habit of an Era
 
@@ -36,13 +36,13 @@ Let me carry the idea back to the kitchen. The either-or answer is to split thin
 
 ![Two ways to think about a kitchen: split it into a kitchen and a dining table, or merge them into one counter with stools](/images/venturi-ca-hai-va-en.svg)
 
-My example sits close to another idea in the book, the "double-functioning element," a part that does two jobs. The two are different: the double-functioning element concerns concrete use and structure, while both-and concerns how a part relates to the whole, as one thing carrying a double meaning.
+The example sits close to another idea in the book, the "double-functioning element," a part that does two jobs. The two are different: the double-functioning element concerns concrete use and structure, while both-and concerns how a part relates to the whole, as one thing carrying a double meaning.
 
 ## Ambiguity Does Not Mean Mess
 
 In chapter 3, Venturi uses the word *ambiguity*, borrowed from poetry and painting (he cites Eliot, Empson, and Josef Albers). He asks his questions with "or?" Is the plan of the Villa Savoye square or not? Is the pilaster at the Palazzo di Propaganda Fide a projecting pilaster or a recessed piece of wall? Is a building one block cut in half, or two blocks joined? (pp. 20-22)
 
-Here is a simpler case. The doorstep in front of your house is a step to climb, and also a place to sit out in the evening cool. That example is mine; it is not in the book. The nice thing is that nobody has to choose: the step stays a step, the seat stays a seat, and people recognize both at once.
+Here is a simpler case. The doorstep in front of your house is a step to climb, and also a place to sit out in the evening cool. The nice thing is that nobody has to choose: the step stays a step, the seat stays a seat, and people recognize both at once.
 
 But Venturi is not cheering for sloppy ambiguity. He repeats Empson's point that there is good ambiguity and bad. The bad kind shows that the maker's thinking is muddled. The good kind produces "tension," the thing that makes a viewer stop and look.
 

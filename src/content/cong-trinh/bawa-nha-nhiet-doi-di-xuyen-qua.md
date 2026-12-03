@@ -21,7 +21,7 @@ tags: ["Geoffrey Bawa", "nhà nhiệt đới", "Lunuganga", "mái và hiên", "t
 
 Thử nghĩ đến một buổi trưa nóng, bạn ngồi ở hiên một ngôi nhà cũ. Cửa trước mở, cửa sau cũng mở, và có một luồng gió đi suốt từ sân trước ra vườn sau, ngang qua chỗ bạn ngồi. Lúc ấy bạn chẳng nhớ ngôi nhà trông ra sao từ ngoài đường. Bạn chỉ nhớ cái lưng mát, cái nền gạch dưới chân, và mảng vườn sáng ở cuối tầm mắt.
 
-Cảnh này mình nghĩ ra để làm ví dụ, không phải kỷ niệm. Nhưng nó gần với cách người ta kể về nhà của Geoffrey Bawa (1919–2003), kiến trúc sư Sri Lanka. Ông học xong ở trường Architectural Association tại London năm 1957 rồi trở về nước.
+Nhưng nó gần với cách người ta kể về nhà của Geoffrey Bawa (1919–2003), kiến trúc sư Sri Lanka. Ông học xong ở trường Architectural Association tại London năm 1957 rồi trở về nước.
 
 ## Nhà "chỉ có mái và cột"
 
@@ -47,7 +47,7 @@ Thời ấy Sri Lanka hạn chế nhập khẩu, nên chủ nhà buộc phải d
 
 Robert Powell, khi viết về nhà ở Singapore, chép lại một câu của Tay Kheng Soon: nhà nhiệt đới nên nghĩ theo mặt cắt hơn là mặt bằng. Lý do nằm ở cái mái. Nó che nắng, che mưa gió mùa, nên thường là thứ quan trọng nhất của ngôi nhà (*Singapore Houses*, tr. 12–16).
 
-Bawa có một ví dụ đi đến tận cùng ý ấy: ngôi nhà ở đồn điền Polontalawa (1963–65), mái chính chỉ gác lên hai tảng đá. Ở giảng đường Institute for Integral Education tại Piliyandala, ông mở ba mặt, kê ghế lùi khỏi tường, và treo mành đan tháo ra được để chắn gió mùa tây nam. Mình thấy nó gần với kiểu vỏ nhà "chọn lọc" của Banham, đã kể ở bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/): nhận gió và ánh sáng, chặn mưa nắng. Chỗ nối này là của mình.
+Bawa có một ví dụ đi đến tận cùng ý ấy: ngôi nhà ở đồn điền Polontalawa (1963–65), mái chính chỉ gác lên hai tảng đá. Ở giảng đường Institute for Integral Education tại Piliyandala, ông mở ba mặt, kê ghế lùi khỏi tường, và treo mành đan tháo ra được để chắn gió mùa tây nam. Mình thấy nó gần với kiểu vỏ nhà "chọn lọc" của Banham, đã kể ở bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/): nhận gió và ánh sáng, chặn mưa nắng.
 
 ## Mười điều Powell ghi lại
 

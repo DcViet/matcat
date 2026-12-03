@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: Ruggles's chapter on the Alhambra gardens is marked "not read closely" in my notes, so the article does not describe the shape or sound of water in any particular court; my notes do not mention a specific fountain or pool in the Court of the Myrtles or the Court of the Lions; the line "silence sings" comes from an English quotation, with no original text of the speech at hand; the trip is 1924 in my notes (another source says 1920) and the Paris exhibition 1924 or 1925; the thesis and slides on Barragán are student material, only the EGA article is fully cited; the cover is the Patio de la Acequia at Generalife, my notes only name Generalife in general, and the photo shows the place today, not in Nasrid times.
 -->
 
-Picture a small courtyard in the afternoon. In the middle sits a stone trough, and water trickles steadily from a tap into it. Out in the alley motorbikes keep passing, but standing in the courtyard you hear the water first and the traffic falls behind it. The courtyard is exactly as loud as before, yet it feels calmer. This example is mine. It leads me to a line that sounds backward: silence sings.
+Picture a small courtyard in the afternoon. In the middle sits a stone trough, and water trickles steadily from a tap into it. Out in the alley motorbikes keep passing, but standing in the courtyard you hear the water first and the traffic falls behind it. The courtyard is exactly as loud as before, yet it feels calmer. It leads me to a line that sounds backward: silence sings.
 
 The line belongs to Luis Barragán. In his 1980 Pritzker Prize speech he said that in his fountains, silence sings (the official English transcript from the Pritzker Prize reads "in my fountains, silence sings"). I covered his color and his walls in [Barragán: A Wall, Color and a Patch of Sky in a Closed Courtyard](/en/cong-trinh/barragan-mau-va-anh-sang/). This time I only follow the water.
 
@@ -28,7 +28,7 @@ The Alhambra is the palace-fortress of the Nasrid dynasty in Granada, built most
 
 The two best-known courts are the Court of the Myrtles and the Court of the Lions. The Myrtles was completed under Yusuf I (1333 to 1354) and refurbished later by Muhammad V. The Court of the Lions was built by Muhammad V between 1362 and 1391. The book treats them as the most refined point of the whole palace. You also do not step straight into a court. The usual route runs like this: enter the Mexuar, pass through the Comares Palace, and only then reach the Court of the Lions. A court is where you arrive after a sequence of spaces, not where you stand at the door.
 
-Here I only read it through the example at the top: a still pool and a small jet of water make a courtyard's silence easier to notice. That is how I understand it, not something the book says.
+Here I only read it through the example at the top: a still pool and a small jet of water make a courtyard's silence easier to notice.
 
 ## Barragán brought water from two places
 
@@ -49,7 +49,7 @@ Both places feed the same thing: water and the wall are his two signatures.
 
 Barragán's water is very sparing. It comes down to three strokes: one channel, one basin, one flow, usually beside a wall. In the Pritzker speech he said that in his gardens and houses he always tried to keep the soft whisper of silence inside, and that people have both a need and a duty to make serene places that pass that feeling on to others.
 
-I read this as a division of labor. The wall holds the street out. In the emptiness the wall leaves behind, water steps in, either as a small running sound or as a still surface that mirrors the sky. That division of labor is my idea. The use is clearer: the sound of water covers some of the noise, a water surface cools the eye, and a long run of water can pull a space into an axis.
+I read this as a division of labor. The wall holds the street out. In the emptiness the wall leaves behind, water steps in, either as a small running sound or as a still surface that mirrors the sky. The use is clearer: the sound of water covers some of the noise, a water surface cools the eye, and a long run of water can pull a space into an axis.
 
 It is very different from Ryoan-ji, the gravel courtyard I wrote about in [Ryoan-ji: Three Ways to Read a Gravel Courtyard](/en/nghe-thuat/ryoan-ji-ba-cach-doc/). There is no drop of water there, and the gravel only suggests the sea. Barragán puts real water in, but very little of it.
 

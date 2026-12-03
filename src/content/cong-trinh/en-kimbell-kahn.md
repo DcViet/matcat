@@ -28,7 +28,7 @@ Asking for daylight without letting the sun touch the paintings sounds like two 
 
 ## A flash pointed at the ceiling
 
-Photographers know a familiar trick: do not aim the flash straight at your subject, point it at a white ceiling. The light hits the ceiling and spreads back down, much softer, with no hard glare. The comparison is mine, but it is the closest thing to how the Kimbell works: use the whole ceiling as the reflector, and use the sun as the flash.
+Photographers know a familiar trick: do not aim the flash straight at your subject, point it at a white ceiling. The light hits the ceiling and spreads back down, much softer, with no hard glare. It is the closest thing to how the Kimbell works: use the whole ceiling as the reflector, and use the sun as the flash.
 
 More precisely, the museum is a series of vaults. Each vault is 20 ft wide and 100 ft long, about 6 m by 30 m (I did the conversion). A narrow slit runs along the top of each vault. Light passes through the slit, meets a reflector hung just below it, is thrown up onto the inside of the vault, and spreads down into the room. The result is what people call "silver light": direct sun never reaches the objects on display, yet visitors can still tell the time of day, because the light changes with the sky.
 
@@ -62,7 +62,7 @@ In a talk at Pratt in 1973 (*Essential Texts*, p. 266), Kahn tells how he set hi
 
 From this he says that matter is spent light, and the shadow of matter belongs to light. From the same idea comes his remark about a dark room: it still needs a slit of light, enough for us to know how dark it is. The slit at the top of the Kimbell vault, as I read it, is that slit. To get soft silver light, you must first decide where it is allowed to be dark.
 
-This reading is close to what Kahn did in Luanda, which I told in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). There he set a free-standing wall a few steps from the window so the sun hits the wall first. Here it is the reflector under the slit. Neither lets the sun go straight into the eye or onto the painting. Each puts a surface in the path to turn the sun into gentler light. That is my own connection, not Kahn's.
+This reading is close to what Kahn did in Luanda, which I told in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). There he set a free-standing wall a few steps from the window so the sun hits the wall first. Here it is the reflector under the slit. Neither lets the sun go straight into the eye or onto the painting. Each puts a surface in the path to turn the sun into gentler light.
 
 ## What is not quite settled
 

@@ -19,7 +19,7 @@ tags: ["Vermeer", "ánh sáng", "cửa sổ", "hội họa Hà Lan", "Rasmussen"
 (5) Chỗ chưa chắc: Rasmussen xếp phòng của Vermeer vào hướng bắc; bài chỉ nêu như ý của ông, không khẳng định về căn phòng thật ở Delft.
 -->
 
-Ví dụ thế này (mình nghĩ ra, không phải chuyện có thật): chiều nào bạn cũng ngồi bên cái bàn sát cửa sổ. Mở toang cửa thì chói mắt, kéo hẳn rèm thì tối, mà dịu đúng mức thì chỉ có mười lăm phút trong ngày. Bạn vẫn tưởng vấn đề là lượng sáng. Các họa sĩ Hà Lan thế kỷ 17 thì nghĩ khác: họ cho cửa sổ nhiều "nút" để người trong nhà tự chỉnh.
+Ví dụ thế này: chiều nào bạn cũng ngồi bên cái bàn sát cửa sổ. Mở toang cửa thì chói mắt, kéo hẳn rèm thì tối, mà dịu đúng mức thì chỉ có mười lăm phút trong ngày. Bạn vẫn tưởng vấn đề là lượng sáng. Các họa sĩ Hà Lan thế kỷ 17 thì nghĩ khác: họ cho cửa sổ nhiều "nút" để người trong nhà tự chỉnh.
 
 ## Căn nhà hẹp và cái cửa sổ chia phần
 

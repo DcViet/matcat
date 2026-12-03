@@ -26,7 +26,7 @@ Simon Nicholson (1934 to 1990) was an English painter and sculptor. In October 1
 
 The core idea, as published summaries put it: the level of creativity and the chance of discovery in an environment go up with the number and kinds of things in it that can be changed. He called those things loose parts. They are things a child can pick up, move, combine or put to another use. The examples most often quoted are planks, nails, hammers, straw, mud, pine cones, old tires and leftover lengths of gutter.
 
-I have not read his whole essay, only summaries, and I have not seen any measurement that goes with it. It is an argument that many play designers and preschool teachers find persuasive, not an experimental result. Read it that way.
+I have not seen any measurement that goes with it. It is an argument that many play designers and preschool teachers find persuasive, not an experimental result. Read it that way.
 
 ## Children have always done this
 
@@ -40,7 +40,7 @@ Put the two stories side by side and one thing is shared. A chair, a blanket and
 
 You may think this needs a separate playroom and a lot of floor area. I do not think so. Matthew Frederick, in *101 Things I Learned in Architecture School* (2007, item 97), suggests treating the limits of a site as material. A slope becomes interesting stairs and ramps. A long narrow room becomes a path with a good ending. Children are good at this already: the narrow space under a table is enough for a den.
 
-What follows is my own view, not a conclusion from the books. Four places in a home.
+Four places in a home.
 
 **A low shelf for loose things.** A basket, a drawer, an open shelf, within the child's reach. Keep in it things with no fixed use: fabric scraps, boxes, cardboard tubes, clips, dry sticks with every thorn removed. The child takes things out and puts them back alone. If every item needs an adult's permission, every item becomes the adult's.
 

@@ -19,7 +19,7 @@ tags: ["Santiago Calatrava", "kết cấu", "cầu dây văng", "thép", "bảo 
 (5) Chỗ chưa chắc: chiều cao tháp là 140 m theo tổng quan, một nguồn khác ghi 142 m; năm khởi công 1987 trong tài liệu nội bộ khác 1989 trong tổng quan, bài dùng 1989-1992; tài liệu nội bộ ghi Calatrava thiết kế năm 1992 trong mô tả ảnh, không dùng; độ cao thật của mặt cầu chưa có; vật liệu ga Oriente còn mâu thuẫn giữa các nguồn nên bài không dùng ga đó làm ví dụ chính; chưa tìm được số liệu chi phí hay bảo trì công khai cho Alamillo.
 -->
 
-Ví dụ này là của mình, không phải một chuyện có thật. Bạn mua một chiếc xe đạp khung thép, sơn đen, các mối hàn lộ ra và sợi xích nằm trần. Đẹp thật. Nhưng mỗi lần trời mưa, bạn lại nghĩ đến rỉ, và mỗi tháng phải dành một buổi để lau dầu. Cái làm chiếc xe đẹp cũng là cái bắt bạn chăm nó nhiều hơn.
+Bạn mua một chiếc xe đạp khung thép, sơn đen, các mối hàn lộ ra và sợi xích nằm trần. Đẹp thật. Nhưng mỗi lần trời mưa, bạn lại nghĩ đến rỉ, và mỗi tháng phải dành một buổi để lau dầu. Cái làm chiếc xe đẹp cũng là cái bắt bạn chăm nó nhiều hơn.
 
 Với một ngôi nhà, chuyện này lớn hơn nhiều. Santiago Calatrava là kiến trúc sư làm nó rõ nhất.
 
@@ -47,7 +47,7 @@ Trong *Architects' Drawings* (2005), Kendra Schank Smith chọn một sơ đồ 
 
 ## Cái giá của khung lộ ra
 
-Mình không tìm được số liệu chi phí hay bảo trì công khai cho cây cầu này. Mấy điểm sau là suy nghĩ của mình từ việc thép và cáp lộ ra ngoài trời. Bạn nên xem chúng như câu hỏi để đem hỏi người thiết kế.
+Mình không tìm được số liệu chi phí hay bảo trì công khai cho cây cầu này. Từ việc thép và cáp lộ ra ngoài trời, mình nghĩ thêm mấy điểm sau. Bạn nên xem chúng như câu hỏi để đem hỏi người thiết kế.
 
 - **Bảo trì.** Thép ngoài trời cần lớp sơn hay lớp phủ được kiểm tra đều, và những chỗ như đáy tháp, đầu neo cáp, khe nối dễ đọng nước nhất. Đèn chiếu ban đêm, như ở tấm ảnh bìa, thêm một lớp việc nữa: thay bóng, lau bụi, trả tiền điện.
 - **Chi phí.** Một tháp cao và nhịp dài đòi cẩu lớn, thép gia công riêng, và phần kết cấu thường chiếm tỉ lệ đáng kể trong tổng. Đừng chỉ nhìn ảnh rồi đoán giá. Hãy xin bảng khối lượng thép từ kỹ sư kết cấu.

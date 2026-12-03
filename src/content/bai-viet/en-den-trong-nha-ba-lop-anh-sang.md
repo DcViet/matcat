@@ -37,7 +37,7 @@ To answer "bright where," Gordon borrows the view of the American lighting desig
 | Focal (focal glow) | a campfire, a lit window: it tells you where to look | a pendant over the dining table, a reading lamp, a picture light |
 | Sparkle | starlight, sun on a stream: it wakes people up and pleases the eye | a candle, a crystal chandelier, metal that catches the light |
 
-The last column is mine. The ratio between ambient and focal light decides whether a room has strong or gentle contrast. With ambient light alone, everything loses its form, like an overcast day.
+The ratio between ambient and focal light decides whether a room has strong or gentle contrast. With ambient light alone, everything loses its form, like an overcast day.
 
 ![Section of an example room: a wall washer 0.9 m from the wall, a pendant over the dining table, one small bright point on a sideboard, next to a person 1.7 m tall](/images/den-trong-nha-ba-lop-anh-sang-en.svg)
 
@@ -57,7 +57,7 @@ A wall has to be matte to be washed. A wall clad in glass or polished stone will
 
 Gordon's definition of glare is compact: light reaching the eye from the wrong direction. A large bright area is uncomfortable, while a very small point of the same brightness turns into sparkle (ch. 3, pp. 35–42).
 
-The book gives three ways to control glare: shield the light heading toward the eye, make the luminous surface larger (a white glass globe, a diffusing panel), or redirect the beam with reflectors and lenses, which works best. I have a simple test of my own: sit exactly where the chair will be, lie exactly where the bed will be, and look up. If you can see the bare lamp in the ceiling, it is not right yet.
+The book gives three ways to control glare: shield the light heading toward the eye, make the luminous surface larger (a white glass globe, a diffusing panel), or redirect the beam with reflectors and lenses, which works best. Here is a simple test: sit exactly where the chair will be, lie exactly where the bed will be, and look up. If you can see the bare lamp in the ceiling, it is not right yet.
 
 ## Warm or Cool, and Are the Colors True
 
@@ -69,7 +69,7 @@ The color rendering index (CRI) scores, on a scale up to 100, how faithfully a l
 
 Gordon writes that the eye is more sensitive to change at low light levels than at high ones, and that an incandescent lamp shifts toward orange-red as it dims, which is what people like when the light is low (ch. 11, pp. 141–146). LEDs differ in two ways, according to reports from the US Department of Energy. First, the word "dimmable" on the box has no common definition: whether a lamp dims smoothly depends on which dimmer it is paired with, and a poor match makes it flicker. Second, an LED usually keeps the same color as it dims; if you want it to warm up the way an incandescent does, you have to choose a "dim-to-warm" product.
 
-So ask your electrician to choose the dimmer from the lamp maker's compatibility list, and install one set as a trial before buying for the whole house. Each layer of light should also have its own switch, so that in the evening you can turn off the ambient layer and keep the focal one; that part is my own advice.
+So ask your electrician to choose the dimmer from the lamp maker's compatibility list, and install one set as a trial before buying for the whole house. Each layer of light should also have its own switch, so that in the evening you can turn off the ambient layer and keep the focal one.
 
 When you sit down with your architect, you could bring these questions:
 

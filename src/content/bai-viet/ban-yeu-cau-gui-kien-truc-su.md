@@ -16,7 +16,7 @@ tags: ["bản yêu cầu", "brief", "kiến trúc sư", "nhà ở", "Kahn", "Fre
 (5) Chỗ chưa chắc: ý "trả lại không gian từ diện tích" là cách ghi chú tóm lại tư tưởng của Kahn trong tuyển tập 2003, chưa đối chiếu lại câu chữ gốc. Chuyện Salk mời Picasso lấy từ ghi chú, chưa đối chiếu trang. Ảnh bìa là bản vẽ mặt bằng tầng trệt ngôi nhà nông thôn khoảng năm 1781, chưa rõ kiến trúc sư và chủ nhà, nên không nêu tên. Bản dịch Frederick có diễn giải nên có thể lệch bản gốc ở vài câu.
 -->
 
-Hai vợ chồng kia đi gặp kiến trúc sư với một câu nói ngắn: "Nhà ba tầng, ba phòng ngủ, bếp rộng, thoáng." Đây là ví dụ của mình. Ba tuần sau họ nhận bản vẽ. Phòng khách nằm ở góc tối nhất, bếp kín như cái hộp, còn phòng ngủ thứ ba chỉ vừa kê một chiếc giường. Không ai làm sai cả. Câu nói ban đầu chỉ có bấy nhiêu, và kiến trúc sư đã lấp phần trống bằng những điều hợp lý nhất mà họ biết.
+Hai vợ chồng kia đi gặp kiến trúc sư với một câu nói ngắn: "Nhà ba tầng, ba phòng ngủ, bếp rộng, thoáng." Ba tuần sau họ nhận bản vẽ. Phòng khách nằm ở góc tối nhất, bếp kín như cái hộp, còn phòng ngủ thứ ba chỉ vừa kê một chiếc giường. Không ai làm sai cả. Câu nói ban đầu chỉ có bấy nhiêu, và kiến trúc sư đã lấp phần trống bằng những điều hợp lý nhất mà họ biết.
 
 Bản yêu cầu là tờ giấy ghi sẵn những điều ấy trước khi ai đó vẽ. Nó không dài, không phải văn bản pháp lý, và chỉ cần cả hai bên đọc được.
 
@@ -30,7 +30,7 @@ Kahn có một ví dụ lớn hơn nhiều. Jonas Salk đưa cho ông bản di�
 
 Bản yêu cầu có thể chia thành năm mục. Mỗi mục trả lời một câu hỏi, và câu trả lời nên đủ cụ thể để một người lạ cũng hình dung được.
 
-| Mục | Câu cần trả lời | Ví dụ của mình |
+| Mục | Câu cần trả lời | Ví dụ |
 | --- | --- | --- |
 | Nhu cầu sinh hoạt | Trong một ngày, trong nhà có những việc gì, diễn ra ở đâu, lúc nào? | Sáng cả nhà ăn cùng một lượt. Tối bố đọc sách một mình đến khuya. |
 | Ngân sách và phạm vi | Con số có gồm thi công, nội thất, sân, điện nước, hay không? | Một con số không có nội thất và một con số có nội thất là hai bài toán khác nhau. |
@@ -38,7 +38,7 @@ Bản yêu cầu có thể chia thành năm mục. Mỗi mục trả lời một
 | Cách sống trong nhà | Ai ở, ai làm việc tại nhà, ai cần yên tĩnh, ai thích có người quanh mình. | Mẹ làm việc ở nhà cần một góc không nghe tiếng ti vi. |
 | Điều không muốn | Những thứ bạn sợ, bạn đã thấy ở nhà người khác và không thích. | Không muốn cửa sổ phòng ngủ đối diện thẳng vào nhà hàng xóm. |
 
-Các ví dụ trong bảng là ví dụ của mình, để bạn hình dung cách viết. Gia đình bạn sẽ có những câu trả lời khác.
+Các ví dụ trong bảng chỉ để bạn hình dung cách viết. Gia đình bạn sẽ có những câu trả lời khác.
 
 ![Sơ đồ: năm mục hỏi đi vào một bản yêu cầu, rồi thành concept và bản vẽ](/images/ban-yeu-cau-gui-kien-truc-su.svg)
 

@@ -21,7 +21,7 @@ tags: ["Tadao Ando", "ánh sáng", "bê tông", "nhà thờ", "tối giản"]
 
 Thử kéo rèm kín vào một buổi sáng nào đó... Căn phòng tối đi, chỉ còn một vệt sáng lọt qua khe hở giữa hai mảnh vải. Lạ ở chỗ, vệt ấy làm ta thấy được nhiều hơn cả lúc mở toang cửa sổ: hạt bụi đang lơ lửng, mép bàn, một góc sàn bỗng có màu. Có lẽ ánh sáng chỉ thật sự hiện ra khi có bóng tối ôm lấy nó.
 
-Ví dụ này là của mình, không phải một kỷ niệm. Nhưng nó rất gần với điều Tadao Ando đã làm ở một nhà thờ nhỏ ngoại ô Osaka, nơi hầu như chỉ có bê tông, bóng tối và một khe sáng hình chữ thập.
+Nhưng nó rất gần với điều Tadao Ando đã làm ở một nhà thờ nhỏ ngoại ô Osaka, nơi hầu như chỉ có bê tông, bóng tối và một khe sáng hình chữ thập.
 
 Ando sinh năm 1941 ở Osaka, tự học kiến trúc qua sách và những chuyến đi (1963–69), nhận giải Pritzker năm 1995. Ông thiết kế ngôi nhà thờ ở Ibaraki vào khoảng 1987–88, và người ta quen gọi nó là Nhà thờ Ánh sáng.
 
@@ -37,7 +37,7 @@ Hai hình trên là mình vẽ lại cho gọn, theo đúng mô tả đó. Bên 
 
 Maria Akl, trong *Light and Architecture* (2011), tả ánh sáng đi qua khe chữ thập phía sau bàn thờ, rạch thẳng từ sàn lên đến trần bê tông. Theo bà, cây thánh giá ở đây là một "biến cố" của ánh sáng: trừu tượng, không thuộc riêng ai, và đứng đối lại với khối bê tông tối. Cả căn phòng đơn giản đến thế, và thứ duy nhất phá vỡ sự đơn giản ấy là độ sáng của cây thánh giá.
 
-Mình thì đọc thế này: cây thập tự ở đây không làm bằng gỗ hay kim loại, nó là chỗ bức tường bỏ trống. Thứ ta nhìn thấy chính là phần được chừa ra. Đây là cách hiểu riêng của mình, Akl không viết vậy.
+Mình thì đọc thế này: cây thập tự ở đây không làm bằng gỗ hay kim loại, nó là chỗ bức tường bỏ trống. Thứ ta nhìn thấy chính là phần được chừa ra.
 
 Một catalogue ở Lyon năm 2008 chép lại điều Ando mong muốn: một không gian trống trải, tinh khiết, "như ngọn hải đăng chờ ánh sáng", nơi con người chỉ chạm vào thế giới bên ngoài qua ánh sáng trượt dọc theo tường, qua cảm giác về gió và mưa.
 
@@ -68,7 +68,7 @@ Theo lời Ando, bản phác giúp ông làm rõ và gọt giũa hình ảnh ban
 
 Trước khi học theo, cũng nên dè dặt. Phần lớn lời khen dành cho Ando trong các sách mình đọc đều đến từ những nhà phê bình vốn quý trọng ông. Đem về nhà Việt lại càng khó: mình nghĩ kiểu sân trời của ông phải tính đến mưa, nóng và ẩm.
 
-Mình còn nghĩ thêm một điều, và đây chỉ là ý riêng của mình: ở xứ nhiều nắng, một khe sáng hẹp trên bức tường kín rất dễ thành một điểm chói, một điểm nóng. Kahn từng gặp đúng bài toán ấy ở Luanda, và ông đặt một bức tường chắn nắng cách cửa sổ vài bước, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Nên có lẽ điều đem về nhà được chỉ là mấy việc nhỏ, chứ không cần cả ngôi nhà thờ: bớt cửa, giữ nền tối, và chỉ cho ánh sáng vào những chỗ đáng để nó vào.
+Mình còn nghĩ thêm một điều: ở xứ nhiều nắng, một khe sáng hẹp trên bức tường kín rất dễ thành một điểm chói, một điểm nóng. Kahn từng gặp đúng bài toán ấy ở Luanda, và ông đặt một bức tường chắn nắng cách cửa sổ vài bước, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Nên có lẽ điều đem về nhà được chỉ là mấy việc nhỏ, chứ không cần cả ngôi nhà thờ: bớt cửa, giữ nền tối, và chỉ cho ánh sáng vào những chỗ đáng để nó vào.
 
 Thử một buổi sáng nhé: kéo rèm kín, chừa lại một khe thôi. Rồi ngồi yên một lúc.
 

@@ -16,7 +16,7 @@ tags: ["nhà cổ Nam Bộ", "nhà truyền thống", "khí hậu", "sơn thủy
 (5) Chỗ chưa chắc: năm xây Bình Thủy (nguồn ghi 1870, một chú thích ảnh ghi 1807); độ cao nền Bình Thủy khoảng 1 m theo một báo, trong khi nhà Ba Đức chỉ cao khoảng 10 cm; chưa có số đo nhiệt độ hay gió; năm trình bày của bộ slide chưa rõ; chữ trong slide lấy qua OCR.
 -->
 
-Ví dụ này là của mình, không phải kỷ niệm: một chiều tháng Tám ở miền Tây, mây đen kéo tới nhanh, và bạn đang ngồi trên bộ ván ngoài hiên. Mưa đổ xuống ào ào mà bạn vẫn khô ráo, vì mái chìa ra che. Nước chảy xuống sân, rồi xuống vườn, rồi ra con rạch trước nhà. Gió vẫn lùa qua cửa chớp. Cả ngôi nhà làm đúng một việc: cho nước, nắng và gió đi qua mà không để chúng làm khổ người ở.
+Một chiều tháng Tám ở miền Tây, mây đen kéo tới nhanh, và bạn đang ngồi trên bộ ván ngoài hiên. Mưa đổ xuống ào ào mà bạn vẫn khô ráo, vì mái chìa ra che. Nước chảy xuống sân, rồi xuống vườn, rồi ra con rạch trước nhà. Gió vẫn lùa qua cửa chớp. Cả ngôi nhà làm đúng một việc: cho nước, nắng và gió đi qua mà không để chúng làm khổ người ở.
 
 Các ngôi nhà cổ ở Nam Bộ còn lại đến nay cho thấy nhiều người đã nghĩ như vậy từ lâu. Bài này kể ba ngôi nhà cụ thể, rồi nối chúng với một ý lớn hơn: cách đọc đất Nam Bộ bằng hai chữ "sơn" và "thủy".
 
@@ -50,7 +50,7 @@ Các mô tả này không kèm số đo nhiệt độ hay tốc độ gió nào,
 
 Nhà Ba Đức đứng trong khuôn đất hai mẫu, trước nhà là sân rộng trồng cỏ, cây và hoa. Bình Thủy có vườn trước, vườn sau, và một sân giữa lát gạch Tàu, đặt chậu cây cảnh. Ở Ba Đức, thiên tĩnh (giếng trời) nằm giữa nhà trên và nhà dưới, đưa một khoảng trời vào giữa ngôi nhà.
 
-Nhìn vậy, "nhà" không dừng ở bức tường. Nó gồm khối gỗ có mái, cộng với những khoảng trống quanh nó: sân, vườn, giếng trời, bến nước. Phần trống ấy cũng được tính toán như phần xây. Hình dưới là sơ đồ ý niệm của mình về cách các phần ấy xếp cạnh nhau.
+Nhìn vậy, "nhà" không dừng ở bức tường. Nó gồm khối gỗ có mái, cộng với những khoảng trống quanh nó: sân, vườn, giếng trời, bến nước. Phần trống ấy cũng được tính toán như phần xây. Hình dưới là sơ đồ cách các phần ấy xếp cạnh nhau.
 
 ![Sơ đồ khái niệm: nước, bến, vườn trước, ngôi nhà nền nâng với mái chìa và nhiều cửa, vườn sau](/images/nha-co-nam-bo-song-nuoc-va-mai-nha.svg)
 

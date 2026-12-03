@@ -14,7 +14,7 @@ tags: ["Oscar Niemeyer", "Brasília", "Pampulha", "concrete", "curve"]
 ---
 Lay a sheet of A4 paper across two stacks of books. Put a cup of water in the middle and the paper sags. Now fold the sheet into a trough, set it back down, and put the cup on again. The cup sits still, and the paper needs nothing to hold it up.
 
-This example is mine, not anyone's memory. But it is close to what Oscar Niemeyer (1907–2012) found when he worked with concrete: a thin sheet that knows how to curve can stand by itself. The curve people take for his playful signature was sometimes simply a way to build.
+But it is close to what Oscar Niemeyer (1907–2012) found when he worked with concrete: a thin sheet that knows how to curve can stand by itself. The curve people take for his playful signature was sometimes simply a way to build.
 
 ## What he said about the right angle
 
@@ -30,7 +30,7 @@ The church uses a parabolic vault of reinforced concrete that is both structure 
 
 ![Concept diagram comparing a square frame made of roof, beam and columns with a curved shell where roof and wall are one continuous sheet](/images/niemeyer-duong-cong-cua-brasilia-en.svg)
 
-The structural engineer Joaquim Cardozo is recorded as calling the merging of wall and roof into a single element at this church revolutionary. The diagram above is mine, drawn to make the idea easy to see. It is not a drawing of the church.
+The structural engineer Joaquim Cardozo is recorded as calling the merging of wall and roof into a single element at this church revolutionary. Illustrative drawing, not an actual drawing of the building. It is not a drawing of the church.
 
 Inside, Candido Portinari painted fourteen Stations of the Cross. Outside, Roberto Burle Marx designed the landscape. One odd but true episode: for fourteen years church authorities, led by Archbishop Antonio dos Santos Cabral, forbade Catholic services here. Time reported that he called it "the devil's bomb shelter." The church was consecrated only in April 1959. In 2016 it was listed by UNESCO with the rest of the Pampulha ensemble.
 

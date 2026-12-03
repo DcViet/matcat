@@ -17,7 +17,7 @@ tags: ["vườn Ý", "vườn Pháp", "Villa d'Este", "Versailles", "Le Nôtre",
 (5) Chỗ chưa chắc: tên riêng và năm trong sách Hàn qua bản quét chữ (villa Madama 1517, Raphael thêm tường cây); sách ghi Villa Lante "ở Rome", thực ra ở Bagnaia gần Viterbo, và việc gán cho Vignola chỉ là gán; diện tích Versailles trong sách (khoảng 1795 ha) lệch với các nguồn khác nên không dùng; ảnh bìa là bản in lại của Mortier theo bản khắc Dupérac, năm in cụ thể chưa rõ, khu vườn trong tranh là thiết kế đời đầu, không hẳn giống vườn ngày nay.
 -->
 
-Ví dụ này là của mình, không phải một kỷ niệm. Bạn bước ra bậc thềm trước một tòa nhà lớn và nhìn thẳng xuống. Ngay dưới chân là một mặt nước phẳng in bóng mái nhà. Xa hơn, hai bên lối đi là những ô hoa trồng thành hoa văn. Xa nữa là hai khối cây xén vuông vức, lối đi vẫn chạy thẳng ở giữa, và tận cuối là một pho tượng đứng trên nền cây xanh sẫm. Bạn chưa đi bước nào mà đã đọc được cả khu vườn.
+Bạn bước ra bậc thềm trước một tòa nhà lớn và nhìn thẳng xuống. Ngay dưới chân là một mặt nước phẳng in bóng mái nhà. Xa hơn, hai bên lối đi là những ô hoa trồng thành hoa văn. Xa nữa là hai khối cây xén vuông vức, lối đi vẫn chạy thẳng ở giữa, và tận cuối là một pho tượng đứng trên nền cây xanh sẫm. Bạn chưa đi bước nào mà đã đọc được cả khu vườn.
 
 Lối làm vườn ấy có hai cái nôi: nước Ý thế kỷ XVI và nước Pháp thế kỷ XVII. Ở bài [Vườn phong cảnh Anh](/nghe-thuat/vuon-phong-canh-anh/) mình đã kể về kiểu vườn sinh ra để chống lại nó. Bài này quay lại xem thứ bị chống ấy được dựng ra sao.
 
@@ -64,7 +64,7 @@ Vườn trục thuộc kiểu đầu: bạn đọc nó ngay từ cửa nhà. Vư
 
 ## Sân nhà mình nên mượn gì
 
-Không ai làm Versailles trước hiên nhà, nhưng vài ý của Hàn và Reid dùng được ngay cho một khoảng sân. Cách sắp xếp sau là của mình.
+Không ai làm Versailles trước hiên nhà, nhưng vài ý của Hàn và Reid dùng được ngay cho một khoảng sân.
 
 Hàn gọi vườn nhà ở là "căn phòng ngoài trời", và ghi rằng sân trước, chỗ lối vào, thường bày cân xứng (tr. 130–135). Điều này có lý: ở lối vào, người ta cần biết ngay phải đi đâu, và một trục thẳng từ cổng tới cửa nói điều đó rõ nhất. Reid thêm rằng chỉ cần nâng hay hạ một phần sân bằng vài bậc, khoảng sân phẳng sẽ có thêm chiều thứ ba (tr. 15–19). Đó là vườn Ý thu nhỏ.
 

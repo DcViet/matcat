@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the order of stages follows the Omote Senke garden as in the note, other gardens differ; the note says Rikyu wanted 60 percent function and 40 percent aesthetics, with Oribe reversing it, and I have not seen the book page for these figures; the anecdote of Rikyu shaking a tree is from the note, no page cited; the crawl-in door size "about 2 x 2 ft" (roughly 60 cm each way); the note warns that the three-master division carries Nitschke's own argument and simplifies reality; the note does not say where the toilet, the symbolic refuse pit and the well sit, so the piece does not describe them.
 -->
 
-This example is mine, not a memory. You visit a friend who has just moved into a deep alley. The iron gate is low, and you duck to avoid the sign. The alley is narrow, so you walk slowly. In the yard you wash your hands at a tap close to the ground, because your friend put a pot of herbs right there. By the time you reach the door you are no longer in a hurry. Nobody told you to slow down, but the alley, the gate and the tap did it for them.
+You visit a friend who has just moved into a deep alley. The iron gate is low, and you duck to avoid the sign. The alley is narrow, so you walk slowly. In the yard you wash your hands at a tap close to the ground, because your friend put a pot of herbs right there. By the time you reach the door you are no longer in a hurry. Nobody told you to slow down, but the alley, the gate and the tap did it for them.
 
 The Japanese do this on purpose, and they call it the *roji*.
 

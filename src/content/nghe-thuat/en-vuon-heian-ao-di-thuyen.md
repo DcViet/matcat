@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: my notes do not say which side the fishing pavilion and the spring pavilion stand on, or whether the stream feeds the pond, so the diagram follows my own reading; the author and date of the Sakutei-ki are attributions; the four concepts are Tanaka's summary as cited by Nitschke; proper names and years in the OCR of the book may contain errors; the name of the scroll and the scene on the cover follow the Commons description page and have not been checked elsewhere.
 -->
 
-This example is mine, not a memory. You walk into a garden cafe with a fairly large lotus pond. From the veranda the pond looks like a photograph: the far bank, a row of trees, a few lotus flowers. Then the owner lends you a small rowboat. Out in the middle you glance back and see the veranda you were just sitting on, the roof, and its reflection in the water. It is the same pond, but now the scene keeps sliding past the bow, and the house has become part of the view.
+You walk into a garden cafe with a fairly large lotus pond. From the veranda the pond looks like a photograph: the far bank, a row of trees, a few lotus flowers. Then the owner lends you a small rowboat. Out in the middle you glance back and see the veranda you were just sitting on, the roof, and its reflection in the water. It is the same pond, but now the scene keeps sliding past the bow, and the house has become part of the view.
 
 More than a thousand years ago, Japanese aristocrats built gardens for exactly that moment in the boat.
 
@@ -39,7 +39,7 @@ This garden comes with a type of house, called *shinden*. I have redrawn its par
 
 The main hall sits in the middle and is symmetrical. From it, two corridors open toward two side halls. Right at the water's edge stand a fishing pavilion and a spring pavilion. In front of the house, to the south, is a court covered in white sand with nothing planted in it, a stage for ceremonies. The pond lies beyond that court.
 
-So the whole house faces the pond. Sitting in the main hall, you get a straight-on view. Walk out to the fishing pavilion and you are already over the water. Step into a boat and you can look back at the house, like that glance over your shoulder at the cafe (the comparison is mine).
+So the whole house faces the pond. Sitting in the main hall, you get a straight-on view. Walk out to the fishing pavilion and you are already over the water. Step into a boat and you can look back at the house, like that glance over your shoulder at the cafe.
 
 Nitschke adds two details. Toward the end of the Heian period the house grew less symmetrical, and its blocks were joined more freely. And *The Tale of Genji* describes a residence divided into four gardens for the four seasons, each one facing a different direction.
 
@@ -62,7 +62,7 @@ The advice about water follows from all this. According to the *Sakutei-ki*, wat
 
 The *Sakutei-ki*, meaning "a book on making gardens," is the oldest surviving text on the craft. It is thought to have been compiled in the second half of the 11th century, and its author may have been Tachibana no Toshitsuna, an aristocrat and a son of Fujiwara no Yorimichi. Neither point is certain. The book gathers rules that had been passed down by word of mouth, taboos included (pp. 55–60).
 
-Nitschke cites a scholar named Tanaka, who sums the book up in four concepts. The plain glosses after each name are mine:
+Nitschke cites a scholar named Tanaka, who sums the book up in four concepts. Plain glosses follow each name:
 
 - ***Shotoku no sansui*:** the mountains and water of living nature. When you make a garden, look at real mountains and real water and work from them.
 - ***Kohan ni shitagau*:** follow the "request" of the stone. Each stone has its own character, and the gardener has to grow quiet to hear how it wants to lie.

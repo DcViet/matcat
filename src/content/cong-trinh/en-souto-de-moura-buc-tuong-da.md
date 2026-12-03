@@ -23,7 +23,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a garden wall in the countryside, built of rough fieldstone. As you walk past, you can pick out each stone: a big one, a small one, mortar joints wide here and narrow there. Now plaster that wall and paint it white. It still keeps out the wind, but you can no longer read a single stone.
 
-That example is mine, not a memory. But it helps me understand something in Eduardo Souto de Moura's work: he wants you to look at a wall and still see stone.
+But it helps me understand something in Eduardo Souto de Moura's work: he wants you to look at a wall and still see stone.
 
 Souto de Moura was born in Porto in 1952 and studied sculpture before switching to architecture. He worked with Álvaro Siza for about five years, opened his own office in 1980, and won the Pritzker Prize in 2011. People often call him a "new [Mies](/en/cong-trinh/neue-nationalgalerie-mies/)," while he argues that it is "better to be good than original."
 
@@ -65,7 +65,7 @@ There is one more case, at Rua do Teatro in Porto: granite-clad columns stand wi
 
 Besides Souto, I also think of two other architects who work with the wall. For Tadao Ando, it is a "mute" wall, too plain to carry symbols, and expressive precisely because it is mute. For Luis Barragán, it is a wall that shelters, so that you feel you belong to the space. I read [the Church of the Light](/en/cong-trinh/nha-tho-anh-sang-ando/) and [Barragán](/en/cong-trinh/barragan-mau-va-anh-sang/) in that spirit.
 
-With Souto it is different: his walls do not quite shelter, and they are not mute. What the book stresses is that his stone walls have an origin: where the stone came from, how it is laid, what it sits beside. If I compare them, this is as far as I dare go, and it is only my own view: Ando's and Barragán's walls evoke a feeling, while Souto's make you ask what the wall is made of.
+With Souto it is different: his walls do not quite shelter, and they are not mute. What the book stresses is that his stone walls have an origin: where the stone came from, how it is laid, what it sits beside. If I compare them, this is as far as I dare go: Ando's and Barragán's walls evoke a feeling, while Souto's make you ask what the wall is made of.
 
 ## A Small Thing: He Was Afraid of Cutting Windows
 
@@ -75,7 +75,7 @@ In the same interview he says he deliberately lets in "flaws" that are not beaut
 
 ## Taking It Home
 
-Two things he repeats are to remove rather than add, and to let materials speak for themselves. I would add one thing, and it is only my own idea: where plastered, painted brick is the norm, one patch of bare brick or stone may be the simplest way to learn to look at materials. Leave a small patch where the rain rarely hits and watch how its color changes over a few seasons. As for stone soaking up water and growing moss in a hot, humid climate, the book says nothing, so I will not guess.
+Two things he repeats are to remove rather than add, and to let materials speak for themselves. I would add one thing: where plastered, painted brick is the norm, one patch of bare brick or stone may be the simplest way to learn to look at materials. Leave a small patch where the rain rarely hits and watch how its color changes over a few seasons. As for stone soaking up water and growing moss in a hot, humid climate, the book says nothing, so I will not guess.
 
 Try it one afternoon: walk around your house and find a wall you have grown so used to that you no longer see it. Lay your palm on it. What do you guess it is made of, under the paint?
 

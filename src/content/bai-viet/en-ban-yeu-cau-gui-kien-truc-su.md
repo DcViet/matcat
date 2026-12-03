@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the idea that Kahn asks for turning an area into a space is how the notes summarize his thinking in the 2003 collection; I have not checked the exact wording. The Salk and Picasso story comes from the notes and has not been checked against the page. The cover is a ground-floor plan of a country house from about 1781; the architect and the owners are not known, so no names are given. The Frederick translation includes paraphrase, so a few sentences may differ from the original.
 -->
 
-Picture a couple who go to see an architect with one sentence: "A three-storey house, three bedrooms, a big kitchen, and airy." This is my own example. Three weeks later they receive the drawings. The living room sits in the darkest corner, the kitchen is closed like a box, and the third bedroom is just big enough for one bed. Nobody did anything wrong. The first sentence held only that much, and the architect filled the gaps with the most reasonable guesses they had.
+Picture a couple who go to see an architect with one sentence: "A three-storey house, three bedrooms, a big kitchen, and airy." Three weeks later they receive the drawings. The living room sits in the darkest corner, the kitchen is closed like a box, and the third bedroom is just big enough for one bed. Nobody did anything wrong. The first sentence held only that much, and the architect filled the gaps with the most reasonable guesses they had.
 
 A brief is a sheet of paper that writes those gaps down before anyone draws. It is not long, it is not a legal document, and both sides only need to be able to read it.
 
@@ -40,7 +40,7 @@ A brief can be split into five parts. Each part answers one question, and the an
 | How you live in the house | Who lives there, who works from home, who needs quiet, who likes company. | Mum works from home and needs a corner away from the television. |
 | What you do not want | Things you fear, or things you have seen in other people's homes and disliked. | No bedroom window facing straight into the neighbour's house. |
 
-The examples in the table are mine, to show how such lines might read. Your household will have different answers.
+The examples in the table only show how such lines might read. Your household will have different answers.
 
 ![Diagram: five questions feed one brief, which becomes a concept and then drawings](/images/ban-yeu-cau-gui-kien-truc-su-en.svg)
 

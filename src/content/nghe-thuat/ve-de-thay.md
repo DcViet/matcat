@@ -30,7 +30,7 @@ Lý do khá thực tế: họ không thể thử công trình ở kích thước
 
 ![Sáu chức năng của bản phác theo Smith: ghi lại, khám phá, thiết kế, truyền đạt, hình dung, đánh giá](/images/ve-de-thay-sau-chuc-nang.svg)
 
-Smith kể ra sáu việc như vậy. Mấy dòng diễn giải ngắn bên dưới là của mình:
+Smith kể ra sáu việc như vậy. Mỗi việc kèm một dòng diễn giải ngắn:
 
 - **Ghi lại:** vẽ để giữ một thứ vừa thấy, như sổ du ký.
 - **Khám phá:** vẽ để xem mình đang nghĩ gì, khi chưa biết nó sẽ ra sao.
@@ -39,7 +39,7 @@ Smith kể ra sáu việc như vậy. Mấy dòng diễn giải ngắn bên dư�
 - **Hình dung:** vẽ để thấy trước một nơi chưa tồn tại.
 - **Đánh giá:** vẽ để "thử cho vừa", xem cái này đặt vào đó có ổn không.
 
-Một bản phác thường làm nhiều việc cùng lúc. Những cái tên trong sơ đồ trên, từ Latrobe, Pugin, Ito đến Leonardo, Palladio, [Gaudí](/cong-trinh/gaudi-mo-hinh-day-xich/), Ferriss, là các ví dụ do mình xếp vào từng việc, không phải cách xếp của Smith.
+Một bản phác thường làm nhiều việc cùng lúc. Những cái tên trong sơ đồ trên, từ Latrobe, Pugin, Ito đến Leonardo, Palladio, [Gaudí](/cong-trinh/gaudi-mo-hinh-day-xich/), Ferriss, là các ví dụ xếp vào từng việc.
 
 ## Nhìn rồi mới thấy
 

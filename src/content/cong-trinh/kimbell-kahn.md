@@ -27,7 +27,7 @@ Vậy mà ở Fort Worth, Texas, người ta lại muốn đúng thứ ngược 
 
 ## Bật đèn flash lên trần
 
-Người chụp ảnh có một mẹo quen thuộc: đừng chiếu đèn flash thẳng vào người mẫu, hãy hướng nó lên trần trắng. Ánh sáng đập vào trần rồi tỏa xuống, mềm hẳn, và không còn một điểm chói nào. Ví dụ này là của mình, nhưng nó gần nhất với cách làm của Kimbell: lấy cả cái trần làm tấm phản xạ, và lấy mặt trời làm đèn flash.
+Người chụp ảnh có một mẹo quen thuộc: đừng chiếu đèn flash thẳng vào người mẫu, hãy hướng nó lên trần trắng. Ánh sáng đập vào trần rồi tỏa xuống, mềm hẳn, và không còn một điểm chói nào. Nó gần nhất với cách làm của Kimbell: lấy cả cái trần làm tấm phản xạ, và lấy mặt trời làm đèn flash.
 
 Cụ thể, bảo tàng là một chuỗi vòm. Mỗi vòm rộng 20 ft và dài 100 ft, tức chừng 6 m nhân 30 m (số mét là mình đổi). Ở đỉnh mỗi vòm có một khe hẹp. Ánh sáng lọt qua khe, gặp một tấm phản xạ đặt ngay bên dưới, rồi bị hất lên mặt trong của vòm và rải xuống phòng. Kết quả là thứ người ta gọi là "ánh sáng bạc": nắng không đi thẳng tới vật trưng bày, nhưng người xem vẫn biết giờ trong ngày, vì ánh sáng ấy đổi theo trời.
 

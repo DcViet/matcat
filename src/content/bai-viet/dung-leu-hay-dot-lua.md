@@ -54,7 +54,7 @@ Banham coi trường St George ở Wallasey (Anh, 1961; chương 12, bắt đầ
 
 Sách cũng ghi điểm yếu: chói, ít tầm nhìn, và nóng vài ngày hè lặng gió.
 
-Mình giữ lại một câu hỏi để hỏi trước khi chọn thiết bị: ở ngôi nhà này, vỏ nhà làm được những việc gì, máy làm những việc gì? Với căn phòng mái tôn mình nêu ở đầu bài, có lẽ máy làm gần hết. Sửa phần vỏ trước là khuyến nghị của mình, không phải của Banham.
+Mình giữ lại một câu hỏi để hỏi trước khi chọn thiết bị: ở ngôi nhà này, vỏ nhà làm được những việc gì, máy làm những việc gì? Với căn phòng mái tôn mình nêu ở đầu bài, có lẽ máy làm gần hết. Sửa phần vỏ trước là khuyến nghị của mình.
 
 Sách xuất bản năm 1969, chưa bàn tới carbon hay chi phí vận hành dài hạn.
 

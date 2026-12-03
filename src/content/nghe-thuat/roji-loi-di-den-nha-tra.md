@@ -18,7 +18,7 @@ tags: ["roji", "vườn trà", "nghệ thuật Nhật Bản", "Rikyu", "lối đ
 (5) Chỗ chưa chắc: thứ tự các chặng lấy theo vườn Omote Senke trong ghi chú, các vườn khác sắp khác; ghi chú nói Rikyu muốn công năng 60 phần trăm, thẩm mỹ 40, Oribe đảo lại, mình chưa thấy trang sách ghi con số này; giai thoại Rikyu lắc cây cho lá rơi lấy từ ghi chú, chưa trích trang; kích thước cổng chui "khoảng 2 × 2 ft" (chừng 60 cm mỗi chiều); ghi chú nhắc cách chia ba thầy trà mang nặng lập luận của Nitschke và đơn giản hóa thực tế; ghi chú không nói rõ nhà vệ sinh, hố rác, giếng nằm ở chặng nào nên bài không tả kỹ.
 -->
 
-Ví dụ này là của mình, không phải kỷ niệm. Bạn đến nhà một người bạn mới dọn về một con hẻm sâu. Cổng sắt thấp, bạn phải cúi đầu né tấm biển. Hẻm hẹp nên bạn bước chậm. Đến sân, bạn rửa tay ở vòi nước thấp sát đất vì chủ nhà để chậu rau ngay đó. Đến cửa nhà thì bạn đã không còn vội nữa. Chẳng ai ép bạn chậm lại, nhưng cái hẻm, cái cổng, cái vòi nước đã làm việc ấy thay.
+Bạn đến nhà một người bạn mới dọn về một con hẻm sâu. Cổng sắt thấp, bạn phải cúi đầu né tấm biển. Hẻm hẹp nên bạn bước chậm. Đến sân, bạn rửa tay ở vòi nước thấp sát đất vì chủ nhà để chậu rau ngay đó. Đến cửa nhà thì bạn đã không còn vội nữa. Chẳng ai ép bạn chậm lại, nhưng cái hẻm, cái cổng, cái vòi nước đã làm việc ấy thay.
 
 Người Nhật làm chuyện này một cách có chủ ý, và gọi nó là *roji*.
 

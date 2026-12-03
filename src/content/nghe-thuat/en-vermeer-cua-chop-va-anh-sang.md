@@ -20,13 +20,13 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: Rasmussen places Vermeer's room on the north side; the article gives this as his view, not as a fact about the real room in Delft.
 -->
 
-Here is an example (I made it up; it is not a true story). Every afternoon you sit at a table beside a window. Open it wide and the glare hurts; draw the curtain and it is dim; the right softness lasts perhaps fifteen minutes a day. You assume the problem is the amount of light. Dutch painters of the 17th century thought differently: they gave the window several "switches" so the people inside could adjust it.
+Here is an example. Every afternoon you sit at a table beside a window. Open it wide and the glare hurts; draw the curtain and it is dim; the right softness lasts perhaps fifteen minutes a day. You assume the problem is the amount of light. Dutch painters of the 17th century thought differently: they gave the window several "switches" so the people inside could adjust it.
 
 ## A narrow house and a window in parts
 
 In *Experiencing Architecture* (1959, chapter VIII), Steen Eiler Rasmussen explains that 17th-century Dutch houses were narrow and deep, because land was hard to come by. They received light only from the front and the back, so the windows were made wide and divided into independent parts. The upper part was fixed glass. The lower part was a shutter, which later got glass of its own and opened inward.
 
-The division did several jobs. On a fine day you opened the lower part to look outside. On a poor day the upper glass still gave enough light. Each part opened and closed on its own, and there were curtains besides. I picture it as drawing only the lower half of the curtain at home: the upper half keeps letting light in, the lower half deals with the view and with privacy. That comparison is mine, not Rasmussen's.
+The division did several jobs. On a fine day you opened the lower part to look outside. On a poor day the upper glass still gave enough light. Each part opened and closed on its own, and there were curtains besides. I picture it as drawing only the lower half of the curtain at home: the upper half keeps letting light in, the lower half deals with the view and with privacy.
 
 ## One side lit, one white wall
 
@@ -52,7 +52,7 @@ Rasmussen sets Vermeer beside his contemporary Pieter de Hooch. In his view Verm
 
 He also tells of a trial. His group closed the shutters in a room at Charlottenborg in Copenhagen and managed to recreate both Rembrandt's light and Vermeer's. Rembrandt gathers the light on one point and leaves the rest in darkness. Vermeer lets light run along a wall. Two very different painters, then, differ in how they open and close the same thing: the window.
 
-One small warning, and it is mine. In Vietnam the sun climbs high and is harsh, so you shade first and think about admitting light afterwards. The good thing about a shutter is that you can adjust it, not that it opens very wide.
+One small warning. In Vietnam the sun climbs high and is harsh, so you shade first and think about admitting light afterwards. The good thing about a shutter is that you can adjust it, not that it opens very wide.
 
 ## Try it at your own window
 

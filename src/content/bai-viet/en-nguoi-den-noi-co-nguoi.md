@@ -43,19 +43,19 @@ At 70–100 m we can only tell whether someone is a man or a woman, old or young
 
 These distances match a few familiar numbers: the farthest seat in a theater is only about 30–35 m away, and a sports field is about 70 m. Gehl adds an observation: small spaces feel warm, large spaces feel cold.
 
-I tried laying the cover photo over this ruler. The two people sitting on the balcony one floor above the street are perhaps a few meters from the sidewalk, which puts them well within easy conversation range. That is my guess from the photo, not a real measurement.
+I tried laying the cover photo over this ruler. The two people sitting on the balcony one floor above the street are perhaps a few meters from the sidewalk, which puts them well within easy conversation range.
 
 ## Three Meters in Front of the Door
 
 The place where a house meets the street is where Gehl pays special attention. In the Galgebakken housing area outside Copenhagen (built 1972 to 1974), each home has a semi-private front yard about 4 m deep, arranged and planted by the residents. Gehl records that most of the area's outdoor activity happens in those yards, and that where a front yard is too deep, it is hard to strike up a conversation with someone passing by.
 
-NACTO's street design guide (2016) makes the same point another way, through the idea of "active building edges": a ground floor with many entrances, open glass that lets you see inside, awnings, signs at pedestrian scale, lighting, climbing plants. I think Vietnamese street-front townhouses already have this advantage, because the shop opens onto the street from the start. The plastic stools in front of a corner shop, the awning, and the step where people sit with iced tea are my own examples.
+NACTO's street design guide (2016) makes the same point another way, through the idea of "active building edges": a ground floor with many entrances, open glass that lets you see inside, awnings, signs at pedestrian scale, lighting, climbing plants. I think Vietnamese street-front townhouses already have this advantage, because the shop opens onto the street from the start.
 
 ## Too Loud, and Nobody Stays
 
 To talk, people have to be able to hear each other. A pedestrian street runs at about 50 dB; above 60 dB, according to Gehl, ordinary conversation is no longer possible (sections 4.5–4.6, pp. 167–185). How seats are arranged also decides whether a conversation can begin: seats back to back, or far apart, make talking hard; seats set at right angles or in a curve make it easy to start a conversation and just as easy to step out of one.
 
-I see this most clearly in cafés right next to a busy motorbike road, where the horns force everyone to speak louder. That is my own observation, not a measurement.
+I see this most clearly in cafés right next to a busy motorbike road, where the horns force everyone to speak louder.
 
 ## The Longer People Stay, the More People Stay
 

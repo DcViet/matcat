@@ -18,7 +18,7 @@ tags: ["vườn Nhật", "shakkei", "mượn cảnh", "phong cảnh được khu
 (5) Chỗ chưa chắc: số "khoảng 600 m²" của khu vườn Kyoto đổi từ đơn vị yard vuông trong bản sách quét chữ nên có thể lệch; các nguồn khác nhau về năm lập chùa và người lập Entsū-ji (1678 hoặc 1687) nên bài không nêu; người thiết kế vườn Entsū-ji chưa rõ; loại cây khung ở Entsū-ji khác nhau giữa các nguồn nên bài chỉ nêu cây nói chung; chú thích ảnh bìa trên Commons ghi chụp ở Entsū-ji, nhìn núi Hiei, mình không kiểm được vị trí chính xác trong khuôn viên.
 -->
 
-Ví dụ này của mình, không phải kỷ niệm. Bạn ngồi ở hiên một căn nhà ống, nhìn ra cái sân chừng mười mét vuông. Bức tường sân cao hơn đầu người. Nhưng ngay phía trên đầu tường có ngọn cây xà cừ của nhà bên cạnh, và xa hơn một chút là một mảng trời. Cái cây ấy bạn không trồng, cũng không tưới. Vậy mà sáng nào ngồi uống nước, bạn cũng thấy sân mình rộng ra nhờ nó.
+Bạn ngồi ở hiên một căn nhà ống, nhìn ra cái sân chừng mười mét vuông. Bức tường sân cao hơn đầu người. Nhưng ngay phía trên đầu tường có ngọn cây xà cừ của nhà bên cạnh, và xa hơn một chút là một mảng trời. Cái cây ấy bạn không trồng, cũng không tưới. Vậy mà sáng nào ngồi uống nước, bạn cũng thấy sân mình rộng ra nhờ nó.
 
 Người làm vườn Nhật đã biến chuyện ấy thành một kỹ thuật có tên: *shakkei*, mượn cảnh.
 
@@ -39,7 +39,7 @@ Cái hay của shakkei nằm ở chỗ cảnh mượn không bao giờ đứng m
 - **Khung** là cây, hàng rào, mái hiên. Cây cắt tỉa thành khối (*karikomi*) pha vào cây để nguyên, hàng rào chạy ngang, và chính các thứ ấy cắt cảnh xa thành một bức tranh có biên.
 - **Hậu cảnh** là cảnh được mượn.
 
-Mình hay nghĩ nó là ba tầng: gần, giữa, xa, rồi thêm một cái khung bọc ngoài. Cách gọi ấy là của mình, không phải của sách. Nhưng nó giúp nhớ vì sao bỏ khung đi thì cảnh xa tan mất: không có gì giữ nó lại làm một bức tranh.
+Mình hay nghĩ nó là ba tầng: gần, giữa, xa, rồi thêm một cái khung bọc ngoài. Nhưng nó giúp nhớ vì sao bỏ khung đi thì cảnh xa tan mất: không có gì giữ nó lại làm một bức tranh.
 
 Cái được lợi nhất là cảm giác về cỡ. Nitschke kể một khu vườn ở Kyoto chỉ rộng chừng sáu trăm mét vuông, vậy mà nhờ cây cắt tỉa xen với cây tự nhiên, hàng rào, và cái đèn đá đặt trên đảo, nó trông lớn hơn thực tế nhiều.
 

@@ -20,7 +20,7 @@ Giữa tháng 11, tiêu đề một bài báo về một dự án nhà phố ở
 
 ## Một cái hiên nhỏ trước cửa
 
-Hình dung một căn hộ ở tầng mười sáu, Singapore. Cửa căn hộ mở ra một hành lang công cộng, và ngay trước cửa là một khoảng hiên hẹp, nửa trong nửa ngoài, đủ đặt vài chậu cây. Cảnh này mình dựng lại từ số liệu trong sách, không phải chuyện của một người cụ thể.
+Hình dung một căn hộ ở tầng mười sáu, Singapore. Cửa căn hộ mở ra một hành lang công cộng, và ngay trước cửa là một khoảng hiên hẹp, nửa trong nửa ngoài, đủ đặt vài chậu cây. Cảnh này dựng lại từ số liệu trong sách.
 
 Cuốn *Tropical Sustainable Architecture* (2006), do Bay Joo Hwa và Ong Boon Lay biên tập, dành một chương cho khu Bedok Court. Khu có 280 căn trong ba khối cao từ 4 đến 20 tầng, do kiến trúc sư Cheng Jian Fenn thiết kế từ 1982 đến 1985. Điều làm khu này đáng nhìn là mỗi căn có một hiên trước bán mở, nối với hành lang kiểu "phố trên không". Ý tưởng lấy từ hiên của nhà kampong, kiểu nhà làng ở Đông Nam Á, nơi người ta ngồi ngoài hiên để trò chuyện với láng giềng.
 
@@ -50,7 +50,7 @@ Sách ghi một chi tiết nhỏ mà mình thấy đáng giá nhất: cư dân c
 
 ## Ở nhà phố và chung cư Việt Nam
 
-Phần này là suy nghĩ của mình, không phải điều sách nói. Sách viết về Singapore, khí hậu xích đạo, và một khu có kiểm soát ra vào. Hà Nội có mùa lạnh, nên một hiên trước nhà ở đó cần thêm cửa kéo hoặc rèm để đóng lại vào mùa đông. Ngoài ra, nhiều chung cư ở Việt Nam đã bít ban công bằng lồng sắt hoặc kính, và khi đó chỗ để chậu cây cũng biến mất.
+Sách viết về Singapore, khí hậu xích đạo, và một khu có kiểm soát ra vào. Hà Nội có mùa lạnh, nên một hiên trước nhà ở đó cần thêm cửa kéo hoặc rèm để đóng lại vào mùa đông. Ngoài ra, nhiều chung cư ở Việt Nam đã bít ban công bằng lồng sắt hoặc kính, và khi đó chỗ để chậu cây cũng biến mất.
 
 Sách còn cho một bài học về quy hoạch. Quy định của Singapore từ năm 1986 tính theo tổng diện tích sàn, nên nhiều dự án sau đó không còn giữ hiên rộng như Bedok Court. Ở Việt Nam, nếu đang thiết kế nhà phố hay căn hộ, mình nghĩ có ba việc đáng làm:
 

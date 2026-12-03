@@ -26,7 +26,7 @@ Simon Nicholson (1934 đến 1990) là họa sĩ và nhà điêu khắc người
 
 Ý chính, theo các bản tóm tắt đã công bố, là thế này: mức độ sáng tạo và khả năng khám phá của một môi trường tỉ lệ với số lượng và loại những thứ có thể thay đổi trong đó. Ông gọi những thứ ấy là mảnh rời. Đó là những thứ trẻ lấy ra được, dời đi được, ghép lại hay đổi cách dùng được. Ví dụ hay được nhắc là ván, đinh, búa, rơm, bùn, quả thông, lốp xe cũ, đoạn máng xối thừa.
 
-Mình chưa đọc nguyên bài của ông, chỉ đọc các bản tóm tắt. Và mình chưa thấy phép đo nào đi kèm. Đây là một lập luận có sức thuyết phục với nhiều người làm sân chơi và dạy mầm non, chứ chưa phải kết quả thí nghiệm. Bạn nên đọc nó như vậy.
+Mình chưa thấy phép đo nào đi kèm. Đây là một lập luận có sức thuyết phục với nhiều người làm sân chơi và dạy mầm non, chứ chưa phải kết quả thí nghiệm. Bạn nên đọc nó như vậy.
 
 ## Trẻ vốn đã làm thế từ lâu
 
@@ -40,7 +40,7 @@ Nhìn hai chuyện cạnh nhau, bạn thấy một điểm chung. Chiếc ghế,
 
 Nghe đến đây, có người sẽ nghĩ phải có phòng chơi riêng, diện tích lớn. Mình không nghĩ vậy. Matthew Frederick, trong *101 Things I Learned in Architecture School* (2007, mục 97), khuyên coi giới hạn của khu đất là nguyên liệu. Đất dốc thì thành cầu thang và lối dốc thú vị. Phòng dài hẹp thì thành một đường đi có điểm cuối đẹp. Trẻ thì vốn giỏi việc này: một khoảng hẹp dưới gầm bàn đã đủ làm hang.
 
-Từ đây là ý riêng của mình, không phải kết luận của sách: mình gợi bốn chỗ trong nhà.
+Mình gợi bốn chỗ trong nhà.
 
 **Một ngăn thấp để đồ rời.** Một rổ, một hộc kéo, một kệ mở, đặt ở tầm tay bé. Trong đó để những thứ không có công dụng định sẵn: vải vụn, hộp, ống giấy, kẹp, cành khô đã bỏ hết gai. Bé tự lấy và tự cất. Nếu việc lấy đồ phải xin người lớn thì món nào cũng thành đồ của người lớn.
 

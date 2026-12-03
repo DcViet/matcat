@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the dimensions of 87 Ma May (5 m frontage, over 28 m long, 157.6 m2) come from press reports, not a survey; reports disagree on the build date (early or late 19th century); the number of floors over the kitchen; the cover photo is on Hang Bo Street, not Ma May.
 -->
 
-This example is my own invention. You stand on the sidewalk of a craft street, in front of a shop about as wide as your outstretched arms. You expect a small room selling things. Then the owner points and says, "Keep going straight." You pass the counter, step out into a small yard open to the sky, cross another room, cross another yard, and by the time you reach the kitchen you realize you have walked a long way into the middle of a city block. Hanoi's Old Quarter is full of houses like this. People call them tube houses.
+You stand on the sidewalk of a craft street, in front of a shop about as wide as your outstretched arms. You expect a small room selling things. Then the owner points and says, "Keep going straight." You pass the counter, step out into a small yard open to the sky, cross another room, cross another yard, and by the time you reach the kitchen you realize you have walked a long way into the middle of a city block. Hanoi's Old Quarter is full of houses like this. People call them tube houses.
 
 I wanted to answer a question that sounds naive: if a house is walled in on every side and only cracks open toward the street, where does its light and air come from?
 

@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: page numbers come from my library notes, I have not opened the printed book; the notes are from scanned text only, so the book's photographs and diagrams were not seen; the cover is a house Le Corbusier designed at the Weissenhof estate in Stuttgart, photographed by karaian on Flickr (CC BY 2.0; licence checked on the Flickr page of the photo), not an image from the book; the piece does not say which house it is because the photo title only reads "Le Corbusier, Weissenhofsiedlung".
 -->
 
-Here is an example I made up. You ask a carpenter to build you a chair. He does not ask whether you prefer an old style or a new one. He asks: is this chair for eating or for reading, for sitting a long time or a short one? Once you answer, the chair already has half its shape. How high the legs are, how far the back leans, you will find they come out of your answer.
+You ask a carpenter to build you a chair. He does not ask whether you prefer an old style or a new one. He asks: is this chair for eating or for reading, for sitting a long time or a short one? Once you answer, the chair already has half its shape. How high the legs are, how far the back leans, you will find they come out of your answer.
 
 Le Corbusier wanted architects to treat the house in exactly this way. His sentence is more famous than his idea: "a house is a machine for living in," from *Vers une architecture* (1923), published in English as *Towards a New Architecture*, on page 95 of the Etchells translation. At first it sounds cold and unfeeling, but by the end of this piece you will have to think again.
 

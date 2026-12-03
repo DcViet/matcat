@@ -12,7 +12,7 @@ artist: "Garden-owning families of Huế (names unknown)"
 medium: "Residential garden"
 ---
 
-Try a small exercise (this example is mine): take a sheet of paper, draw the outline of a plot, and ask "where does the house go?" In many cities you would draw a house covering almost the whole plot, with the leftover strip as a yard. In a Hue garden house the order is reversed. The plot runs from 1,000 to 15,000 square meters, and the house is only one corner of it. That range comes from the VnExpress article "Kiến trúc nhà vườn Huế" (2013).
+Try a small exercise: take a sheet of paper, draw the outline of a plot, and ask "where does the house go?" In many cities you would draw a house covering almost the whole plot, with the leftover strip as a yard. In a Hue garden house the order is reversed. The plot runs from 1,000 to 15,000 square meters, and the house is only one corner of it. That range comes from the VnExpress article "Kiến trúc nhà vườn Huế" (2013).
 
 So I want to read a garden house the way a guest would, walking in from the outside through the gate.
 
@@ -40,7 +40,7 @@ The way I read this layout, each part of the garden has its own job. The part ne
 
 The main house is a carved timber rường house used for ancestor worship, with a separate side house for the family's daily life. Home and shrine are kept apart, so two houses stand in the garden, each with its own work.
 
-The study summary above lists three bays with two side bays as the most common form. The frame is made of columns, rafters and purlins joined with wooden mortises and pegs; columns stand on stone bases against damp, and the pitched roof is tiled. Because the frame is joined by mortise, parts can be taken apart and replaced. I add one thought, and it is my own: a timber house raised on stone with a low roof blends easily into the plants around it, rather than pressing down on the garden.
+The study summary above lists three bays with two side bays as the most common form. The frame is made of columns, rafters and purlins joined with wooden mortises and pegs; columns stand on stone bases against damp, and the pitched roof is tiled. Because the frame is joined by mortise, parts can be taken apart and replaced. I add one thought: a timber house raised on stone with a low roof blends easily into the plants around it, rather than pressing down on the garden.
 
 ## The garden as a way of living
 

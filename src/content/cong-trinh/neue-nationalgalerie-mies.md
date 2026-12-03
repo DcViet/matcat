@@ -21,7 +21,7 @@ tags: ["Mies van der Rohe", "bảo tàng", "thép và kính", "không gian đa n
 
 Nhà văn hóa của một khu phố thường chỉ có một phòng lớn. Sáng thứ bảy người ta kê ghế họp tổ dân phố, chiều dọn ghế cho lớp võ của tụi nhỏ, tối chủ nhật lại căng phông làm đám cưới. Căn phòng chịu được hết, chính vì nó trống. Nhưng thử treo lên tường một tấm ảnh cỡ trang vở thì thấy ngay: tấm ảnh lọt thỏm, nắng từ dãy cửa hắt vào làm lóa mặt kính, và chẳng mấy ai dừng lại xem.
 
-Ví dụ này mình nghĩ ra, không phải kỷ niệm. Mình kể nó vì ở Berlin có một căn phòng trống rất nổi tiếng, và nó gặp đúng chuyện của tấm ảnh kia.
+Mình kể nó vì ở Berlin có một căn phòng trống rất nổi tiếng, và nó gặp đúng chuyện của tấm ảnh kia.
 
 Đó là Neue Nationalgalerie, bảo tàng mà Mies van der Rohe làm trong những năm 1962–68. Theo cuốn sách nhỏ của Laura Pavia và Mario Ferrari (2013), Thượng viện Berlin mời ông từ khoảng 1960–61, qua Rolf Schwedler và Werner Düttmann. Khu đất nằm trong Kulturforum, cạnh nhà hòa nhạc Philharmonie của Scharoun. Bảo tàng mở cửa ngày 15/9/1968 bằng một triển lãm Mondrian. Chưa đầy một năm sau, ngày 17/8/1969, Mies mất, và đây thành công trình cuối của ông.
 

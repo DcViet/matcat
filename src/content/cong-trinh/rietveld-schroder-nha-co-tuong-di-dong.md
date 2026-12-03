@@ -19,7 +19,7 @@ tags: ["Rietveld", "De Stijl", "nhà ở", "không gian linh hoạt", "màu sắ
 (5) Chỗ chưa chắc: các nguồn đếm số phòng khi chia vách không giống nhau (hai phòng ngủ và một phòng khách theo trang chính thức; ba phòng ngủ theo Wikipedia); không tra được số đo đáng tin nên sơ đồ là sơ đồ khái niệm; cơ chế cửa góc tầng trên các nguồn mô tả hơi khác nhau, bài chỉ nói là cửa mở xoay ra.
 -->
 
-Ví dụ này là của mình, không phải kỷ niệm. Giả sử bạn thuê một căn phòng đơn. Ban ngày bạn gập tấm bình phong lại, dựa vào tường, và căn phòng thành chỗ làm việc rộng rãi. Tối đến bạn kéo bình phong ra, một nửa phòng thành góc ngủ. Chỉ một tấm bình phong, mà căn phòng có hai tính nết.
+Giả sử bạn thuê một căn phòng đơn. Ban ngày bạn gập tấm bình phong lại, dựa vào tường, và căn phòng thành chỗ làm việc rộng rãi. Tối đến bạn kéo bình phong ra, một nửa phòng thành góc ngủ. Chỉ một tấm bình phong, mà căn phòng có hai tính nết.
 
 Năm 1924, ở Utrecht, một kiến trúc sư người Hà Lan đã làm điều đó với cả một tầng nhà, bằng những vách gỗ chạy trên ray. Ngôi nhà ấy mang tên người ở lẫn người vẽ: nhà Rietveld-Schröder.
 

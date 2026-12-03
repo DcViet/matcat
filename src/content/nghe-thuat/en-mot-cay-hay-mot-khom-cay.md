@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the cover was chosen from what the image shows, and I have not looked up this version's date; Reid's page numbers in the Vietnamese translation may differ by a few pages from the original; the plant lists and heights in Han's book date from the 1990s and Vietnamese conditions, so check them on site.
 -->
 
-Here is an example I made up, to make this concrete. You have a small front yard, about four meters on each side, and you have just bought a tree you like. You stand in the middle of the yard, unsure where it should go. One tree alone in the middle looks lonely. Three trees crowded together might feel cramped. It sounds like a small question, but professional gardeners ask the same thing: does this spot suit a single tree standing alone, or a group?
+You have a small front yard, about four meters on each side, and you have just bought a tree you like. You stand in the middle of the yard, unsure where it should go. One tree alone in the middle looks lonely. Three trees crowded together might feel cramped. It sounds like a small question, but professional gardeners ask the same thing: does this spot suit a single tree standing alone, or a group?
 
 The two ways of planting do different jobs, and landscape books separate them quite clearly.
 
@@ -67,7 +67,7 @@ Applied to our question: a specimen tree suits the end of a route, where people 
 
 A tree also has to survive. Han tells the story of the chò nâu trees planted on Hung Vuong Street in Hanoi: the species is used to multi-layered forest, so it grew poorly on the street and risked dying. He lists what to weigh: climate zone, soil, air humidity, light (a sun-loving tree does not belong in deep shade), and tolerance of polluted air. For street trees he advises a straight trunk, tough wood, a compact crown and deep roots so the sidewalk does not heave, with branches starting from three meters up (pp. 153-156).
 
-That list was written for the 1990s. I add two points of my own: a tree that stands alone should withstand strong wind, and its branches should stay clear of power lines. Neither is in the book.
+That list was written for the 1990s. I add two points: a tree that stands alone should withstand strong wind, and its branches should stay clear of power lines.
 
 ## Try It Yourself
 

@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain points: the Commons file lists the artist as Giuseppe Galli da Bibbiena and the Met attribution is Giuseppe Galli Bibiena; the Met page itself has not been opened to confirm. Details of the Hotel de Montholon come only from the catalogue summary. The Pantheon altar description comes from the journal summary, not the full article.
 -->
 
-Say you want to change the living room, and the builder asks how high the ceiling cornice should sit and how the curved door frame is made. If all you have is talk, each person pictures something different. One sheet with measurements and a few detail lines ends the argument much faster. That is my example, not a story from my own work, but it is how people have built houses for centuries.
+Say you want to change the living room, and the builder asks how high the ceiling cornice should sit and how the curved door frame is made. If all you have is talk, each person pictures something different. One sheet with measurements and a few detail lines ends the argument much faster. It is how people have built houses for centuries.
 
 More than two hundred years ago in Europe, drawings already did exactly this job. Their work was wider than most of us would guess.
 

@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: sources count the rooms differently when the partitions are drawn (two bedrooms and a living room per the official site, three bedrooms per Wikipedia); no reliable dimensions found, so the diagram is conceptual; the corner-window mechanism is described slightly differently across sources.
 -->
 
-This example is mine, not a memory. Say you rent a single room. By day you fold a screen against the wall, and the room becomes a roomy workspace. At night you pull the screen out and half the room turns into a sleeping corner. One screen, and the room has two personalities.
+Say you rent a single room. By day you fold a screen against the wall, and the room becomes a roomy workspace. At night you pull the screen out and half the room turns into a sleeping corner. One screen, and the room has two personalities.
 
 In 1924, in Utrecht, a Dutch architect did the same thing to an entire floor of a house, with wooden panels running on tracks. The house carries the names of the woman who lived in it and the man who drew it: the Rietveld-Schröder House.
 

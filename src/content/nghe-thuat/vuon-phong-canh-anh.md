@@ -17,7 +17,7 @@ tags: ["vườn phong cảnh Anh", "cảnh quan", "Stowe", "Stourhead", "Repton"
 (5) Chỗ chưa chắc: khoảng thời gian "đầu thế kỷ XVII đến cuối XVIII" và năm "khoảng 1713" của Stowe lấy từ bản quét chữ của sách Hàn, có thể sai; ghi chú gắn vườn Anh với giai cấp tư sản và chủ nghĩa lãng mạn, đó là diễn giải của Hàn; ghi chú không nói ai thiết kế khu vườn trong ảnh bìa, và tên Stourhead, năm 1741–65 chỉ có trong ghi chú về trường phái; phần mô tả ảnh bìa là mình nhìn từ ảnh; ghi chú không nói Repton hay Kent làm gì ở một khu vườn cụ thể.
 -->
 
-Ví dụ này là của mình, không phải một kỷ niệm. Bạn đứng ở cửa một khu vườn, hai tay giơ lên làm thành cái khung hình chữ nhật. Trong khung là một bãi cỏ, một cây to bên trái, xa xa có sườn đồi. Bạn đi vài chục bước, rẽ qua một khúc cong, giơ khung lên lần nữa: lần này là mặt hồ và một mái đền nhỏ. Mỗi lần giơ là một bức tranh, và không bức nào lặp lại bức nào.
+Bạn đứng ở cửa một khu vườn, hai tay giơ lên làm thành cái khung hình chữ nhật. Trong khung là một bãi cỏ, một cây to bên trái, xa xa có sườn đồi. Bạn đi vài chục bước, rẽ qua một khúc cong, giơ khung lên lần nữa: lần này là mặt hồ và một mái đền nhỏ. Mỗi lần giơ là một bức tranh, và không bức nào lặp lại bức nào.
 
 Cách làm vườn mà sách gọi là vườn phong cảnh Anh nhắm tới đúng cảm giác ấy. Người làm vườn không dựng một bức tranh để ta đứng ngắm từ xa. Họ dựng cả một chuỗi tranh, rồi cho đường đi dẫn người ta qua từng bức.
 
@@ -47,7 +47,7 @@ Cách chia này có cái lý của người vẽ tranh. Đồi xa thì ai cũng 
 
 Hàn ghi rằng các môn đồ của Capability Brown thêm mặt nước có nhiều vịnh nhỏ. Mặt hồ ở đây là một nét cọ: nó phản chiếu bầu trời, tách lớp gần khỏi lớp xa, và uốn theo bờ thì đường nhìn cũng uốn theo.
 
-Ở một chương khác, Hàn nêu vài mẹo làm cho nước và không gian trông sâu hơn thật (tr. 88–98). Cây ở bờ gần trồng cao hơn bờ đối diện thì nước có vẻ sâu hơn. Dùng đồi hoặc công trình che bớt một đoạn kênh, hồ sẽ trông rộng hơn. Đảo và dải cây che bờ làm mặt nước tưởng dài ra. Màu lạnh nhìn xa thì mờ hơn màu nóng, nên cuối tầm nhìn dùng màu lạnh sẽ thấy sâu. Những mẹo này Hàn nói chung cho thiết kế cảnh quan, không riêng vườn Anh. Việc đặt chúng cạnh ba lớp của Kent là ý của mình, nhưng nghe rất ăn khớp: cùng là cách làm cho một khoảng đất có hạn thành cảnh có chiều sâu.
+Ở một chương khác, Hàn nêu vài mẹo làm cho nước và không gian trông sâu hơn thật (tr. 88–98). Cây ở bờ gần trồng cao hơn bờ đối diện thì nước có vẻ sâu hơn. Dùng đồi hoặc công trình che bớt một đoạn kênh, hồ sẽ trông rộng hơn. Đảo và dải cây che bờ làm mặt nước tưởng dài ra. Màu lạnh nhìn xa thì mờ hơn màu nóng, nên cuối tầm nhìn dùng màu lạnh sẽ thấy sâu. Những mẹo này Hàn nói chung cho thiết kế cảnh quan, không riêng vườn Anh. Đặt chúng cạnh ba lớp của Kent thì nghe rất ăn khớp: cùng là cách làm cho một khoảng đất có hạn thành cảnh có chiều sâu.
 
 ## Đi, chứ không đứng
 

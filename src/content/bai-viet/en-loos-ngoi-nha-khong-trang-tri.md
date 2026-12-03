@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a wooden tea box with no pattern at all, just a smooth block of wood and a lid. Picking it up, you feel nothing special. Then you open the lid and find a lining of silk inside, deep red and soft under the fingers.
 
-I made this up as an example; it is not a real object. But it is close to what an Austrian architect did with whole houses a century ago: leave the outside plain and care for the inside. His name was Adolf Loos.
+It is close to what an Austrian architect did with whole houses a century ago: leave the outside plain and care for the inside. His name was Adolf Loos.
 
 ## A Lecture About Tattoos
 
@@ -56,7 +56,7 @@ Illustrative drawing, not an actual drawing of the building. The two boxes are n
 
 It is a fair question. In *Learning from Las Vegas* (1972), Venturi, Scott Brown and Izenour point out that Modern architects often said one thing and did another. They mention Loos: he scorned ornament but still used beautiful patterns. Kendra Schank Smith's *Architects' Drawings* (2005) likewise records that the Goldman & Salatsch shop and Vienna houses such as the Steiner, Rufer and Scheu houses were simple outside and complex inside.
 
-My way out is to reread the word "ornament" as Loos used it. What he hated was decoration attached to show off, to follow fashion, to pretend to wealth. Stone, wood and the height of a room are not attached; they are the room. That is my own reading, and none of those books says it quite that way.
+My way out is to reread the word "ornament" as Loos used it. What he hated was decoration attached to show off, to follow fashion, to pretend to wealth. Stone, wood and the height of a room are not attached; they are the room.
 
 Smith adds one small detail: a sketch by Loos (p. 125) draws the two towers beside a symmetrical facade larger than life, like a caricature. She reads it as his way of exaggerating to see what needs examining, just like his satirical writing. A man who liked mocking things so much is hardly someone looking for emptiness.
 
@@ -64,7 +64,7 @@ This ties to my piece [Both, Not Just One](/en/bai-viet/venturi-ca-hai-va/): per
 
 ## Taking It Home
 
-This part is my own thinking, not in the books. Row houses in Vietnam usually have a single street front, with neighbors tight on both sides, so the facade is often asked to carry too much: showing off wealth, taste, even which floor the family lives on. Loos points another way: let the facade say less, and put the effort where people touch and stay, like door handles, tabletops, stairs, the ceiling height of the living room.
+Row houses in Vietnam usually have a single street front, with neighbors tight on both sides, so the facade is often asked to carry too much: showing off wealth, taste, even which floor the family lives on. Loos points another way: let the facade say less, and put the effort where people touch and stay, like door handles, tabletops, stairs, the ceiling height of the living room.
 
 Still, don't read Loos as "minimalism is beautiful." He did not remove richness; he moved it inside. A white house that is also empty inside is only a box.
 

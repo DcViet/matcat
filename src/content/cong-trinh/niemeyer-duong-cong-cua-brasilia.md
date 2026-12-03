@@ -21,7 +21,7 @@ tags: ["Oscar Niemeyer", "Brasília", "Pampulha", "bê tông", "đường cong"]
 
 Lấy một tờ giấy A4 đặt nằm lên hai chồng sách. Chỉ cần đặt một cốc nước lên giữa, tờ giấy võng xuống. Bây giờ gập tờ giấy thành nếp hình máng, rồi đặt lại. Cốc nước ngồi yên, tờ giấy chẳng cần thêm gì đỡ.
 
-Ví dụ này là của mình, không phải kỷ niệm của ai. Nhưng nó gần với điều Oscar Niemeyer (1907–2012) nhận ra khi làm với bê tông: một tấm mỏng, nếu biết uốn, sẽ tự đứng được. Và cái đường cong người ta hay tưởng là nét "chơi" của ông, có lúc là cách xây.
+Nhưng nó gần với điều Oscar Niemeyer (1907–2012) nhận ra khi làm với bê tông: một tấm mỏng, nếu biết uốn, sẽ tự đứng được. Và cái đường cong người ta hay tưởng là nét "chơi" của ông, có lúc là cách xây.
 
 ## Ông nói gì về góc vuông
 

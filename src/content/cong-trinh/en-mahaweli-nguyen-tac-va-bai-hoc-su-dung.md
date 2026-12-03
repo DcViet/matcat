@@ -21,7 +21,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the library notes give no name for the architect in charge of later changes and no year for them; the data are observations and interviews, with no measurements; the building has been altered, so it cannot count as evidence either way; a note mentions a figure of "about 30% less" energy use but it is mixed up with another building, so I left the number out; the Bay and Ong chapter is about Singapore housing, not Mahaweli, so I use it only to compare ways of thinking.
 -->
 
-This example is made up; it is not a memory. Picture a small office with a row of vents right at floor level, letting air in even when the windows are shut. In the rainy season, water blows in and soaks the legs of the desks. The first week, someone tapes a piece of cardboard over a vent. The week after, someone else swaps the cardboard for a board. Nobody means any harm; everyone just wants dry feet and a day's work done.
+Picture a small office with a row of vents right at floor level, letting air in even when the windows are shut. In the rainy season, water blows in and soaks the legs of the desks. The first week, someone tapes a piece of cardboard over a vent. The week after, someone else swaps the cardboard for a board. Nobody means any harm; everyone just wants dry feet and a day's work done.
 
 Something similar happened in a real building, on a much larger scale: the Mahaweli Building in Colombo, Sri Lanka. In my [article on Bawa](/en/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/), I wrote about how he loved houses that were little more than a roof and columns, with the air passing through. This one is about the only high-rise he ever built, twelve floors tall.
 
@@ -60,7 +60,7 @@ The data in the paper are observations and interviews, not measurements. The bui
 
 Bay and Ong’s *Tropical Sustainable Architecture* (2006) has a chapter showing this is not unique to Colombo. Ong and Cam use figures from Singapore’s public housing (chapter 6, pp. 87–97). Blocks lined up in parallel on a north-south axis, from the 1970s, work very well thermally, but they stand so close together that residents shut their windows for privacy. Later estates were staggered so windows do not look straight at each other, and face greenery instead. With a pleasant view, people open the windows, which brings in light and air and cuts electricity use.
 
-The book says these figures are aggregated by flat type and do not prove cause and effect household by household, so they need careful reading. Even so, the rule they draw is worth keeping: instead of adding more technology, design "reasons to open the window," such as a view, some privacy, a tree. Putting the two stories side by side is my own reading; the two sources do not talk to each other.
+The book says these figures are aggregated by flat type and do not prove cause and effect household by household, so they need careful reading. Even so, the rule they draw is worth keeping: instead of adding more technology, design "reasons to open the window," such as a view, some privacy, a tree. The two sources do not talk to each other.
 
 ## What the Authors Propose
 
@@ -77,7 +77,7 @@ This is close to what I wrote in [Build a Tent or Light a Fire](/en/bai-viet/dun
 
 ## Taking It Home
 
-A few things I think you can use right away, even in a very small house, and these are my own ideas. A vent should have a way to close when rain blows in, or sooner or later it will get blocked with something. Shading belongs outside the window, because an indoor curtain stops the sun but also stops the air and the light. And tall partitions easily turn crossing air into dead air, so I would choose low ones, or leave openings up high for the air to pass.
+A few things I think you can use right away, even in a very small house. A vent should have a way to close when rain blows in, or sooner or later it will get blocked with something. Shading belongs outside the window, because an indoor curtain stops the sun but also stops the air and the light. And tall partitions easily turn crossing air into dead air, so I would choose low ones, or leave openings up high for the air to pass.
 
 Try one thing. On a hot day, walk around your home or workplace and count how many windows and vents you have closed, blocked, or covered yourself. For each one, ask yourself: why did I close it? Dust, noise, rain, glare, or privacy? If that "because" can be fixed with a small screen, the window may get to open again.
 

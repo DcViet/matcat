@@ -16,7 +16,7 @@ tags: ["bản vẽ kiến trúc", "trang trí", "thế kỷ 18", "rococo", "phá
 (5) Chỗ chưa chắc: tên tác giả bản vẽ ảnh bìa theo Wikimedia Commons là Giuseppe Galli da Bibbiena, bài viết ghi Giuseppe Galli Bibiena; chưa mở trang Met để đối chiếu. Chưa kiểm được chi tiết Hôtel de Montholon ngoài catalogue. Mô tả bản Pantheon chỉ lấy từ tóm tắt, chưa đọc toàn văn bài.
 -->
 
-Giả sử bạn muốn sửa phòng khách, và người thợ hỏi: đường gờ trần cao bao nhiêu, khung cửa cuốn làm kiểu nào? Nếu chỉ có lời nói, mỗi người sẽ hình dung một kiểu khác nhau. Một tờ giấy có số đo và vài nét chi tiết thì kết thúc cuộc tranh luận nhanh hơn nhiều. Đó là ví dụ của mình, nhưng nó đúng với cách người ta làm nhà suốt nhiều thế kỷ.
+Giả sử bạn muốn sửa phòng khách, và người thợ hỏi: đường gờ trần cao bao nhiêu, khung cửa cuốn làm kiểu nào? Nếu chỉ có lời nói, mỗi người sẽ hình dung một kiểu khác nhau. Một tờ giấy có số đo và vài nét chi tiết thì kết thúc cuộc tranh luận nhanh hơn nhiều. Nó đúng với cách người ta làm nhà suốt nhiều thế kỷ.
 
 Hơn hai trăm năm trước, ở châu Âu, bản vẽ đã làm đúng việc ấy, và việc của nó rộng hơn ta tưởng.
 

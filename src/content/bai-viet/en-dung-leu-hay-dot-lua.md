@@ -47,7 +47,7 @@ The window air conditioner reached the market around 1946 to 1951 (Banham, chapt
 
 The second consequence was sameness: the lightweight house built by American developers appears from Maine to California. In apartment buildings, the machine also spoiled the intent of the facade. Mies van der Rohe, at Lafayette Park (Detroit, 1961), left a recess under the window for the unit. At Kips Bay (New York, I. M. Pei, early 1960s) nobody did, so residents put in units on their own, forming a random pattern across the building.
 
-This makes me think of the outdoor units hanging on the fronts of our townhouses. That is my own association; Banham did not write it.
+This makes me think of the outdoor units hanging on the fronts of our townhouses.
 
 ## An example that leans toward the shell
 

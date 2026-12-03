@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Close the curtains tight one morning... The room goes dark, and only a thin streak of light slips through the gap between the two panels. Oddly, that streak lets you see more than a wide-open window does: dust hanging in the air, the edge of a table, a corner of the floor that suddenly has color. Maybe light only really appears when darkness wraps around it.
 
-This example is mine, not a memory. But it comes very close to what Tadao Ando did in a small church on the outskirts of Osaka, a place with almost nothing but concrete, darkness, and a cross-shaped slit of light.
+But it comes very close to what Tadao Ando did in a small church on the outskirts of Osaka, a place with almost nothing but concrete, darkness, and a cross-shaped slit of light.
 
 Ando was born in 1941 in Osaka, taught himself architecture through books and travel (1963–69), and received the Pritzker Prize in 1995. He designed the church in Ibaraki around 1987–88, and people know it as the Church of the Light.
 
@@ -32,13 +32,13 @@ In *Architects' Drawings* (2005), Kendra Schank Smith relays how Ando himself de
 
 ![Two conceptual drawings of the Church of the Light: a plan of a rectangular block cut by an angled wall, and a dark wall with a cross-shaped slit of light running from floor to ceiling](/images/nha-tho-anh-sang-so-do-en.svg)
 
-The two drawings above are my own simplified versions, following that description. On the left is the plan: the box and the angled wall. On the right is the wall with the cross-shaped slit, seen head-on. The angle and position of the wall in the drawing are only illustrative. In the real building, the wall separates the chapel from the entrance area, and visitors enter by slipping between the two volumes.
+Illustrative drawings, not actual drawings of the building. On the left is the plan: the box and the angled wall. On the right is the wall with the cross-shaped slit, seen head-on. The angle and position of the wall in the drawing are only illustrative. In the real building, the wall separates the chapel from the entrance area, and visitors enter by slipping between the two volumes.
 
 ## The Cross-Shaped Slit
 
 Maria Akl, in *Light and Architecture* (2011), describes light passing through a cross-shaped slit behind the altar, cut straight from the floor up to the concrete ceiling. For her, the cross here is an "event" of light: abstract, belonging to no one in particular, and standing against the dark mass of concrete. The whole room is that plain, and the only thing that breaks the plainness is the brightness of the cross.
 
-My own reading goes like this: the cross here is not made of wood or metal, it is where the wall has been left empty. What we see is the part that was held back. This is my own interpretation; Akl does not write it that way.
+Here is how I read it: the cross here is not made of wood or metal, it is where the wall has been left empty. What we see is the part that was held back.
 
 A catalogue from Lyon in 2008 records what Ando wanted: an empty, pure space "like a lighthouse waiting for light," where people touch the outside world only through light sliding along the wall and through a sense of wind and rain.
 
@@ -69,7 +69,7 @@ In Ando's own words, the sketch helps him clarify and refine his first image, an
 
 Before copying any of this, a bit of caution is in order. Most of the praise for Ando in the books I read comes from critics who already admire him. Taking it to a Vietnamese house is harder still: I think his kind of open-sky courtyard must account for rain, heat, and humidity.
 
-One more thought, and it is only my own: in a place with a lot of sun, a narrow slit in a closed wall can easily become a point of glare and heat. Kahn faced exactly this problem in Luanda, and he placed a sun-blocking wall a few steps from the window, as I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). So what we can take home may be just a few small things rather than a whole church: fewer openings, a dark ground, and light only where it deserves to enter.
+One more thought: in a place with a lot of sun, a narrow slit in a closed wall can easily become a point of glare and heat. Kahn faced exactly this problem in Luanda, and he placed a sun-blocking wall a few steps from the window, as I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). So what we can take home may be just a few small things rather than a whole church: fewer openings, a dark ground, and light only where it deserves to enter.
 
 Try it one morning: close the curtains and leave a single gap. Then sit still for a while.
 

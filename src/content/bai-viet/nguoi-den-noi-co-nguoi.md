@@ -48,7 +48,7 @@ Mình thử đặt bức ảnh bìa vào thước đo này. Hai người ngồi 
 
 Chỗ nhà giáp với phố là nơi Gehl đặc biệt để ý. Ở khu nhà Galgebakken, ngoại ô Copenhagen (xây năm 1972 đến 1974), mỗi nhà có một sân trước nửa riêng sâu chừng 4 m, do cư dân tự sắp xếp và trồng cây. Gehl ghi lại rằng phần lớn hoạt động ngoài trời của khu diễn ra ở những sân ấy, còn sân trước mà quá sâu thì khó bắt chuyện với người đi qua.
 
-Bộ hướng dẫn thiết kế đường phố của NACTO (2016) nói cùng ý theo cách khác, qua khái niệm "mép công trình sôi động": tầng trệt có nhiều lối vào, kính mở để nhìn thấy bên trong, có mái hiên, bảng hiệu vừa tầm người đi bộ, có đèn sáng, có cây leo. Mình nghĩ nhà phố mặt tiền ở Việt Nam vốn có sẵn lợi thế này, vì cửa hàng mở ra phố ngay từ đầu. Còn chuyện ghế nhựa trước tiệm tạp hóa, cái hiên, bậc thềm ngồi uống trà đá là ví dụ của mình.
+Bộ hướng dẫn thiết kế đường phố của NACTO (2016) nói cùng ý theo cách khác, qua khái niệm "mép công trình sôi động": tầng trệt có nhiều lối vào, kính mở để nhìn thấy bên trong, có mái hiên, bảng hiệu vừa tầm người đi bộ, có đèn sáng, có cây leo. Mình nghĩ nhà phố mặt tiền ở Việt Nam vốn có sẵn lợi thế này, vì cửa hàng mở ra phố ngay từ đầu.
 
 ## Ồn quá thì không ai ở lại
 

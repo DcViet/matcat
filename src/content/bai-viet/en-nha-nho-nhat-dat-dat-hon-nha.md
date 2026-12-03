@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the 25-year figure is the book's, not a statistic I checked; the plot sizes (4.2 x 4.2 m for the Final Wooden House, 3.5 x 14 m for Sumiyoshi) are the book's and other sources differ slightly; names and years follow the excerpt; the cover is a generic Tokyo house, not one from the article.
 -->
 
-Here is an example I made up. A couple buys a plot four and a half meters wide in a crowded neighborhood. They sit down with an architect and ask the usual question: "How long will this house last?" In many places people hope to hear "three or four generations." In Japan the true answer is blunter, and it changes the way people build.
+A couple buys a plot four and a half meters wide in a crowded neighborhood. They sit down with an architect and ask the usual question: "How long will this house last?" In many places people hope to hear "three or four generations." In Japan the true answer is blunter, and it changes the way people build.
 
 In *Small Houses: Contemporary Japanese Dwellings* (Claudia Hildner, 2011), the introduction and Ulf Meyer's essay say that the average Japanese house lasts only about 25 years before it is demolished and rebuilt. The real value sits in the plot (pp. 7-13). It sounds harsh, but the consequence is interesting: clients do not treat the house as something to keep forever, so they are willing to accept something strange.
 

@@ -11,7 +11,7 @@ tags: ["color", "housing", "light", "color temperature", "orientation", "interio
 ---
 <!-- English version of chon-mau-cho-nha-hoi-anh-sang-truoc.md; sources and caveats are listed in the Vietnamese file's notes block. -->
 
-Picture this. You carry a warm gray paint swatch home, hold it against the living room wall, and it looks a little blue. By evening the same swatch has turned yellowish. This example is mine, but almost everyone who has painted a room has met some version of it.
+Picture this. You carry a warm gray paint swatch home, hold it against the living room wall, and it looks a little blue. By evening the same swatch has turned yellowish. Almost everyone who has painted a room has met some version of it.
 
 It happens because we tend to think color belongs to the wall. The books I read say the opposite: color belongs to the light that falls on the wall. So the first question when choosing colors for a home is not "what color do I like?" but "what kind of light does this room receive?"
 

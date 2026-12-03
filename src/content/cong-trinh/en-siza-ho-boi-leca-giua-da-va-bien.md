@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 
 Say you are walking along the coastal road in northern Portugal, phone in hand, searching for "famous swimming pool." The map tells you that you have arrived. You look around: a low concrete wall, a few rocks, the sea. No gate, no roof sticking up. You have to take a few steps and look down before you see the blue water lying below.
 
-This example is mine, not a memory. But it is close to what people say about the tidal pools at Leça da Palmeira, a work by the architect Álvaro Siza: the first things you notice are earth, rock and sea, and the architecture comes second.
+But it is close to what people say about the tidal pools at Leça da Palmeira, a work by the architect Álvaro Siza: the first things you notice are earth, rock and sea, and the architecture comes second.
 
 ## A 26-year-old and a hollow by the shore
 
@@ -49,7 +49,7 @@ It only shows that the route is most of the "design" in this building. The water
 
 Antje Steinmüller's lectures on architectural analysis (CCA, 2010-2011) contain two groups of devices that bear directly on this. The "ground manipulations" group puts Siza beside Asplund and Snøhetta, architects who bend the ground instead of setting a block on top of it. The "edge manipulations" group places the Leça pools next to Scarpa's Querini Stampalia and White's Seabath in Kastrup: three works that operate at the water's edge. For more on Scarpa, see [Scarpa at Castelvecchio: Setting the New Beside the Old So They Sit Well Together](/en/cong-trinh/scarpa-castelvecchio-cai-moi-canh-cai-cu/).
 
-At Leça I see three concessions, which is my own way of putting it:
+At Leça I see three concessions:
 
 - **Conceding height.** The building sits below the road and does not stand in front of the sea.
 - **Conceding shape.** The pool's edge and the walls follow the outcrops instead of forcing the rock into straight lines.

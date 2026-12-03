@@ -19,7 +19,7 @@ tags: ["Renzo Piano", "Pompidou", "vật liệu", "nghề xây dựng", "high-te
 (5) Chỗ chưa chắc: vault không ghi trang sách; Amery viết cho triển lãm của chính giải thưởng nên giọng tán dương; ảnh bìa cho thấy các bộ phận ở Pompidou, nhưng vault không nói bộ phận nào trong ảnh là gì, nên bài chỉ tả điều nhìn thấy; vault không nói tên công trình hiện còn dùng nguyên trạng hay không.
 -->
 
-Ví dụ này của mình, không phải chuyện có thật. Giả sử một người thợ nhận ba việc trong cùng một năm: dựng mấy cái chòi trong rừng thông ven biển, che mái cho một gian tranh ở xứ nắng gắt, và ốp mặt ngoài một tòa tháp giữa thành phố. Nếu anh ấy mang cùng một bộ bản vẽ đi cả ba nơi thì sẽ thế nào? Chòi sẽ bí gió, gian tranh sẽ chói, còn tòa tháp thì lạc lõng.
+Giả sử một người thợ nhận ba việc trong cùng một năm: dựng mấy cái chòi trong rừng thông ven biển, che mái cho một gian tranh ở xứ nắng gắt, và ốp mặt ngoài một tòa tháp giữa thành phố. Nếu anh ấy mang cùng một bộ bản vẽ đi cả ba nơi thì sẽ thế nào? Chòi sẽ bí gió, gian tranh sẽ chói, còn tòa tháp thì lạc lõng.
 
 Renzo Piano làm ba việc đúng như thế, và ông không đem theo bộ bản vẽ nào cả. Bài này kể vì sao.
 
@@ -51,7 +51,7 @@ Từ Pompidou, nếu ông chỉ lặp lại cái giàn thép trắng ấy ở m�
 - **Nhà thờ Padre Pio, Foggia.** Piano trở lại với đá. Mái vòm đỡ bởi vòm đá nhịp 50 mét, được cho là nhịp đá dài nhất từng xây tính đến năm 1998. Ông luôn tự hỏi bây giờ còn làm được gì với đá.
 - **Potsdamer Platz, Berlin (từ 1996).** Khoảng 600.000 mét vuông đất cho 40.000 người ở và làm việc. Tháp Daimler-Benz ốp đất nung, một vật liệu Piano đang hồi sinh và dùng để nối cả khu lại với nhau.
 
-Gom bốn công trình thành một câu hỏi chung là cách đọc của riêng mình, sách không viết như vậy. Nhưng nếu đặt cạnh nhau thì ý ấy khá rõ: bê tông ở Houston, gỗ ở Nouméa, đá ở Foggia, đất nung ở Berlin. Vật liệu đổi theo nơi chốn, còn cách hỏi thì không đổi.
+Nhưng nếu đặt cạnh nhau thì ý ấy khá rõ: bê tông ở Houston, gỗ ở Nouméa, đá ở Foggia, đất nung ở Berlin. Vật liệu đổi theo nơi chốn, còn cách hỏi thì không đổi.
 
 ## Xưởng và người làm
 

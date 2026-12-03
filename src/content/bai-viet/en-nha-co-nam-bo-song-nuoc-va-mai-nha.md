@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: Bình Thủy build year (1870 in text, 1807 in one caption); its raised floor about 1 m in one article against about 10 cm at the Ba Đức house; no temperature or wind measurements; the deck's presentation year is unknown; its text came through OCR.
 -->
 
-This example is mine, not a memory. It is a Mekong Delta afternoon in August, dark clouds arrive fast, and you are sitting on a wooden bench out on the porch. Rain pours down and you stay dry, because the roof reaches out to cover you. Water runs off into the yard, then the garden, then the canal in front of the house. The breeze still slips through the louvered doors. The whole house is doing one job: letting water, sun and wind pass through without making the people inside suffer for it.
+It is a Mekong Delta afternoon in August, dark clouds arrive fast, and you are sitting on a wooden bench out on the porch. Rain pours down and you stay dry, because the roof reaches out to cover you. Water runs off into the yard, then the garden, then the canal in front of the house. The breeze still slips through the louvered doors. The whole house is doing one job: letting water, sun and wind pass through without making the people inside suffer for it.
 
 The old houses that survive in the south suggest many people thought this way long ago. This piece looks at three specific houses, then ties them to a bigger idea: reading the land of the south through two words, "mountain" and "water."
 
@@ -51,7 +51,7 @@ These descriptions come with no temperature or wind measurements, so I will not 
 
 The Ba Đức house stands on a plot of two mẫu (about 20,000 square meters), with a wide front yard planted with grass, trees and flowers. Bình Thủy has a front garden, a back garden, and a central yard paved with Chinese brick and set with potted plants. At Ba Đức, the open court between front hall and rear hall brings a patch of sky into the middle of the house.
 
-Seen this way, "the house" does not stop at the wall. It is the timber block under its roof plus the empty spaces around it: yard, garden, court, landing at the water. Those empty parts were planned as carefully as the built ones. The diagram below is my own concept sketch of how the parts sit next to each other.
+Seen this way, "the house" does not stop at the wall. It is the timber block under its roof plus the empty spaces around it: yard, garden, court, landing at the water. Those empty parts were planned as carefully as the built ones. The diagram below is a concept sketch of how the parts sit next to each other.
 
 ![Concept diagram: water, landing, front garden, a house on a raised floor with a roof that reaches out and many doors, back garden](/images/nha-co-nam-bo-song-nuoc-va-mai-nha-en.svg)
 
@@ -59,7 +59,7 @@ Seen this way, "the house" does not stop at the wall. It is the timber block und
 
 In the conference slide deck "From the thatched roof to the Urban Galaxy of the South" by architect Lý Thái Sơn (128 pages), the section on urban mountain-and-water (pp. 55–66) sets "mountain" beside mass, buildings, the solid, and "water" beside voids, water surfaces, landscape, the empty. He compares this way of seeing with Western figure-ground. In the section on the south (pp. 83–100), he reads the whole delta as a mountain-and-water cross-section: the east higher, on old alluvium, with the Đồng Nai river system; the west lower, on new alluvium, with the Tiền and Hậu rivers.
 
-The deck's readings by cosmic cycles are cultural belief, and I do not use them as grounds for anything. But the pair "solid and void" does work, and it fits the houses above. At small scale, the house block is the mountain, while yard, garden and canal are the water. At large scale, cities are solid blocks set among rivers and fields, and the deck calls the chain of linked cities an "urban galaxy" (megalopolis). That reading is mine: the old house is a small galaxy, and the delta is a big house, where every solid and every void has a reason.
+The deck's readings by cosmic cycles are cultural belief, and I do not use them as grounds for anything. But the pair "solid and void" does work, and it fits the houses above. At small scale, the house block is the mountain, while yard, garden and canal are the water. At large scale, cities are solid blocks set among rivers and fields, and the deck calls the chain of linked cities an "urban galaxy" (megalopolis). The old house is a small galaxy, and the delta is a big house, where every solid and every void has a reason.
 
 ## The Old Houses Are Vanishing
 

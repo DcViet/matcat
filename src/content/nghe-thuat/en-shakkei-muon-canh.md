@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the "about 600 square meters" for the Kyoto garden is converted from square yards in a scanned text and may be off; sources disagree on the founding year and founder of Entsu-ji (1678 or 1687), so the article gives neither; the garden's designer is unclear; sources differ on the tree species used as the frame at Entsu-ji, so the article says only "trees"; the Commons caption says the cover was taken at Entsu-ji looking at Mount Hiei, and I could not confirm the exact spot within the grounds.
 -->
 
-This example is mine, not a memory. You sit on the veranda of a narrow house, looking out at a courtyard of about ten square meters. The courtyard wall is taller than you are. But just above the top of the wall rises the crown of your neighbor's rain tree, and a little farther off, a patch of sky. You did not plant that tree and you do not water it. Yet every morning over your tea, the courtyard feels bigger because of it.
+You sit on the veranda of a narrow house, looking out at a courtyard of about ten square meters. The courtyard wall is taller than you are. But just above the top of the wall rises the crown of your neighbor's rain tree, and a little farther off, a patch of sky. You did not plant that tree and you do not water it. Yet every morning over your tea, the courtyard feels bigger because of it.
 
 Japanese gardeners turned that trick into a technique with a name: *shakkei*, borrowed scenery.
 
@@ -40,7 +40,7 @@ What makes shakkei work is that the borrowed view never stands alone. Nitschke d
 - **The frame** is trees, a hedge, the eaves. Clipped trees (*karikomi*) are mixed in with trees left natural, a hedge runs across, and together they cut the faraway scene into a picture with an edge.
 - **The background** is the borrowed scenery itself.
 
-I tend to think of it as three layers, near, middle, far, plus a frame wrapped around them. That phrasing is mine, not the book's. But it helps explain why the far view dissolves when you remove the frame: nothing is left to hold it together as one picture.
+I tend to think of it as three layers, near, middle, far, plus a frame wrapped around them. It helps explain why the far view dissolves when you remove the frame: nothing is left to hold it together as one picture.
 
 The biggest payoff is the sense of size. Nitschke describes a Kyoto garden of only about six hundred square meters that looks far larger than it is, thanks to clipped trees mixed with natural ones, a hedge, and a stone lantern placed on an island.
 

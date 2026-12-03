@@ -21,7 +21,7 @@ tags: ["Carlo Scarpa", "Castelvecchio", "tái sinh công trình", "ngưỡng", "
 
 Nhà bà bạn có một chiếc tủ gỗ cũ, sẫm màu, cánh cửa mòn nhẵn ở chỗ bao nhiêu bàn tay quen mở. Bạn cần thêm chỗ chứa đồ nên mua một chiếc tủ mới, và cả nhà bắt đầu cãi nhau về nó. Mua cái giả cũ, gỗ sơn xỉn, tay nắm uốn cổ, thì đặt cạnh nhau là lộ ngay: chiếc mới thành đồ nhái. Mua cái bóng loáng khác hẳn thì ngược lại, chiếc tủ cũ bỗng trông như thứ đáng dọn đi.
 
-Ví dụ này là của mình, không phải một kỷ niệm. Nhưng bài toán trong đó, đặt cái mới cạnh cái cũ sao cho cả hai cùng đứng được, chính là bài toán của Carlo Scarpa.
+Nhưng bài toán trong đó, đặt cái mới cạnh cái cũ sao cho cả hai cùng đứng được, chính là bài toán của Carlo Scarpa.
 
 Scarpa (1906–78) là kiến trúc sư người Ý. Mình xếp ông vào dòng hiện đại muộn, thiên về bối cảnh. Cách làm của ông gói được trong một câu: đặt kiến trúc đương đại một cách cẩn trọng vào môi trường có sẵn, dùng hình và vật liệu nhận ra được nhưng bổ sung cho cái cũ, và tôn trọng tuyến đi, chuyển động, tầm nhìn. Ví dụ mà *The Fundamentals of Architecture* (AVA, 2007) nêu là Castelvecchio ở Verona. Lâu đài vẫn đọc được là lâu đài, nhưng đã thành một bảo tàng kèm vườn điêu khắc đương đại.
 
@@ -33,7 +33,7 @@ Sách AVA định nghĩa tái sinh công trình khá gọn: nhà bỏ trống đ
 
 Mục ấy còn nhắc hai kiến trúc sư khác. Souto de Moura ở Santa Maria do Bouro (1989–97) coi phế tích quan trọng hơn cái tên “tu viện”, và thêm vật liệu mới “giữa các sự vật”. Kengo Kuma thì chừa một khoảng đệm giữa cũ và mới, như một ngưỡng thời gian. Mình đã kể về hai người này ở các bài [Souto de Moura: bức tường đá cứ để là đá](/cong-trinh/souto-de-moura-buc-tuong-da/) và [Kengo Kuma và nghệ thuật làm nhẹ công trình](/cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe/).
 
-Sách AVA còn phân biệt *space* với *place*. Place là nơi có hoạt động, sự kiện, ký ức, và Castelvecchio là ví dụ sách chọn cho điều họ gọi là *memory of place*. Mình hiểu thế này, và đây là ý riêng của mình: giữ một nơi là giữ cả ký ức của nó, nên thêm gì vào cũng phải để ký ức ấy còn đọc được.
+Sách AVA còn phân biệt *space* với *place*. Place là nơi có hoạt động, sự kiện, ký ức, và Castelvecchio là ví dụ sách chọn cho điều họ gọi là *memory of place*. Mình hiểu thế này: giữ một nơi là giữ cả ký ức của nó, nên thêm gì vào cũng phải để ký ức ấy còn đọc được.
 
 ## Lớp mới nói nhỏ
 
@@ -51,7 +51,7 @@ Sách không nói Scarpa đã làm theo hai nguyên tắc ấy ở Castelvecchio
 
 ## Cái mép nằm giữa hai bên
 
-Chỗ cũ gặp mới luôn có một đường mép. Mình có một cách đọc mép: khi đọc một công trình, hãy đánh dấu mép bằng nét dày, rồi hỏi ba câu. Mép làm bằng gì (bậc, dốc, tường hay mặt nước)? Nó nối hai bên theo kiểu nào (liên tục, đứt hay lõm)? Người đứng ở đâu để cảm được mép? Ba câu này là của mình, mượn từ cách đọc mép trong bài giảng của Antje Steinmüller (CCA, 2010–2011).
+Chỗ cũ gặp mới luôn có một đường mép. Mình có một cách đọc mép: khi đọc một công trình, hãy đánh dấu mép bằng nét dày, rồi hỏi ba câu. Mép làm bằng gì (bậc, dốc, tường hay mặt nước)? Nó nối hai bên theo kiểu nào (liên tục, đứt hay lõm)? Người đứng ở đâu để cảm được mép? Ba câu này mượn từ cách đọc mép trong bài giảng của Antje Steinmüller (CCA, 2010–2011).
 
 ![Sơ đồ ý niệm: khối cái cũ bên trái, lớp mới bên phải, một nét dày đỏ ở giữa là cái mép, và ba câu hỏi để đọc mép](/images/scarpa-castelvecchio-cai-moi-canh-cai-cu.svg)
 

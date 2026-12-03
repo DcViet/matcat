@@ -21,7 +21,7 @@ tags: ["Álvaro Siza", "bảo tàng", "khu vườn", "xây thêm cạnh nhà cũ
 
 Giả sử ông bà để lại cho bạn một khu vườn, trong vườn có ngôi nhà cũ mà cả họ đều quý. Giờ bạn cần xây thêm một căn cho gia đình mình. Bạn sẽ đặt nó ở đâu? Người ta hay nghĩ ngay tới chỗ đẹp nhất: sát ngôi nhà cũ, ngay trục lối vào, quay mặt ra sân chính. Rồi xây xong mới thấy cả vườn chỉ còn là khoảng thừa giữa hai ngôi nhà.
 
-Ví dụ này của mình, không phải kỷ niệm. Nhưng Álvaro Siza từng gặp đúng bài toán ấy ở Porto, chỉ là lớn hơn nhiều: xây một bảo tàng gần 12.700 mét vuông trong một khu vườn đã có chủ từ lâu.
+Nhưng Álvaro Siza từng gặp đúng bài toán ấy ở Porto, chỉ là lớn hơn nhiều: xây một bảo tàng gần 12.700 mét vuông trong một khu vườn đã có chủ từ lâu.
 
 ## Khu vườn có trước, bảo tàng đến sau
 
@@ -65,7 +65,7 @@ Cũng nên nhớ rằng ba tác giả cuốn sách đều gần gũi với Quỹ
 
 ## Ba điều mang về cho người sắp xây thêm
 
-Từ Serralves, mình rút ba điều, và đây là ý của mình:
+Từ Serralves, mình rút ba điều:
 
 - **Chọn mảnh đất ít quý nhất.** Siza lấy vườn rau và để yên khu vườn chính trước biệt thự. Trong khu đất nhà bạn, chỗ đẹp nhất nên để trống.
 - **Đừng bắt nhà mới đứng đọ mặt với nhà cũ.** Hai ngôi nhà ở Serralves không nhìn thấy nhau, nên không cái nào làm nền cho cái nào. Cách của [Scarpa ở Castelvecchio](/cong-trinh/scarpa-castelvecchio-cai-moi-canh-cai-cu/) thì ngược lại: đặt cái mới sát cái cũ và để lộ mối nối.

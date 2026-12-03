@@ -21,7 +21,7 @@ tags: ["Louis Kahn", "Salk", "sân trong", "Barragán", "served và servant", "b
 
 Thử nghĩ đến một căn bếp và một phòng khách trong nhà bạn. Bếp có nồi, ống khói, dây điện, bình ga, và mọi thứ ở đó đều phải đo, phải tính. Phòng khách thì khác: ta ngồi nói chuyện, chẳng đo được gì. Hai nơi đòi hai cách nghĩ khác nhau, vậy mà nhà nào cũng phải để chúng nằm cạnh nhau.
 
-Ví dụ này của mình, không phải kỷ niệm. Nó nhỏ hơn nhiều, nhưng gần với bài toán Louis Kahn gặp ở Viện Salk, một viện nghiên cứu sinh học trên vách đá nhìn ra Thái Bình Dương, ở La Jolla, California, xây trong khoảng 1959 đến 1965.
+Nó nhỏ hơn nhiều, nhưng gần với bài toán Louis Kahn gặp ở Viện Salk, một viện nghiên cứu sinh học trên vách đá nhìn ra Thái Bình Dương, ở La Jolla, California, xây trong khoảng 1959 đến 1965.
 
 ## Một nhà khoa học đòi mời Picasso
 
@@ -55,7 +55,7 @@ Sân sau cùng lát travertine. Kahn muốn đá phiến, nhưng ở California 
 
 Kahn nói ông bị ý tưởng khu vườn "trói" nhiều năm, và Barragán là người cởi trói cho ông. Trong bài nói ở Boston năm 1966 (*Essential Texts*, tr. 197), ông nhắc đến sân của Barragán. Cũng theo bài báo Lorenzo, dải nước hơn 60 mét hướng ra biển đã có trong phác thảo của Kahn, và Barragán gọt nó thành một đường duy nhất. Tác giả cho rằng phương án ấy "Kahn hơn" cả điều Kahn tưởng, và Kahn nhận ngay. Barragán được trả phí tư vấn như mọi chuyên gia khác. Kahn cũng có lần nhận xét vườn của Barragán chỉ có một vòi nước nhỏ mà "mênh mông".
 
-Mình hiểu theo cách này, và đây là ý riêng của mình, không phải của sách: khoảng sân trống chính là chỗ nghỉ chung cho hai thế giới. Bên này là ống, thép, đo đạc. Bên kia là gỗ teak, bàn, biển. Ở giữa chỉ có đá, nước và trời, nên không bên nào lấn bên nào.
+Mình hiểu theo cách này: khoảng sân trống chính là chỗ nghỉ chung cho hai thế giới. Bên này là ống, thép, đo đạc. Bên kia là gỗ teak, bàn, biển. Ở giữa chỉ có đá, nước và trời, nên không bên nào lấn bên nào.
 
 ## Hai cách dùng cái trống
 

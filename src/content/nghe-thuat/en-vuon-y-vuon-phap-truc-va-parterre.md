@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: names and dates in Han's book come from a scanned text; the book places Villa Lante "in Rome", but it is at Bagnaia near Viterbo, and its attribution to Vignola is only an attribution; the area the book gives for Versailles disagrees with other sources, so it is not used; the cover is Mortier's reprint after Dupérac's engraving, print date unclear, showing the early design rather than the garden today.
 -->
 
-This example is mine, not a memory. You step out onto the terrace of a large building and look straight down. Right below you lies a sheet of flat water holding the reflection of the roof. Farther out, on both sides of a path, flower beds are planted in patterns. Farther still stand two square blocks of clipped trees, the path running straight between them, and at the very end a statue stands against dark green trees. You have not taken a single step, and you can already read the whole garden.
+You step out onto the terrace of a large building and look straight down. Right below you lies a sheet of flat water holding the reflection of the roof. Farther out, on both sides of a path, flower beds are planted in patterns. Farther still stand two square blocks of clipped trees, the path running straight between them, and at the very end a statue stands against dark green trees. You have not taken a single step, and you can already read the whole garden.
 
 That way of making gardens had two cradles: Italy in the 16th century and France in the 17th. In [The English Landscape Garden: Walk a Loop and Pass Through a Series of Paintings](/en/nghe-thuat/vuon-phong-canh-anh/) I wrote about the style that was born to push against it. This piece goes back to see how the thing being pushed against was built.
 
@@ -65,7 +65,7 @@ The cover is a hand-colored print after Étienne Dupérac's engraving of the Vil
 
 ## What Your Own Yard Can Borrow
 
-No one builds Versailles in front of the porch, but a few of Han's and Reid's ideas work right away for a small yard. The way I arrange them below is my own.
+No one builds Versailles in front of the porch, but a few of Han's and Reid's ideas work right away for a small yard.
 
 Han calls the home garden "an outdoor room", and notes that the front yard, at the entrance, is usually laid out symmetrically (pp. 130-135). That makes sense: at the entrance people need to know at once where to go, and a straight axis from gate to door says so most clearly. Reid adds that raising or lowering part of a flat yard by a few steps gives it a third dimension (pp. 15-19). That is the Italian garden in miniature.
 

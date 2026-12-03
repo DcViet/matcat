@@ -11,7 +11,7 @@ tags: ["post-occupancy evaluation", "building performance", "Mahaweli", "Geoffre
 ---
 <!-- English version of cong-trinh-chay-tot-khong-nhin-nguoi-o-sua-gi.md; sources and caveats are listed in the Vietnamese file's notes block. -->
 
-There is a cheap test anyone can run. Walk into a house or a café that has been in use for a few months, and look at what the people there have changed on their own. A chair dragged out of its original spot, a sheet of paper taped over a window to block the sun, a door that is always shut even though everyone knows it was built to open. This example is mine, not a story about any particular place. But every one of those changes is a comment, and usually a more honest one than any report.
+There is a cheap test anyone can run. Walk into a house or a café that has been in use for a few months, and look at what the people there have changed on their own. A chair dragged out of its original spot, a sheet of paper taped over a window to block the sun, a door that is always shut even though everyone knows it was built to open. But every one of those changes is a comment, and usually a more honest one than any report.
 
 "Does this building perform well?" sounds like an engineer's question, with instruments and tables of numbers. Reading several books on the subject, I found the answer sits in two places: the numbers, and how people use the building in real life. Here are five questions I pulled out, which you can ask of your own house.
 
@@ -39,7 +39,7 @@ One limit needs stating plainly. The data in their paper come from observation a
 
 In 1907, at the Huguet silk mill (Wayland, New York), Willis Carrier for the first time guaranteed the performance of an air-conditioning system, instead of guaranteeing only the quality of materials and workmanship. He promised specific temperatures and humidity for given outdoor conditions. The contract even stated tolerances, such as holding 70 degrees F when it was minus 10 degrees F outside, with humidity up to 85 percent (Banham, 1969, chapter 12). To dare make that promise, he had to know both the machine and the environment it served: the moisture load, the activity inside, and, for the first time, the heat from the sun on the structure.
 
-In housing we seldom promise by contract, but we can still ask with numbers. According to Ching (*Building Construction Illustrated*, 2008), thermal comfort depends on four factors: air temperature, relative humidity, the temperature of the surfaces around you, and air movement. For indoor air movement the book recommends roughly 0.05 to 0.25 m/s to avoid drafts. The comfort zones in the book are built on surveys of Americans and Canadians, so treat them as a hint. If a designer tells you the house will be cool, you can ask: cool meaning about how many degrees, in which season, at what hour? That question is mine, not the book's.
+In housing we seldom promise by contract, but we can still ask with numbers. According to Ching (*Building Construction Illustrated*, 2008), thermal comfort depends on four factors: air temperature, relative humidity, the temperature of the surfaces around you, and air movement. For indoor air movement the book recommends roughly 0.05 to 0.25 m/s to avoid drafts. The comfort zones in the book are built on surveys of Americans and Canadians, so treat them as a hint. If a designer tells you the house will be cool, you can ask: cool meaning about how many degrees, in which season, at what hour?
 
 ## Question 3: do the residents have control?
 

@@ -13,7 +13,7 @@ tags: ["Frank Lloyd Wright", "Prairie houses", "climate", "Banham", "deep eaves"
 English version of wright-nha-lien-voi-dat. Sources: Banham 1969 ch. 5 and 6; Rasmussen 1959 ch. III.
 -->
 
-This example is mine, not a true story. You walk into a friend's living room on a sticky summer afternoon. Nobody has turned on a fan, yet the room is cool. You sit down on the seat by the window, and it is oddly warm even though the sun is out. You can't say why, only that it feels good.
+You walk into a friend's living room on a sticky summer afternoon. Nobody has turned on a fan, yet the room is cool. You sit down on the seat by the window, and it is oddly warm even though the sun is out. You can't say why, only that it feels good.
 
 Now move the scene to 1908, a suburb of Chicago, where winters bite and summers are hot and damp. The cool room and the warm seat are no longer imaginary, because Banham describes exactly that in a living room Frank Lloyd Wright designed.
 

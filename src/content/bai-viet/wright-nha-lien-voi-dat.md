@@ -16,7 +16,7 @@ tags: ["Frank Lloyd Wright", "nhà thảo nguyên", "khí hậu", "Banham", "má
 (5) Chỗ chưa chắc: Banham ghi nhà Baker năm 1908, các tài liệu về nhà ghi xây năm 1909; Banham nghi hiệu năng nhà Robie vì bộ tản nhiệt sàn có thể không được lắp; ảnh bìa là nhà Robie, không phải nhà Baker (Robie xây 1908 đến 1909 ở Chicago).
 -->
 
-Ví dụ này là của mình, không phải chuyện có thật. Bạn bước vào phòng khách nhà một người bạn vào chiều hè oi ả. Chưa ai bật quạt, vậy mà phòng mát. Bạn ngồi xuống ghế cạnh cửa sổ, và cái ghế ấm một cách lạ lùng dù trời đang nắng. Bạn không hiểu vì sao, chỉ thấy dễ chịu.
+Bạn bước vào phòng khách nhà một người bạn vào chiều hè oi ả. Chưa ai bật quạt, vậy mà phòng mát. Bạn ngồi xuống ghế cạnh cửa sổ, và cái ghế ấm một cách lạ lùng dù trời đang nắng. Bạn không hiểu vì sao, chỉ thấy dễ chịu.
 
 Bây giờ thử đổi cảnh sang năm 1908, một vùng ngoại ô của Chicago, nơi mùa đông lạnh buốt và mùa hè nóng ẩm. Căn phòng mát và ghế ấm ấy không còn là chuyện tưởng tượng, vì Banham mô tả đúng điều đó ở một phòng khách do Frank Lloyd Wright thiết kế.
 

@@ -67,13 +67,13 @@ The best known is the piazza. After 1656 he drew semicircular colonnades around 
 
 ## The Frame That Holds Everything
 
-So what let so many hands make one thing? I think it was the frame Bramante set at the start: the scale, the center, the idea of one perfect shape. Later people did not drop it, but they were allowed to argue with it. Michelangelo gathered it in, Maderno stretched it out, Bernini reached beyond it. This is my own reading; the books do not put it quite this way.
+So what let so many hands make one thing? I think it was the frame Bramante set at the start: the scale, the center, the idea of one perfect shape. Later people did not drop it, but they were allowed to argue with it. Michelangelo gathered it in, Maderno stretched it out, Bernini reached beyond it.
 
 Records played a part too: Fontana's book, the engravings, the wooden models let later people know what earlier ones had thought. But records can also mislead. Dupérac's engraving of 1569 was once taken as Michelangelo's original, when it is not reliable about his intentions.
 
 ## Bringing It Home
 
-I think Vietnamese houses often grow in just this way: a foundation poured for two floors, then a third added when the children grow up. So when you draw the first part, think about the later parts: how much the foundation can carry, whether the stairs have room to connect. That is my own idea, not something the Vatican teaches.
+I think Vietnamese houses often grow in just this way: a foundation poured for two floors, then a third added when the children grow up. So when you draw the first part, think about the later parts: how much the foundation can carry, whether the stairs have room to connect.
 
 Try one thing: take a sheet of paper and draw the house you live in, then write beside each part which generation it belongs to. Do you see any part where someone before you thought ahead for someone after? And if you are the one who adds the next bay, what frame will you leave for the person who comes after you?
 

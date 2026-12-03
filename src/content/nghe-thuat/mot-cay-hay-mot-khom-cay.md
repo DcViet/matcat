@@ -16,7 +16,7 @@ tags: ["cây xanh", "cảnh quan", "vườn", "bố cục", "Hàn Tất Ngạn",
 (5) Chỗ chưa chắc: ảnh bìa mình chọn theo hình thấy được, chưa tra năm vẽ của bản này; số trang của Reid trong bản dịch có thể lệch vài trang so với bản gốc; danh sách cây và khoảng cao trong sách của Hàn là của thập niên 1990, cho khí hậu Việt Nam, nên đối chiếu thực địa.
 -->
 
-Ví dụ mình nghĩ ra cho dễ hình dung. Bạn có một mảnh sân trước nhà, chừng bốn mét mỗi chiều, và vừa mua về một cây ưng ý. Bạn đứng giữa sân, chưa biết nên trồng nó ở đâu. Một mình nó giữa sân thì có vẻ lẻ loi. Ba cây chen nhau thì lại sợ chật. Câu hỏi nghe nhỏ, nhưng người làm vườn chuyên nghiệp cũng hỏi thế: chỗ này hợp một cây đứng riêng hay một khóm?
+Bạn có một mảnh sân trước nhà, chừng bốn mét mỗi chiều, và vừa mua về một cây ưng ý. Bạn đứng giữa sân, chưa biết nên trồng nó ở đâu. Một mình nó giữa sân thì có vẻ lẻ loi. Ba cây chen nhau thì lại sợ chật. Câu hỏi nghe nhỏ, nhưng người làm vườn chuyên nghiệp cũng hỏi thế: chỗ này hợp một cây đứng riêng hay một khóm?
 
 Hai cách trồng này làm hai việc khác nhau, và sách về cảnh quan tách chúng ra khá rõ.
 

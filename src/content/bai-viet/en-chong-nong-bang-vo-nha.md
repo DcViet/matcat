@@ -17,7 +17,7 @@ tags: ["keeping cool", "building shell", "roof", "shading", "tropical house", "c
 (5) Uncertain points: the 86 percent figure and "more than once a week" come from the book file, while another file says "at least weekly"; Khatoco Liberty may come from LiBA or D+A; page numbers in Ching are not checked against the print edition; the louvre and bitumen figures come from European sources; the 35 to 70 percent and 20 to 30 percent figures come from one chapter of a conference volume and may carry OCR errors; the pitched-roof section relies on the explanatory text, not the drawings.
 -->
 
-This example is my own invention, to make the idea easier to picture. Two terraced houses sit side by side, facing the same way and with the same width. The first has a thin concrete roof with no insulation, and a large glass wall on the west that catches the afternoon sun. By three o'clock the living room is as hot as an oven, so the owner runs the air conditioner from noon until bedtime. The second has a deep veranda along its west side, a thick brick wall on the west with a few small windows, and a roof with continuous insulation. Its owner switches the air conditioner on only in the evening.
+Two terraced houses sit side by side, facing the same way and with the same width. The first has a thin concrete roof with no insulation, and a large glass wall on the west that catches the afternoon sun. By three o'clock the living room is as hot as an oven, so the owner runs the air conditioner from noon until bedtime. The second has a deep veranda along its west side, a thick brick wall on the west with a few small windows, and a roof with continuous insulation. Its owner switches the air conditioner on only in the evening.
 
 Both houses use the same kind of machine. The difference is the shell. This piece is about that: keeping cool starts with the roof, the walls, the openings and the shade, and the air conditioner comes last.
 
@@ -37,7 +37,7 @@ Andrew Watts, in *Modern Construction Envelopes* (2nd edition, 2014), describes 
 | Inverted roof | Membrane on the slab, rigid insulation on top of it, then a filter layer and gravel or pavers | The insulation sits over the membrane, which keeps it covered |
 | Planted roof | Soil 50 to 150 mm deep for a light roof, where plants tolerate drought; soil deeper than 150 mm makes a heavy roof that needs automatic irrigation | A heavy roof adds load and needs an irrigation system |
 
-Watts writes for a European climate, so I add one point of my own: dark bitumen absorbs a great deal of heat. In a hot place, I would consider a light-coloured surface or a thicker covering.
+Watts writes for a European climate, so I add one point: dark bitumen absorbs a great deal of heat. In a hot place, I would consider a light-coloured surface or a thicker covering.
 
 Pitched roofs come in two kinds. A cold roof puts the insulation at the ceiling and leaves a ventilated gap under the tiles that opens at the eaves and ridge. A warm roof puts the insulation between the rafters, so the attic can be used. Either way, the insulation must run continuously from wall to roof, because a break becomes a hot spot.
 
@@ -57,7 +57,7 @@ Watts sets a principle for rain: every detail has two lines of defence, so that 
 
 ![Four layers from outside to inside: shade, buffer, insulated shell and room, with the air conditioner last](/images/chong-nong-bang-vo-nha-en.svg)
 
-Moisture is a separate matter. Ching writes that the vapour barrier usually sits on the warm side. By my own reasoning from that passage, a hot and humid house may need it nearer the outside. The book was written for cold climates, so treat this as a question for an engineer, not a conclusion.
+Moisture is a separate matter. Ching writes that the vapour barrier usually sits on the warm side. A hot and humid house may need it nearer the outside. The book was written for cold climates, so treat this as a question for an engineer, not a conclusion.
 
 ## Buffer space: a veranda is a real room
 

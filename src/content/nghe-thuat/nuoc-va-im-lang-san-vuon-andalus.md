@@ -17,7 +17,7 @@ tags: ["nước", "sân vườn", "Alhambra", "Barragán", "im lặng"]
 (5) Chỗ chưa chắc: bài về vườn Alhambra của Ruggles vault ghi là chưa đọc kỹ, nên bài không tả hình dạng hay tiếng nước ở từng sân, chỉ nói điều ghi chú chép; ghi chú không nói đài hay hồ cụ thể ở Sân Mirto hay Sân Sư tử; câu "im lặng cất tiếng" lấy qua trích dẫn bản tiếng Anh, chưa có văn bản gốc của diễn từ; vault ghi chuyến châu Âu là 1924 (một nguồn khác ghi 1920) và triển lãm Paris là 1924 hoặc 1925; luận văn và slide Barragán là tài liệu sinh viên, chỉ bài báo EGA có trích dẫn đầy đủ; ảnh bìa là sân Patio de la Acequia ở Generalife, vault chỉ nhắc tên Generalife chung chung, và ảnh là ngày nay, không phải cảnh thời Nasrid.
 -->
 
-Thử hình dung một cái sân nhỏ vào buổi chiều. Giữa sân có một máng đá, nước rỉ đều từ một cái vòi vào máng. Ngoài ngõ xe máy vẫn chạy, nhưng đứng trong sân bạn nghe tiếng nước trước, tiếng xe lùi ra sau. Sân vẫn ồn như cũ, vậy mà bạn thấy yên hơn. Ví dụ này là của mình. Nó dẫn mình tới một câu nghe tưởng ngược: im lặng cất tiếng.
+Thử hình dung một cái sân nhỏ vào buổi chiều. Giữa sân có một máng đá, nước rỉ đều từ một cái vòi vào máng. Ngoài ngõ xe máy vẫn chạy, nhưng đứng trong sân bạn nghe tiếng nước trước, tiếng xe lùi ra sau. Sân vẫn ồn như cũ, vậy mà bạn thấy yên hơn. Nó dẫn mình tới một câu nghe tưởng ngược: im lặng cất tiếng.
 
 Câu ấy của Luis Barragán. Trong diễn từ nhận giải Pritzker năm 1980, ông nói trong những đài phun của mình, im lặng cất tiếng (bản diễn từ chính thức của giải Pritzker, tiếng Anh, ghi "in my fountains, silence sings"). Màu và bức tường của ông, mình đã viết ở bài [Barragán: bức tường, màu sắc và một khoảng trời trong sân kín](/cong-trinh/barragan-mau-va-anh-sang/). Lần này mình chỉ đi theo dòng nước.
 
@@ -48,7 +48,7 @@ Cả hai nơi đều đưa về cùng một thứ: nước và tường là hai 
 
 Nước của Barragán rất kiệm. Nó gọn trong ba nét: một rãnh, một bể, một dòng chảy, thường đi kèm một bức tường. Trong diễn từ Pritzker, ông nói trong vườn và nhà mình luôn cố giữ lại tiếng thì thầm êm của im lặng ở bên trong, và con người có nhu cầu lẫn nghĩa vụ tạo ra những nơi thanh thản để truyền cảm giác ấy cho người khác.
 
-Mình đọc chỗ này như một phép chia việc. Bức tường chặn phố ở ngoài. Còn khoảng trống mà tường vừa chừa ra thì nước lấp vào, bằng tiếng chảy nhỏ hoặc bằng một mặt phẳng lặng soi trời. Phần chia việc này là ý của mình. Công dụng thì rõ hơn: tiếng nước che bớt tiếng ồn, mặt nước làm mát mắt, và một dòng nước dài có thể kéo thành một trục.
+Mình đọc chỗ này như một phép chia việc. Bức tường chặn phố ở ngoài. Còn khoảng trống mà tường vừa chừa ra thì nước lấp vào, bằng tiếng chảy nhỏ hoặc bằng một mặt phẳng lặng soi trời. Công dụng thì rõ hơn: tiếng nước che bớt tiếng ồn, mặt nước làm mát mắt, và một dòng nước dài có thể kéo thành một trục.
 
 Cách làm ấy khác hẳn Ryōan-ji, cái sân sỏi mình kể ở bài [Ryōan-ji: ba cách đọc một khoảng sân sỏi](/nghe-thuat/ryoan-ji-ba-cach-doc/). Ở đó không có giọt nước nào, sỏi chỉ gợi ra biển. Barragán thì cho nước thật vào, nhưng cho rất ít.
 

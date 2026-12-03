@@ -21,7 +21,7 @@ tags: ["Paxton", "Crystal Palace", "tiền chế", "kính", "bản phác", "Banh
 
 Giả sử bạn cần dặn thợ lát một bức tường gạch dài hai mươi mét. Bạn có hai cách. Cách một là vẽ đủ hai mươi mét, từng viên một. Cách hai là vẽ một viên gạch, một hàng, rồi viết ba chữ "cứ thế lặp lại". Thợ nào cũng hiểu cách hai, và thường làm đúng hơn.
 
-Ví dụ này là của mình, không phải chuyện có thật. Nhưng nó gần với điều một người làm vườn đã làm ở Anh năm 1850, khi ông vẽ trên tờ giấy thấm một công trình mà về sau dài hơn năm trăm mét.
+Nhưng nó gần với điều một người làm vườn đã làm ở Anh năm 1850, khi ông vẽ trên tờ giấy thấm một công trình mà về sau dài hơn năm trăm mét.
 
 ## Người làm vườn ngồi trong phòng họp
 

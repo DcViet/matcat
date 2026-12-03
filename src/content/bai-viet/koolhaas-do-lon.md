@@ -18,7 +18,7 @@ tags: ["Rem Koolhaas", "Bigness", "đô thị", "mặt tiền", "lý thuyết ki
 
 Một chiều thứ bảy, bạn chạy xe xuống hầm một trung tâm thương mại lớn. Gửi xe xong, bạn theo thang cuốn lên siêu thị, ghé hiệu sách, ăn tối ở tầng bốn, rồi xem một suất phim ở tầng năm. Ba tiếng sau quay lại hầm, dắt xe lên dốc, bạn mới hay ngoài đường vừa mưa một trận to...
 
-Cảnh này mình nghĩ ra để làm ví dụ, không phải một kỷ niệm. Nhưng chắc bạn cũng từng đứng bên kia đường nhìn một tòa nhà như thế: mấy mảng tường kín, vài tấm biển. Rạp phim nằm đâu, siêu thị nằm đâu, đứng ngoài thì chịu, không đoán nổi. Kiến trúc sư Rem Koolhaas có một chữ cho những tòa nhà kiểu này: *Bigness*, mình tạm gọi là Độ lớn.
+Nhưng chắc bạn cũng từng đứng bên kia đường nhìn một tòa nhà như thế: mấy mảng tường kín, vài tấm biển. Rạp phim nằm đâu, siêu thị nằm đâu, đứng ngoài thì chịu, không đoán nổi. Kiến trúc sư Rem Koolhaas có một chữ cho những tòa nhà kiểu này: *Bigness*, mình tạm gọi là Độ lớn.
 
 ## Chữ ấy từ đâu ra
 
@@ -30,7 +30,7 @@ Mình xin nói trước cách bài này đọc ý ấy: qua một bộ 13 slide 
 
 Theo bộ slide, Độ lớn là tình trạng của một công trình to đến mức nó không còn thuộc về một kiểu phố xá nào nữa. Giỏi lắm thì nó chịu đựng những gì ở quanh mình, còn không thì nó lờ hẳn đi.
 
-Mình hiểu câu ấy như sau, và đây là cách hiểu riêng của mình. Một căn nhà phố cỡ thường là một mảnh của dãy phố: nó cao ngang hàng xóm, cửa mở ra vỉa hè, người trong nhà bước một bước là ra tới đường. Nhiều căn như thế đứng cạnh nhau thì thành phố. Một tòa nhà chiếm trọn cả ô đất thì khác hẳn: nó có hầm xe riêng, lối đi riêng, có cả một cái "quảng trường" riêng trong lòng. Thứ đời sống mà ở bài [Người đến nơi có người](/bai-viet/nguoi-den-noi-co-nguoi/) mình kể là vẫn diễn ra trên vỉa hè, giờ dọn hết vào trong nhà. Con phố bên ngoài chỉ còn là đường cho xe chạy tới.
+Mình hiểu câu ấy như sau. Một căn nhà phố cỡ thường là một mảnh của dãy phố: nó cao ngang hàng xóm, cửa mở ra vỉa hè, người trong nhà bước một bước là ra tới đường. Nhiều căn như thế đứng cạnh nhau thì thành phố. Một tòa nhà chiếm trọn cả ô đất thì khác hẳn: nó có hầm xe riêng, lối đi riêng, có cả một cái "quảng trường" riêng trong lòng. Thứ đời sống mà ở bài [Người đến nơi có người](/bai-viet/nguoi-den-noi-co-nguoi/) mình kể là vẫn diễn ra trên vỉa hè, giờ dọn hết vào trong nhà. Con phố bên ngoài chỉ còn là đường cho xe chạy tới.
 
 ![Hai hình ý niệm đặt cạnh nhau trên cùng một mặt phố: bên trái là năm căn nhà phố nhỏ, căn nào cũng có cửa mở ra vỉa hè; bên phải là một khối nhà rất lớn chỉ có một cửa, bên trong là những ô nét đứt đánh dấu hỏi](/images/koolhaas-do-lon.svg)
 
@@ -47,8 +47,6 @@ Chỗ này làm mình nhớ tới cái nhà che trang trí mà mình đã kể �
 | Với dãy phố | Là một mảnh của phố | Đứng riêng; giỏi lắm thì chịu đựng xung quanh |
 | Mặt tiền | Cho ta đoán được bên trong | Tách khỏi bên trong |
 | Đời sống chung | Ở vỉa hè, trước cửa | Dọn vào trong lòng nhà |
-
-Hàng cuối là phần mình thêm vào.
 
 ## Một tình trạng gần như chưa ai nghĩ hộ
 
@@ -70,7 +68,7 @@ Chỗ ngờ đầu tiên nằm ở nguồn. Slide sinh viên thì ít chữ, vi�
 
 Chỗ ngờ thứ hai là cái ngưỡng. To bao nhiêu thì thành Độ lớn? Bộ slide không cho một con số nào. Chính hai bạn sinh viên cũng lúng túng: họ hỏi một căn nhà bán sẵn khổng lồ ở ngoại ô có phải là Bigness không, rồi để ngỏ câu hỏi ấy.
 
-Chỗ thứ ba là của riêng mình. Câu "giỏi lắm thì chịu đựng bối cảnh" rất dễ thành cái cớ cho người làm nhà lớn khỏi phải nghĩ tới hàng xóm. Tòa nhà to tới đâu thì chân nó vẫn chạm vỉa hè, và người đi bộ vẫn phải đi vòng quanh nó mỗi ngày.
+Chỗ thứ ba là câu "giỏi lắm thì chịu đựng bối cảnh" rất dễ thành cái cớ cho người làm nhà lớn khỏi phải nghĩ tới hàng xóm. Tòa nhà to tới đâu thì chân nó vẫn chạm vỉa hè, và người đi bộ vẫn phải đi vòng quanh nó mỗi ngày.
 
 ## Thử với một tòa nhà lớn gần bạn
 

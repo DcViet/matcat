@@ -16,7 +16,7 @@ tags: ["Bauhaus", "Hannes Meyer", "nhà ở tối thiểu", "phong cách", "ch�
 (5) Chỗ chưa chắc: bản chữ của tạp chí nhiều chỗ đọc khó (nhất là phần của Märten), nên chỉ dùng ở mức ý chung; năm sinh và các công trình Bernau, Törten của Meyer lấy từ tra cứu trên web (Bauhaus Kooperation, Wikipedia, UNESCO); nguồn khác nhau về việc ai cách chức Meyer (thành phố Dessau hay chính quyền bang), nên bài chỉ nói ông rời ghế vào tháng 8/1930.
 -->
 
-Ví dụ này của mình, không phải kỷ niệm có thật. Bạn vào một cửa hàng đồ nội thất, thấy tấm biển "phong cách Bauhaus" treo trên một chiếc ghế ống thép và một cái đèn tròn. Người bán nói rất chắc: Bauhaus là đường thẳng, khối vuông, màu trắng và kim loại.
+Bạn vào một cửa hàng đồ nội thất, thấy tấm biển "phong cách Bauhaus" treo trên một chiếc ghế ống thép và một cái đèn tròn. Người bán nói rất chắc: Bauhaus là đường thẳng, khối vuông, màu trắng và kim loại.
 
 Nếu người đứng đầu trường Bauhaus năm 1929 nghe câu ấy, chắc ông sẽ khó chịu. Trong số đầu năm đó của tạp chí *Bauhaus*, ông viết thẳng: họ không đi tìm một phong cách Bauhaus, cũng không chạy theo mốt Bauhaus.
 

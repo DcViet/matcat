@@ -31,7 +31,7 @@ The reason is practical: they cannot test a building at full size, so something 
 
 ![The six functions of a sketch after Smith: record, explore, design, communicate, visualize, evaluate](/images/ve-de-thay-sau-chuc-nang-en.svg)
 
-Smith lists six functions. The short glosses below are mine:
+Smith lists six functions. A short gloss for each:
 
 - **Record:** draw to hold on to something you just saw, like a travel sketchbook.
 - **Explore:** draw to find out what you are thinking, before you know how it will turn out.

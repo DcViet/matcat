@@ -18,7 +18,7 @@ tags: ["Adolf Loos", "trang trí", "Raumplan", "Hiện đại", "tối giản"]
 
 Bạn thử nghĩ tới một chiếc hộp gỗ đựng trà, loại không có hoa văn gì, chỉ một khối gỗ nhẵn và cái nắp. Cầm lên thì thấy bình thường. Mở nắp ra mới thấy lớp lụa lót bên trong, màu đỏ sẫm, mềm tay.
 
-Ví dụ này của mình, không phải một món đồ có thật. Nhưng nó gần với điều một kiến trúc sư người Áo đã làm với cả ngôi nhà, cách đây hơn một thế kỷ: ngoài thì để trơn, trong thì chăm chút. Ông tên là Adolf Loos.
+Nhưng nó gần với điều một kiến trúc sư người Áo đã làm với cả ngôi nhà, cách đây hơn một thế kỷ: ngoài thì để trơn, trong thì chăm chút. Ông tên là Adolf Loos.
 
 ## Một bài nói về hình xăm
 
@@ -62,7 +62,7 @@ Chuyện này nối với bài [Cả hai, chứ đừng chọn một](/bai-viet/
 
 ## Mang về nhà mình
 
-Phần này là ý riêng của mình, không có trong sách. Nhà phố ở ta thường chỉ có một mặt tiền, hai bên dính hàng xóm, nên mặt tiền hay bị đòi gánh quá nhiều thứ: khoe giàu, khoe gu, khoe cả nhà đang ở tầng mấy. Cách của Loos cho một hướng khác: để mặt tiền nói ít thôi, rồi đổ sức vào chỗ người ta chạm và ở, như tay nắm cửa, mặt bàn, cầu thang, độ cao trần phòng khách.
+Nhà phố ở ta thường chỉ có một mặt tiền, hai bên dính hàng xóm, nên mặt tiền hay bị đòi gánh quá nhiều thứ: khoe giàu, khoe gu, khoe cả nhà đang ở tầng mấy. Cách của Loos cho một hướng khác: để mặt tiền nói ít thôi, rồi đổ sức vào chỗ người ta chạm và ở, như tay nắm cửa, mặt bàn, cầu thang, độ cao trần phòng khách.
 
 Có điều, cũng đừng hiểu Loos thành "tối giản là đẹp". Ông không bỏ sự phong phú đi, ông dời nó vào trong. Một ngôi nhà trắng trơn mà trong cũng trống thì chỉ là cái hộp.
 

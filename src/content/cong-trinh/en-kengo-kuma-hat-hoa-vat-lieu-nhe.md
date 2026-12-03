@@ -20,7 +20,7 @@ tags: ["Kengo Kuma", "particlization", "anti-object", "materials", "bamboo", "st
 (5) Uncertain: the notes give the Stone Museum stone strips as 40 x 150 mm but the mock-up test as 40 x 15 mm, 1.5 m long, which may be an OCR copying error, so the piece uses only 40 x 150 mm; the cover photo is identified as the Great (Bamboo) Wall from the Commons file name and the vault description (whole bamboo, tea room set in a water basin), with no other source to check against; the year of the second book appears only in the note title; the vault has no maintenance data for wood, stone or bamboo; both monographs are sympathetic to Kuma.
 -->
 
-Here is an example of mine, not a memory. On a summer noon you hang a bamboo blind in the window. The room does not go dark, and it is no longer glaring. The sun is cut into thin stripes, the breeze still comes through, and from inside the street shows up faintly behind the slats. The blind does not shut out the world. It just filters it.
+On a summer noon you hang a bamboo blind in the window. The room does not go dark, and it is no longer glaring. The sun is cut into thin stripes, the breeze still comes through, and from inside the street shows up faintly behind the slats. The blind does not shut out the world. It just filters it.
 
 Now picture a whole house made that way, and you have most of what Kengo Kuma is after.
 
@@ -44,7 +44,7 @@ The original word is *particlization*. According to Bognar, Kuma realized it whi
 
 ![Conceptual diagram comparing a solid mass that blocks all light with the same volume divided into vertical slats that let light through the gaps](/images/kengo-kuma-hat-hoa-vat-lieu-nhe-en.svg)
 
-What I like about this idea is that the order of thinking runs against habit. We usually think of form first and material second. For Kuma the "particle" decides the building: you choose the material and the size of the grain by the setting, by how far away people stand, by how fast they pass. The overall shape comes later. He also cites Hiroshige's ukiyo-e prints, where nature is built from layers of particles, as the opposite pole to [Le Corbusier](/en/bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi/)'s concrete mass set against nature. The diagram above is my own drawing to make this easier to picture. It is not a drawing of any actual building.
+What I like about this idea is that the order of thinking runs against habit. We usually think of form first and material second. For Kuma the "particle" decides the building: you choose the material and the size of the grain by the setting, by how far away people stand, by how fast they pass. The overall shape comes later. He also cites Hiroshige's ukiyo-e prints, where nature is built from layers of particles, as the opposite pole to [Le Corbusier](/en/bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi/)'s concrete mass set against nature. Illustrative drawing, not an actual drawing of the building. It is not a drawing of any actual building.
 
 ## Heavy stone becomes a filter
 

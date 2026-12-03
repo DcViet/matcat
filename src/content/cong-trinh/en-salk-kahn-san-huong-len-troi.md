@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Think of a kitchen and a living room in your own house. The kitchen has pots, a chimney, wires, a gas tank, and everything in it has to be measured and calculated. The living room is different: you sit and talk, and nothing there can be measured. The two places ask for different ways of thinking, yet every house has to put them side by side.
 
-This example is mine, not a memory. It is much smaller, but it sits close to the problem Louis Kahn faced at the Salk Institute, a biological research institute on a bluff above the Pacific in La Jolla, California, built between about 1959 and 1965.
+It is much smaller, but it sits close to the problem Louis Kahn faced at the Salk Institute, a biological research institute on a bluff above the Pacific in La Jolla, California, built between about 1959 and 1965.
 
 ## A Scientist Who Wanted to Invite Picasso
 
@@ -56,7 +56,7 @@ The plaza was finally paved in travertine. Kahn wanted slate, but slate cost mor
 
 Kahn said he had been "tied up" by the idea of a garden for years, and Barragán was the one who untied him. In his Boston talk of 1966 (*Essential Texts*, p. 197) he mentions Barragán's plaza. According to the same Lorenzo article, a water channel of more than 60 meters running toward the sea was already in Kahn's sketches, and Barragán trimmed it down to a single line. The author argues that this scheme was "more Kahn" than Kahn himself had imagined, and that Kahn accepted it immediately. Barragán was paid a consultant's fee like any other expert. Kahn also once remarked that Barragán's garden had only one small tap and yet felt "immense."
 
-Here is how I read it, and this is my own idea, not the books': the empty courtyard is a shared resting place for the two worlds. On one side are pipes, steel, measurement. On the other are teak, desks, the sea. In between there is only stone, water and sky, so neither side crowds the other.
+Here is how I read it: the empty courtyard is a shared resting place for the two worlds. On one side are pipes, steel, measurement. On the other are teak, desks, the sea. In between there is only stone, water and sky, so neither side crowds the other.
 
 ## Two Ways of Using Emptiness
 

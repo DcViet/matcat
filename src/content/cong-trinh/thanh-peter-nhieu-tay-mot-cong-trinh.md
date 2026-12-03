@@ -21,7 +21,7 @@ tags: ["Saint Peter's", "Vatican", "Bramante", "Michelangelo", "Bernini", "Phụ
 
 Thử hình dung một ngôi nhà tổ ở quê. Ông nội đổ móng và dựng gian giữa, rồi mất khi mái còn lợp dở. Con trai tiếp tục, nhưng muốn bỏ cái hiên rộng ông để lại cho đỡ tốn. Đến đời cháu, nhà đông người, phải nối dài thêm một gian. Cuối cùng ngôi nhà vẫn đứng đó, vẫn là một ngôi nhà, dù chẳng ai trong ba người từng cùng ngồi lại vẽ nó.
 
-Ví dụ này của mình, không phải một kỷ niệm. Nhưng nó là cỡ nhỏ của chuyện xảy ra ở Vatican, nơi đền thờ Thánh Peter mất hơn một trăm hai mươi năm mới xong.
+Nhưng nó là cỡ nhỏ của chuyện xảy ra ở Vatican, nơi đền thờ Thánh Peter mất hơn một trăm hai mươi năm mới xong.
 
 ## Một lần đặt móng, hơn một trăm năm xây
 
@@ -72,7 +72,7 @@ Ghi chép cũng góp một phần: sách của Fontana, các bản khắc, nhữ
 
 ## Mang về nhà mình
 
-Mình nghĩ nhà Việt cũng hay lớn lên theo kiểu ấy: đổ móng cho hai tầng, rồi thêm tầng ba khi con cái lớn. Vì vậy khi vẽ phần đầu, nên nghĩ cho phần sau: móng chịu được bao nhiêu, cầu thang còn chỗ nối không. Đây là ý riêng của mình, không phải điều Vatican dạy.
+Mình nghĩ nhà Việt cũng hay lớn lên theo kiểu ấy: đổ móng cho hai tầng, rồi thêm tầng ba khi con cái lớn. Vì vậy khi vẽ phần đầu, nên nghĩ cho phần sau: móng chịu được bao nhiêu, cầu thang còn chỗ nối không.
 
 Thử một việc nhé: lấy tờ giấy và vẽ lại ngôi nhà bạn đang ở, rồi ghi bên cạnh từng phần là của đời nào. Có phần nào bạn thấy người trước đã nghĩ trước cho người sau không? Và nếu sau này bạn là người thêm một gian, bạn sẽ để lại cái khung gì cho người đến sau?
 

@@ -21,7 +21,7 @@ tags: ["Bedok Court", "Singapore", "kampong", "không gian bán mở", "nhà ở
 
 Thử hình dung một chiều tan làm. Bạn ra khỏi thang máy ở tầng 12 rồi đi dọc hành lang. Trước cửa nhà bạn có một khoảng nửa trong nửa ngoài, đặt cái ghế và hai chậu cây. Cách vài bước, hàng xóm cũng ngồi ở khoảng tương tự trước cửa nhà họ, và gật đầu chào bạn.
 
-Cảnh này mình nghĩ ra để làm ví dụ, không phải kỷ niệm. Nhưng nó gần với điều một kiến trúc sư Singapore muốn làm từ hơn bốn mươi năm trước. Cheng Jian Fenn, ở hãng Design Link Architects, thiết kế Bedok Court năm 1982 và công trình xong năm 1985. Đó là 280 căn hộ trong ba khối cao từ 4 đến 20 tầng, trên khu đất 3,4 ha ở Bedok. Ông lấy cảm hứng từ những ngôi làng kampong của Singapore, và hãng của ông tóm ý tưởng ấy trong một câu: "landed living in the sky", tức sống như nhà có đất mà ở trên cao.
+Nhưng nó gần với điều một kiến trúc sư Singapore muốn làm từ hơn bốn mươi năm trước. Cheng Jian Fenn, ở hãng Design Link Architects, thiết kế Bedok Court năm 1982 và công trình xong năm 1985. Đó là 280 căn hộ trong ba khối cao từ 4 đến 20 tầng, trên khu đất 3,4 ha ở Bedok. Ông lấy cảm hứng từ những ngôi làng kampong của Singapore, và hãng của ông tóm ý tưởng ấy trong một câu: "landed living in the sky", tức sống như nhà có đất mà ở trên cao.
 
 Ảnh bìa là một ngôi nhà ở Kampong Lorong Buangkok, một ngôi làng kampong còn sót lại ở Singapore, với cái hiên rộng có mái mở ra đường làng. Ở Bedok Court, cái hiên ấy được kéo lên từng tầng.
 

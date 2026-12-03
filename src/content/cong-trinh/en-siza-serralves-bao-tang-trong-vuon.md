@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 
 Say your grandparents left you a garden, and in it stands an old house the whole family loves. Now you need to build another one for your own household. Where would you put it? Most people think of the best spot right away: close to the old house, on the axis of the driveway, facing the main lawn. Then the building is finished and the garden turns out to be the leftover space between two houses.
 
-This example is mine, not a memory. But Álvaro Siza once faced the same problem in Porto, only much bigger: building a museum of nearly 12,700 square meters in a garden that had belonged to someone else for a long time.
+But Álvaro Siza once faced the same problem in Porto, only much bigger: building a museum of nearly 12,700 square meters in a garden that had belonged to someone else for a long time.
 
 ## The garden came first, the museum later
 
@@ -56,13 +56,13 @@ Where does Siza stand? In a short text from February 1988, he wanted museum ligh
 
 Serralves holds on to both ideas. Bernardo Pinto de Almeida (pp. 73 to 74) compares the museum to a filter and a crystal: it is not neutral, it trains the eye to look with discipline, and not every work placed in it will suit it. Henriques da Silva reports that artists and curators working here feel as intimate as at home.
 
-I understand that word "home" through a few numbers. The museum has 14 galleries on three floors, with the lowest ceiling at 2.88 meters and the highest at 9.50. The floors are oak and marble, the walls white-painted plaster. In the central galleries, daylight comes down softly through openings cut into the ceiling; some rooms instead open a tall window onto the garden. A house works the same way: the living room is not the same height as the bedroom, and the reading corner is not as bright as the kitchen. This is my own reading. Kahn at [Kimbell](/en/cong-trinh/kimbell-kahn/) went another way: one kind of vault repeated for every room.
+I understand that word "home" through a few numbers. The museum has 14 galleries on three floors, with the lowest ceiling at 2.88 meters and the highest at 9.50. The floors are oak and marble, the walls white-painted plaster. In the central galleries, daylight comes down softly through openings cut into the ceiling; some rooms instead open a tall window onto the garden. A house works the same way: the living room is not the same height as the bedroom, and the reading corner is not as bright as the kitchen. Kahn at [Kimbell](/en/cong-trinh/kimbell-kahn/) went another way: one kind of vault repeated for every room.
 
 It is also worth remembering that all three authors of the book were close to the Serralves Foundation, so their tone leans toward praise.
 
 ## Three things to take home if you are about to add on
 
-From Serralves I draw three points, and these are my own:
+From Serralves I draw three points:
 
 - **Pick the least precious piece of land.** Siza took the vegetable garden and left the main garden in front of the villa alone. On your own plot, the most beautiful spot should stay empty.
 - **Do not make the new house face off against the old one.** The two houses at Serralves cannot see each other, so neither becomes a backdrop for the other. [Scarpa at Castelvecchio](/en/cong-trinh/scarpa-castelvecchio-cai-moi-canh-cai-cu/) did the opposite: he put the new right against the old and left the joint showing.

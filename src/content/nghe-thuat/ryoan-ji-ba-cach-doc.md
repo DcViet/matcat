@@ -20,7 +20,7 @@ tags: ["vườn khô", "kare-sansui", "Ryōan-ji", "nghệ thuật Nhật Bản"
 
 Thử ngồi xuống ở hiên một ngôi chùa Nhật, nhìn ra một khoảng sân phẳng rải sỏi trắng. Sỏi được cào thành những đường song song, trên đó có mười lăm tảng đá nằm rải rác. Không có cây, không có nước. Có thể lúc đầu bạn thấy gần như chẳng có gì. Ngồi thêm một lúc, mỗi người bắt đầu thấy một thứ khác: người thấy biển, người thấy núi, người chỉ thấy một khoảng lặng.
 
-Cảnh này mình hình dung từ ảnh và từ sách, không phải một kỷ niệm. Nhưng đó đúng là điều các sách về vườn Nhật cứ nhắc lại: một sân nhỏ mà không ai thống nhất được nó nói gì.
+Nhưng đó đúng là điều các sách về vườn Nhật cứ nhắc lại: một sân nhỏ mà không ai thống nhất được nó nói gì.
 
 ## Một sân sỏi, mười lăm tảng đá
 
@@ -48,7 +48,7 @@ Nitschke dùng ba khu vườn để cho thấy vườn khô có thể khác nhau
 | Daisen-in | Vườn ôm quanh bốn phía gian chính. Núi Horai làm bằng cây trà cắt, "suối" sỏi trắng đổ thác, hai "con sông" chảy qua đá hình thuyền báu và đá hình rùa ngược dòng, cuối cùng là biển sỏi trắng với hai nón sỏi và một cây Bồ đề | Đọc như một câu chuyện, từ Đông Bắc xuống Tây Nam, giống dòng đời |
 | Shinju-an | Một dải rêu với mười lăm tảng đá dọc theo trục hơi cong, hàng rào xén thay cho tường, tỉ lệ 7:5:3 | Khiêm tốn, như những nốt nhạc đặt trên khung kiến trúc |
 
-Cả ba vườn đều chỉ dùng đá và sỏi, mà mỗi vườn nói một kiểu: một chỗ để trống cho mình tự nghĩ, một chỗ kể chuyện, một chỗ nói nhỏ. Cách gom này là của mình.
+Cả ba vườn đều chỉ dùng đá và sỏi, mà mỗi vườn nói một kiểu: một chỗ để trống cho mình tự nghĩ, một chỗ kể chuyện, một chỗ nói nhỏ.
 
 ## Khoảng trống cũng là một vẻ đẹp
 

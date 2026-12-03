@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the period "early 17th to late 18th century" and the date "around 1713" for Stowe come from a scanned text of Han's book and may be wrong; the notes tie the English garden to the bourgeoisie and Romanticism, which is Han's interpretation; the notes do not say who designed the garden in the cover photo, and the name Stourhead and the years 1741-65 appear only in the note on the school; the cover description is what I see in the photo; the notes do not say what Repton or Kent did at any particular garden.
 -->
 
-This example is mine, not a memory. You stand at the gate of a garden and raise both hands to make a rectangular frame. Inside it: a lawn, a big tree on the left, and a hillside far off. You walk a few dozen steps, round a bend, and raise the frame again. Now it holds a lake and a small temple. Each time you raise it, you get a different picture, and none repeats another.
+You stand at the gate of a garden and raise both hands to make a rectangular frame. Inside it: a lawn, a big tree on the left, and a hillside far off. You walk a few dozen steps, round a bend, and raise the frame again. Now it holds a lake and a small temple. Each time you raise it, you get a different picture, and none repeats another.
 
 The style that my sources call the English landscape garden aims at exactly that feeling. Its makers did not build one painting for you to admire from a distance. They built a whole series of paintings, and let the path lead you through them.
 
@@ -48,7 +48,7 @@ The division makes sense to a painter. Nobody can move a far hill, while the ban
 
 Han writes that the followers of Capability Brown added water with many small bays. The lake here is a brushstroke: it reflects the sky, separates the near layer from the far one, and when it curves along its banks, the line of sight curves with it.
 
-In another chapter Han lists a few tricks for making water and space look deeper than they are (pp. 88–98). Plant trees taller on the near bank than on the far one and the water seems deeper. Hide part of a channel with a hill or a building and the lake looks wider. Islands and strips of planting that screen the shore make the water seem longer. Cool colors fade more with distance than warm ones, so ending a view in a cool color makes it look deeper. Han states these for landscape design in general, not for English gardens in particular. Putting them next to Kent's three layers is my own idea, but they fit well: both are ways to make a limited piece of land feel deep.
+In another chapter Han lists a few tricks for making water and space look deeper than they are (pp. 88–98). Plant trees taller on the near bank than on the far one and the water seems deeper. Hide part of a channel with a hill or a building and the lake looks wider. Islands and strips of planting that screen the shore make the water seem longer. Cool colors fade more with distance than warm ones, so ending a view in a cool color makes it look deeper. Han states these for landscape design in general, not for English gardens in particular. Put next to Kent's three layers, they fit well: both are ways to make a limited piece of land feel deep.
 
 ## Walking, Not Standing
 

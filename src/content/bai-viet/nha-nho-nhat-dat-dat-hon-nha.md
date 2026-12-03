@@ -16,7 +16,7 @@ tags: ["nhà nhỏ", "nhà ở Nhật", "cầu thang", "nhà phố", "Hildner"]
 (5) Chỗ chưa chắc: số 25 năm là số sách dẫn, không phải thống kê mình kiểm; kích thước lô 4,2 x 4,2 m của Final Wooden House và 3,5 x 14 m của Sumiyoshi là số trong sách, tài liệu khác cho số hơi khác (tra web: Final Wooden House khu đất 89,3 m2, diện tích xây 15,13 m2; Sumiyoshi lô 57 m2); tên kiến trúc sư và năm lấy theo bản trích sách; ảnh bìa là một nhà ở Tokyo bất kỳ, không phải nhà nào trong bài.
 -->
 
-Ví dụ này mình tự nghĩ ra. Một cặp vợ chồng mua được mảnh đất bốn mét rưỡi bề ngang ở một khu đông dân. Họ ngồi với kiến trúc sư và hỏi câu quen thuộc: "Nhà này ở được bao lâu?" Ở nhiều nơi, người ta mong câu trả lời là "ba, bốn đời". Ở Nhật thì câu trả lời thật hơn nhiều, và nó đổi cả cách người ta làm nhà.
+Một cặp vợ chồng mua được mảnh đất bốn mét rưỡi bề ngang ở một khu đông dân. Họ ngồi với kiến trúc sư và hỏi câu quen thuộc: "Nhà này ở được bao lâu?" Ở nhiều nơi, người ta mong câu trả lời là "ba, bốn đời". Ở Nhật thì câu trả lời thật hơn nhiều, và nó đổi cả cách người ta làm nhà.
 
 Trong cuốn *Small Houses: Contemporary Japanese Dwellings* (Claudia Hildner, 2011), phần giới thiệu và tiểu luận của Ulf Meyer nói rằng nhà ở Nhật trung bình chỉ thọ khoảng 25 năm rồi bị phá để xây lại. Giá trị thật nằm ở lô đất (tr. 7 đến 13). Nghe thì phũ phàng, nhưng hệ quả lại thú vị: khách hàng không coi nhà là thứ phải giữ mãi, nên họ dám chấp nhận một thứ lạ.
 

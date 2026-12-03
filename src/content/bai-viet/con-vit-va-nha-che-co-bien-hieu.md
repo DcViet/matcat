@@ -18,7 +18,7 @@ tags: ["Venturi", "Scott Brown", "biểu tượng", "biển hiệu", "Learning f
 
 Thử hình dung bạn đang chạy xe máy trên một đoạn quốc lộ... Từ xa vài trăm mét, bạn đã đọc được hai chữ CƠM GÀ đỏ chót trên một tấm biển cao gấp đôi mái quán. Cái quán thì chỉ là một dãy nhà tôn thấp nép phía sau. Chạy thêm một quãng, bên kia đường hiện ra một quán cà phê đắp thành hình cái ấm trà khổng lồ. Quán này chẳng cần treo biển, vì cả cái nhà đã là tấm biển rồi.
 
-Cảnh này mình nghĩ ra để làm ví dụ, không phải một kỷ niệm. Nhưng hai cái quán ấy ứng đúng vào hai cái tên mà [Robert Venturi](/bai-viet/venturi-ca-hai-va/), Denise Scott Brown và Steven Izenour đặt ra trong cuốn *Learning from Las Vegas* (1972): con vịt, và nhà che trang trí.
+Nhưng hai cái quán ấy ứng đúng vào hai cái tên mà [Robert Venturi](/bai-viet/venturi-ca-hai-va/), Denise Scott Brown và Steven Izenour đặt ra trong cuốn *Learning from Las Vegas* (1972): con vịt, và nhà che trang trí.
 
 ## Hai cách để một ngôi nhà lên tiếng
 
@@ -37,9 +37,9 @@ Ba tác giả nói rõ là cả hai cách đều được. Nhà thờ Chartres v
 | Biểu tượng nằm ở đâu | Ở chính hình khối của ngôi nhà | Ở tấm biển và mặt tiền gắn bên ngoài |
 | Bên trong ra sao | Phải uốn theo cái hình | Cứ vuông vức, tiện cho việc sử dụng |
 | Ví dụ trong sách | The Long Island Duckling, quán hamburger hình ổ bánh | Palazzo Farnese, Guild House |
-| Ví dụ mình nghĩ ra | Quán cà phê hình ấm trà | Nhà ống treo biển kín tầng hai |
+| Ví dụ ở ta | Quán cà phê hình ấm trà | Nhà ống treo biển kín tầng hai |
 
-Hàng cuối của bảng là của mình. Phố mình có sẵn rất nhiều nhà che: nhà ống nào mở tiệm cũng giống nhau ở phần xây, và người ta nhận ra tiệm thuốc nhờ chữ thập xanh trên biển chứ đâu phải nhờ hình dáng căn nhà.
+Phố mình có sẵn rất nhiều nhà che: nhà ống nào mở tiệm cũng giống nhau ở phần xây, và người ta nhận ra tiệm thuốc nhờ chữ thập xanh trên biển chứ đâu phải nhờ hình dáng căn nhà.
 
 ## Biển lớn, nhà nhỏ
 
@@ -49,7 +49,7 @@ Thế là tấm biển phải cao, phải to và quay về phía xe đang tới,
 
 Chuyện tiền bạc cũng đi theo. Sách có hình ảnh "quán 10.000 đô la với biển 100.000 đô la": làm biển rẻ hơn uốn cả ngôi nhà.
 
-Đặt cạnh bài [Người đến nơi có người](/bai-viet/nguoi-den-noi-co-nguoi/) thì thấy hai cuốn sách đứng ở hai đầu của cùng một cây thước. Jan Gehl đo con phố bằng bước chân nên để ý đến chiếc ghế, nhóm Venturi đo bằng tốc độ xe nên thấy tấm biển. Chỗ nối này là của mình.
+Đặt cạnh bài [Người đến nơi có người](/bai-viet/nguoi-den-noi-co-nguoi/) thì thấy hai cuốn sách đứng ở hai đầu của cùng một cây thước. Jan Gehl đo con phố bằng bước chân nên để ý đến chiếc ghế, nhóm Venturi đo bằng tốc độ xe nên thấy tấm biển.
 
 ## Con vịt nấp trong kiến trúc Hiện đại
 

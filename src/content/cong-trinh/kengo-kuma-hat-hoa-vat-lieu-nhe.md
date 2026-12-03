@@ -19,7 +19,7 @@ tags: ["Kengo Kuma", "hạt hóa", "kiến trúc xóa", "vật liệu", "tre", "
 (5) Chỗ chưa chắc: ghi chú ghi thanh đá ở Stone Museum là 40 × 150 mm nhưng phần thử mock-up lại ghi 40 × 15 mm dài 1,5 m, có thể là chép nhầm từ bản OCR nên bài chỉ dùng số 40 × 150 mm; ảnh bìa nhận ra là Great (Bamboo) Wall dựa vào tên tệp Commons và mô tả trong ghi chú (tre nguyên dạng, trà thất đặt trong bể nước), mình không có nguồn nào khác đối chiếu; năm xuất bản cuốn thứ hai chỉ có trong tên ghi chú; vault không có số liệu bảo trì lam gỗ, đá hay tre; cả hai chuyên khảo đều thiện cảm với Kuma.
 -->
 
-Ví dụ này của mình, không phải kỷ niệm. Giữa trưa hè, bạn treo một tấm mành tre ở cửa sổ. Căn phòng không tối hẳn, cũng không còn chói. Nắng bị chia thành từng vạch mảnh, gió vẫn lùa qua, và nhìn từ trong ra, phố hiện lên lờ mờ sau những nan tre. Tấm mành không chặn thế giới ngoài kia, nó chỉ lọc bớt đi.
+Giữa trưa hè, bạn treo một tấm mành tre ở cửa sổ. Căn phòng không tối hẳn, cũng không còn chói. Nắng bị chia thành từng vạch mảnh, gió vẫn lùa qua, và nhìn từ trong ra, phố hiện lên lờ mờ sau những nan tre. Tấm mành không chặn thế giới ngoài kia, nó chỉ lọc bớt đi.
 
 Nếu bạn hình dung cả một ngôi nhà làm theo cách ấy, bạn đã hiểu gần hết điều Kengo Kuma theo đuổi.
 

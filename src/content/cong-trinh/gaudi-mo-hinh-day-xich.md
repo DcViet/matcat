@@ -21,7 +21,7 @@ tags: ["Gaudí", "mô hình dây xích", "vòm", "kết cấu", "phác thảo"]
 
 Cầm hai đầu một sợi dây chuyền, để nó tự võng xuống giữa hai tay. Bạn không cần vẽ gì cả, đường cong ấy vẫn tự hiện ra, và lần nào cũng thế. Giờ lật ngược nó lại trong đầu: cái võng thành một vòm dựng đứng.
 
-Ví dụ này là của mình, không phải kỷ niệm của ai. Nhưng nó gần với một cách làm có thật của Antoni Gaudí, người chịu nhờ một sợi dây tìm giúp hình vòm thay vì tự vẽ rồi đoán xem vòm ấy có đứng được không.
+Nhưng nó gần với một cách làm có thật của Antoni Gaudí, người chịu nhờ một sợi dây tìm giúp hình vòm thay vì tự vẽ rồi đoán xem vòm ấy có đứng được không.
 
 ## Treo dây, thả quả cân
 
@@ -33,7 +33,7 @@ Xưởng của ông ở tầng hầm Sagrada Familia, cũng theo Smith, chứa m
 
 ## Vì sao dây treo lại thành vòm
 
-Phần này là lời giải thích của mình, không phải của sách. Sợi dây chỉ biết bị kéo. Khi treo nó giữa hai điểm và gắn tạ, dây tự chọn đường cong sao cho mọi đoạn đều chỉ chịu kéo, không đoạn nào uốn. Đảo ngược hình ấy thì lực kéo đổi thành lực nén. Một vòm xây bằng đá, thứ vật liệu chịu nén tốt, nếu có đúng đường cong ấy thì từng viên đá chỉ bị ép vào nhau.
+Sợi dây chỉ biết bị kéo. Khi treo nó giữa hai điểm và gắn tạ, dây tự chọn đường cong sao cho mọi đoạn đều chỉ chịu kéo, không đoạn nào uốn. Đảo ngược hình ấy thì lực kéo đổi thành lực nén. Một vòm xây bằng đá, thứ vật liệu chịu nén tốt, nếu có đúng đường cong ấy thì từng viên đá chỉ bị ép vào nhau.
 
 Nghĩa là mô hình dây đã làm sẵn phần tính toán: nó cho đúng đường cong chịu lực của vòm. Dây cho được cấu trúc chịu nén nhưng không cho khối tích. Nói cách khác, dây chỉ cho ta cái xương, còn thịt thì chưa có.
 

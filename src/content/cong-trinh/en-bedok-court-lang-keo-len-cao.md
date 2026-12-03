@@ -68,7 +68,7 @@ First, Bedok Court is a gated estate. The "street in the sky" there is semi-publ
 
 Second, Tzonis warns in the same book: don't put everything on the environment. Designers only create conditions. Meeting does not always mean agreeing, and it can even breed conflict.
 
-One detail stuck with me most. From 1986, planning in Singapore switched to counting total floor area, so housing estates built afterwards rarely have wide forecourts. In other words, whether a forecourt survives depends on how people count square meters. This is my own reading: when the floor-area rule does not count the semi-open part, or counts it like living space, the forecourt is probably the first thing to be cut.
+One detail stuck with me most. From 1986, planning in Singapore switched to counting total floor area, so housing estates built afterwards rarely have wide forecourts. In other words, whether a forecourt survives depends on how people count square meters. when the floor-area rule does not count the semi-open part, or counts it like living space, the forecourt is probably the first thing to be cut.
 
 ## Measure your own forecourt
 

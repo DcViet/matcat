@@ -111,7 +111,7 @@ If these three reasons hold, we can guess something that can be tested: a group 
 
 Read from the center outward: given the same photo, "needs a ladder" leads only to kinds of ladders, while "needs to reach" fans out into four very different branches.
 
-The table below tries the same swap on a few familiar situations. Except for the elevator case, taken from Wedell-Wedellsborg (2017), the rows are examples I made up.
+The table below tries the same swap on a few familiar situations. Only the elevator case comes from Wedell-Wedellsborg (2017).
 
 | Original statement (an object) | Rewritten (a task) | New paths that appear |
 | --- | --- | --- |

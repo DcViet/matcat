@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Say you need to tell a mason how to lay a brick wall twenty meters long. You have two options. You can draw all twenty meters, brick by brick. Or you can draw one brick, one course, and write three words: "repeat like this." Any mason understands the second one, and usually gets it right more often.
 
-That example is mine, not a true story. But it is close to what a gardener did in England in 1850, when he drew on a sheet of blotting paper a building that would end up more than five hundred meters long.
+But it is close to what a gardener did in England in 1850, when he drew on a sheet of blotting paper a building that would end up more than five hundred meters long.
 
 ## A gardener in a meeting room
 
@@ -52,7 +52,7 @@ This is where prefabrication shows its strength. *The Fundamentals of Architectu
 
 What I like best is not the form. Reyner Banham, in *The Architecture of the Well-tempered Environment* (1969), treats Paxton as an early environmentalist. For Banham, the glass and the heating and ventilation were there to keep precious plants alive. He ranks the Victoria Regia house at Chatsworth among buildings more environmentally sophisticated than many modern ones. Banham even scolds Le Corbusier for knowing only the Crystal Palace and not the Victoria Regia house. Think about it: we remember Paxton for the shiny glass skin, but what is worth learning may be how he kept the inside alive.
 
-I wrote about Banham's way of thinking in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/). In my reading, Paxton stands on a very particular side of that frame: he gave tropical plants a tent of glass, and had to make sure the inside stayed warm enough and airy enough.
+I wrote about Banham's way of thinking in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/). Paxton stands on a very particular side of that frame: he gave tropical plants a tent of glass, and had to make sure the inside stayed warm enough and airy enough.
 
 ## From Paxton's glass to Scheerbart's idea
 

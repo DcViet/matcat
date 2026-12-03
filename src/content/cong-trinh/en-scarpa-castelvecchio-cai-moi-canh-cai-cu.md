@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Your grandmother has an old wooden cabinet, dark, with doors worn smooth where so many hands have opened them. You need more storage, so you buy a new cabinet, and the whole family starts arguing about it. Buy one made to look old, with distressed paint and a curly handle, and the moment the two stand side by side the new one gives itself away as a fake. Buy a glossy one that looks nothing like it, and the old cabinet suddenly seems like something to haul out.
 
-That example is mine, not a memory. But the problem in it, how to set the new beside the old so both can stand, is exactly Carlo Scarpa's problem.
+But the problem in it, how to set the new beside the old so both can stand, is exactly Carlo Scarpa's problem.
 
 Scarpa (1906–78) was an Italian architect. I file him under late modernism, with an interest in context. His way of working fits in one sentence: place contemporary architecture carefully inside an existing setting, using forms and materials that are recognizable but that add to what is already there, and respect the routes, the movement, and the views. The example *The Fundamentals of Architecture* (AVA, 2007) gives is Castelvecchio in Verona. The castle can still be read as a castle, yet it has become a museum with a contemporary sculpture garden.
 
@@ -34,7 +34,7 @@ The AVA book defines adaptive reuse plainly: a vacant building is given a new fu
 
 The entry mentions two other architects. At Santa Maria do Bouro (1989–97), Souto de Moura treated the ruin as more important than the name "monastery" and added new materials "among the things" already there. Kengo Kuma left a buffer between old and new, like a threshold in time. I wrote about both of them in [Souto de Moura: A Stone Wall Left as Stone](/en/cong-trinh/souto-de-moura-buc-tuong-da/) and [Kengo Kuma and the Art of Making Buildings Lighter](/en/cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe/).
 
-The AVA book also separates *space* from *place*. A place is somewhere with activity, events, and memory, and Castelvecchio is the book's example of what it calls *memory of place*. Here is how I understand it, and this part is my own idea: to keep a place is to keep its memory too, so whatever you add has to leave that memory readable.
+The AVA book also separates *space* from *place*. A place is somewhere with activity, events, and memory, and Castelvecchio is the book's example of what it calls *memory of place*. Here is how I understand it: to keep a place is to keep its memory too, so whatever you add has to leave that memory readable.
 
 ## A New Layer That Speaks Softly
 
@@ -52,19 +52,19 @@ Read down each row and you hear the same question: how loudly should the new spe
 
 ## The Edge Between the Two
 
-Wherever old meets new, there is an edge. Here is how I read an edge: when you read a building, mark the edge with a thick line, then ask three questions. What is the edge made of (a step, a slope, a wall, or water)? How does it join the two sides (continuous, broken, or set back)? Where does a person stand to feel the edge? These three questions are mine, borrowed from the way of reading edges in Antje Steinmüller's lectures at the CCA (2010–2011).
+Wherever old meets new, there is an edge. Here is how I read an edge: when you read a building, mark the edge with a thick line, then ask three questions. What is the edge made of (a step, a slope, a wall, or water)? How does it join the two sides (continuous, broken, or set back)? Where does a person stand to feel the edge? These three questions are borrowed from the way of reading edges in Antje Steinmüller's lectures at the CCA (2010–2011).
 
 ![A conceptual diagram: a block for the old on the left, the new layer on the right, a thick red line between them for the edge, and three questions for reading the edge](/images/scarpa-castelvecchio-cai-moi-canh-cai-cu-en.svg)
 
 One thing I have to say plainly. In those lectures, Scarpa appears in the group on edge manipulation and in the section on thresholds, but with a different building: Querini Stampalia in Venice (1961 to 1963), where canal water is let right into the entrance. So I will not claim to know how he handled the edge at Castelvecchio. I am borrowing the way of reading so you can try it yourself, as an exercise.
 
-The AVA book defines a threshold as a recognizable boundary between inside and outside, or between two rooms: a stone step, a change of material, an eave, a door frame. Steinmüller's lectures add a concept, *liminality*, meaning the in-between state, open and still uncertain. By that reading, a threshold is a physical edge and also a way people use the place. I would add an idea of my own: between old and new there is such a threshold too, and whether the designer makes it thick or thin, sharp or soft is a decision that belongs to the designer.
+The AVA book defines a threshold as a recognizable boundary between inside and outside, or between two rooms: a stone step, a change of material, an eave, a door frame. Steinmüller's lectures add a concept, *liminality*, meaning the in-between state, open and still uncertain. By that reading, a threshold is a physical edge and also a way people use the place. I would add one idea: between old and new there is such a threshold too, and whether the designer makes it thick or thin, sharp or soft is a decision that belongs to the designer.
 
 ## Drawing to See
 
 Smith quotes Scarpa in *Architects' Drawings* (2005): he trusted only what he could see, and he saw an image only when he drew it. Smith also cites Merleau-Ponty, that a line does not imitate what has been seen but makes it appear (introduction, pp. 1–5). The exhibition book by Bertron and colleagues quotes the same line in its design section (pp. 34–70). Both books connect the exact detail of a building to hand sketching.
 
-Among the six jobs a sketch can do in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), one is "evaluate," which means trying it for size. To me that fits the problem of setting new beside old: draw both on one sheet, see whether they sit well together, then adjust. That connection is mine; Smith does not write it. For a building you cannot test at full size, there is no cheaper test.
+Among the six jobs a sketch can do in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), one is "evaluate," which means trying it for size. To me that fits the problem of setting new beside old: draw both on one sheet, see whether they sit well together, then adjust. Smith does not write it. For a building you cannot test at full size, there is no cheaper test.
 
 ## Try It Once
 

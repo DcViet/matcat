@@ -16,7 +16,7 @@ tags: ["chống nóng", "vỏ nhà", "mái", "che nắng", "nhà nhiệt đới"
 (5) Chỗ chưa chắc: số 86% cư dân và "hơn một lần mỗi tuần" lấy từ sách, còn một tệp khác ghi "ít nhất mỗi tuần"; Khatoco Liberty chưa rõ thuộc LiBA hay D+A; số trang của Ching chưa đối chiếu bản in; các số đo lam và bitum là của sách châu Âu; số thông gió 35 đến 70% và 20 đến 30% là số trong một chương của tuyển, OCR có thể sai; chương mái dốc của Watts chỉ đọc từ phần giải thích, chưa đối chiếu hình.
 -->
 
-Ví dụ này do mình tự nghĩ ra để dễ hình dung. Có hai căn nhà liền kề, cùng hướng và cùng bề ngang. Căn thứ nhất có mái bê tông mỏng không cách nhiệt, còn mặt tây là một bức kính lớn đón nắng chiều. Đến ba giờ, phòng khách nóng như cái lò nướng, nên chủ nhà bật máy lạnh từ trưa đến tối. Căn thứ hai có hiên sâu chạy dọc mặt tây, tường tây là khối gạch dày với vài ô cửa nhỏ, và mái có lớp cách nhiệt liền mạch. Chủ nhà chỉ bật máy lạnh buổi tối.
+Có hai căn nhà liền kề, cùng hướng và cùng bề ngang. Căn thứ nhất có mái bê tông mỏng không cách nhiệt, còn mặt tây là một bức kính lớn đón nắng chiều. Đến ba giờ, phòng khách nóng như cái lò nướng, nên chủ nhà bật máy lạnh từ trưa đến tối. Căn thứ hai có hiên sâu chạy dọc mặt tây, tường tây là khối gạch dày với vài ô cửa nhỏ, và mái có lớp cách nhiệt liền mạch. Chủ nhà chỉ bật máy lạnh buổi tối.
 
 Hai căn dùng cùng loại máy. Khác nhau nằm ở lớp vỏ, và bài này nói về lớp vỏ: chống nóng bắt đầu từ mái, tường, cửa và bóng che, còn máy điều hòa đứng sau cùng.
 
@@ -36,7 +36,7 @@ Andrew Watts, trong *Modern Construction Envelopes* (ấn bản 2, 2014), tả b
 | Mái ngược | Màng dán trên sàn, cách nhiệt cứng đặt lên màng, rồi lớp lọc và sỏi hoặc gạch | Cách nhiệt nằm trên màng nên màng được che |
 | Mái trồng cây | Đất 50 đến 150 mm cho mái nhẹ, cây chịu hạn; đất trên 150 mm là mái nặng, cần tưới tự động | Mái nặng chịu thêm tải và cần hệ tưới |
 
-Sách viết cho khí hậu châu Âu, nên mình thêm một ý riêng: bitum màu tối hấp nhiệt rất mạnh. Ở xứ nóng, nên cân nhắc màu sáng hơn hoặc một lớp che dày hơn.
+Sách viết cho khí hậu châu Âu, nên mình thêm một ý: bitum màu tối hấp nhiệt rất mạnh. Ở xứ nóng, nên cân nhắc màu sáng hơn hoặc một lớp che dày hơn.
 
 Mái dốc cũng có hai kiểu. Mái lạnh đặt cách nhiệt ở trần, để khoảng trống dưới ngói thông gió ra ở hiên và nóc. Mái ấm đặt cách nhiệt giữa các thanh rui, nên gác mái dùng được. Dù kiểu nào, cách nhiệt cũng phải đi liền từ tường lên mái, vì chỗ đứt đoạn sẽ thành điểm nóng.
 
@@ -56,7 +56,7 @@ Watts đặt nguyên tắc chống mưa: mỗi chỗ có hai tuyến, và nếu 
 
 ![Bốn lớp từ ngoài vào trong: bóng che, khoảng đệm, vỏ cách nhiệt và phòng ở, máy lạnh đặt sau cùng](/images/chong-nong-bang-vo-nha.svg)
 
-Hơi ẩm là chuyện khác. Ching viết rằng lớp chắn hơi thường đặt gần phía ấm, tức phía trong ở khí hậu lạnh. Ở xứ nóng ẩm, theo suy luận của mình từ đoạn đó, lớp này có thể phải đặt gần mặt ngoài. Sách viết cho khí hậu lạnh, nên đây chỉ là hướng để hỏi kỹ sư, chưa phải kết luận.
+Hơi ẩm là chuyện khác. Ching viết rằng lớp chắn hơi thường đặt gần phía ấm, tức phía trong ở khí hậu lạnh. Ở xứ nóng ẩm, lớp này có thể phải đặt gần mặt ngoài. Sách viết cho khí hậu lạnh, nên đây chỉ là hướng để hỏi kỹ sư, chưa phải kết luận.
 
 ## Khoảng đệm: hiên là một phòng thật
 

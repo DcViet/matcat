@@ -16,7 +16,7 @@ tags: ["chống thấm", "vỏ bao che", "mái phẳng", "xây nhà", "Watts", "
 (5) Chỗ chưa chắc: số trang Watts lấy theo từng cụm trang, chưa gắn được từng ý với đúng một trang; Ching chỉ có số mục, không có số trang; năm của Watts là năm in ấn bản 2 (2014) theo trang bản quyền; mọi con số (150 mm, 1:50, 50 mm, 900 m², 5%, 2%) là của sách viết cho khí hậu ôn đới và hệ Mỹ; mô tả ảnh bìa theo chú thích trên Commons ("drain pipe with a gargoyle, Paris"), chưa rõ công trình nào.
 -->
 
-Hình dung một căn nhà phố mới ở được hai mùa mưa. Đây là ví dụ mình đặt ra. Trần phòng ngủ trên cùng, ngay dưới sân thượng, loang một vệt ố hình bản đồ. Dưới nhà, chân tường phòng khách phồng sơn, vệt ẩm leo lên chừng một gang tay. Chủ nhà gọi thợ tới cạo ra, trát lại, quét thêm một lớp chống thấm. Mùa mưa năm sau, vệt ố quay về đúng chỗ cũ.
+Hình dung một căn nhà phố mới ở được hai mùa mưa. Trần phòng ngủ trên cùng, ngay dưới sân thượng, loang một vệt ố hình bản đồ. Dưới nhà, chân tường phòng khách phồng sơn, vệt ẩm leo lên chừng một gang tay. Chủ nhà gọi thợ tới cạo ra, trát lại, quét thêm một lớp chống thấm. Mùa mưa năm sau, vệt ố quay về đúng chỗ cũ.
 
 Chuyện này hay xảy ra vì ta chữa vết ố mà chưa hỏi nước đã đi đường nào để tới đó. Nước không cố ý phá nhà. Nó chỉ đi theo vài lực rất đơn giản, và mỗi chỗ trên vỏ nhà có một cách chặn riêng. Bài này đi từ mái xuống tới móng, để khi ngồi với kiến trúc sư, kỹ sư hay đội thợ, bạn biết nên hỏi những câu gì.
 

@@ -21,7 +21,7 @@ tags: ["Brunelleschi", "mái vòm", "Florence", "Phục hưng", "kết cấu"]
 
 Thử xếp một cổng vòm bằng những khối gỗ của trẻ con. Hai bên xếp lên khá dễ. Đến khối ở giữa thì bạn phải dùng tay giữ, hoặc kê một cái khung bên dưới, vì khi chưa có khối chốt thì các khối còn lại chưa tựa vào nhau được.
 
-Ví dụ này là của mình, không phải một kỷ niệm. Giờ hãy phóng cái cổng ấy lên rộng hơn bốn mươi mét, đặt ở độ cao 55 mét, rồi khép kín cả vòng tròn. Chẳng khung gỗ nào đỡ nổi, và đó chính là bài toán mà Filippo Brunelleschi nhận ở Florence.
+Giờ hãy phóng cái cổng ấy lên rộng hơn bốn mươi mét, đặt ở độ cao 55 mét, rồi khép kín cả vòng tròn. Chẳng khung gỗ nào đỡ nổi, và đó chính là bài toán mà Filippo Brunelleschi nhận ở Florence.
 
 ## Một cái lỗ chờ cả thế hệ
 
@@ -67,7 +67,7 @@ Mấy triệu viên gạch và cả khối đá cũng phải lên đến độ c
 
 Số đo lấy từ Wikipedia, Bảo tàng Galileo và bài trên *Finestre sull'Arte*. Các nguồn lệch nhau vài mét ở chiều cao vòm, nên mình ghi tròn số.
 
-Sách của AVA nói nhịp khoảng 42 mét, còn bảng trên ghi 45,5. Hai số không cãi nhau. Bát giác có hai cách đo: giữa hai góc đối nhau, hoặc giữa hai mặt phẳng đối nhau. Mình lấy 45,5 nhân với cos 22,5 độ thì ra khoảng 42 mét. Phép tính này của mình, không phải của sách.
+Sách của AVA nói nhịp khoảng 42 mét, còn bảng trên ghi 45,5. Hai số không cãi nhau. Bát giác có hai cách đo: giữa hai góc đối nhau, hoặc giữa hai mặt phẳng đối nhau. Mình lấy 45,5 nhân với cos 22,5 độ thì ra khoảng 42 mét.
 
 Ở bài [Pantheon: cả căn phòng chỉ có một lỗ tròn nhìn lên trời](/cong-trinh/pantheon-anh-sang-tu-tren/), mình kể căn phòng La Mã rộng 43,3 mét. Vạch gạch nối dưới chân hình là chiều rộng ấy. Hai vòm to gần bằng nhau, nhưng Pantheon nằm ngay trên nền đất, còn vòm Florence phải được nâng lên 55 mét.
 
@@ -75,7 +75,7 @@ Sách của AVA nói nhịp khoảng 42 mét, còn bảng trên ghi 45,5. Hai s�
 
 Có một chi tiết khiến mình dừng lại: theo Wikipedia, Brunelleschi không để lại bản vẽ hay sơ đồ nào giải thích cách ông dựng vòm. Điều này khớp với một ý trong cuốn *Architects' Drawings* (Kendra Schank Smith, 2005, tr. 6–23). Bà viết rằng thời Phục hưng, kiến trúc sư bắt đầu thoát khỏi vai người thợ, phải chịu trách nhiệm riêng, điều phối nhiều tay nghề và thuyết phục người bỏ tiền. Cũng trong sách ấy, Brunelleschi được nhắc là người tìm lại phép phối cảnh khoảng năm 1420, trùng với năm ông nhận công trình. Mình có bàn về chuyện bản vẽ giúp ta thấy gì ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
 
-Mình đoán thêm, và đây chỉ là ý riêng, rằng với một công trình dài mười sáu năm, người dẫn đầu phải giải thích bằng lời, bằng mô hình và bằng việc có mặt ở công trường mỗi ngày, chứ bản vẽ không gánh nổi. Sách không viết vậy.
+Mình đoán thêm rằng với một công trình dài mười sáu năm, người dẫn đầu phải giải thích bằng lời, bằng mô hình và bằng việc có mặt ở công trường mỗi ngày, chứ bản vẽ không gánh nổi.
 
 Ông cũng không nhìn thấy công trình hoàn chỉnh. Vòm được làm lễ thánh hiến ngày 25 tháng 3 năm 1436. Cuộc thi thứ hai cho đèn lồng diễn ra cuối năm đó, và Brunelleschi lại thắng Ghiberti. Việc xây đèn lồng bắt đầu năm 1446, ông mất trong năm ấy, người khác làm xong khoảng 1461.
 

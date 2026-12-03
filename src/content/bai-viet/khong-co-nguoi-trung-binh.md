@@ -16,7 +16,7 @@ tags: ["nhân trắc học", "bách phân vị", "nội thất", "kích thước
 (5) Chỗ chưa chắc: năm xuất bản 1979 ghi chú nói chưa đối chiếu bìa nên bài không ghi năm; số trang trong ghi chú sách (đánh theo PDF/OCR) lệch với số trang trong các ghi chú kiến thức, chưa đối chiếu bản in; số liệu Hertzberg là ghi lại qua ghi chú, chưa xem nguyên văn; "ba người thật" và biểu đồ chiều cao các nước là mô tả hình trong sách qua ghi chú.
 -->
 
-Ví dụ này mình tự nghĩ ra, nhưng chắc bạn đã gặp ở đâu đó. Một căn bếp mới đóng, dãy tủ treo thẳng hàng, sơn còn thơm. Chủ nhà là một cô cao chừng mét rưỡi. Ngăn tủ trên cùng cô với không tới, nên mấy hũ gia vị dồn hết xuống mặt bếp, còn ngăn trên để trống quanh năm. Anh thợ không hề làm ẩu. Anh treo tủ theo một con số quen tay, con số "vừa tầm người bình thường".
+Chắc bạn đã gặp ở đâu đó. Một căn bếp mới đóng, dãy tủ treo thẳng hàng, sơn còn thơm. Chủ nhà là một cô cao chừng mét rưỡi. Ngăn tủ trên cùng cô với không tới, nên mấy hũ gia vị dồn hết xuống mặt bếp, còn ngăn trên để trống quanh năm. Anh thợ không hề làm ẩu. Anh treo tủ theo một con số quen tay, con số "vừa tầm người bình thường".
 
 Vậy người bình thường ấy là ai?
 

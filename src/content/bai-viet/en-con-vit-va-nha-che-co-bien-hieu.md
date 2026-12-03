@@ -39,9 +39,9 @@ The three authors are clear that both ways are valid. Chartres Cathedral is a du
 | Where the symbol sits | In the form of the building itself | In the sign and the front applied outside |
 | What happens inside | It has to bend to the shape | It stays square and easy to use |
 | Examples in the book | The Long Island Duckling, a hamburger stand shaped like a burger | Palazzo Farnese, Guild House |
-| Examples I made up | A teapot-shaped cafe | A tube house with a sign covering its second floor |
+| Examples | A teapot-shaped cafe | A tube house with a sign covering its second floor |
 
-The last row of the table is mine. Vietnamese streets are already full of decorated sheds: every tube house that opens a shop is built about the same way, and people spot the pharmacy by the green cross on its sign, not by the shape of the house.
+Vietnamese streets are already full of decorated sheds: every tube house that opens a shop is built about the same way, and people spot the pharmacy by the green cross on its sign, not by the shape of the house.
 
 ## Big Sign, Little Building
 

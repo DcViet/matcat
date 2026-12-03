@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a tube house four meters wide and twenty deep, with the neighbors' walls on both sides. Standing in the living room, you have the glaring street behind you and a long dim stretch ahead leading to the kitchen. The lights stay on all day. The front windows stay curtained, because opening them lets in dust, the afternoon sun and the eyes of everyone walking past.
 
-That is an example I made up, but it will feel familiar to anyone who knows Vietnamese townhouses. It is also close to the problem an architect in Singapore was working on in the early 1990s: Soo Chan, who later founded the practice SCDA.
+It will feel familiar to anyone who knows Vietnamese townhouses. It is also close to the problem an architect in Singapore was working on in the early 1990s: Soo Chan, who later founded the practice SCDA.
 
 ## A Shophouse Five Meters Wide
 

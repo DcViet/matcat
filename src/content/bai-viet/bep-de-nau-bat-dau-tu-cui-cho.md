@@ -16,7 +16,7 @@ tags: ["bếp", "nhân trắc học", "kích thước", "nội thất", "xây nh
 (5) Chỗ chưa chắc: năm xuất bản sách Panero và Zelnik chưa đối chiếu bìa nên bài không ghi năm; số "122 cm" ghi là khoảng giữa hai thiết bị khi cùng dùng, bài hiểu là lối giữa hai dãy khi hai bên cùng làm việc; câu "khu nấu thấp hơn khoảng 80 cm" của Nutsch bài hiểu là khu nấu cao khoảng 80 cm; số đo của Ching theo chuẩn Mỹ, của Nutsch theo người châu Âu.
 -->
 
-Ví dụ này mình tự nghĩ ra. Hai vợ chồng cùng đứng bếp: anh cao, chị thấp hơn anh gần một cái đầu. Căn bếp mới đóng theo đúng chiều cao "tiêu chuẩn" của xưởng tủ. Anh thái hành thì phải khom lưng, chị khuấy nồi canh thì phải nhón chân để nhìn vào lòng nồi. Chẳng ai làm sai cả. Chỉ có điều con số trong catalogue không phải số đo của anh, cũng không phải của chị.
+Hai vợ chồng cùng đứng bếp: anh cao, chị thấp hơn anh gần một cái đầu. Căn bếp mới đóng theo đúng chiều cao "tiêu chuẩn" của xưởng tủ. Anh thái hành thì phải khom lưng, chị khuấy nồi canh thì phải nhón chân để nhìn vào lòng nồi. Chẳng ai làm sai cả. Chỉ có điều con số trong catalogue không phải số đo của anh, cũng không phải của chị.
 
 Bếp là nơi người ta đứng lâu nhất trong nhà, lặp đi lặp lại nhiều động tác nhất. Vì vậy mình nghĩ kích thước bếp nên bắt đầu từ người nấu chính, rồi mới tới tủ.
 

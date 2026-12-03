@@ -21,7 +21,7 @@ tags: ["Central Park", "Olmsted và Vaux", "vườn phong cảnh Anh", "cảnh q
 
 Thử nghĩ tới một bức tranh phong cảnh treo trong phòng khách: bãi cỏ thoai thoải, một rặng cây, mặt hồ lặng phía xa. Ta đứng trước tranh, ngắm một lúc, rồi quay đi làm việc khác. Bây giờ giả sử có người bảo: tôi sẽ dựng bức tranh ấy lên thật, dài mấy chục ô phố, rồi mời cả thành phố bước vào trong đó mà đi dạo.
 
-Ví dụ này là của mình, không phải một kỷ niệm. Nhưng nó khá gần với việc Frederick Law Olmsted và Calvert Vaux đã làm ở New York giữa thế kỷ 19. Mình đọc chuyện này qua cuốn *Creating Central Park* (2008) của Morrison Heckscher, và nhớ nhất một điều: gần như không có gì trong công viên ấy là có sẵn.
+Nhưng nó khá gần với việc Frederick Law Olmsted và Calvert Vaux đã làm ở New York giữa thế kỷ 19. Mình đọc chuyện này qua cuốn *Creating Central Park* (2008) của Morrison Heckscher, và nhớ nhất một điều: gần như không có gì trong công viên ấy là có sẵn.
 
 ## Một khoảng trống giữa những ô phố kẻ thẳng
 
