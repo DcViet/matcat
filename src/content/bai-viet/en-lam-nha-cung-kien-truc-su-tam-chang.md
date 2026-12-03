@@ -1,6 +1,6 @@
 ---
 title: "Building a House with an Architect: Eight Stages and the Client's Part"
-description: "Building a house or fitting out interiors goes through a chain of stages, from the brief to living in the place. If you know which stage you are in, what to approve, how to respond, and what to ask, working with the architect is lighter and you change your mind late less often."
+description: "Building a house or fitting out interiors goes through a chain of stages, from the brief to living in the place. If you know which stage you are in, what to approve, and how to record what was settled, working with the architect is lighter and you change your mind late less often."
 date: 2026-12-03
 draft: false
 lang: "en"
@@ -14,7 +14,7 @@ English edition of the Vietnamese article of the same slug.
 (1) Main idea: working with an architect goes through eight stages (brief, measuring the site, central idea, options, development, drawings/estimate/builder, construction, handover and living in it). The client works better knowing what each stage approves: approve the idea before the form, respond with the activity and not the solution, remember usable area is smaller than floor area, and changing your mind early is cheaper.
 (2) Source books and pages: Francis D.K. Ching, A Visual Dictionary of Architecture (2012): Design, pp. 60-61; Construction, pp. 46-51 (a US system). Matthew Frederick, 101 Things I Learned in Architecture School (2007): program and parti, pp. 15-21; design process, pp. 22, 30-32, 66, 76-81. Louis Kahn, Essential Texts (Twombly, 2003).
 (3) Notes used: design process; parties, documents and codes; process-oriented design; parti and concept.
-(4) The writer's own: the opening scene; the way two of Ching's lists become eight stages; the advice on feedback; the reading of overdesign for clients; the interiors section; the interactive diagram, whose bar heights show a trend only.
+(4) The writer's own: the opening scene; the way two of Ching's lists become eight stages; the advice on feedback; the reading of overdesign for clients; the interiors section; the interactive diagram with its per-stage summary table, whose bar heights show a trend only.
 (5) Uncertain: Ching's contract system and codes are American; permits and inspections are not covered. The 10% figure for overdesign comes from the Vietnamese edition of Frederick and is approximate. The cover sheet carries Wright's name on the drawing, while the museum record says "unknown artist".
 -->
 
@@ -28,9 +28,9 @@ Francis Ching, in *A Visual Dictionary of Architecture* (2012, pp. 60–61), des
 
 The construction section of the same book (pp. 46–51) lists the steps the owner goes through: feasibility study, design, bidding, choosing a contractor, signing a contract, permit, construction, taking over the building, and evaluating after use. The contract system and rules in the book are American. Building permits and inspections in Vietnam follow current regulations; ask your local authority and your architect. This piece does not cover procedures.
 
-I merged the two lists and translated them into building a house, and got eight stages. Click each stage to see what the architect does, what you do, what gets approved at the end, and a question worth asking. The bars below only illustrate a trend: the later it gets, the more a change costs.
+I merged the two lists and translated them into building a house, and got eight stages. Click each stage to see what the architect does, what you do, and what gets approved at the end. Each stage has a summary table: the architect asks, the client answers, and both write down what was settled about function, style, color, and details. You can type straight into the table, and it stays in your own browser. The bars above only illustrate a trend: the later it gets, the more a change costs.
 
-<iframe src="/hinh/quy-trinh-lam-nha.html?lang=en" title="Interactive diagram of the eight stages of building a house with an architect: brief, measuring the site, central idea, options, development, drawings estimate and builder, construction, handover and living in it; each stage lists the architect's work, the client's work, what is approved and a question to ask" loading="lazy" style="width:100%;height:600px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
+<iframe src="/hinh/quy-trinh-lam-nha.html?lang=en" title="Interactive diagram of the eight stages of building a house with an architect: brief, measuring the site, central idea, options, development, drawings estimate and builder, construction, handover and living in it; each stage lists the architect's work, the client's work, what is approved and a summary table of questions and answers on function, style, color, and details" loading="lazy" style="width:100%;height:600px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
 <script>addEventListener("message",function(e){var d=e.data;if(!d||!d.matcatHeight)return;document.querySelectorAll('iframe[src*="quy-trinh-lam-nha"]').forEach(function(f){if(f.contentWindow===e.source)f.style.height=(d.matcatHeight+4)+"px"})})</script>
 
@@ -79,7 +79,7 @@ The cover is one such sheet: a dining table and chairs for the Henry J. Allen ho
 
 ## Before the Next Meeting
 
-Before your next meeting, try writing three lines. Which stage am I in? What needs deciding in this meeting, and what does not need deciding yet? Which question will I ask the architect?
+Before your next meeting, try writing three lines. Which stage am I in? What needs deciding in this meeting, and what does not need deciding yet? What have we settled, and what is still open?
 
 Then try asking them one question: "What is the central idea of this house?" The answer may surprise you. And that is the moment when an idea can still change with a sheet of scrap paper.
 

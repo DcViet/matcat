@@ -12,29 +12,53 @@
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,Arial,sans-serif;padding:14px 16px 16px}
 h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;position:relative}
-.step{font:inherit;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px 8px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:64px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.step{font:inherit;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:62px}
 .step .n{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .step .t{font-weight:600;font-size:13.5px;line-height:1.25}
 .step[aria-pressed=true]{border-color:var(--accent);background:var(--panel)}
 .step[aria-pressed=true] .n{color:var(--accent);font-weight:600}
 .step.past{border-style:dashed}
-.step:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.step:focus-visible,button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .cost{margin:12px 0 4px}
 .bars{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;align-items:end;height:54px}
 .bars i{display:block;background:var(--line);border-radius:3px 3px 0 0;opacity:.55}
 .bars i.on{background:var(--accent);opacity:1}
-.cl{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:4px}
-.panel{background:var(--panel);border-radius:8px;padding:12px 14px;margin-top:12px;display:grid;gap:10px}
+.cl{display:flex;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted);margin-top:4px}
+.panel{background:var(--panel);border-radius:8px;padding:12px 14px;margin-top:12px;display:grid;gap:12px}
 .panel h3{margin:0;font-size:16px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px 18px}
 .k{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}
 .v{font-size:14px}
-.ask{border-left:3px solid var(--accent);padding-left:10px;font-style:italic}
+.sum h4{margin:0 0 6px;font-size:14px}
+.tb{display:grid;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--bg)}
+.tr{display:grid;grid-template-columns:96px 1fr 1fr 1fr 40px;gap:0;border-top:1px solid var(--line)}
+.tr:first-child{border-top:0}
+.tr>*{padding:6px 8px;min-width:0}
+.th{background:var(--panel);font-size:12px;font-weight:600;color:var(--muted)}
+.tr .topic{font-weight:600;font-size:13px}
+.tr .q{font-size:13px;color:var(--ink)}
+textarea{width:100%;min-height:58px;resize:vertical;font:inherit;font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:5px 7px}
+textarea::placeholder{color:var(--muted);opacity:.85}
+.ck{display:flex;align-items:flex-start;justify-content:center}
+.ck input{width:18px;height:18px;accent-color:var(--accent);margin-top:4px}
+.tr.done .topic{color:var(--accent)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
 .nav{display:flex;flex-wrap:wrap;gap:8px}
 button.b{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+.msg{font-size:12px;color:var(--muted)}
 .note{font-size:12px;color:var(--muted)}
-@media (max-width:620px){.steps{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
+@media (max-width:760px){
+ .cols{grid-template-columns:1fr}
+ .tr.th{display:none}
+ .tr{grid-template-columns:1fr 40px;border-top:6px solid var(--panel)}
+ .tr .topic{grid-column:1;background:var(--panel)}
+ .tr .ck{grid-column:2;grid-row:1;background:var(--panel)}
+ .tr .q,.tr .a1,.tr .a2{grid-column:1/3}
+ .tr .a1::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}
+ .tr .a2::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}
+ .steps{grid-template-columns:repeat(2,1fr)}
+}
 </style>
 </head>
 <body>
@@ -47,7 +71,11 @@ button.b{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);borde
     <div><div class="k" id="k1"></div><div class="v" id="v1"></div></div>
     <div><div class="k" id="k2"></div><div class="v" id="v2"></div></div>
     <div><div class="k" id="k3"></div><div class="v" id="v3"></div></div>
-    <div><div class="k" id="k4"></div><div class="ask v" id="v4"></div></div>
+  </div>
+  <div class="sum">
+    <h4 id="sumT"></h4>
+    <div class="tb" id="tb"></div>
+    <div class="tools"><button type="button" class="b" id="copy"></button><button type="button" class="b" id="clear"></button><span class="msg" id="msg" role="status"></span></div>
   </div>
   <div class="nav" id="nav"></div>
 </div>
@@ -58,37 +86,127 @@ const lang=new URLSearchParams(location.search).get('lang')==='en'?'en':'vi';
 document.documentElement.lang=lang;
 try{const t=parent.document.documentElement.dataset.theme;if(t)document.documentElement.dataset.theme=t;}catch(e){}
 const D={vi:{
- hd:'Bấm vào từng chặng để xem ai làm gì',k:['Kiến trúc sư làm','Bạn làm','Điều được duyệt ở cuối chặng','Câu nên hỏi'],
+ hd:'Bấm vào từng chặng để xem ai làm gì và điền bảng tổng kết',k:['Kiến trúc sư làm','Bạn làm','Điều được duyệt ở cuối chặng'],
+ sum:'Bảng tổng kết chặng này',cols:['Chủ đề','Kiến trúc sư hỏi','Chủ nhà trả lời','Kiến trúc sư đáp, hai bên chốt','Chốt'],
+ l1:'Chủ nhà trả lời',l2:'Kiến trúc sư đáp, hai bên chốt',ph:'Ghi câu trả lời ở đây',
+ copy:'Sao chép bảng',clear:'Xóa chặng này',copied:'Đã chép bảng',cleared:'Đã xóa',saved:'Bảng lưu ngay trong trình duyệt này, không gửi đi đâu.',
  back:'Quay lại chặng',next:'Chặng tiếp →',prev:'← Chặng trước',
  early:'Đổi ý sớm: một tờ giấy nháp',late:'Đổi ý muộn: dự toán, hồ sơ, thợ làm lại',
  note:'Tám chặng gộp từ các pha thiết kế và các bước dự án của Ching, đổi sang việc nhà ở. Độ cao các cột chỉ minh họa xu hướng, không phải số liệu. Thủ tục xin phép và nghiệm thu theo quy định hiện hành.',
  S:[
- ['Bản yêu cầu','Hỏi cách bạn sống và tóm lại thành một văn bản ngắn.','Viết ra nhu cầu trong ngày, ngân sách gồm những gì, điều không muốn.','Bạn duyệt bản yêu cầu.','"Anh chị hiểu nhà mình sống thế nào? Nói lại giúp em."',0],
- ['Đo đạc, đọc đất','Đo, chụp ảnh, ghi nắng, gió, tiếng ồn, nhà bên cạnh.','Đưa giấy tờ đất, chỉ chỗ nắng gắt, chỗ ồn, chỗ muốn giữ.','Số đo được kiểm chéo.','"Số nào đã đo, số nào còn đoán?"',1],
- ['Ý chính của nhà','Nêu ý chính bằng một câu và một sơ đồ đơn giản.','Kiểm xem ý có khớp bản yêu cầu không. Chưa bàn màu và vật liệu.','Bạn duyệt hướng đi.','"Ý chính của nhà này là gì, nói một câu được không?"',1],
- ['Phương án','Vẽ hai đến ba cách bố trí khác nhau.','Đặt từng phương án cạnh bản yêu cầu, chọn một và nói lý do.','Chọn một phương án.','"Các phương án hơn kém nhau ở đâu?"',3],
- ['Phát triển','Chốt kích thước, vật liệu, phối hợp kết cấu và điện nước.','Đi xem vật liệu thật, chốt lựa chọn.','Chốt thiết kế.','"Chỗ nào đổi sau này sẽ tốn?"',4],
- ['Hồ sơ, dự toán, chọn thầu','Làm bản vẽ thi công, bảng khối lượng, giúp so báo giá.','Đọc kỹ, hỏi từng chỗ chưa hiểu, lo giấy phép theo quy định.','Chọn nhà thầu, ký hợp đồng.','"Phần nào nằm ngoài dự toán?"',5],
- ['Thi công','Giám sát, giải đáp thắc mắc của thợ.','Quyết nhanh khi được hỏi, ghi lại mọi thay đổi.','Nghiệm thu theo quy định.','"Thay đổi này kéo theo những gì?"',5],
- ['Bàn giao và ở thử','Bàn giao hồ sơ, hướng dẫn bảo hành.','Ở vài tháng, ghi chỗ dùng đúng ý và chỗ chưa đúng.','Danh sách việc còn lại.','"Chỗ nào ở thật khác với bản vẽ?"',1]]},
+ ['Bản yêu cầu','Hỏi cách bạn sống và tóm lại thành một văn bản ngắn.','Viết ra nhu cầu trong ngày, ngân sách gồm những gì, điều không muốn.','Bạn duyệt bản yêu cầu.',0,[
+  ['Công năng','Trong một ngày thường, nhà có những việc gì, diễn ra ở đâu, lúc nào?','Ví dụ: sáng cả nhà ăn cùng lúc; tối bố đọc sách khuya một mình.'],
+  ['Người ở','Ai ở, ai làm việc tại nhà, ai cần yên tĩnh, ai thích có người quanh?','Ví dụ: mẹ làm việc ở nhà, cần góc không nghe tiếng ti vi.'],
+  ['Phong cách','Bước vào nhà, bạn muốn thấy gì và cảm thấy gì? Nhà nào bạn từng thích, thích ở điểm nào?','Ví dụ: ấm và thoáng; thích ánh sáng ở nhà bạn Lan, không thích bày biện nhiều.'],
+  ['Ngân sách','Con số gồm những gì: thi công, nội thất, sân, điện nước âm tường?','Ví dụ: chưa gồm nội thất rời.'],
+  ['Điều không muốn','Bạn đã thấy gì ở nhà người khác mà không muốn lặp lại?','Ví dụ: cửa sổ phòng ngủ nhìn thẳng sang nhà hàng xóm.']]],
+ ['Đo đạc, đọc đất','Đo, chụp ảnh, ghi nắng, gió, tiếng ồn, nhà bên cạnh.','Đưa giấy tờ đất, chỉ chỗ nắng gắt, chỗ ồn, chỗ muốn giữ.','Số đo được kiểm chéo.',1,[
+  ['Đất','Kích thước, cao độ, hình dạng: số nào đã đo, số nào còn đoán?'],
+  ['Nắng, gió, ồn','Chiều nào nắng gắt, gió mùa nào vào, hẻm ồn lúc mấy giờ?'],
+  ['Xung quanh','Cửa sổ nhà bên nhìn vào đâu? Mưa có tạt vào hiên không?'],
+  ['Chỗ muốn giữ','Có cây, bức tường cũ hay chi tiết nào bạn muốn giữ lại?'],
+  ['Giới hạn pháp lý','Chỉ giới, độ cao cho phép: hỏi cơ quan địa phương, ghi ai đã trả lời và khi nào.']]],
+ ['Ý chính của nhà','Nêu ý chính bằng một câu và một sơ đồ đơn giản.','Kiểm xem ý có khớp bản yêu cầu không. Chưa bàn màu và vật liệu.','Bạn duyệt hướng đi.',1,[
+  ['Công năng','Ý chính này giúp việc nào trong bản yêu cầu dễ hơn?'],
+  ['Phong cách','Ý chính tạo cảm giác gì khi bước vào? Có khớp điều bạn muốn không?'],
+  ['Ánh sáng','Nắng đi vào nhà bằng đường nào, vào lúc nào trong ngày?'],
+  ['Điểm nhấn','Chỗ nào cả nhà sẽ nhớ nhất?'],
+  ['Điều bạn phản biện','Chỗ nào bạn chưa tin, chưa thấy hợp?']]],
+ ['Phương án','Vẽ hai đến ba cách bố trí khác nhau.','Đặt từng phương án cạnh bản yêu cầu, chọn một và nói lý do.','Chọn một phương án.',3,[
+  ['Công năng','Mỗi phương án đặt bếp, phòng ngủ, chỗ làm việc ở đâu? Đi lại ra sao?'],
+  ['Phong cách','Phương án nào gần cảm giác bạn muốn nhất, và vì sao?'],
+  ['Màu sắc','Hướng màu sơ bộ: sáng hay trầm, ấm hay lạnh?'],
+  ['Ngân sách','Phương án nào tốn hơn, tốn ở đâu?'],
+  ['Lý do chọn','Bạn chọn phương án nào, bỏ phương án nào, vì sao?']]],
+ ['Phát triển','Chốt kích thước, vật liệu, phối hợp kết cấu và điện nước.','Đi xem vật liệu thật, chốt lựa chọn.','Chốt thiết kế.',4,[
+  ['Vật liệu','Sàn, tường, mái dùng gì? Bạn đã xem mẫu thật chưa?'],
+  ['Màu sắc','Màu từng phòng đã thử trên tường thật, xem ở sáng, trưa, tối chưa?'],
+  ['Chi tiết','Cửa, tay nắm, ổ cắm, ngăn tủ: kích thước và vị trí chốt chưa?'],
+  ['Ánh sáng nhân tạo','Đèn đặt ở đâu, mấy lớp, công tắc ở đâu?'],
+  ['Nội thất rời','Đồ nào mang theo, đồ nào mua mới, kích thước từng món?']]],
+ ['Hồ sơ, dự toán, chọn thầu','Làm bản vẽ thi công, bảng khối lượng, giúp so báo giá.','Đọc kỹ, hỏi từng chỗ chưa hiểu, lo giấy phép theo quy định.','Chọn nhà thầu, ký hợp đồng.',5,[
+  ['Khối lượng','Bảng khối lượng đã khớp với bản vẽ chưa?'],
+  ['Ngoài dự toán','Phần nào không nằm trong báo giá?'],
+  ['Nhà thầu','Các báo giá đã so cùng một phạm vi chưa? Bạn đã xem công trình họ làm?'],
+  ['Tiến độ','Mốc nào quyết định, mốc nào có thể dời?'],
+  ['Giấy phép','Thủ tục theo quy định hiện hành: ai lo phần nào?']]],
+ ['Thi công','Giám sát, giải đáp thắc mắc của thợ.','Quyết nhanh khi được hỏi, ghi lại mọi thay đổi.','Nghiệm thu theo quy định.',5,[
+  ['Thay đổi','Thay đổi này kéo theo tiền, thời gian và bản vẽ nào?'],
+  ['Vật liệu thật','Vật liệu thợ đang dùng có đúng mẫu đã duyệt không?'],
+  ['Chi tiết tại chỗ','Chỗ nào thợ hỏi mà bản vẽ chưa nói rõ?'],
+  ['Chất lượng','Chỗ nào cần xem trước khi che lại: điện, nước, chống thấm?'],
+  ['Thanh toán','Mỗi đợt trả tiền gắn với phần việc nào đã xong?']]],
+ ['Bàn giao và ở thử','Bàn giao hồ sơ, hướng dẫn bảo hành.','Ở vài tháng, ghi chỗ dùng đúng ý và chỗ chưa đúng.','Danh sách việc còn lại.',1,[
+  ['Công năng','Ở thật vài tuần: việc nào trong ngày diễn ra thuận, việc nào vướng?'],
+  ['Phong cách','Cảm giác khi bước vào có như đã nói lúc đầu không?'],
+  ['Màu sắc','Màu nào ở thật khác với lúc xem mẫu?'],
+  ['Chi tiết','Chỗ nhỏ nào ngày nào cũng làm bạn khó chịu, hay vui?'],
+  ['Bảo hành','Danh sách việc còn lại: ai sửa, khi nào?']]]]},
 en:{
- hd:'Click a stage to see who does what',k:['The architect does','You do','What gets approved at the end','A question to ask'],
+ hd:'Click a stage to see who does what and fill in its summary table',k:['The architect does','You do','What gets approved at the end'],
+ sum:'Summary table for this stage',cols:['Topic','Architect asks','Client answers','Architect replies, both agree','Done'],
+ l1:'Client answers',l2:'Architect replies, both agree',ph:'Write the answer here',
+ copy:'Copy table',clear:'Clear this stage',copied:'Table copied',cleared:'Cleared',saved:'The table is saved in this browser only and is not sent anywhere.',
  back:'Go back to stage',next:'Next stage →',prev:'← Previous stage',
  early:'Changing your mind early: a sheet of scrap paper',late:'Changing it late: estimates, drawings, rework on site',
  note:'The eight stages merge Ching\'s design phases and project steps, translated into housing. Bar heights only show the trend, not data. Permits and inspections follow current regulations.',
  S:[
- ['The brief','Asks how you live and sums it up in a short document.','Write down daily needs, what the budget covers, and what you do not want.','You approve the brief.','"How do you understand the way we live? Say it back to me."',0],
- ['Measuring the site','Measures, photographs, notes sun, wind, noise, the neighbors.','Hand over the land papers, point out harsh sun, noise, what you want to keep.','The measurements are cross-checked.','"Which numbers were measured and which are guesses?"',1],
- ['The central idea','States the central idea in one sentence with a simple diagram.','Check that the idea matches the brief. Leave colors and materials for later.','You approve the direction.','"What is the central idea of this house, in one sentence?"',1],
- ['Options','Draws two or three different layouts.','Set each option beside the brief, pick one, and say why.','One option is chosen.','"Where do the options differ?"',3],
- ['Development','Fixes dimensions and materials, coordinates structure and services.','Go and see real materials, then decide.','The design is frozen.','"What would be expensive to change later?"',4],
- ['Drawings, estimate, builder','Produces construction drawings and quantities, helps compare quotes.','Read carefully, ask about anything unclear, handle permits as the rules require.','A builder is chosen and the contract signed.','"What is outside the estimate?"',5],
- ['Construction','Supervises and answers the builders\' questions.','Decide quickly when asked, and record every change.','Inspection as required.','"What does this change drag along with it?"',5],
- ['Handover and living in it','Hands over the documents and explains the warranty.','Live in it for a few months and note what works and what does not.','A list of remaining items.','"Where does living in it differ from the drawings?"',1]]}}[lang];
+ ['The brief','Asks how you live and sums it up in a short document.','Write down daily needs, what the budget covers, and what you do not want.','You approve the brief.',0,[
+  ['Function','On an ordinary day, what happens in the house, where, and when?','Example: the whole family eats together in the morning; Dad reads alone late at night.'],
+  ['Who lives here','Who lives here, who works from home, who needs quiet, who likes company?','Example: Mom works at home and needs a corner without the TV.'],
+  ['Style','When you walk in, what do you want to see and feel? Which house did you like, and what about it?','Example: warm and airy; liked the light at Lan\'s house, dislikes lots of ornament.'],
+  ['Budget','What does the figure cover: construction, furniture, yard, concealed plumbing and wiring?','Example: does not include loose furniture.'],
+  ['What you do not want','What have you seen in other houses that you do not want to repeat?','Example: a bedroom window looking straight into the neighbor\'s house.']]],
+ ['Measuring the site','Measures, photographs, notes sun, wind, noise, the neighbors.','Hand over the land papers, point out harsh sun, noise, what you want to keep.','The measurements are cross-checked.',1,[
+  ['The plot','Dimensions, levels, shape: which numbers were measured and which are guesses?'],
+  ['Sun, wind, noise','Which side gets harsh sun, which seasonal wind comes in, when is the alley loud?'],
+  ['Surroundings','Where do the neighbors\' windows look? Does rain blow onto the porch?'],
+  ['What to keep','Is there a tree, an old wall, or a detail you want to keep?'],
+  ['Legal limits','Setbacks and permitted height: ask the local authority, and note who answered and when.']]],
+ ['The central idea','States the central idea in one sentence with a simple diagram.','Check that the idea matches the brief. Leave colors and materials for later.','You approve the direction.',1,[
+  ['Function','Which item in the brief does this idea make easier?'],
+  ['Style','What does the idea feel like on entering? Does it match what you wanted?'],
+  ['Light','By which route does the sun come in, and at what time of day?'],
+  ['Highlight','Which spot will the family remember most?'],
+  ['Your objections','What do you not yet trust or find fitting?']]],
+ ['Options','Draws two or three different layouts.','Set each option beside the brief, pick one, and say why.','One option is chosen.',3,[
+  ['Function','Where does each option put the kitchen, bedrooms, and workspace? How do you move around?'],
+  ['Style','Which option is closest to the feeling you want, and why?'],
+  ['Color','A rough direction: light or deep, warm or cool?'],
+  ['Budget','Which option costs more, and where?'],
+  ['Reason for choosing','Which option do you choose, which do you drop, and why?']]],
+ ['Development','Fixes dimensions and materials, coordinates structure and services.','Go and see real materials, then decide.','The design is frozen.',4,[
+  ['Materials','What are the floor, walls, and roof made of? Have you seen real samples?'],
+  ['Color','Have you tried each room\'s color on a real wall, in morning, noon, and evening?'],
+  ['Details','Doors, handles, sockets, cabinet compartments: are sizes and positions fixed?'],
+  ['Artificial light','Where do the lights go, in how many layers, and where are the switches?'],
+  ['Loose furniture','What do you bring, what do you buy, and what size is each piece?']]],
+ ['Drawings, estimate, builder','Produces construction drawings and quantities, helps compare quotes.','Read carefully, ask about anything unclear, handle permits as the rules require.','A builder is chosen and the contract signed.',5,[
+  ['Quantities','Does the quantity schedule match the drawings?'],
+  ['Outside the estimate','What is not included in the quote?'],
+  ['Builder','Were the quotes compared on the same scope? Have you seen their work?'],
+  ['Schedule','Which milestones are fixed, and which can move?'],
+  ['Permits','Procedures under current regulations: who handles which part?']]],
+ ['Construction','Supervises and answers the builders\' questions.','Decide quickly when asked, and record every change.','Inspection as required.',5,[
+  ['Changes','What money, time, and drawings does this change drag along?'],
+  ['Real materials','Are the materials being used the ones that were approved?'],
+  ['Details on site','What did the builder ask that the drawings do not make clear?'],
+  ['Quality','What should be inspected before it is covered up: wiring, plumbing, waterproofing?'],
+  ['Payment','Which finished work does each payment correspond to?']]],
+ ['Handover and living in it','Hands over the documents and explains the warranty.','Live in it for a few months and note what works and what does not.','A list of remaining items.',1,[
+  ['Function','After a few weeks of living there: which daily activities go smoothly, which get in the way?'],
+  ['Style','Does walking in feel the way you described at the start?'],
+  ['Color','Which color looks different in real life than it did on the sample?'],
+  ['Details','Which small thing annoys or delights you every day?'],
+  ['Warranty','List of remaining items: who fixes them, and when?']]]]}}[lang];
 const $=id=>document.getElementById(id);
 $('hd').textContent=D.hd;$('cEarly').textContent=D.early;$('cLate').textContent=D.late;$('note').textContent=D.note;
 D.k.forEach((t,i)=>$('k'+(i+1)).textContent=t);
+$('sumT').textContent=D.sum;$('copy').textContent=D.copy;$('clear').textContent=D.clear;
 const H=[8,8,10,14,22,32,44,54];
+const mem={};
+const store={get(k){let v=null;try{v=localStorage.getItem(k)}catch(e){}return v!==null?v:(mem[k]||null)},set(k,v){if(v)mem[k]=v;else delete mem[k];try{v?localStorage.setItem(k,v):localStorage.removeItem(k)}catch(e){}}};
+const key=(i,r,c)=>`matcat-tamchang-${lang}-${i}-${r}-${c}`;
 let cur=0;
 const steps=$('steps'),bars=$('bars');
 D.S.forEach((s,i)=>{
@@ -97,18 +215,55 @@ D.S.forEach((s,i)=>{
  b.onclick=()=>go(i);steps.appendChild(b);
  const bar=document.createElement('i');bar.style.height=H[i]+'px';bars.appendChild(bar);
 });
+function buildTable(i){
+ const tb=$('tb');tb.innerHTML='';
+ const head=document.createElement('div');head.className='tr th';
+ D.cols.forEach(c=>{const d=document.createElement('div');d.textContent=c;head.appendChild(d)});tb.appendChild(head);
+ D.S[i][5].forEach((r,j)=>{
+  const row=document.createElement('div');row.className='tr';
+  const t=document.createElement('div');t.className='topic';t.textContent=r[0];
+  const q=document.createElement('div');q.className='q';q.textContent=r[1];
+  const a1=document.createElement('div');a1.className='a1';a1.dataset.l=D.l1;
+  const a2=document.createElement('div');a2.className='a2';a2.dataset.l=D.l2;
+  const mk=(c,ph)=>{const ta=document.createElement('textarea');ta.placeholder=ph;ta.setAttribute('aria-label',`${r[0]}: ${c===1?D.l1:D.l2}`);ta.value=store.get(key(i,j,c))||'';ta.oninput=()=>store.set(key(i,j,c),ta.value);return ta};
+  a1.appendChild(mk(1,r[2]||D.ph));a2.appendChild(mk(2,D.ph));
+  const ck=document.createElement('div');ck.className='ck';
+  const cb=document.createElement('input');cb.type='checkbox';cb.setAttribute('aria-label',`${r[0]}: ${D.cols[4]}`);cb.checked=store.get(key(i,j,'d'))==='1';
+  row.classList.toggle('done',cb.checked);
+  cb.onchange=()=>{store.set(key(i,j,'d'),cb.checked?'1':'');row.classList.toggle('done',cb.checked)};
+  ck.appendChild(cb);
+  row.append(t,q,a1,a2,ck);tb.appendChild(row);
+ });
+}
 function go(i){
  cur=i;const s=D.S[i];
  [...steps.children].forEach((b,j)=>{b.setAttribute('aria-pressed',j===i?'true':'false');b.classList.toggle('past',j<i)});
  [...bars.children].forEach((b,j)=>b.classList.toggle('on',j===i));
  $('pt').textContent=`${i+1}. ${s[0]}`;
- $('v1').textContent=s[1];$('v2').textContent=s[2];$('v3').textContent=s[3];$('v4').textContent=s[4];
+ $('v1').textContent=s[1];$('v2').textContent=s[2];$('v3').textContent=s[3];
+ buildTable(i);$('msg').textContent=D.saved;
  const nav=$('nav');nav.innerHTML='';
  const mk=(t,f)=>{const b=document.createElement('button');b.type='button';b.className='b';b.textContent=t;b.onclick=f;nav.appendChild(b)};
  if(i>0)mk(D.prev,()=>go(i-1));
  if(i<7)mk(D.next,()=>go(i+1));
- const back=s[5];if(back&&back!==i+1&&back<=i)mk(`${D.back} ${back}`,()=>go(back-1));
+ const back=s[4];if(back&&back<=i)mk(`${D.back} ${back}`,()=>go(back-1));
 }
+$('copy').onclick=()=>{
+ const s=D.S[cur];
+ const lines=[`${cur+1}. ${s[0]}`];
+ s[5].forEach((r,j)=>{
+  const a1=store.get(key(cur,j,1))||'';const a2=store.get(key(cur,j,2))||'';const d=store.get(key(cur,j,'d'))==='1'?' [x]':'';
+  lines.push(`- ${r[0]}${d}\n  ${D.cols[1]}: ${r[1]}\n  ${D.cols[2]}: ${a1}\n  ${D.cols[3]}: ${a2}`);
+ });
+ const txt=lines.join('\n');
+ const done=()=>{$('msg').textContent=D.copied};
+ try{navigator.clipboard.writeText(txt).then(done,()=>{fallback(txt);done()})}catch(e){fallback(txt);done()}
+};
+function fallback(t){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove()}
+$('clear').onclick=()=>{
+ D.S[cur][5].forEach((r,j)=>{store.set(key(cur,j,1),'');store.set(key(cur,j,2),'');store.set(key(cur,j,'d'),'')});
+ buildTable(cur);$('msg').textContent=D.cleared;
+};
 steps.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();go(Math.min(7,cur+1));steps.children[cur].focus()}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();go(Math.max(0,cur-1));steps.children[cur].focus()}});
 go(0);
 function fit(){try{parent.postMessage({matcatHeight:document.body.offsetHeight},'*')}catch(e){}}
