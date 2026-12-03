@@ -30,7 +30,7 @@ Phần lớn nhà cổ Nam Bộ còn lại được dựng vào cuối thế k�
 | Nhà cổ Bình Thủy (nhà thờ họ Dương) | Cần Thơ | Dựng 1870, tôn tạo đầu thế kỷ 20 | Nền cao, 24 cột gỗ mun, sân giữa lát gạch Tàu |
 | Nhà cổ Huỳnh Thủy Lê | Sa Đéc, Đồng Tháp | Dựng 1895, xây lại 1917 | Tường gạch dày bao quanh khung gỗ, mái ngói âm dương, hai đầu hồi cong |
 
-Bảng này do mình sắp. Hai ngôi đầu ban đầu đều dựng bằng gỗ, lợp ngói. Ngôi thứ ba, sau lần xây lại, có dáng một biệt thự Pháp nhìn từ ngoài, còn bên trong vẫn bày theo lối nhà Việt và nhà Hoa. Nhìn ảnh bìa, bạn sẽ thấy sự pha trộn ấy ở Bình Thủy: cửa vòm, lan can và hoa văn kiểu Tây, nhưng mái ngói thấp và hàng cửa chớp thì rất quen mắt.
+Hai ngôi đầu ban đầu đều dựng bằng gỗ, lợp ngói. Ngôi thứ ba, sau lần xây lại, có dáng một biệt thự Pháp nhìn từ ngoài, còn bên trong vẫn bày theo lối nhà Việt và nhà Hoa. Nhìn ảnh bìa, bạn sẽ thấy sự pha trộn ấy ở Bình Thủy: cửa vòm, lan can và hoa văn kiểu Tây, nhưng mái ngói thấp và hàng cửa chớp thì rất quen mắt.
 
 ## Ở cạnh nước
 

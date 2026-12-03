@@ -70,8 +70,6 @@ Set Salk next to Ando's [The Church of the Light: A Dark Room with Just One Slit
 | It faces | The sea and the sky | The light itself |
 | Its job | A resting place between two worlds | The one event of the room |
 
-I arranged this table myself; it does not come from the books.
-
 ## Bringing It Home
 
 If you bring Salk home to a Vietnamese house, the hardest part is Barragán's. He said to take out every tree, but in a sunny climate a stone plaza with no shade easily turns glaring and hot. To do it you need water, the shadow the buildings cast, and light-colored materials to keep the plaza cool. In our climate there is also heavy rain and humidity, so it needs rethinking. Kahn met the sun-shading problem in Luanda, as I told in the post [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).

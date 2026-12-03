@@ -52,7 +52,7 @@ Năm 2003, một dự án nghiên cứu Nhật và Việt (Đại học Tokyo v�
 | Diện tích sàn | chủ nhà chịu bớt, lấy thể tích | tăng từ 179,9 lên 376 m2 |
 | Người ở | một gia đình, nhà đắt tiền | bối cảnh phố cổ đông dân, nhà xây thử |
 
-Bảng này do mình sắp, không phải bảng có sẵn trong sách. Hai nhà giống nhau ở chỗ lấy cái rỗng làm lõi và cho nó thông gió, lấy sáng. Lối ở cũng đi từ trước ra sau, còn mặt phố là lớp an ninh và chỗ giao tiếp. Chúng khác nhau ở một điểm lớn: chủ Jalan Elok sẵn lòng bỏ bớt sàn, còn Hà Nội thì đang cần thêm sàn.
+Hai nhà giống nhau ở chỗ lấy cái rỗng làm lõi và cho nó thông gió, lấy sáng. Lối ở cũng đi từ trước ra sau, còn mặt phố là lớp an ninh và chỗ giao tiếp. Chúng khác nhau ở một điểm lớn: chủ Jalan Elok sẵn lòng bỏ bớt sàn, còn Hà Nội thì đang cần thêm sàn.
 
 ## Mang về nhà mình
 

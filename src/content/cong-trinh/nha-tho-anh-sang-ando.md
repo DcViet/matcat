@@ -58,8 +58,6 @@ Những chấm nhỏ đều đặn trên mặt tường ở ảnh bìa chính l�
 | Bóng tối để làm gì | Cho mắt nghỉ, vẫn cần một khe sáng để biết nó tối đến đâu | Làm nền để vệt sáng duy nhất nổi lên |
 | Ánh sáng để làm gì | Để xem tranh | Chính nó là điều đáng xem |
 
-Bảng này do mình sắp, không phải bảng có sẵn trong sách.
-
 ## Bản phác không tẩy
 
 Smith cũng nhắc đến bản phác Nhà thờ Ánh sáng của Ando: vẽ bằng bút dạ trên giấy washi, nét mực đậm nổi bật trên nền giấy trắng, nhiều mặt bằng và hình trục đo chồng lên nhau ngay trên một tờ. Ông không tẩy xóa. Cần vẽ thêm thì ông tìm một chỗ trống để vẽ tiếp.

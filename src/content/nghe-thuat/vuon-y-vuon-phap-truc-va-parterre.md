@@ -38,7 +38,7 @@ Vườn Pháp trải phẳng. Theo Hàn, đất ở đó tương đối bằng, 
 | Nước | Chảy từ sân trên xuống sân dưới, thác, đài phun | Mặt nước phẳng soi bóng lâu đài, kênh dài |
 | Ví dụ trong sách | Villa d'Este, Villa Lante | Versailles, Tuileries, Luxembourg |
 
-Bảng này mình sắp từ phần Hàn viết. Khác nhau gần như mọi hàng, nhưng cả hai đều bắt đầu bằng một đường thẳng.
+Khác nhau gần như mọi hàng, nhưng cả hai đều bắt đầu bằng một đường thẳng.
 
 ## Trục, và những thứ treo trên trục
 

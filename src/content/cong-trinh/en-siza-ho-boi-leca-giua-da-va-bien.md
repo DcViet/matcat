@@ -41,7 +41,7 @@ I read the route in stages:
 | The covered path | Timber, shade, the sound of waves | Prepares you for stepping outside |
 | The pool | Water among rocks | Lets water and stone take over the view |
 
-I arranged this table myself; it is not from a book. It only shows that the route is most of the "design" in this building. The water was already there; architecture decides in what order you reach it.
+It only shows that the route is most of the "design" in this building. The water was already there; architecture decides in what order you reach it.
 
 ![Conceptual diagram, not to scale: four stops from the street down to the pool and then the sea, each lower than the last](/images/siza-ho-boi-leca-giua-da-va-bien-en.svg)
 

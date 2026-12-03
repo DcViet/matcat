@@ -56,7 +56,7 @@ Chỗ khiến mình ngạc nhiên nhất là Kuma làm điều này với đá, 
 | Lotus House | Tấm travertine dày 3 cm xếp xen ô trống, treo bằng xích thép, đung đưa theo gió. |
 | Food and Agriculture Museum | Lam đá Ashino dày 3,5 cm kèm thép tấm, gợi hàng cây zelkova. |
 
-Bảng này do mình gom. Ở Chokkura, trong cuốn *Material Immaterial* Kuma kể ông chọn loại đá mà Frank Lloyd Wright từng dùng cho khách sạn Imperial, rồi còn khoan lỗ làm nó yếu thêm. Ông muốn dệt đá và thép thành một thứ "vải" có lỗ. Ông gọi vết sẹo của cuộc vật lộn với vật liệu là điều làm người ta xúc động.
+Ở Chokkura, trong cuốn *Material Immaterial* Kuma kể ông chọn loại đá mà Frank Lloyd Wright từng dùng cho khách sạn Imperial, rồi còn khoan lỗ làm nó yếu thêm. Ông muốn dệt đá và thép thành một thứ "vải" có lỗ. Ông gọi vết sẹo của cuộc vật lộn với vật liệu là điều làm người ta xúc động.
 
 Nếu bạn đã đọc bài về [Nhà tắm Vals](/cong-trinh/nha-tam-vals-zumthor/), sẽ thấy hai bên cùng dùng đá nhưng đi hai hướng. Zumthor xếp tấm đá mỏng thành khối đặc có vân. Kuma xé khối ấy ra. Bognar có nêu Vals là nguồn cảm hứng khả dĩ cho Stone Museum; mình chỉ nhắc lại như một khả năng.
 

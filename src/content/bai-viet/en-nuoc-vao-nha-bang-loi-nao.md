@@ -71,7 +71,7 @@ Ching's guidance is written for cold climates and well-draining soil. In areas t
 
 ## A table to bring to the meeting
 
-I arranged this table along the water's path, from the top down. The last column holds the questions I would ask; add or drop some to fit your own house.
+The last column holds the questions I would ask; add or drop some to fit your own house.
 
 | Where water gets in | Principle that stops it | Question to ask |
 |---|---|---|

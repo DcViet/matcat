@@ -31,7 +31,7 @@ The shared corridor here is called a "street in the sky." The three blocks each 
 | Block 2 | A middle wing and two side wings | No standout feature is noted |
 | Block 3 | A central corridor with staggered units | Best at limiting sun, worst ventilation |
 
-I arranged this table myself to keep things short. As for neighbors meeting each other, the book finds all three about equal.
+As for neighbors meeting each other, the book finds all three about equal.
 
 ## The veranda is a buffer
 

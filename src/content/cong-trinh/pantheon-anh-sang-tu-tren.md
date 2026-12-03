@@ -66,7 +66,7 @@ Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sán
 | Kahn | Căn phòng dành cho việc gì | Một thế giới riêng, chẳng hướng về phía thờ nào |
 | Le Corbusier | Hình và ý | Ít lời, một ý, táo bạo, thống nhất |
 
-Bảng này do mình sắp. Dòng cuối lấy từ chương "The Lesson of Rome" trong *Towards a New Architecture* (1923, tr. 149–173), nơi Le Corbusier khen Pantheon, Colosseum và các thủy đạo La Mã bằng đúng mấy chữ ấy. Ông cũng chê người La Mã làm "khung gầm tuyệt vời nhưng thân xe thì tồi", ý nói phần trang trí rườm rà.
+Dòng cuối lấy từ chương "The Lesson of Rome" trong *Towards a New Architecture* (1923, tr. 149–173), nơi Le Corbusier khen Pantheon, Colosseum và các thủy đạo La Mã bằng đúng mấy chữ ấy. Ông cũng chê người La Mã làm "khung gầm tuyệt vời nhưng thân xe thì tồi", ý nói phần trang trí rườm rà.
 
 ## Cái vòm
 

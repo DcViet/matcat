@@ -36,7 +36,7 @@ A thesis on Casa Cristo (author unknown) argues that Barragán's philosophy grew
 
 The second is his European trip from May 1924, with the Alhambra and Generalife. At Generalife he saw water channels and fountains, and that he recognized Moorish traits in how he handled water and gardens. With a group of friends in Guadalajara, he reworked the Mediterranean and Moorish spirit for Mexico (pp. 9–26).
 
-Both places feed the same thing: water and the wall are his two signatures. I arranged the table below to make the comparison easier to see, and added nothing.
+Both places feed the same thing: water and the wall are his two signatures.
 
 | | Alhambra (Nasrid dynasty) | Barragán |
 |---|---|---|

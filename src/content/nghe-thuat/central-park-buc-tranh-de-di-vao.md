@@ -41,7 +41,7 @@ Bên Anh đã có người vẽ như vậy từ trước. Cuốn *Kiến trúc c
 
 ## Cảnh "tự nhiên" làm bằng tay
 
-Cuốn sách kể ra nhiều việc mà người đi dạo không nhìn thấy. Mình xếp chúng thành một bảng nhỏ; bảng là của mình, còn các con số là của sách:
+Cuốn sách kể ra nhiều việc mà người đi dạo không nhìn thấy. Mình xếp chúng thành một bảng nhỏ, các con số là của sách:
 
 | Thứ trông như có sẵn | Việc người ta đã làm |
 |---|---|

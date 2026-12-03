@@ -53,7 +53,7 @@ Set beside the two earlier pieces on this site, the same sun gets treated three 
 | What is done to the light | Sent around a reflector, then spread softly | Cut into a cross-shaped slit on a dark wall | Passed through colored glass or perforated walls |
 | Material for feeling | Soft silver light | Contrast between light and dark | Color |
 
-I arranged this table myself. The Kahn and Ando columns come from [Kimbell: Making the Sun Take a Detour Before It Touches the Paintings](/en/cong-trinh/kimbell-kahn/) and [The Church of the Light: A Dark Room with Just One Slit of Light](/en/cong-trinh/nha-tho-anh-sang-ando/).
+The Kahn and Ando columns come from [Kimbell: Making the Sun Take a Detour Before It Touches the Paintings](/en/cong-trinh/kimbell-kahn/) and [The Church of the Light: A Dark Room with Just One Slit of Light](/en/cong-trinh/nha-tho-anh-sang-ando/).
 
 ## An enclosed garden at human scale
 

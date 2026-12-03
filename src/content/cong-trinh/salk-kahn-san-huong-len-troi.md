@@ -69,8 +69,6 @@ Mặt bê tông ở Salk không ốp hay sơn. Theo bài nói ở Boston, Kahn t
 | Nó hướng về | Biển và trời | Chính ánh sáng |
 | Việc của nó | Là chỗ nghỉ giữa hai thế giới | Là sự kiện duy nhất của căn phòng |
 
-Bảng này do mình sắp, không phải bảng có sẵn trong sách.
-
 ## Mang về nhà mình
 
 Nếu đem Salk về nhà Việt, thì khó nhất là phần Barragán. Ông nói bỏ hết cây, nhưng ở xứ nhiều nắng, sân đá không có bóng cây rất dễ chói và nóng. Muốn làm vậy thì phải có nước, bóng đổ của nhà và vật liệu nhạt màu để giữ sân mát. Ở nhà mình còn thêm mưa nhiều và ẩm, nên cần tính lại. Kahn từng gặp bài toán chắn nắng ở Luanda, như mình kể trong bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).

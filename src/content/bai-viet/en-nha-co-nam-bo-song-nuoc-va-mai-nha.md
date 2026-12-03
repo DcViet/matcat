@@ -31,7 +31,7 @@ Most of the old houses that remain in the south were built in the late 19th and 
 | Bình Thủy house (the Dương family ancestral house) | Cần Thơ | Built 1870, renovated early 20th century | Raised floor, 24 ironwood columns, a central yard paved with Chinese brick |
 | Huỳnh Thủy Lê house | Sa Đéc, Đồng Tháp | Built 1895, rebuilt 1917 | Thick brick walls around a timber frame, yin-yang tile roof, gable ends curved upward |
 
-I arranged this table myself. The first two were originally built of wood under tile roofs. The third, after its rebuilding, looks like a French villa from outside, while the interior is furnished in the Vietnamese and Chinese manner. In the cover photo you can see that mix at Bình Thủy: arched doors, balustrades and plasterwork in a Western vein, but a low tiled roof and a row of louvered shutters that look entirely local.
+The first two were originally built of wood under tile roofs. The third, after its rebuilding, looks like a French villa from outside, while the interior is furnished in the Vietnamese and Chinese manner. In the cover photo you can see that mix at Bình Thủy: arched doors, balustrades and plasterwork in a Western vein, but a low tiled roof and a row of louvered shutters that look entirely local.
 
 ## Beside the Water
 

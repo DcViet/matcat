@@ -57,7 +57,7 @@ What surprised me most is that Kuma does this with stone, the heaviest material 
 | Lotus House | Travertine panels 3 cm thick laid in a checkerboard with empty cells, hung on steel chains, swaying in the wind. |
 | Food and Agriculture Museum | Ashino stone louvers 3.5 cm thick with steel plate, recalling a row of zelkova trees. |
 
-I put this table together myself. About Chokkura, in *Material Immaterial* Kuma says he chose the kind of stone Frank Lloyd Wright once used for the Imperial Hotel, then drilled holes that made it weaker still. He wanted to weave stone and steel into a kind of "cloth" with holes. He calls the scars of the struggle with material what moves people.
+About Chokkura, in *Material Immaterial* Kuma says he chose the kind of stone Frank Lloyd Wright once used for the Imperial Hotel, then drilled holes that made it weaker still. He wanted to weave stone and steel into a kind of "cloth" with holes. He calls the scars of the struggle with material what moves people.
 
 If you read the piece on the [Vals Baths](/en/cong-trinh/nha-tam-vals-zumthor/), you will see that the two use stone but head in opposite directions. Zumthor stacks thin slabs into a solid, grained block. Kuma tears that block open. Bognar does mention Vals as a possible inspiration for the Stone Museum; I only pass that on as a possibility.
 

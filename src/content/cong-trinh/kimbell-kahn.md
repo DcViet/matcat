@@ -55,8 +55,6 @@ Bản thiết kế cũng không ra đời một lần. Công trình qua ba giai 
 | Phòng kín, chỉ dùng đèn | Kiểm soát được từng chút | Mất cảm giác ngày và đêm, thứ ánh sáng mà Kahn gọi là của đêm |
 | Khe ở đỉnh vòm và tấm phản xạ (Kimbell) | Sáng ngày, dịu, vẫn biết giờ | Phải thiết kế cả hệ kết cấu quanh việc lấy sáng; phải tính chống chói và tia cực tím; hợp nhà thấp trải rộng hơn nhà sâu và kín giữa phố đông |
 
-Bảng này do mình sắp.
-
 ## Chỗ tối cũng phải được thiết kế
 
 Trong bài nói ở Pratt năm 1973 (*Essential Texts*, tr. 266), Kahn kể rằng ông tự giao cho mình một bài tập: vẽ một bức tranh cho thấy ánh sáng. Tờ giấy trắng đã là ánh sáng rồi nên ông không vẽ được gì. Chỉ khi đặt xuống vài nét mực, ông mới nhận ra nét mực nằm ở chỗ ánh sáng không tới, và bức tranh hiện ra từ đó. Ông dẫn tranh khắc của George Cruikshank: nét càng dày ở nơi càng ít sáng, gần ngọn lửa thì gần như là giấy trắng.

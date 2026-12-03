@@ -37,7 +37,7 @@ Hành lang chung ở đây được gọi là "phố trên không". Ba khối nh
 | Khối 2 | Một cánh giữa và hai cánh bên | Không có điểm nổi bật nào được nêu |
 | Khối 3 | Hành lang ở giữa, các căn so le | Hạn chế nắng tốt nhất, thông gió kém nhất |
 
-Bảng này do mình sắp lại cho gọn. Về chuyện hàng xóm gặp nhau thì sách cho là cả ba tương đương.
+Về chuyện hàng xóm gặp nhau thì sách cho là cả ba tương đương.
 
 ## Cái hiên là chỗ đệm
 

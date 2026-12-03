@@ -70,7 +70,7 @@ Những nhà kể trên đều thuộc khu cao cấp, trần cao, đất rộng 
 | Màn lam tách khỏi mặt nhà | Mặt tiền hướng tây có một lớp che đứng cách cửa kính, để nắng dừng lại trước khi chạm kính không? |
 | Lối đi nén rồi mở | Từ cửa vào tới bếp, mình đi qua chỗ tối rồi tới chỗ sáng, hay chỉ là một hành lang thẳng? |
 
-Bảng này do mình sắp, không có sẵn trong sách. Còn vài điều cần dè chừng: giếng trời mở ở Việt Nam phải tính chuyện mưa hắt và thoát nước, lam gỗ cần người lau dầu, và quy định phòng cháy ở mỗi nơi một khác.
+Còn vài điều cần dè chừng: giếng trời mở ở Việt Nam phải tính chuyện mưa hắt và thoát nước, lam gỗ cần người lau dầu, và quy định phòng cháy ở mỗi nơi một khác.
 
 Muốn đọc thêm về nhà ống, bạn có thể xem bài [Nhà ống phố cổ Hà Nội: hẹp ngang mà sâu hun hút](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/), về một căn nhà liền kề ở Singapore đảo ngược mặt bằng để lấy sáng ở bài [Nhà liền kề hẹp mà vẫn sáng: Jalan Elok lật ngược mặt bằng](/bai-viet/lat-nguoc-nha-lien-ke-jalan-elok/), và về cách Geoffrey Bawa dẫn người đi xuyên qua một ngôi nhà nhiệt đới ở bài [Geoffrey Bawa: ngôi nhà nhiệt đới là nơi để đi qua và ở lại](/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/).
 

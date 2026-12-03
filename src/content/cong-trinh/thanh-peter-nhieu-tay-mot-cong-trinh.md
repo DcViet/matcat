@@ -33,8 +33,6 @@ Năm 1447, giáo hoàng Nicholas V muốn dựng lại cả Rome quanh đền, v
 
 ## Ai để lại gì
 
-Bảng này do mình sắp.
-
 | Người | Việc làm | Điều còn lại |
 |---|---|---|
 | Bramante (từ 1506, mất 1514) | Thập tự Hy Lạp, mái vòm lớn, tám vòm phụ | Quy mô và mặt bằng tổng thể |

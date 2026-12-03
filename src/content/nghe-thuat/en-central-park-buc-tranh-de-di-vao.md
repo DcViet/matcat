@@ -43,7 +43,7 @@ Someone in England had drawn this way earlier. Hàn Tất Ngạn's *Kiến trúc
 
 ## A "Natural" Scene Made by Hand
 
-The book lists a good deal of work that a person out for a stroll never sees. I have arranged it in a small table; the table is mine, the figures are the book's:
+The book lists a good deal of work that a person out for a stroll never sees. I have arranged it in a small table; the figures are the book's:
 
 | What looks as if it was always there | What people did |
 |---|---|

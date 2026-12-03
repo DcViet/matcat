@@ -56,8 +56,6 @@ The design did not arrive in one piece either. The building went through three s
 | A closed room lit only by lamps | Control over every detail | The feeling of day and night, the kind of light Kahn called the light of night |
 | Slit at the top of a vault plus a reflector (Kimbell) | Daylight, softened, still telling the time | You must design a whole structure around the lighting; you must handle glare and ultraviolet rays; it suits low, spread-out buildings better than deep, closed ones in a crowded street |
 
-I arranged this table myself.
-
 ## The dark has to be designed too
 
 In a talk at Pratt in 1973 (*Essential Texts*, p. 266), Kahn tells how he set himself an exercise: draw a picture that shows light. The white sheet is already light, so he could draw nothing. Only when he put down a few strokes of ink did he realize that the ink goes where the light does not reach, and the picture appeared from there. He cites an engraving by George Cruikshank: the lines grow thicker where there is less light, and near the fire it is almost bare paper.

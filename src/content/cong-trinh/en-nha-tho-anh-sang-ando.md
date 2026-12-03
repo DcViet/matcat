@@ -59,8 +59,6 @@ In an earlier piece, I told the story of Kahn and [Kimbell](/en/cong-trinh/kimbe
 | What the darkness is for | Rest for the eyes; it still needs a slit of light so you can tell how dark it is | A ground that lets the single streak stand out |
 | What the light is for | Seeing the paintings | It is what you came to see |
 
-I arranged this table myself; it does not come from either book.
-
 ## A Sketch Without an Eraser
 
 Smith also mentions Ando's sketch of the Church of the Light: drawn with a marker on washi paper, dark ink standing out against white, with several plans and axonometric views stacked on the same sheet. He does not erase. When he needs to draw more, he looks for an empty spot to continue.

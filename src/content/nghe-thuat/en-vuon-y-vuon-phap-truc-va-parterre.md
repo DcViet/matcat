@@ -39,7 +39,7 @@ The French garden spreads out flat. According to Han, the ground there is fairly
 | Water | Flows from court to court, cascades, fountains | Flat water mirroring the château, long canals |
 | Examples in the book | Villa d'Este, Villa Lante | Versailles, Tuileries, Luxembourg |
 
-I put this table together from Han's account. The two differ in almost every row, but both begin with a straight line.
+The two differ in almost every row, but both begin with a straight line.
 
 ## The Axis, and What Hangs on It
 

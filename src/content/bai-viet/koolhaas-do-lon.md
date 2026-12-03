@@ -48,7 +48,7 @@ Chỗ này làm mình nhớ tới cái nhà che trang trí mà mình đã kể �
 | Mặt tiền | Cho ta đoán được bên trong | Tách khỏi bên trong |
 | Đời sống chung | Ở vỉa hè, trước cửa | Dọn vào trong lòng nhà |
 
-Bảng này do mình sắp từ hai ý trên, hàng cuối là mình thêm vào.
+Hàng cuối là phần mình thêm vào.
 
 ## Một tình trạng gần như chưa ai nghĩ hộ
 

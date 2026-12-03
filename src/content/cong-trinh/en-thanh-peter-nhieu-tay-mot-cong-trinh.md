@@ -34,8 +34,6 @@ Then came Julius II, who wanted to "renew" the Rome of the emperors. On 18 April
 
 ## Who Left What
 
-I put this table together myself.
-
 | Person | What they did | What remains |
 |---|---|---|
 | Bramante (from 1506, died 1514) | Greek cross, a great dome, eight smaller domes | The scale and overall plan |

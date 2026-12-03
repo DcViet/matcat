@@ -65,7 +65,7 @@ Mấy triệu viên gạch và cả khối đá cũng phải lên đến độ c
 | Đèn lồng | khoảng 21 m |
 | Tổng chiều cao, tính cả quả cầu và thập tự | khoảng 114,5 m |
 
-Bảng này do mình sắp, từ các số đo của Wikipedia, Bảo tàng Galileo và bài trên *Finestre sull'Arte*. Các nguồn lệch nhau vài mét ở chiều cao vòm, nên mình ghi tròn số.
+Số đo lấy từ Wikipedia, Bảo tàng Galileo và bài trên *Finestre sull'Arte*. Các nguồn lệch nhau vài mét ở chiều cao vòm, nên mình ghi tròn số.
 
 Sách của AVA nói nhịp khoảng 42 mét, còn bảng trên ghi 45,5. Hai số không cãi nhau. Bát giác có hai cách đo: giữa hai góc đối nhau, hoặc giữa hai mặt phẳng đối nhau. Mình lấy 45,5 nhân với cos 22,5 độ thì ra khoảng 42 mét. Phép tính này của mình, không phải của sách.
 

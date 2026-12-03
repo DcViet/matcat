@@ -70,7 +70,7 @@ Hướng dẫn này của Ching viết cho khí hậu lạnh và nền đất th
 
 ## Một bảng để mang theo khi họp
 
-Bảng này mình sắp lại theo đường nước đi, từ trên xuống. Cột cuối là những câu mình sẽ hỏi; bạn thêm bớt cho hợp với nhà mình.
+Cột cuối là những câu mình sẽ hỏi; bạn thêm bớt cho hợp với nhà mình.
 
 | Chỗ nước vào | Nguyên lý chặn | Câu nên hỏi |
 |---|---|---|

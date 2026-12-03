@@ -54,7 +54,7 @@ In 2003, a Japanese-Vietnamese research project (the University of Tokyo and Han
 | Floor area | the owner accepts less, in exchange for volume | raised from 179.9 to 376 m2 |
 | Who lives there | one family, an expensive house | dense old-quarter setting, a trial house |
 
-I arranged this table myself; it is not a table from the books. The two houses are alike in making the void the core and putting it to work for ventilation and light. Both are lived in from front to back, and the street face is a layer of security and exchange. They differ on one big point: the Jalan Elok owner was glad to give up floor area, while Hanoi needs more of it.
+The two houses are alike in making the void the core and putting it to work for ventilation and light. Both are lived in from front to back, and the street face is a layer of security and exchange. They differ on one big point: the Jalan Elok owner was glad to give up floor area, while Hanoi needs more of it.
 
 ## Bringing It Home
 

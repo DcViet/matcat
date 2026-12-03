@@ -59,7 +59,7 @@ Millions of bricks and heavy stone also had to be lifted to that height. Brunell
 | Lantern | about 21 m |
 | Total height, with the ball and cross | about 114.5 m |
 
-I put this table together from figures in Wikipedia, the Museo Galileo, and the *Finestre sull'Arte* article. The sources differ by a few meters on the dome's height, so I rounded.
+The figures come from Wikipedia, the Museo Galileo, and the *Finestre sull'Arte* article. The sources differ by a few meters on the dome's height, so I rounded.
 
 The AVA book says the span is about 42 meters, while the table says 45.5. They do not contradict each other. An octagon can be measured two ways: between opposite corners, or between opposite flat faces. When I multiply 45.5 by the cosine of 22.5 degrees, I get about 42 meters. That calculation is mine, not the book's.
 

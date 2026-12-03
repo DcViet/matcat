@@ -67,7 +67,7 @@ On one point the two men seem to say opposite things: Rasmussen finds the light 
 | Kahn | What the room is for | A world of its own, facing no direction of worship |
 | Le Corbusier | Form and idea | Few words, one idea, bold, unified |
 
-I arranged this table myself. The last row comes from the chapter "The Lesson of Rome" in *Towards a New Architecture* (1923, pp. 149–173), where Le Corbusier praises the Pantheon, the Colosseum, and the Roman aqueducts in roughly those terms. He also complains that the Romans built a superb chassis and poor bodywork, meaning the fussy decoration.
+The last row comes from the chapter "The Lesson of Rome" in *Towards a New Architecture* (1923, pp. 149–173), where Le Corbusier praises the Pantheon, the Colosseum, and the Roman aqueducts in roughly those terms. He also complains that the Romans built a superb chassis and poor bodywork, meaning the fussy decoration.
 
 ## The Dome
 

@@ -52,7 +52,7 @@ Mình cố ý không gọi tên màu của từng công trình, vì màu trong �
 | Ánh sáng được làm gì | Đi vòng qua tấm phản xạ rồi rải mềm | Rạch thành một vệt chữ thập trên tường tối | Xuyên qua kính màu hoặc tường đục lỗ |
 | Chất liệu gây cảm xúc | Ánh bạc dịu | Độ tương phản giữa sáng và tối | Màu |
 
-Bảng này do mình sắp. Phần Kahn và Ando lấy từ bài [Kimbell](/cong-trinh/kimbell-kahn/) và bài [Nhà thờ Ánh sáng](/cong-trinh/nha-tho-anh-sang-ando/).
+Phần Kahn và Ando lấy từ bài [Kimbell](/cong-trinh/kimbell-kahn/) và bài [Nhà thờ Ánh sáng](/cong-trinh/nha-tho-anh-sang-ando/).
 
 ## Khu vườn kín, vừa tầm người
 

@@ -43,8 +43,6 @@ Nghĩa là mô hình dây đã làm sẵn phần tính toán: nó cho đúng đ�
 | Thể tích | Không có, chỉ là sợi mảnh | Vòm dày bao nhiêu, cột to cỡ nào |
 | Không gian bên trong | Chưa thấy | Căn phòng trông ra sao |
 
-Bảng này do mình sắp.
-
 ## Chụp, lật, rồi vẽ lên
 
 ![Ba bước: dây treo thả quả cân, ảnh chụp lật ngược thành vòm, rồi vẽ thể tích lên ảnh](/images/gaudi-mo-hinh-day-xich.svg)

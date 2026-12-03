@@ -44,7 +44,7 @@ Mình đọc con đường ấy theo từng chặng:
 | Lối đi có mái | Gỗ, bóng râm, tiếng sóng | Chuẩn bị cho lúc ra ngoài trời |
 | Bể bơi | Mặt nước giữa đá | Cho nước và đá chiếm cảnh |
 
-Cái bảng này mình sắp, không phải của sách. Nó chỉ để thấy rằng con đường mới là phần "thiết kế" nhiều nhất của công trình. Hồ bơi thì nước đã có sẵn ở đó; kiến trúc chỉ lo bạn đến với nó theo thứ tự nào.
+Nó chỉ để thấy rằng con đường mới là phần "thiết kế" nhiều nhất của công trình. Hồ bơi thì nước đã có sẵn ở đó; kiến trúc chỉ lo bạn đến với nó theo thứ tự nào.
 
 ![Sơ đồ khái niệm, không theo tỉ lệ: bốn chặng đi từ mặt đường xuống hồ bơi rồi ra biển, chặng càng sau càng thấp](/images/siza-ho-boi-leca-giua-da-va-bien.svg)
 

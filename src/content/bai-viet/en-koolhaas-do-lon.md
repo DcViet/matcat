@@ -49,7 +49,7 @@ This reminds me of the decorated shed I wrote about in [The Duck and the Shed wi
 | The front | Lets you guess the inside | Separate from the inside |
 | Shared life | On the sidewalk, at the door | Moved inside the building |
 
-I put this table together from the two points above, and the last row is my addition.
+The last row is my addition.
 
 ## A Condition Almost Nobody Has Thought Through
 

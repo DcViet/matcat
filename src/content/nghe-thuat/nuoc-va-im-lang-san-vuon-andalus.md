@@ -35,7 +35,7 @@ Luận văn về Casa Cristo (tác giả chưa rõ) cho rằng triết lý của
 
 Nơi thứ hai là chuyến đi châu Âu từ tháng 5 năm 1924, với Alhambra và Generalife. Ở Generalife ông thấy rãnh nước và đài phun, và ông tự nhận nét Moor trong cách làm nước và vườn của mình. Cùng với nhóm bạn ở Guadalajara, ông dựng lại tinh thần Địa Trung Hải và Moor cho Mexico (tr. 9–26).
 
-Cả hai nơi đều đưa về cùng một thứ: nước và tường là hai chữ ký của ông. Bảng dưới do mình sắp lại cho dễ nhìn, không thêm gì.
+Cả hai nơi đều đưa về cùng một thứ: nước và tường là hai chữ ký của ông.
 
 | | Alhambra (triều Nasrid) | Barragán |
 |---|---|---|

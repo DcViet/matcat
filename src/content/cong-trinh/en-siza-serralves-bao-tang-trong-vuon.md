@@ -44,7 +44,7 @@ I have laid that route out in stages:
 | Two gallery wings | Rooms of different heights | Gives each room a character |
 | Central courtyard and garden | Grass, trees, sky | Lets the garden slip into the building |
 
-The table is my own arrangement. Paulo Martins Barata, in the first essay of the book (pp. 34 to 35), calls the entrance an architectural promenade, borrowing Le Corbusier's term. He reads the whole museum as a summary of what Siza had done before: an elevation that recalls the Leça pool, a few balconies nobody can step onto, a staircase that does not touch the floor.
+Paulo Martins Barata, in the first essay of the book (pp. 34 to 35), calls the entrance an architectural promenade, borrowing Le Corbusier's term. He reads the whole museum as a summary of what Siza had done before: an elevation that recalls the Leça pool, a few balconies nobody can step onto, a staircase that does not touch the floor.
 
 ![Concept diagram, not to scale: five stages from the street gate through the first courtyard, the square atrium and the two gallery wings out to the garden; the old House stands apart, and the two houses cannot see each other](/images/siza-serralves-bao-tang-trong-vuon-en.svg)
 

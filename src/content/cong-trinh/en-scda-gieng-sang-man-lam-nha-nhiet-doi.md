@@ -71,7 +71,7 @@ All of these houses belong to wealthy neighborhoods, with high ceilings and plot
 | A screen set off the facade | Does the west-facing front have a standing layer of shade in front of the glass, so the sun stops before it reaches the windows? |
 | A route that squeezes then releases | From the front door to the kitchen, do I pass from dark to bright, or is it just one straight corridor? |
 
-I put this table together; it is not in the book. A few cautions also apply: an open light well in Vietnam has to deal with driving rain and drainage, timber louvres need someone to oil them, and fire codes vary from place to place.
+A few cautions also apply: an open light well in Vietnam has to deal with driving rain and drainage, timber louvres need someone to oil them, and fire codes vary from place to place.
 
 For more on tube houses, see [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). For a Singapore terrace house that flips its plan to catch light, see [A Narrow Terrace House That Is Still Bright: Jalan Elok Turns the Plan Inside Out](/en/bai-viet/lat-nguoc-nha-lien-ke-jalan-elok/). And for how Geoffrey Bawa leads people through a tropical house, see [Geoffrey Bawa: A Tropical House Is a Place to Pass Through and Stay](/en/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/).
 

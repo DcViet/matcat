@@ -44,8 +44,6 @@ So the hanging model had already done the calculation: it gave the right load-be
 | Volume | None, only thin threads | How thick the vault is, how big the column |
 | Inner space | Not yet visible | What the room looks like |
 
-I arranged this table myself.
-
 ## Photograph, Flip, Draw On Top
 
 ![Three steps: a hanging string with weights, a photo flipped into an arch, then volume drawn over the photo](/images/gaudi-mo-hinh-day-xich-en.svg)
