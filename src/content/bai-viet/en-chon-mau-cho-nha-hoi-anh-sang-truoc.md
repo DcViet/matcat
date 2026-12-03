@@ -66,7 +66,7 @@ For an ordinary house, the idea can become choosing one or two colored pieces, s
 
 Rasmussen rejects rigid rules. He mentions a German theorist who proposed an earth-colored floor, multicolored walls, and a light ceiling, then says that the blue carpet in his own house does not make him uneasy at all. In his view, no rule can guarantee good architecture.
 
-So the honest way is to test. Stick three paint samples in three different places in the room, each one big enough, not just a small square. Look in the morning, at noon, and in the evening, and under the lamp you actually use, placed against the floor, the door, and the wood furniture. I made up this method myself; it does not come from any book.
+So the honest way is to test. Stick three paint samples in three different places in the room, each one big enough, not just a small square. Look in the morning, at noon, and in the evening, and under the lamp you actually use, placed against the floor, the door, and the wood furniture.
 
 Tonight, try turning off the ceiling light, switching on a desk lamp, and looking at the living room wall again. Is it still the color you chose?
 

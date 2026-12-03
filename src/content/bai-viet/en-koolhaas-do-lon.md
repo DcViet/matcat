@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 
 One Saturday afternoon you ride down into the basement of a big shopping mall. You park, take the escalator up to the supermarket, stop at the bookstore, have dinner on the fourth floor, and then catch a movie on the fifth. Three hours later you are back in the basement, and only as you come up the ramp do you find out that it rained hard while you were inside.
 
-I made this scene up as an example; it is not a memory. But you have probably stood across the street from a building like that and looked at it: a few blank walls, a few signs. Where is the movie theater, where is the supermarket? From outside there is no way to tell. The architect Rem Koolhaas has a word for buildings of this kind: *Bigness*.
+I made this scene up as an example. But you have probably stood across the street from a building like that and looked at it: a few blank walls, a few signs. Where is the movie theater, where is the supermarket? From outside there is no way to tell. The architect Rem Koolhaas has a word for buildings of this kind: *Bigness*.
 
 ## Where the Word Comes From
 

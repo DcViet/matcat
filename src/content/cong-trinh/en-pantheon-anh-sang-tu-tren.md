@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Row houses in Vietnam often have a light well in the middle. Close to noon, the sun slips through the glass in the roof, prints a patch of light on the stairwell wall, and then creeps along bit by bit... The neighbors' houses stand on both sides, so there is no window to open, and still, thanks to that patch, someone sitting all the way down on the ground floor knows whether it is sunny outside or clouding over.
 
-I made this example up; it is not a memory. I bring it up because there is a room in Rome that does the same thing, only much bigger and all the way through: the Pantheon. The wall is closed all the way around, and the whole round room has a single round hole at the top of the dome, looking straight up at the sky.
+I made this example up. I bring it up because there is a room in Rome that does the same thing, only much bigger and all the way through: the Pantheon. The wall is closed all the way around, and the whole round room has a single round hole at the top of the dome, looking straight up at the sky.
 
 *The Fundamentals of Architecture* (AVA, 2007) places the Pantheon in the Roman period, around 118–126. The temple you see today is a rebuilding under the emperor Hadrian, somewhere between about 118 and 128. Who designed it is not certain, and I come back to that in the section on the dome.
 
