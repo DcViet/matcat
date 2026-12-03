@@ -32,9 +32,9 @@ In chapter VIII of *Experiencing Architecture* (1959), the chapter on daylight, 
 
 He points out one thing about the shape: the cylindrical wall is exactly as tall as the radius of the dome. Continue the dome downward and you get a complete sphere that fits inside the room. The round opening at the top is the only connection to the outside world. Through it, a person standing in the temple sees the sky, not the streets.
 
-![Section of the Pantheon drawn to scale: a half-sphere dome on a drum wall as tall as the dome's radius, a round opening at the top letting a slanting beam of sun fall to the floor, a dotted 43.3 m sphere touching the floor, and a 1.7 m person at the left for scale](/images/pantheon-anh-sang-tu-tren-en.svg)
+<iframe src="/hinh/pantheon-3d.html?lang=en" title="Section of the Pantheon drawn to scale: a half-sphere dome on a drum wall as tall as the dome's radius, a round opening at the top letting a slanting beam of sun fall to the floor, a dotted 43.3 m sphere touching the floor, and a 1.7 m person at the left for scale" loading="lazy" style="width:100%;height:640px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
-I drew the figure above to scale, from the measurements in the section on the dome (the 10 m bar is at the left). The dotted line is that sphere. Look at the person on the left, about 1.7 m tall, and you can see how large the room is. I left out the portico, the door and the coffers on the dome so the drawing stays clear.
+The model above is drawn to scale, from the measurements in the section on the dome (the 10 m bar is at the left). Drag to rotate, press "Section" to see it like a drawing, and move the sliders to change the sun through the seasons. The dotted line is that sphere. Look at the person, about 1.7 m tall, and you can see how large the room is. The portico, the door and the coffers on the dome are left out so the view stays clear.
 
 ## One Source of Light, and Real Shadows
 

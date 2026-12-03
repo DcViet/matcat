@@ -31,9 +31,9 @@ Trong chương VIII cuốn *Trải nghiệm kiến trúc* (1959), chương bàn 
 
 Ông chỉ ra một điều về hình: phần tường trụ cao đúng bằng bán kính của vòm. Nếu kéo dài vòm xuống dưới, ta được một hình cầu trọn nằm vừa trong căn phòng. Còn ô tròn trên đỉnh là mối liên hệ duy nhất với thế giới bên ngoài. Qua nó, người đứng trong đền thấy bầu trời chứ không thấy phố xá.
 
-![Mặt cắt Pantheon vẽ theo tỉ lệ: vòm nửa hình cầu đặt trên tường trụ cao bằng bán kính vòm, một ô tròn trên đỉnh cho chùm nắng xiên rơi xuống sàn, đường chấm là hình cầu 43,3 m chạm sàn, một người cao 1,7 m đứng bên trái để so cỡ](/images/pantheon-anh-sang-tu-tren.svg)
+<iframe src="/hinh/pantheon-3d.html" title="Mặt cắt Pantheon vẽ theo tỉ lệ: vòm nửa hình cầu đặt trên tường trụ cao bằng bán kính vòm, một ô tròn trên đỉnh cho chùm nắng xiên rơi xuống sàn, đường chấm là hình cầu 43,3 m chạm sàn, một người cao 1,7 m đứng bên trái để so cỡ" loading="lazy" style="width:100%;height:640px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
-Hình trên là mình vẽ lại theo đúng tỉ lệ, từ các số đo ở phần về cái vòm (thanh 10 m nằm ở góc trái). Đường chấm là hình cầu ấy. Nhìn người đứng bên trái, cỡ 1,7 m, bạn sẽ thấy căn phòng lớn đến đâu. Mình bỏ hiên cột, cửa và các ô lõm trên vòm cho hình đỡ rối.
+Mô hình trên vẽ đúng tỉ lệ, từ các số đo ở phần về cái vòm (thanh 10 m nằm ở góc trái). Bạn kéo để xoay, bấm "Mặt cắt" để xem như bản vẽ, và kéo thanh trượt để đổi góc nắng theo mùa. Đường chấm là hình cầu ấy. Nhìn người cao 1,7 m, bạn sẽ thấy căn phòng lớn đến đâu. Hình đã bỏ hiên cột, cửa và các ô lõm trên vòm cho đỡ rối.
 
 ## Một nguồn sáng, và bóng đổ thật
 

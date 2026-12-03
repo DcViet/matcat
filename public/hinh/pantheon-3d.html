@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pantheon 3D</title>
+<style>
+:root{--bg:#fbfaf7;--ink:#1c1b19;--muted:#5f5b53;--line:#a8a498;--accent:#b4472e;--panel:#f1eee7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a18;--ink:#ece8df;--muted:#a9a498;--line:#6b675d;--accent:#e08a6f;--panel:#262420;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1a18;--ink:#ece8df;--muted:#a9a498;--line:#6b675d;--accent:#e08a6f;--panel:#262420;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,Arial,sans-serif;display:flex;flex-direction:column}
+.stage{flex:1;min-height:280px;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.hint{position:absolute;left:10px;top:8px;font-size:12px;color:var(--muted);pointer-events:none}
+.panel{background:var(--panel);padding:10px 14px 12px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+label{display:flex;align-items:center;gap:8px;font-size:13px}
+input[type=range]{width:150px;accent-color:var(--accent)}
+output{font-variant-numeric:tabular-nums;min-width:3.2em;color:var(--muted)}
+button{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:600}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.read{font-size:13px;color:var(--ink);min-height:1.4em}
+.read b{color:var(--accent)}
+@media (max-width:560px){input[type=range]{width:120px}}
+</style>
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row">
+    <label><span id="lEl"></span><input id="el" type="range" min="15" max="90" value="72" step="1"><output id="oEl"></output></label>
+    <label><span id="lAz"></span><input id="az" type="range" min="0" max="359" value="0" step="1"><output id="oAz"></output></label>
+  </div>
+  <div class="row" id="seasons"></div>
+  <div class="row" id="toggles"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script>
+(()=>{
+const qs=new URLSearchParams(location.search);
+const lang=qs.get('lang')==='en'?'en':'vi';
+document.documentElement.lang=lang;
+try{const t=parent.document.documentElement.dataset.theme;if(t)document.documentElement.dataset.theme=t;}catch(e){}
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều Pantheon vẽ đúng tỉ lệ: tường trụ, vòm nửa cầu, ô tròn trên đỉnh, hình cầu 43,3 m và một người cao 1,7 m để so cỡ. Kéo để xoay, chỉnh góc nắng bằng thanh trượt.',
+ vSec:'Mặt cắt',v3d:'Khối 3D',vTop:'Nhìn từ trên',
+ el:'Độ cao mặt trời',az:'Hướng nắng',
+ s1:'Đông chí (25°)',s2:'Xuân phân, thu phân (48°)',s3:'Hạ chí (71°)',
+ sph:'Hình cầu 43,3 m',cut:'Cắt đôi',
+ d1:'43,3 m',dH:'43,3 m',person:'1,7 m',bar:'10 m',oc:'ô tròn ≈ 8,7 m',sun:'nắng',
+ floor:(d,w)=>`Mảng nắng rơi xuống <b>sàn</b>, cách tâm khoảng <b>${d} m</b>, rộng cỡ <b>${w} m</b>.`,
+ wall:(h)=>`Nắng chạm <b>tường trụ</b>, ở độ cao khoảng <b>${h} m</b> so với sàn.`,
+ mix:'Mảng nắng nằm ở chỗ tường gặp sàn: một phần trên <b>tường</b>, một phần trên <b>sàn</b>.',
+ dome:(h)=>`Nắng chạm <b>mặt trong vòm</b>, cao khoảng <b>${h} m</b>.`,
+ note:'Số đo từ sách; hình đã bỏ hiên cột, cửa và các ô lõm trên vòm. Hướng nắng chỉ để minh họa.'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of the Pantheon drawn to scale: drum wall, hemispherical dome, round opening at the top, a 43.3 m sphere and a 1.7 m person for scale. Drag to rotate; adjust the sun with the sliders.',
+ vSec:'Section',v3d:'3D',vTop:'From above',
+ el:'Sun height',az:'Sun direction',
+ s1:'Winter solstice (25°)',s2:'Equinox (48°)',s3:'Summer solstice (71°)',
+ sph:'43.3 m sphere',cut:'Cut in half',
+ d1:'43.3 m',dH:'43.3 m',person:'1.7 m',bar:'10 m',oc:'opening ≈ 8.7 m',sun:'sun',
+ floor:(d,w)=>`The patch of sun lands on the <b>floor</b>, about <b>${d} m</b> from the center and about <b>${w} m</b> wide.`,
+ wall:(h)=>`The sun hits the <b>drum wall</b> at about <b>${h} m</b> above the floor.`,
+ mix:'The patch sits where wall meets floor: part on the <b>wall</b>, part on the <b>floor</b>.',
+ dome:(h)=>`The sun hits the <b>inside of the dome</b>, about <b>${h} m</b> up.`,
+ note:''}}[lang];
+const fmt=n=>(lang==='vi'?String(n).replace('.',','):String(n));
+
+// ---- số đo thật (m)
+const R=21.65,WALL=6.4,OC=8.7,TOPT=1.2;
+const thMax=Math.acos(OC/2/R),Yoc=R+R*Math.sin(thMax),rOc=OC/2;
+const thick=th=>WALL+(TOPT-WALL)*(th/thMax);
+const inner=(th,f)=>{const r=R*Math.cos(th);return[r*Math.cos(f),R+R*Math.sin(th),r*Math.sin(f)]};
+const outer=(th,f)=>{const r=(R+thick(th));const rr=r*Math.cos(th),yy=R+r*Math.sin(th);return[rr*Math.cos(f),yy,rr*Math.sin(f)]};
+
+// ---- trạng thái
+const S={yaw:-0.6,pitch:0.45,sphere:true,cut:false,el:72,az:0};
+const HOME={yaw:-0.6,pitch:0.45};
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+cv.setAttribute('aria-label',T.aria);
+document.getElementById('hint').textContent=T.hint;
+let W=0,H=0,dpr=1,sc=1;
+function size(){dpr=Math.min(2,window.devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;sc=Math.min(W/72,H/60);draw();}
+new ResizeObserver(size).observe(cv);
+
+function P(x,y,z){
+ const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw);
+ const X=x*cy+z*sy,Z=-x*sy+z*cy,Y=y-R;
+ const cp=Math.cos(S.pitch),sp=Math.sin(S.pitch);
+ return[W/2+X*sc,H/2-(Y*cp-Z*sp)*sc,Y*sp+Z*cp];
+}
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+function line(pts,col,w,dash,alpha){
+ ctx.beginPath();pts.forEach((p,i)=>{const q=P(p[0],p[1],p[2]);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});
+ ctx.strokeStyle=col;ctx.lineWidth=w;ctx.globalAlpha=alpha==null?1:alpha;ctx.setLineDash(dash||[]);ctx.stroke();ctx.setLineDash([]);ctx.globalAlpha=1;
+}
+function arc(fn,a0,a1,n){const o=[];for(let i=0;i<=n;i++)o.push(fn(a0+(a1-a0)*i/n));return o}
+function text(s,x,y,col,align,size,weight){ctx.font=`${weight||400} ${size||12}px "Segoe UI",system-ui,sans-serif`;ctx.fillStyle=col;ctx.textAlign=align||'left';ctx.fillText(s,x,y)}
+
+// ---- tia nắng
+function march(p0,d){
+ for(let t=0.3;t<400;t+=0.12){
+  const x=p0[0]+d[0]*t,y=p0[1]+d[1]*t,z=p0[2]+d[2]*t;
+  if(y<=0){return{p:[x,0,z],k:'floor'}}
+  const rr=Math.hypot(x,z);
+  if(y<=R){if(rr>=R)return{p:[x,y,z],k:'wall'}}
+  else if(Math.hypot(rr,y-R)>=R)return{p:[x,y,z],k:'dome'};
+ }
+ return null;
+}
+function sunDir(){
+ const e=S.el*Math.PI/180,a=S.az*Math.PI/180;
+ return[Math.cos(e)*Math.cos(a),-Math.sin(e),Math.cos(e)*Math.sin(a)];
+}
+function beam(){
+ const d=sunDir(),hits=[];
+ for(let i=0;i<48;i++){const f=i/48*2*Math.PI;const p0=[rOc*Math.cos(f),Yoc,rOc*Math.sin(f)];const h=march(p0,d);if(h)hits.push({p0,...h})}
+ return{d,hits};
+}
+
+function draw(){
+ if(!W)return;
+ const ink=css('--ink'),mut=css('--muted'),lin=css('--line'),acc=css('--accent');
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+ const half=S.cut;
+ const f0=half?Math.PI:0,f1=half?2*Math.PI:2*Math.PI; // nửa sau: z<=0
+ const fa=half?Math.PI:0;
+
+ // sàn: vòng và nan hoa
+ line(arc(f=>[R*Math.cos(f),0,R*Math.sin(f)],0,2*Math.PI,90),ink,1.2,null,.55);
+ for(let k=1;k<4;k++){const r=R*k/4;line(arc(f=>[r*Math.cos(f),0,r*Math.sin(f)],0,2*Math.PI,60),lin,.8,null,.35)}
+ for(let i=0;i<12;i++){const f=i/12*2*Math.PI;line([[0,0,0],[R*Math.cos(f),0,R*Math.sin(f)]],lin,.8,null,.3)}
+
+ // hình cầu chấm
+ if(S.sphere){
+  const sp=(fn)=>line(arc(fn,0,2*Math.PI,90),mut,1,[4,4],.8);
+  sp(t=>[R*Math.cos(t),R+R*Math.sin(t)*0,R*Math.sin(t)]);
+  sp(t=>[R*Math.cos(t),R+R*Math.sin(t),0]);
+  sp(t=>[0,R+R*Math.sin(t),R*Math.cos(t)]);
+ }
+
+ // tường trụ: hai mặt trụ
+ const nm=half?10:16;
+ for(let i=0;i<nm;i++){
+  const f=fa+i/nm*(half?Math.PI:2*Math.PI);
+  line([[R*Math.cos(f),0,R*Math.sin(f)],[R*Math.cos(f),R,R*Math.sin(f)]],ink,1,null,.5);
+  line([[(R+WALL)*Math.cos(f),0,(R+WALL)*Math.sin(f)],[(R+WALL)*Math.cos(f),R,(R+WALL)*Math.sin(f)]],ink,1,null,.2);
+ }
+ const span=half?Math.PI:2*Math.PI;
+ for(const y of[0,R]){
+  line(arc(f=>[R*Math.cos(f),y,R*Math.sin(f)],fa,fa+span,70),ink,1.3,null,.8);
+ }
+ for(const y of[0,R]){line(arc(f=>[(R+WALL)*Math.cos(f),y,(R+WALL)*Math.sin(f)],fa,fa+span,70),ink,1.3,null,.6)}
+
+ // vòm: kinh tuyến + vĩ tuyến, mặt trong rõ, mặt ngoài nhạt
+ const nj=24;
+ for(let i=0;i<=(half?12:nj);i++){
+  const f=fa+i/(half?12:nj)*span;
+  line(arc(t=>inner(t,f),0,thMax,24),ink,1.1,null,.8);
+  line(arc(t=>outer(t,f),0,thMax,24),ink,1,null,.3);
+ }
+ for(let k=1;k<=7;k++){
+  const t=thMax*k/8;
+  line(arc(f=>inner(t,f),fa,fa+span,70),ink,1,null,.55);
+ }
+ // mép ô tròn
+ line(arc(f=>inner(thMax,f),0,2*Math.PI,60),ink,1.8,null,1);
+ line(arc(f=>outer(thMax,f),0,2*Math.PI,60),ink,1.4,null,.9);
+
+ // mặt cắt (cắt đôi)
+ if(half){
+  const pts=[[R,0],[R+WALL,0]];
+  for(let i=0;i<=40;i++){const t=thMax*i/40;const o=outer(t,0);pts.push([o[0],o[1]])}
+  for(let i=40;i>=0;i--){const t=thMax*i/40;const q=inner(t,0);pts.push([q[0],q[1]])}
+  pts.push([R,R]);
+  for(const sg of[1,-1]){
+   ctx.beginPath();pts.forEach((p,i)=>{const q=P(sg*p[0],p[1],0);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.closePath();
+   ctx.globalAlpha=.22;ctx.fillStyle=ink;ctx.fill();ctx.globalAlpha=1;ctx.strokeStyle=ink;ctx.lineWidth=1.6;ctx.stroke();
+  }
+ }
+
+ // nắng
+ const b=beam();
+ if(b.hits.length){
+  const q=b.hits.map(h=>P(h.p[0],h.p[1],h.p[2]));
+  ctx.beginPath();q.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.closePath();
+  ctx.globalAlpha=.38;ctx.fillStyle=acc;ctx.fill();ctx.globalAlpha=1;ctx.strokeStyle=acc;ctx.lineWidth=1.4;ctx.stroke();
+  for(let i=0;i<b.hits.length;i+=4){const h=b.hits[i];
+   line([[h.p0[0]-b.d[0]*9,h.p0[1]-b.d[1]*9,h.p0[2]-b.d[2]*9],h.p0,h.p],acc,1,null,.55)}
+  // mũi tên mặt trời
+  const c0=[-b.d[0]*10,Yoc-b.d[1]*10,-b.d[2]*10],c1=[-b.d[0]*3,Yoc-b.d[1]*3,-b.d[2]*3];
+  line([c0,c1],acc,2);
+  const a=P(...c0),e=P(...c1),ang=Math.atan2(e[1]-a[1],e[0]-a[0]);
+  ctx.beginPath();ctx.moveTo(e[0],e[1]);ctx.lineTo(e[0]-9*Math.cos(ang-.45),e[1]-9*Math.sin(ang-.45));ctx.lineTo(e[0]-9*Math.cos(ang+.45),e[1]-9*Math.sin(ang+.45));ctx.closePath();ctx.fillStyle=acc;ctx.fill();
+  text(T.sun,Math.max(8,Math.min(W-40,a[0]+6)),Math.max(30,a[1]-6),acc,'left',12,600);
+ }
+
+ // người 1,7 m
+ {
+  const bx=-4,bz=8,base=P(bx,0,bz),top=P(bx,1.7,bz),neck=P(bx,1.5,bz),hr=Math.max(2.5,.12*sc);
+  ctx.strokeStyle=ink;ctx.lineWidth=Math.max(2,.14*sc);ctx.lineCap='round';
+  ctx.beginPath();ctx.moveTo(base[0],base[1]);ctx.lineTo(neck[0],neck[1]);ctx.stroke();ctx.lineCap='butt';
+  ctx.beginPath();ctx.arc(top[0],top[1]-hr*.4,hr,0,7);ctx.fillStyle=ink;ctx.fill();
+  text(T.person,base[0]+8,base[1]-2,ink,'left',12,600);
+ }
+
+ // thanh tỉ lệ 10 m
+ {
+  const z=R+4,a=P(-R,0,z),c=P(-R+10,0,z);
+  line([[-R,0,z],[-R+10,0,z]],ink,2.4);
+  line([[-R,0,z-.8],[-R,0,z+.8]],ink,2);line([[-R+10,0,z-.8],[-R+10,0,z+.8]],ink,2);
+  text(T.bar,(a[0]+c[0])/2,(a[1]+c[1])/2+16,ink,'center',12,600);
+ }
+ // kích thước
+ {
+  const a=P(-R,0,0),c=P(R,0,0);
+  line([[-R,0,0],[R,0,0]],mut,1,[2,3],.9);
+  text(T.d1,c[0]+6,c[1]+14,mut,'left',12,600);
+  const x=R+WALL+3,t=P(x,0,0),u=P(x,2*R,0);
+  line([[x,0,0],[x,2*R,0]],mut,1,[2,3],.9);
+  text(T.dH,u[0]+6,(t[1]+u[1])/2,mut,'left',12,600);
+  const o=P(0,Yoc,0);
+  text(T.oc,o[0]+16,o[1]-8,mut,'left',11.5,400);
+ }
+ readout(b);
+}
+
+function readout(b){
+ const el=document.getElementById('read');
+ if(!b.hits.length){el.innerHTML='';return}
+ const n=b.hits.length,cnt={floor:0,wall:0,dome:0};b.hits.forEach(h=>cnt[h.k]++);
+ let msg;
+ if(cnt.floor===n){
+  const cx=b.hits.reduce((s,h)=>s+h.p[0],0)/n,cz=b.hits.reduce((s,h)=>s+h.p[2],0)/n;
+  const dist=Math.hypot(cx,cz);
+  let w=0;b.hits.forEach(h=>b.hits.forEach(g=>{w=Math.max(w,Math.hypot(h.p[0]-g.p[0],h.p[2]-g.p[2]))}));
+  msg=T.floor(fmt(dist.toFixed(1)),fmt(w.toFixed(1)));
+ }else if(cnt.wall===n||(cnt.wall>0&&cnt.dome===0&&cnt.floor===0)){
+  const h=b.hits.reduce((s,g)=>s+g.p[1],0)/n;msg=T.wall(fmt(h.toFixed(0)));
+ }else if(cnt.dome>cnt.floor+cnt.wall){
+  const h=b.hits.reduce((s,g)=>s+g.p[1],0)/n;msg=T.dome(fmt(h.toFixed(0)));
+ }else msg=T.mix;
+ el.innerHTML=msg+(T.note?` <span style="color:var(--muted)">${T.note}</span>`:'');
+}
+
+// ---- điều khiển
+const $=id=>document.getElementById(id);
+$('lEl').textContent=T.el;$('lAz').textContent=T.az;
+function syncOut(){$('oEl').textContent=S.el+'°';$('oAz').textContent=S.az+'°'}
+$('el').oninput=e=>{S.el=+e.target.value;syncOut();draw()};
+$('az').oninput=e=>{S.az=+e.target.value;syncOut();draw()};
+function mkBtn(parent,label,on,pressedFn){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=on;if(pressedFn)b.dataset.p='1';parent.appendChild(b);b._p=pressedFn;return b}
+const btns=[];
+function refresh(){btns.forEach(b=>{if(b._p)b.setAttribute('aria-pressed',b._p()?'true':'false')});$('el').value=S.el;$('az').value=S.az;syncOut();draw()}
+const isSec=()=>S.cut&&S.pitch===0&&S.yaw===0;
+btns.push(mkBtn($('views'),T.vSec,()=>{S.cut=true;S.yaw=0;S.pitch=0;refresh()},()=>isSec()));
+btns.push(mkBtn($('views'),T.v3d,()=>{S.cut=false;S.yaw=HOME.yaw;S.pitch=HOME.pitch;refresh()},()=>!S.cut&&S.pitch>.1&&S.pitch<1.4));
+btns.push(mkBtn($('views'),T.vTop,()=>{S.cut=false;S.yaw=0;S.pitch=Math.PI/2;refresh()},()=>S.pitch>=1.5));
+[[T.s1,25],[T.s2,48],[T.s3,71]].forEach(([l,v])=>btns.push(mkBtn($('seasons'),l,()=>{S.el=v;refresh()},()=>S.el===v)));
+btns.push(mkBtn($('toggles'),T.sph,()=>{S.sphere=!S.sphere;refresh()},()=>S.sphere));
+btns.push(mkBtn($('toggles'),T.cut,()=>{S.cut=!S.cut;refresh()},()=>S.cut));
+
+let drag=null;
+cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!drag)return;S.yaw+=(e.clientX-drag.x)*.008;S.pitch=Math.max(0,Math.min(Math.PI/2,S.pitch+(e.clientY-drag.y)*.008));drag={x:e.clientX,y:e.clientY};refresh()});
+const up=()=>{drag=null};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('dblclick',()=>{S.yaw=HOME.yaw;S.pitch=HOME.pitch;S.cut=false;refresh()});
+cv.addEventListener('keydown',e=>{const k={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(!k)return;e.preventDefault();S.yaw+=k[0];S.pitch=Math.max(0,Math.min(Math.PI/2,S.pitch+k[1]));refresh()});
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+refresh();size();
+})();
+</script>
+</body>
+</html>
