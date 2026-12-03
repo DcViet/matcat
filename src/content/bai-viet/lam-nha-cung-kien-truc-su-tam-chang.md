@@ -16,7 +16,7 @@ tags: ["quy trình thiết kế", "chủ nhà", "kiến trúc sư", "làm nhà",
 (5) Chỗ chưa chắc: hệ thống hợp đồng và quy định trong Ching là của Mỹ, không áp thẳng vào Việt Nam; thủ tục xin phép và nghiệm thu không bàn trong bài. Con số 10% của overdesign theo bản dịch tiếng Việt của Frederick, là ước chừng. Ảnh bìa là bản vẽ nội thất 1917 ghi tên Wright trên tờ giấy, danh mục bảo tàng ghi "tác giả không rõ".
 -->
 
-Hình dung một gia đình đi làm nhà. Họ gặp kiến trúc sư hai lần. Lần đầu là buổi nói mong muốn. Lần hai là khi bản vẽ đã xong, hồ sơ dày cả tập. Chị chủ nhà nhìn mặt bằng và hỏi: "Sao bếp nằm ở đây? Em tưởng bếp quay ra sân." Kiến trúc sư đáp: "Hôm đầu chị bảo bếp phải gần cửa sau mà." Cả hai đều nhớ đúng. Điều thiếu là những buổi gặp ở giữa, lúc ý còn đổi được bằng một tờ giấy nháp.
+Hình dung một gia đình đi làm nhà. Họ gặp kiến trúc sư hai lần. Lần đầu là buổi nói mong muốn. Lần hai là khi bản vẽ đã xong, hồ sơ dày cả tập. Người vợ nhìn mặt bằng và hỏi: "Sao bếp nằm ở đây? Tôi tưởng bếp quay ra sân." Kiến trúc sư đáp: "Hôm đầu chị bảo bếp phải gần cửa sau mà." Cả hai đều nhớ đúng. Điều thiếu là những buổi gặp ở giữa, lúc ý còn đổi được bằng một tờ giấy nháp.
 
 Làm nhà hay làm nội thất đều đi qua một chuỗi chặng. Bạn không cần biết vẽ. Nhưng nếu biết mình đang ở chặng nào và đang được hỏi điều gì, cuộc làm việc nhẹ nhàng hơn nhiều. Bài này đi qua tám chặng ấy và nói chủ nhà nên làm gì ở mỗi chặng.
 
