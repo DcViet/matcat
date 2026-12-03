@@ -31,7 +31,7 @@ Nhìn ảnh bìa là gần như thấy hết: một tấm mái thép phẳng, ch
 
 ![Mặt cắt ý niệm: tấm mái thép trên cột, sảnh kính trống có một người và một bức tranh nhỏ, bên dưới là bệ granite chứa bộ sưu tập thường trực](/images/neue-nationalgalerie-mies.svg)
 
-Hình trên mình vẽ gọn lại theo mô tả đó, như thể cắt ngang qua công trình; vị trí cột, vách kính và chiều cao chỉ để minh họa.
+Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vị trí cột, vách kính và chiều cao chỉ để minh họa.
 
 Pavia và Ferrari kể thêm chuyện lúc dựng. Hai kỹ sư Dienst và Richter phải dùng tới máy tính đời đầu để tính kết cấu, và ngày 5/4/1967 người ta nâng cả tấm mái lên.
 

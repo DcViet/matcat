@@ -40,7 +40,7 @@ Smith also notices that the ink has soaked deep into the paper, and reads it as 
 
 ![Conceptual diagram: one sample bay made of column, girder, and glazing frame, repeated into a whole row of building](/images/paxton-cung-thuy-tinh-ban-phac-giay-tham-en.svg)
 
-I drew the figure above to show the idea. It is not a drawing of the building and it is not to scale. One standard bay, multiplied, then assembled bit by bit.
+Illustrative drawing, not an actual drawing of the building. It is not to scale: one standard bay, multiplied, then assembled bit by bit.
 
 ## What the numbers say about the size of the kit
 

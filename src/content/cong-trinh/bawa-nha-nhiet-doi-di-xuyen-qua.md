@@ -66,7 +66,7 @@ Năm 1994, Powell trò chuyện với Bawa ở Lunuganga, rồi tóm thành mư�
 
 ![Mặt cắt ý niệm một ngôi nhà nhiệt đới: mái dốc lớn đua rộng, hiên hai bên, phòng cao chỉ sâu một lớp, gió đi xuyên từ vườn bên này sang vườn bên kia](/images/bawa-nha-nhiet-doi-di-xuyen-qua.svg)
 
-Hình trên mình vẽ gom vài điều trong danh sách vào một mặt cắt, không phải ngôi nhà nào của Bawa. Còn vì sao bỏ máng xối thì Powell không giải thích, nên mình không đoán thay.
+Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Mặt cắt này gom vài điều trong danh sách, không phải ngôi nhà nào của Bawa. Còn vì sao bỏ máng xối thì Powell không giải thích, nên mình không đoán thay.
 
 ## Đọc cho tỉnh
 

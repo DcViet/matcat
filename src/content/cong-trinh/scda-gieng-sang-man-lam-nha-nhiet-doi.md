@@ -41,7 +41,7 @@ Về sau, SCDA mang cùng ý này sang nhà liên kế, chung cư thấp tầng 
 
 ![Mặt cắt khái niệm một nhà phố hẹp: màn lam đứng tách khỏi mặt nhà, một giếng sâu đưa sáng xuống tầng trệt, một giếng nông chỉ soi tầng hai, sân sau sáng, và tuyến đi ở tầng trệt qua các đoạn tối rồi sáng](/images/scda-gieng-sang-man-lam-nha-nhiet-doi.svg)
 
-Hình trên là sơ đồ khái niệm mình vẽ để gom ba ý của bài vào một mặt cắt, không theo tỉ lệ và không phải bản vẽ của nhà nào.
+Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Hình gom ba ý của bài vào một mặt cắt, không theo tỉ lệ.
 
 ## Màn lam: một lớp áo đứng cách thân nhà
 

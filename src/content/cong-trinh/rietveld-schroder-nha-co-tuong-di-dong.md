@@ -37,7 +37,7 @@ Trên giấy tờ, tầng hai ghi là gác mái, vì quy định phòng cháy th
 
 ![Sơ đồ khái niệm: một tầng nhà ban ngày là một gian liền, buổi tối vách trượt kéo ra chia thành ba chỗ](/images/rietveld-schroder-nha-co-tuong-di-dong.svg)
 
-Hình trên là mình vẽ lại ý đó cho dễ nhìn. Đây là sơ đồ khái niệm, không theo tỉ lệ, vì mình chưa tìm được số đo tầng trên đủ tin cậy để vẽ theo. Số phòng và vị trí vách trong hình chỉ để minh họa.
+Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Hình không theo tỉ lệ, vì chưa tìm được số đo tầng trên đủ tin cậy. Số phòng và vị trí vách trong hình chỉ để minh họa.
 
 Có một chi tiết nhỏ mà mình thích. Theo Wikipedia, một tấm vách có ô tròn khoét sẵn, để khi trượt ngang nó đi qua được cái tủ và công tắc điện. Người thiết kế ở đây tính đến từng cái công tắc.
 

@@ -40,7 +40,7 @@ Seen this way, the plan is a chain of solid and void: house, yard, house, yard, 
 
 ![Conceptual diagram of a tube house plan and section: blocks of rooms alternating with open courtyards](/images/nha-ong-pho-co-ha-noi-hep-ma-sau-en.svg)
 
-I drew this diagram myself. It is conceptual and not to scale. The order of parts follows 87 Ma May, and the widths are only for illustration.
+Illustrative drawing, not an actual drawing of the building. It is not to scale. The order of parts follows 87 Ma May, and the widths are only for illustration.
 
 ## Light and air come down from above
 

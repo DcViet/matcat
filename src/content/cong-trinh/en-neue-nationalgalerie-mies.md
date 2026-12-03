@@ -33,7 +33,7 @@ The cover photo shows nearly all of it: a flat steel roof, divided into squares 
 
 ![Conceptual section: a steel roof on columns, an empty glass hall with one person and one small painting, and below it a granite podium holding the permanent collection](/images/neue-nationalgalerie-mies-en.svg)
 
-I drew the figure above as a simplified version of that description, as if the building were sliced across; the positions of the columns and glass walls and the height are for illustration only.
+Illustrative drawing, not an actual drawing of the building. The positions of the columns and glass walls and the height are for illustration only.
 
 Pavia and Ferrari add a detail or two about construction. The engineers Dienst and Richter had to use an early computer to calculate the structure, and on April 5, 1967, the entire roof was lifted into place.
 

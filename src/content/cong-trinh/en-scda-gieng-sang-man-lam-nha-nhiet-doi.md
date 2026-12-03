@@ -42,7 +42,7 @@ Later SCDA carried the same idea into terrace houses, low-rise apartments and ev
 
 ![Concept section of a narrow shophouse: a louvred screen standing off the facade, a deep well bringing light to the ground floor, a shallow well lighting only the second floor, a bright back court, and a ground-floor route moving through dark and bright stretches](/images/scda-gieng-sang-man-lam-nha-nhiet-doi-en.svg)
 
-The diagram above is a concept sketch I drew to gather the three ideas of this article into one section. It is not to scale and does not show any particular house.
+Illustrative drawing, not an actual drawing of the building. It gathers the three ideas of this article into one section and is not to scale.
 
 ## The Louvred Screen: A Coat That Stands Away From the Body
 

@@ -38,7 +38,7 @@ On paper, the second floor is listed as an attic because of the fire rules of th
 
 ![Conceptual diagram: by day the floor is one open room, at night sliding walls pull out and split it into three spaces](/images/rietveld-schroder-nha-co-tuong-di-dong-en.svg)
 
-I redrew the idea above to make it easier to see. It is a conceptual diagram, not to scale, because I could not find reliable measurements of the upper floor. The number of rooms and the wall positions are only illustrative.
+Illustrative drawing, not an actual drawing of the building. It is not to scale, because no reliable measurements of the upper floor were found. The number of rooms and the wall positions are only illustrative.
 
 One small detail I like: according to Wikipedia, one panel has a round hole cut out so that when it slides sideways it can pass a cupboard and a light switch. The designer thought about every light switch.
 

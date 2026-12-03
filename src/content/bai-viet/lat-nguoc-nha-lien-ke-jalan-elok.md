@@ -28,7 +28,7 @@ Rồi ông đảo thứ tự. Bếp mở nằm ngay lối vào, sau bãi xe, kh�
 
 ![Sơ đồ ý niệm hai mặt bằng: cách xếp quen của nhà liền kề và cách xếp của Jalan Elok](/images/lat-nguoc-nha-lien-ke-jalan-elok.svg)
 
-Hình trên là mình vẽ lại cho gọn, chỉ giữ những điều ghi trong sách. Ảnh bìa là một dãy nhà phố ở Koon Seng Road, Singapore. Mình đặt ở đó để bạn hình dung mặt phố của loại nhà này, nó không phải Jalan Elok.
+Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Hình chỉ giữ những điều ghi trong sách. Ảnh bìa là một dãy nhà phố ở Koon Seng Road, Singapore. Mình đặt ở đó để bạn hình dung mặt phố của loại nhà này, nó không phải Jalan Elok.
 
 ## Vì sao cách xếp ấy thoáng
 
