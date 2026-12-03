@@ -12,11 +12,11 @@ tags: ["children", "creativity", "home", "loose parts", "play space"]
 <!--
 (1) Main idea: children find it easier to be creative when the environment has many things to pick up, combine and reuse (loose parts theory); four places in a home follow from that.
 (2) Sources: Simon Nicholson, "How NOT to Cheat Children: The Theory of Loose Parts", Landscape Architecture, vol. 62, October 1971, pp. 30-34 (through published summaries, original not read in full); Steen Eiler Rasmussen, Experiencing Architecture (1959), chapter I; Matthew Frederick, 101 Things I Learned in Architecture School (2007), item 97, p. 75; the catalogue Kindergarten Architecture (Guntramsdorf, Playground Building in Utrecht).
-(4) Author's own: the opening example (imagined, and said so); the four places in the home and the safety advice.
+(4) Author's own: the opening scene (something the author saw, as told by her); the four places in the home and the safety advice.
 (5) Uncertain: the theory comes with no measurement of results; Rasmussen's examples are personal observation; the cover is a den in a wood, only an illustration of "built from loose parts".
 -->
 
-This example is my own: a rainy afternoon, and a five-year-old with two things in front of them. On one side is a plastic toy kitchen, still in its box. On the other is a heap of old things: two chairs, a blanket, a few cardboard boxes. The child plays with the kitchen for ten minutes and is done. The heap becomes a den, then a ship, then a bookshop. At dinner time it still has not come down.
+I once saw a scene like this: a 3-year-old with two things in front of them. On one side was a plastic toy kitchen, still in its box. On the other was a heap of old things: two chairs, a blanket, a few cardboard boxes. The child played with the kitchen for ten minutes and was done. The heap became a den, then a ship, then a bookshop. At dinner time it still had not come down.
 
 The kitchen is not at fault. It has one way to be played with, and the person who made it chose that way. Chairs, a blanket and boxes have no one choosing for the child.
 

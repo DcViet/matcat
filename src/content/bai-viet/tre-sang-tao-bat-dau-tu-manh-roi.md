@@ -12,11 +12,11 @@ tags: ["trẻ em", "sáng tạo", "nhà ở", "mảnh rời", "không gian chơi
 (1) Ý chính: trẻ sáng tạo dễ hơn khi môi trường có nhiều thứ để lấy ra, ghép, đổi dùng (lý thuyết các mảnh rời); từ đó gợi bốn chỗ trong nhà.
 (2) Nguồn: Simon Nicholson, "How NOT to Cheat Children: The Theory of Loose Parts", Landscape Architecture, tập 62, tháng 10 năm 1971, tr. 30-34 (qua bản tóm tắt đã công bố, chưa đọc nguyên bài); Steen Eiler Rasmussen, Experiencing Architecture (1959, bản Việt 2007), chương I; Matthew Frederick, 101 Things I Learned in Architecture School (2007), mục 97 tr. 75; catalogue Kindergarten Architecture (Guntramsdorf, Playground Building ở Utrecht).
 (3) Ghi chú thư viện đã dùng: TRẺ EM KHÁM PHÁ QUA VẬT THỂ; GIỚI HẠN VÀ KHỦNG HOẢNG LÀ NGUYÊN LIỆU; TỈ LỆ TRẺ EM, CHUYỂN TIẾP VÀ GIÁM SÁT.
-(4) Ý của người viết ngoài sách: ví dụ mở bài (tưởng tượng, đã ghi rõ); bốn chỗ trong nhà và lời dặn về an toàn.
+(4) Ý của người viết ngoài sách: cảnh mở bài (chuyện mình đã thấy, do Duyên kể); bốn chỗ trong nhà và lời dặn về an toàn.
 (5) Chỗ chưa chắc: lý thuyết chưa đi kèm phép đo nào về hiệu quả; ví dụ của Rasmussen là quan sát cá nhân; hình bìa là một cái hang ngoài rừng, chỉ minh họa ý "dựng từ mảnh rời".
 -->
 
-Ví dụ này là của mình: một chiều mưa, một bé năm tuổi có hai thứ trước mặt. Một bên là bộ bếp nhựa liền khối còn nguyên hộp. Bên kia là đống đồ cũ: hai chiếc ghế, một tấm chăn, vài cái hộp giấy. Bé chơi bộ bếp mười phút là thôi. Còn đống đồ cũ thì bé dựng thành hang, rồi thành tàu, rồi thành cửa hàng bán sách. Đến giờ ăn cơm vẫn chưa chịu dỡ.
+Mình đã từng thấy một cảnh thế này, một bé 3 tuổi có 2 thứ trước mặt. Một bên là bộ bếp nhựa liền khối còn nguyên hộp. Bên kia là đống đồ cũ: hai chiếc ghế, một tấm chăn, vài cái hộp giấy. Bé chơi bộ bếp mười phút là thôi. Còn đống đồ cũ thì bé dựng thành hang, rồi thành tàu, rồi thành cửa hàng bán sách. Đến giờ ăn cơm vẫn chưa chịu dỡ.
 
 Bộ bếp không có lỗi gì. Nó chỉ có một cách chơi, và cách ấy được người làm ra nó chọn sẵn. Còn ghế, chăn, hộp giấy thì không ai chọn gì thay bé.
 
