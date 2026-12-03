@@ -69,7 +69,7 @@ Frederick also advises against trying to solve everything in one sitting, and tr
 
 In those same pages, Frederick names a concept called *overdesign*: from the start, plan about 10% beyond the intended floor area, because technical cores, thick walls, and circulation will take up room. The 10% figure comes from the Vietnamese edition and is approximate. The idea is useful for a client. The number of square meters you give the architect is usually the area you want to use, while the floor area also has to carry stairs, corridors, and service shafts.
 
-Ask the architect for two numbers, floor area and usable area, and set them beside your brief. If it looks short, talk about it at stage three or four, while there is nothing yet to demolish.
+Ask the architect for two numbers, floor area and usable area, and set them beside your brief. If it looks short, talk about it at stage three or four: before construction work has begun, every change is much easier.
 
 ## Interiors Follow the Same Beat
 

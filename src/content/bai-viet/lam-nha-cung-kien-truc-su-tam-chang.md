@@ -67,7 +67,7 @@ Frederick còn khuyên đừng cố giải quyết mọi thứ trong một buổ
 
 Trong những trang kể trên, Frederick nêu một khái niệm tên *overdesign*: ngay từ đầu nên thiết kế vượt khoảng 10% diện tích dự trù, vì lõi kỹ thuật, tường dày và lối đi sẽ chiếm chỗ. Con số 10% theo bản dịch tiếng Việt, là ước chừng. Ý ấy hữu ích cho chủ nhà. Số mét vuông bạn nói với kiến trúc sư thường là diện tích bạn muốn dùng, còn diện tích sàn phải gánh thêm cầu thang, hành lang và hộp kỹ thuật.
 
-Hãy hỏi kiến trúc sư hai con số, diện tích sàn và diện tích dùng được, rồi đặt cạnh bản yêu cầu của mình. Nếu thấy thiếu, bàn ở chặng ba hoặc bốn, khi chưa có gì để phá.
+Hãy hỏi kiến trúc sư hai con số, diện tích sàn và diện tích dùng được, rồi đặt cạnh bản yêu cầu của mình. Nếu thấy thiếu, bàn ở chặng ba hoặc bốn, khi chưa bắt đầu vào công việc thi công mọi thay đổi sẽ nhẹ nhàng hơn nhiều.
 
 ## Nội thất cũng đi một nhịp ấy
 
