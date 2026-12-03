@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Serralves: đi từ cổng phố vào vườn, qua năm chặng</text>
+
+  <rect x="24" y="66" width="104" height="104" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <text x="34" y="92" font-size="13" font-weight="600" fill="#1c1b19">1. Cổng phố</text>
+  <text x="34" y="114" font-size="11.5" fill="#5f5b53">tường trắng,</text>
+  <text x="34" y="131" font-size="11.5" fill="#5f5b53">không có mặt</text>
+  <text x="34" y="148" font-size="11.5" fill="#5f5b53">tiền để ngắm</text>
+  <path d="M128 118 L148 118" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+  <path d="M143 113 L149 118 L143 123" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+
+  <rect x="150" y="66" width="140" height="104" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <text x="160" y="92" font-size="13" font-weight="600" fill="#1c1b19">2. Sân thứ nhất</text>
+  <text x="160" y="114" font-size="11.5" fill="#5f5b53">khối chữ L làm</text>
+  <text x="160" y="131" font-size="11.5" fill="#5f5b53">lối vào chính</text>
+  <path d="M290 118 L310 118" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+  <path d="M305 113 L311 118 L305 123" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+
+  <rect x="312" y="66" width="124" height="104" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <text x="322" y="92" font-size="13" font-weight="600" fill="#1c1b19">3. Sảnh vuông</text>
+  <text x="322" y="114" font-size="11.5" fill="#5f5b53">chia đường tới</text>
+  <text x="322" y="131" font-size="11.5" fill="#5f5b53">ba tầng</text>
+  <path d="M436 118 L456 118" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+  <path d="M451 113 L457 118 L451 123" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+
+  <rect x="458" y="66" width="150" height="104" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <text x="468" y="92" font-size="13" font-weight="600" fill="#1c1b19">4. Hai cánh phòng</text>
+  <text x="468" y="114" font-size="11.5" fill="#5f5b53">ôm một cái sân,</text>
+  <text x="468" y="131" font-size="11.5" fill="#5f5b53">xếp thành chữ U;</text>
+  <text x="468" y="148" font-size="11.5" fill="#5f5b53">14 phòng trưng bày</text>
+  <path d="M608 118 L628 118" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+  <path d="M623 113 L629 118 L623 123" stroke="#a8a498" stroke-width="1.5" fill="none"/>
+
+  <rect x="630" y="66" width="106" height="104" fill="#ffffff" stroke="#b4472e" stroke-width="1.5"/>
+  <text x="640" y="92" font-size="13" font-weight="600" fill="#b4472e">5. Khu vườn</text>
+  <text x="640" y="114" font-size="11.5" fill="#5f5b53">cỏ và cây lọt</text>
+  <text x="640" y="131" font-size="11.5" fill="#5f5b53">vào giữa hai</text>
+  <text x="640" y="148" font-size="11.5" fill="#5f5b53">cánh nhà</text>
+
+  <path d="M533 170 L533 250" stroke="#b4472e" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+  <path d="M526 203 L540 217 M540 203 L526 217" stroke="#b4472e" stroke-width="1.5" fill="none"/>
+  <text x="550" y="206" font-size="11.5" fill="#b4472e">hai ngôi nhà không</text>
+  <text x="550" y="223" font-size="11.5" fill="#b4472e">nhìn thấy nhau</text>
+
+  <rect x="458" y="250" width="150" height="86" fill="#ffffff" stroke="#a8a498" stroke-width="1.5"/>
+  <text x="468" y="276" font-size="13" font-weight="600" fill="#1c1b19">Ngôi Nhà cũ</text>
+  <text x="468" y="298" font-size="11.5" fill="#5f5b53">biệt thự 1925–1944,</text>
+  <text x="468" y="315" font-size="11.5" fill="#5f5b53">bên khu vườn chính</text>
+
+  <text x="24" y="270" font-size="11.5" fill="#5f5b53">Bảo tàng nằm trên khu vườn rau và vườn quả cũ,</text>
+  <text x="24" y="288" font-size="11.5" fill="#5f5b53">thân nhà chạy dài theo hướng bắc nam.</text>
+  <text x="24" y="306" font-size="11.5" fill="#5f5b53">Trần các phòng cao từ 2,88 m đến 9,50 m.</text>
+
+  <text x="24" y="386" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ; hình của người viết, không phải bản vẽ của công trình.</text>
+</svg>
