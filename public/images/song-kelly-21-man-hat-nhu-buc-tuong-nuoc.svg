@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Bốn hàng rèm so le dắt khách đi hết cửa hàng mà không cần tường</text>
+<rect x="60" y="110" width="640" height="180" fill="none" stroke="#1c1b19" stroke-width="3"/>
+<line x1="60" y1="170" x2="60" y2="230" stroke="#ffffff" stroke-width="5"/>
+<line x1="700" y1="170" x2="700" y2="230" stroke="#ffffff" stroke-width="5"/>
+<line x1="185" y1="110" x2="185" y2="230" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="195" y1="110" x2="195" y2="230" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="190" y1="110" x2="190" y2="230" stroke="#a8a498" stroke-width="1" stroke-opacity="0.0"/>
+<text x="190" y="100" text-anchor="middle" fill="#5f5b53">rèm 1</text>
+<line x1="315" y1="170" x2="315" y2="290" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="325" y1="170" x2="325" y2="290" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="320" y1="170" x2="320" y2="290" stroke="#a8a498" stroke-width="1" stroke-opacity="0.0"/>
+<text x="320" y="306" text-anchor="middle" fill="#5f5b53">rèm 2</text>
+<line x1="445" y1="110" x2="445" y2="230" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="455" y1="110" x2="455" y2="230" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="450" y1="110" x2="450" y2="230" stroke="#a8a498" stroke-width="1" stroke-opacity="0.0"/>
+<text x="450" y="100" text-anchor="middle" fill="#5f5b53">rèm 3</text>
+<line x1="575" y1="170" x2="575" y2="290" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="585" y1="170" x2="585" y2="290" stroke="#5f5b53" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+<line x1="580" y1="170" x2="580" y2="290" stroke="#a8a498" stroke-width="1" stroke-opacity="0.0"/>
+<text x="580" y="306" text-anchor="middle" fill="#5f5b53">rèm 4</text>
+<path d="M 20 200 L 60 200 C 120 200 150 262 190 262 C 250 262 260 140 320 140 C 380 140 390 262 450 262 C 510 262 520 140 580 140 C 640 140 650 200 700 200 L 740 200" fill="none" stroke="#b4472e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M 732 195 L 742 200 L 732 205" fill="none" stroke="#b4472e" stroke-width="2.5"/>
+<text x="24" y="228" fill="#5f5b53">cửa vào</text>
+<text x="736" y="228" text-anchor="end" fill="#5f5b53">cuối cửa hàng</text>
+<text x="620" y="262" fill="#b4472e">lối khách đi</text>
+<text x="24" y="352" fill="#5f5b53">Mỗi "bức tường" là hai lớp hạt cách nhau 10 cm; khách thấy phía bên kia nên muốn đi tiếp.</text>
+<text x="24" y="372" fill="#5f5b53">Rèm gắn bằng Velcro nên tháo và dời được, lối đi dời theo.</text>
+</svg>

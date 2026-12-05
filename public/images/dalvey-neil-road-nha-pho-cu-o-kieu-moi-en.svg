@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">
+<rect width="760" height="392" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Keep, remove, add: two old houses reworked in 2002</text>
+<rect x="168" y="52" width="184" height="30" fill="#f1efe9" stroke="#a8a498"/>
+<text x="260" y="72" text-anchor="middle" font-weight="600" fill="#1c1b19">Keep</text>
+<rect x="356" y="52" width="184" height="30" fill="#f1efe9" stroke="#a8a498"/>
+<text x="448" y="72" text-anchor="middle" font-weight="600" fill="#1c1b19">Remove</text>
+<rect x="544" y="52" width="184" height="30" fill="#f1efe9" stroke="#a8a498"/>
+<text x="636" y="72" text-anchor="middle" font-weight="600" fill="#1c1b19">Add</text>
+<text x="24" y="145" font-weight="600" fill="#1c1b19">Dalvey Estate</text>
+<text x="24" y="163" font-weight="600" fill="#1c1b19">House</text>
+<rect x="168" y="92" width="184" height="136" fill="#ffffff" stroke="#a8a498"/>
+<text x="260" y="142" text-anchor="middle" fill="#1c1b19">Timber frame on brick piers</text>
+<text x="260" y="164" text-anchor="middle" fill="#1c1b19">Symmetrical three bays</text>
+<text x="260" y="186" text-anchor="middle" fill="#b4472e" font-weight="600">70 mm slope</text>
+<rect x="356" y="92" width="184" height="136" fill="#ffffff" stroke="#a8a498"/>
+<text x="448" y="153" text-anchor="middle" fill="#1c1b19">Interior partitions</text>
+<text x="448" y="175" text-anchor="middle" fill="#1c1b19">added over the years</text>
+<rect x="544" y="92" width="184" height="136" fill="#ffffff" stroke="#a8a498"/>
+<text x="636" y="142" text-anchor="middle" fill="#1c1b19">Habitable basement</text>
+<text x="636" y="164" text-anchor="middle" fill="#1c1b19">One-storey wing:</text>
+<text x="636" y="186" text-anchor="middle" fill="#1c1b19">parking and kitchen</text>
+<text x="24" y="300" font-weight="600" fill="#1c1b19">153 Neil Road</text>
+<rect x="168" y="238" width="184" height="136" fill="#ffffff" stroke="#a8a498"/>
+<text x="260" y="288" text-anchor="middle" fill="#1c1b19">Two-storey shophouse shell</text>
+<text x="260" y="310" text-anchor="middle" fill="#1c1b19">Facade restored from</text>
+<text x="260" y="332" text-anchor="middle" fill="#1c1b19">research into old details</text>
+<rect x="356" y="238" width="184" height="136" fill="#ffffff" stroke="#a8a498"/>
+<text x="448" y="299" text-anchor="middle" fill="#1c1b19">One-storey service</text>
+<text x="448" y="321" text-anchor="middle" fill="#1c1b19">block at the rear</text>
+<rect x="544" y="238" width="184" height="136" fill="#ffffff" stroke="#a8a498"/>
+<text x="636" y="288" text-anchor="middle" fill="#1c1b19">Three-storey extension</text>
+<text x="636" y="310" text-anchor="middle" fill="#1c1b19">New mezzanine</text>
+<text x="636" y="332" text-anchor="middle" fill="#b4472e" font-weight="600">Two homes interlocked</text>
+</svg>

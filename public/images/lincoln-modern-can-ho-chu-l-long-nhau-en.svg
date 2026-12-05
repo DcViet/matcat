@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Two interlocking L-shaped homes in one three-story module</text>
+<path d="M100 176 H190 V242 H280 V308 H100 Z" fill="#a8a498" fill-opacity="0.3" stroke="#1c1b19" stroke-width="2"/>
+<path d="M100 110 H280 V242 H190 V176 H100 Z" fill="#a8a498" fill-opacity="0.08" stroke="#1c1b19" stroke-width="2"/>
+<text x="90" y="147" text-anchor="end" fill="#5f5b53" font-size="11">floor 3</text>
+<text x="90" y="213" text-anchor="end" fill="#5f5b53" font-size="11">floor 2</text>
+<text x="90" y="279" text-anchor="end" fill="#5f5b53" font-size="11">floor 1</text>
+<line x1="97" y1="104" x2="97" y2="314" stroke="#1c1b19" stroke-width="4"/>
+<line x1="283" y1="104" x2="283" y2="314" stroke="#1c1b19" stroke-width="4"/>
+<line x1="108" y1="296" x2="272" y2="296" stroke="#b4472e" stroke-width="2"/>
+<polygon points="108,296 116,292 116,300" fill="#b4472e"/>
+<polygon points="272,296 264,292 264,300" fill="#b4472e"/>
+<text x="145" y="246" text-anchor="middle" font-weight="600" fill="#1c1b19" stroke="#fff" stroke-width="4" paint-order="stroke">Unit A</text>
+<text x="145" y="262" text-anchor="middle" fill="#5f5b53" stroke="#fff" stroke-width="4" paint-order="stroke">double height</text>
+<text x="235" y="180" text-anchor="middle" font-weight="600" fill="#1c1b19" stroke="#fff" stroke-width="4" paint-order="stroke">Unit B</text>
+<text x="235" y="196" text-anchor="middle" fill="#5f5b53" stroke="#fff" stroke-width="4" paint-order="stroke">double height</text>
+<text x="190" y="342" text-anchor="middle" font-weight="600" fill="#1c1b19">Unité d'Habitation (Marseille, 1952)</text>
+<text x="190" y="362" text-anchor="middle" fill="#5f5b53">The section runs between two glass faces:</text>
+<text x="190" y="378" text-anchor="middle" fill="#5f5b53">each home looks out both ways</text>
+<path d="M440 176 H530 V242 H620 V308 H440 Z" fill="#a8a498" fill-opacity="0.3" stroke="#1c1b19" stroke-width="2"/>
+<path d="M440 110 H620 V242 H530 V176 H440 Z" fill="#a8a498" fill-opacity="0.08" stroke="#1c1b19" stroke-width="2"/>
+<text x="430" y="147" text-anchor="end" fill="#5f5b53" font-size="11">floor 3</text>
+<text x="430" y="213" text-anchor="end" fill="#5f5b53" font-size="11">floor 2</text>
+<text x="430" y="279" text-anchor="end" fill="#5f5b53" font-size="11">floor 1</text>
+<line x1="440" y1="104" x2="440" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="462.5" y1="104" x2="462.5" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="485" y1="104" x2="485" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="507.5" y1="104" x2="507.5" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="530" y1="104" x2="530" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="552.5" y1="104" x2="552.5" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="575" y1="104" x2="575" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="597.5" y1="104" x2="597.5" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="620" y1="104" x2="620" y2="314" stroke="#a8a498" stroke-width="2"/>
+<line x1="434" y1="314" x2="626" y2="314" stroke="#1c1b19" stroke-width="4"/>
+<text x="634" y="114" fill="#5f5b53" font-size="11">vertical aluminum fins</text>
+<text x="485" y="246" text-anchor="middle" font-weight="600" fill="#1c1b19" stroke="#fff" stroke-width="4" paint-order="stroke">Unit A</text>
+<text x="485" y="262" text-anchor="middle" fill="#5f5b53" stroke="#fff" stroke-width="4" paint-order="stroke">double height</text>
+<text x="575" y="180" text-anchor="middle" font-weight="600" fill="#1c1b19" stroke="#fff" stroke-width="4" paint-order="stroke">Unit B</text>
+<text x="575" y="196" text-anchor="middle" fill="#5f5b53" stroke="#fff" stroke-width="4" paint-order="stroke">double height</text>
+<text x="530" y="342" text-anchor="middle" font-weight="600" fill="#1c1b19">Lincoln Modern (Singapore)</text>
+<text x="530" y="362" text-anchor="middle" fill="#5f5b53">Turned 90 degrees: the section shows</text>
+<text x="530" y="378" text-anchor="middle" fill="#5f5b53">on the facade, behind fixed glass</text>
+<text x="190" y="94" text-anchor="middle" fill="#b4472e" font-size="12">looks out both ways</text>
+<text x="530" y="94" text-anchor="middle" fill="#b4472e" font-size="12">From outside you read the L shape directly</text>
+</svg>

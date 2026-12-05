@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Light goes down, sightlines stop</text>
+  <line x1="70" y1="80" x2="290" y2="80" stroke="#1c1b19" stroke-width="2"/>
+  <line x1="470" y1="80" x2="690" y2="80" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="90" y="80" width="200" height="248" fill="#faf9f6" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="90" y1="142" x2="290" y2="142" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="90" y1="204" x2="290" y2="204" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="90" y1="266" x2="290" y2="266" stroke="#a8a498" stroke-width="1.25"/>
+  <rect x="470" y="80" width="200" height="248" fill="#faf9f6" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="470" y1="142" x2="670" y2="142" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="470" y1="204" x2="670" y2="204" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="470" y1="266" x2="670" y2="266" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="100" y="104" fill="#5f5b53" font-size="11.5">Level 4</text>
+  <text x="100" y="166" fill="#5f5b53" font-size="11.5">Level 3</text>
+  <text x="100" y="228" fill="#5f5b53" font-size="11.5">Level 2</text>
+  <text x="100" y="290" fill="#5f5b53" font-size="11.5">Level 1</text>
+  <line x1="70" y1="328" x2="690" y2="328" stroke="#1c1b19" stroke-width="2"/>
+  <line x1="464" y1="80" x2="464" y2="328" stroke="#b4472e" stroke-width="4"/>
+  <line x1="306" y1="50" x2="290" y2="314" stroke="#1c1b19" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <line x1="326" y1="50" x2="310" y2="314" stroke="#1c1b19" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <text x="300" y="42" fill="#5f5b53" font-size="11.5">Daylight</text>
+  <circle cx="486" cy="110" r="5" fill="#1c1b19"/>
+  <line x1="486" y1="110" x2="464" y2="130" stroke="#1c1b19" stroke-width="1.25"/>
+  <path d="M457 124 l14 14 m0 -14 l-14 14" stroke="#1c1b19" stroke-width="1.5" fill="none"/>
+  <text x="500" y="108" fill="#1c1b19" font-size="12.5">A resident on level 4</text>
+  <text x="500" y="124" fill="#5f5b53" font-size="11.5">cannot see down</text>
+  <text x="454" y="212" text-anchor="end" fill="#1c1b19" font-size="12.5">Shared void</text>
+  <text x="454" y="228" text-anchor="end" fill="#5f5b53" font-size="11.5">(light well)</text>
+  <text x="690" y="358" text-anchor="end" fill="#b4472e" font-size="12.5" font-weight="600">Fire-rated glass</text>
+  <text x="690" y="374" text-anchor="end" fill="#5f5b53" font-size="11.5">rising to the roof</text>
+  <text x="100" y="306" fill="#1c1b19" font-size="12.5">The level 1 unit still gets light</text>
+  <text x="70" y="358" fill="#5f5b53" font-size="11.5">Main rooms face outward; study and dining face the inner court</text>
+</svg>

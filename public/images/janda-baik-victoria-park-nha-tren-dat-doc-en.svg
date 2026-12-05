@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="396" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Two ways to set a house on a slope</text>
+<line x1="380" y1="48" x2="380" y2="384" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="24" y="62" font-size="13" font-weight="600" fill="#1c1b19">Victoria Park: hug the slope, gather it into a court</text>
+<text x="24" y="80" font-size="11.5" fill="#5f5b53">site rises 5 m from front to back (per the book)</text>
+<text x="396" y="62" font-size="13" font-weight="600" fill="#1c1b19">Janda Baik: set on the slope and reach out</text>
+<text x="396" y="80" font-size="11.5" fill="#5f5b53">two staggered boxes, 25 m pool on piles (per the book)</text>
+<!-- LEFT -->
+<polygon points="30,320 110,320 350,230 350,340 30,340" fill="#a8a498" fill-opacity="0.22"/>
+<polyline points="30,320 110,320 350,230" fill="none" stroke="#1c1b19" stroke-width="2"/>
+<text x="30" y="312" fill="#5f5b53" font-size="11">road</text>
+<rect x="118" y="284" width="96" height="36" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="166" y="306" text-anchor="middle" fill="#1c1b19" font-size="11">basement garage</text>
+<path d="M70 322 h14 v-10 h14 v-10 h14 v-10 h14 v-10 h14 v-10 H172" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<line x1="172" y1="272" x2="340" y2="272" stroke="#1c1b19" stroke-width="3"/>
+<rect x="190" y="272" width="70" height="8" fill="#b4472e" fill-opacity="0.25" stroke="#b4472e" stroke-width="1.5"/>
+<rect x="270" y="172" width="70" height="100" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="270" y1="222" x2="340" y2="222" stroke="#a8a498" stroke-width="1"/>
+<text x="305" y="200" text-anchor="middle" fill="#1c1b19" font-size="11">2-story wing</text>
+<text x="146" y="262" text-anchor="middle" fill="#5f5b53" font-size="11">raised deck</text>
+<text x="225" y="264" text-anchor="middle" fill="#b4472e" font-size="11">court + pool</text>
+<text x="30" y="272" fill="#5f5b53" font-size="11">outdoor</text>
+<text x="30" y="285" fill="#5f5b53" font-size="11">stair</text>
+<line x1="352" y1="230" x2="352" y2="320" stroke="#b4472e" stroke-width="1.5"/>
+<line x1="347" y1="230" x2="357" y2="230" stroke="#b4472e" stroke-width="1.5"/>
+<line x1="347" y1="320" x2="357" y2="320" stroke="#b4472e" stroke-width="1.5"/>
+<text x="346" y="300" text-anchor="end" fill="#b4472e" font-size="12" font-weight="600">5 m</text>
+<text x="24" y="362" fill="#1c1b19" font-size="11.5">Gain: every room looks into one pool court</text>
+<text x="24" y="378" fill="#5f5b53" font-size="11.5">Cost: a basement garage, a climb to the door</text>
+<!-- RIGHT -->
+<polygon points="392,150 490,174 590,214 736,320 736,340 392,340" fill="#a8a498" fill-opacity="0.22"/>
+<ellipse cx="630" cy="225" rx="16" ry="12" fill="#a8a498" fill-opacity="0.45"/>
+<ellipse cx="665" cy="250" rx="16" ry="12" fill="#a8a498" fill-opacity="0.45"/>
+<ellipse cx="700" cy="276" rx="16" ry="12" fill="#a8a498" fill-opacity="0.45"/>
+<ellipse cx="725" cy="294" rx="16" ry="12" fill="#a8a498" fill-opacity="0.45"/>
+<polyline points="392,150 490,174 590,214 736,320" fill="none" stroke="#1c1b19" stroke-width="2"/>
+<line x1="610" y1="198" x2="610" y2="228" stroke="#5f5b53" stroke-width="2"/>
+<line x1="650" y1="198" x2="650" y2="258" stroke="#5f5b53" stroke-width="2"/>
+<line x1="690" y1="198" x2="690" y2="290" stroke="#5f5b53" stroke-width="2"/>
+<line x1="724" y1="198" x2="724" y2="314" stroke="#5f5b53" stroke-width="2"/>
+<rect x="580" y="190" width="150" height="8" fill="#b4472e" fill-opacity="0.25" stroke="#b4472e" stroke-width="1.5"/>
+<text x="655" y="182" text-anchor="middle" fill="#b4472e" font-size="11">25 m pool on piles</text>
+<rect x="490" y="156" width="90" height="58" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="550" y="188" fill="#1c1b19" font-size="11" text-anchor="middle">lower box</text>
+<text x="550" y="202" fill="#5f5b53" font-size="11" text-anchor="middle">concrete</text>
+<rect x="420" y="116" width="140" height="40" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="456" y="134" fill="#1c1b19" font-size="11" text-anchor="middle">upper box</text>
+<text x="456" y="148" fill="#5f5b53" font-size="11" text-anchor="middle">steel + wood</text>
+<rect x="492" y="112" width="14" height="102" fill="#a8a498" fill-opacity="0.5" stroke="#5f5b53" stroke-width="1"/>
+<line x1="564" y1="131" x2="510" y2="131" stroke="#5f5b53" stroke-width="1"/>
+<text x="568" y="135" fill="#5f5b53" font-size="11">service core</text>
+<text x="566" y="150" fill="#5f5b53" font-size="11">roof terrace</text>
+<line x1="396" y1="116" x2="420" y2="116" stroke="#1c1b19" stroke-width="2"/>
+<line x1="396" y1="124" x2="420" y2="124" stroke="#1c1b19" stroke-width="2"/>
+<line x1="398" y1="116" x2="398" y2="124" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="408" y1="116" x2="408" y2="124" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="396" y="106" fill="#5f5b53" font-size="11">parking and Vierendeel bridge</text>
+<text x="396" y="362" fill="#1c1b19" font-size="11.5">Gain: forested hills as the view, pool over treetops</text>
+<text x="396" y="378" fill="#5f5b53" font-size="11.5">Cost: piles, bridge and core must be solid</text>
+</svg>
