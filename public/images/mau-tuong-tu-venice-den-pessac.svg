@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="350" fill="#ffffff"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Cùng một cái hộp: mối ghép và màu sơn làm nó nặng hay nhẹ</text>
+  <g stroke="#1c1b19" stroke-width="1.25" stroke-linejoin="round">
+    <polygon points="55,110 175,110 175,200 55,200" fill="#ddd7ca"/>
+    <polygon points="55,110 175,110 219,78 99,78" fill="#ebe7dd"/>
+    <polygon points="175,110 219,78 219,168 175,200" fill="#c6bfae"/>
+  </g>
+  <g stroke="#a8a498" stroke-width="1">
+    <line x1="55" y1="155" x2="165" y2="155"/>
+    <line x1="183.8" y1="148.6" x2="219" y2="123"/>
+  </g>
+  <g stroke="#1c1b19" stroke-width="1">
+    <rect x="165" y="110" width="10" height="18" fill="#c6bfae"/>
+    <polygon points="175,128 183.8,121.6 183.8,139.6 175,146" fill="#ddd7ca"/>
+    <rect x="165" y="146" width="10" height="18" fill="#c6bfae"/>
+    <polygon points="175,164 183.8,157.6 183.8,175.6 175,182" fill="#ddd7ca"/>
+    <rect x="165" y="182" width="10" height="18" fill="#c6bfae"/>
+  </g>
+  <text x="137" y="238" text-anchor="middle" font-weight="600" fill="#1c1b19">Hộp gỗ ván dày</text>
+  <text x="137" y="258" text-anchor="middle" font-size="11.5" fill="#5f5b53">Mộng ghép ở góc để lộ bề dày</text>
+  <text x="137" y="274" text-anchor="middle" font-size="11.5" fill="#5f5b53">tấm ván, nên hộp trông nặng.</text>
+  <g stroke="#a8a498" stroke-width="1" stroke-linejoin="round">
+    <polygon points="310,110 430,110 430,200 310,200" fill="#f7f5ef"/>
+    <polygon points="310,110 430,110 474,78 354,78" fill="#fbfaf6"/>
+    <polygon points="430,110 474,78 474,168 430,200" fill="#f1eee6"/>
+  </g>
+  <text x="392" y="238" text-anchor="middle" font-weight="600" fill="#1c1b19">Che mối ghép, sơn nhạt</text>
+  <text x="392" y="258" text-anchor="middle" font-size="11.5" fill="#5f5b53">Vẫn cái hộp ấy, nhưng mắt không</text>
+  <text x="392" y="274" text-anchor="middle" font-size="11.5" fill="#5f5b53">còn gì để đo bề dày: hộp nhẹ đi.</text>
+  <polygon points="565,110 685,110 685,200 565,200" fill="#b4472e"/>
+  <polygon points="565,110 685,110 729,78 609,78" fill="#ebe7dd"/>
+  <polygon points="685,110 729,78 729,168 685,200" fill="#a8a498"/>
+  <text x="647" y="238" text-anchor="middle" font-weight="600" fill="#1c1b19">Mỗi mặt một màu</text>
+  <text x="647" y="258" text-anchor="middle" font-size="11.5" fill="#5f5b53">Khối hộp lùi đi, chỉ còn những</text>
+  <text x="647" y="274" text-anchor="middle" font-size="11.5" fill="#5f5b53">mặt phẳng màu, như ở Pessac.</text>
+  <path d="M234 150H290M283 145L290 150L283 155" fill="none" stroke="#b4472e" stroke-width="1.75"/>
+  <path d="M489 150H545M538 145L545 150L538 155" fill="none" stroke="#b4472e" stroke-width="1.75"/>
+  <text x="24" y="316" font-size="10.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ, vẽ theo ví dụ cái hộp trong Trải nghiệm kiến trúc của Rasmussen (1959), chương IV.</text>
+  <text x="24" y="332" font-size="10.5" fill="#5f5b53">Màu trong hình chỉ để minh họa. Đây là hình của người viết, không phải bản vẽ của công trình nào.</text>
+</svg>
