@@ -37,9 +37,19 @@ export const timKhu = (slug: string) => KHU.find((k) => k.slug === slug)!;
 // Bản tiếng Anh của bài `x` nằm ở tệp `en-x.md`; đường dẫn dùng chung `x`.
 export const slugBai = (id: string) => id.replace(/^en-/, '');
 
+// Hẹn giờ đăng: bài có `date` ở tương lai thì chưa hiện, tới ngày đó (lúc trang được dựng lại)
+// mới tự hiện. `date: 2026-12-10` hiện từ 0 giờ UTC (7 giờ sáng giờ Việt Nam) ngày 10/12; muốn chính xác giờ
+// thì viết `date: 2026-12-10T20:30:00+07:00`. Trang được dựng lại theo lịch ở .github/workflows/deploy.yml.
+// Muốn xem trước bài hẹn giờ trên máy mình: đặt XEM_TRUOC_BAI_HEN=1 khi dựng trang (không dùng khi đăng).
+export const daToiGio = (d: Date) =>
+  (typeof process !== 'undefined' && process.env.XEM_TRUOC_BAI_HEN === '1') || d.valueOf() <= Date.now();
+
 // Các bài đã xuất bản của một khu theo ngôn ngữ, mới nhất trước.
 export async function baiCuaKhu(slug: KhuSlug, lang: Lang = 'vi') {
-  const bai = await getCollection(slug, ({ data }) => !data.draft && data.lang === lang);
+  const bai = await getCollection(
+    slug,
+    ({ data }) => !data.draft && data.lang === lang && daToiGio(data.date),
+  );
   return bai
     .map((b) => ({ ...b, khu: slug, slug: slugBai(b.id) }))
     .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());

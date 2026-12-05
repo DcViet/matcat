@@ -84,6 +84,8 @@ function ngayCacBai() {
       if (/^draft:\s*true/m.test(noi)) continue;
       const ngay = (noi.match(/^date:\s*(\S+)/m) || [])[1];
       if (!ngay) continue;
+      // Bài hẹn giờ (date ở tương lai) chưa đăng nên chưa vào sitemap.
+      if (new Date(ngay).valueOf() > Date.now()) continue;
       const en = tep.startsWith('en-');
       const slug = tep.replace(/^en-/, '').replace(/\.md$/, '');
       ban.set(`${SITE}${en ? '/en' : ''}/${khu}/${slug}/`, ngay);

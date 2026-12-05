@@ -100,7 +100,12 @@ for (const b of bai) {
 
   for (const k of ['title', 'description', 'date']) if (!d[k]) ghiLoi(p, `thiếu trường ${k}`);
   if (d.date && !/^\d{4}-\d{2}-\d{2}$/.test(d.date)) ghiLoi(p, 'date phải dạng YYYY-MM-DD');
-  if (d.date && d.date > homNay) ghiLoi(p, 'date ở tương lai');
+  // Bài hẹn giờ: date ở tương lai được phép (trang tự hiện bài khi tới ngày), nhưng không quá 60 ngày.
+  if (d.date && d.date > homNay) {
+    const xa = (new Date(d.date) - new Date(homNay)) / 86400000;
+    if (xa > 60) ghiLoi(p, 'date hẹn giờ xa quá 60 ngày, có thể gõ nhầm năm');
+    else ghiCanhBao(p, `bài hẹn giờ, sẽ hiện từ ${d.date}`);
+  }
   if (d.draft === 'true') ghiLoi(p, 'draft: true');
   if (en && d.lang !== 'en') ghiLoi(p, 'bản tiếng Anh phải có lang: "en"');
   if (!en && d.lang && d.lang !== 'vi') ghiLoi(p, 'bản tiếng Việt không được có lang khác vi');
@@ -185,6 +190,8 @@ if (!existsSync(dist)) {
 } else {
   for (const b of bai) {
     const dich = join(dist, ...(b.en ? ['en'] : []), b.kh, b.slug, 'index.html');
+    // Bài hẹn giờ (date ở tương lai) cố ý chưa có trong bản dựng.
+    if (b.d.date && b.d.date > homNay) continue;
     if (!existsSync(dich)) ghiLoi(b.p, 'bản dựng không có trang của bài này');
   }
   const duyet = (thuMuc, ra) => {
