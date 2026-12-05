@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ba bản vẽ 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều một ngôi nhà hai tầng rộng 8 m, dài 10 m, vẽ đúng tỉ lệ, có một người cao 1,7 m để so cỡ. Bấm các nút để xem nhà dưới dạng mặt đứng, mặt bằng hoặc mặt cắt, và kéo thanh trượt để dời mặt phẳng cắt.',
+ b3d:'Cả ngôi nhà',bEl:'Mặt đứng',bPl:'Mặt bằng',bSe:'Mặt cắt',
+ sPl:'Cắt ngang ở độ cao',sSe:'Cắt dọc, cách mặt sau',
+ person:'1,7 m',bar:'2 m',
+ rooms:{lv:'phòng khách',kt:'bếp',wc:'WC',st:'thang',b1:'phòng ngủ 1',b2:'phòng ngủ 2',hl:'hành lang'},
+ r3d:'Một ngôi nhà hai tầng rộng 8 m, dài 10 m, cao 6,4 m. Kéo để xoay, rồi bấm <b>mặt đứng</b>, <b>mặt bằng</b> hoặc <b>mặt cắt</b> để xem cùng ngôi nhà ấy bằng ba cách nhìn khác nhau.',
+ rEl:'<b>Mặt đứng</b> là nhìn thẳng vào một mặt của nhà, không cắt gì cả. Bạn thấy cửa đi, cửa sổ và độ cao các tầng (+3,20 m, +6,40 m), nhưng không biết bên trong chia phòng thế nào.',
+ rPl:(h,lv)=>`<b>Mặt bằng</b> là cắt ngang nhà ở độ cao <b>${h} m</b> (${lv}) rồi nhìn từ trên xuống. Phần tường bị cắt được tô màu nhấn; chỗ tường hở là cửa đi và cửa sổ. Quy ước hay dùng là cắt ở khoảng 1,2 m so với sàn: <b>kéo thanh trượt</b> để thấy vì sao.`,
+ lv1:'tầng một',lv2:'tầng hai',lvs:'đúng sàn tầng hai',
+ rSe:(z)=>`<b>Mặt cắt</b> là cắt dọc nhà tại chỗ cách mặt sau <b>${z} m</b> rồi nhìn vào. Bạn thấy sàn dày bao nhiêu, mỗi tầng cao bao nhiêu và cầu thang nối hai tầng thế nào: những thứ mặt bằng không cho thấy.`,
+ note:'Nhà minh họa, không phải công trình có thật.'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of a two-story house 8 m wide and 10 m long, drawn to scale, with a 1.7 m person for scale. Press the buttons to see the house as an elevation, a plan or a section, and drag the sliders to move the cutting plane.',
+ b3d:'Whole house',bEl:'Elevation',bPl:'Plan',bSe:'Section',
+ sPl:'Cut horizontally at height',sSe:'Cut lengthwise, from the back',
+ person:'1.7 m',bar:'2 m',
+ rooms:{lv:'living room',kt:'kitchen',wc:'WC',st:'stairs',b1:'bedroom 1',b2:'bedroom 2',hl:'landing'},
+ r3d:'A two-story house 8 m wide, 10 m long and 6.4 m tall. Drag to rotate, then press <b>elevation</b>, <b>plan</b> or <b>section</b> to see the same house in three different ways.',
+ rEl:'An <b>elevation</b> looks straight at one face of the house without cutting anything. You see doors, windows and the story heights (+3.20 m, +6.40 m), but not how the inside is divided into rooms.',
+ rPl:(h,lv)=>`A <b>plan</b> slices the house horizontally at <b>${h} m</b> (${lv}) and looks down. The cut walls are tinted; gaps in the walls are doors and windows. The usual convention is to cut at about 1.2 m above the floor: <b>drag the slider</b> to see why.`,
+ lv1:'first floor',lv2:'second floor',lvs:'right at the second-floor slab',
+ rSe:(z)=>`A <b>section</b> slices the house lengthwise <b>${z} m</b> from the back and looks in. You see how thick the slab is, how tall each story is and how the stairs connect the two floors: things a plan cannot show.`,
+ note:'An illustrative house, not a real building.'}}[lang];
+
+// ---- mô hình (m)
+const specs=[],glass=[];
+const add=(x0,y0,z0,x1,y1,z1,k)=>specs.push({b:[x0,y0,z0,x1,y1,z1],k:k||'wall'});
+function strips(a,b,ops){let s=[a,b];ops.forEach(o=>s.push(o[0],o[1]));for(let x=a+3;x<b;x+=3)s.push(x);
+ return [...new Set(s.map(v=>+v.toFixed(3)))].filter(v=>v>=a&&v<=b).sort((p,q)=>p-q)}
+function wallX(z0,z1,xa,xb,ya,yb,ops){const s=strips(xa,xb,ops);
+ for(let i=0;i<s.length-1;i++){const a=s[i],b=s[i+1],m=(a+b)/2;
+  const h=ops.filter(o=>m>o[0]&&m<o[1]).map(o=>[o[2],o[3]]).sort((p,q)=>p[0]-q[0]);let y=ya;
+  for(const q of h){if(q[0]>y)add(a,y,z0,b,q[0],z1);y=Math.max(y,q[1])}if(y<yb)add(a,y,z0,b,yb,z1)}}
+function wallZ(x0,x1,za,zb,ya,yb,ops){const s=strips(za,zb,ops);
+ for(let i=0;i<s.length-1;i++){const a=s[i],b=s[i+1],m=(a+b)/2;
+  const h=ops.filter(o=>m>o[0]&&m<o[1]).map(o=>[o[2],o[3]]).sort((p,q)=>p[0]-q[0]);let y=ya;
+  for(const q of h){if(q[0]>y)add(x0,y,a,x1,q[0],b);y=Math.max(y,q[1])}if(y<yb)add(x0,y,a,x1,yb,b)}}
+const win=(ax,c,a0,a1,y0,y1)=>glass.push({ax,c,a0,a1,y0,y1});
+add(-0.3,-0.25,-0.3,8.3,0,10.3,'slab');
+// tầng 1 (0 đến 3,0)
+wallX(9.8,10,0,8,0,3,[[3.4,4.6,0,2.2],[0.8,2.4,.9,2.1],[5.6,7.2,.9,2.1]]);
+wallX(0,.2,0,8,0,3,[[6.4,7.6,1.2,2.1]]);
+wallZ(0,.2,0,10,0,3,[[6,8,.9,2.1]]);
+wallZ(7.8,8,0,10,0,3,[[6,8,.9,2.1]]);
+wallX(4.95,5.05,.2,7.8,0,3,[[3.5,4.5,0,2.1]]);
+wallZ(5.95,6.05,.2,2.5,0,3,[]);
+wallX(2.45,2.55,6,7.8,0,3,[[6.2,7,0,2.1]]);
+for(let i=0;i<18;i++)add(.3+.25*i,0,.2,.3+.25*(i+1),.1778*(i+1),1.2,'stair');
+win('z',10,.8,2.4,.9,2.1);win('z',10,5.6,7.2,.9,2.1);
+win('z',0,6.4,7.6,1.2,2.1);win('x',0,6,8,.9,2.1);win('x',8,6,8,.9,2.1);
+// sàn tầng 2 (3,0 đến 3,2), chừa lỗ thang
+add(0,3,1.2,8,3.2,10,'slab');add(0,3,0,8,3.2,.2,'slab');add(0,3,.2,.3,3.2,1.2,'slab');add(4.8,3,.2,8,3.2,1.2,'slab');
+// tầng 2 (3,2 đến 6,2)
+wallX(9.8,10,0,8,3.2,6.2,[[1,3,4.1,5.3],[5,7,4.1,5.3]]);
+wallX(0,.2,0,8,3.2,6.2,[[3,5,4.1,5.3]]);
+wallZ(0,.2,0,10,3.2,6.2,[[4,6,4.1,5.3]]);
+wallZ(7.8,8,0,10,3.2,6.2,[[4,6,4.1,5.3]]);
+wallX(2.95,3.05,.2,7.8,3.2,6.2,[[1.5,2.5,3.2,5.3],[5.5,6.5,3.2,5.3]]);
+wallZ(3.95,4.05,3.05,9.8,3.2,6.2,[]);
+win('z',10,1,3,4.1,5.3);win('z',10,5,7,4.1,5.3);win('z',0,3,5,4.1,5.3);win('x',0,4,6,4.1,5.3);win('x',8,4,6,4.1,5.3);
+add(-0.4,6.2,-0.4,8.4,6.4,10.4,'roof');
+
+const S={mode:'3d',ch:1.2,cz:2};
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[4,3.2,5],span:[17,12.5],yaw:-0.6,pitch:0.5});
+const LEVELS=[[0,'+0,00'],[3.2,'+3,20'],[6.4,'+6,40']];
+const lv=n=>lang==='vi'?n:n.replace(',','.');
+
+function clipBox(b,k){
+ let [x0,y0,z0,x1,y1,z1]=b,o={bias:k==='roof'?500:(k==='slab'&&y0<0?-500:0)};
+ if(S.mode==='plan'){if(y0>=S.ch)return null;if(y1>S.ch){y1=S.ch;o.cutTop=true}}
+ if(S.mode==='section'){if(z0>=S.cz)return null;if(z1>S.cz){z1=S.cz;o.cutFront=true}}
+ return [x0,y0,z0,x1,y1,z1,o];
+}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C;
+ // lưới nền 1 m
+ for(let x=-1;x<=9;x++)v.line([[x,0,-1],[x,0,11]],C.lin,.6,null,.25);
+ for(let z=-1;z<=11;z+=1)v.line([[-1,0,z],[9,0,z]],C.lin,.6,null,.25);
+ for(const s of specs){const c=clipBox(s.b,s.k);if(c)v.box(c[0],c[1],c[2],c[3],c[4],c[5],c[6])}
+ const lim=S.mode==='plan'?S.ch:99,zl=S.mode==='section'?S.cz:99;
+ for(const g of glass){
+  if(g.y1>lim||(g.ax==='z'&&g.c>zl)||(g.ax==='x'&&g.a0>=zl))continue;
+  const pts=g.ax==='z'?[[g.a0,g.y0,g.c],[g.a1,g.y0,g.c],[g.a1,g.y1,g.c],[g.a0,g.y1,g.c]]:[[g.c,g.y0,g.a0],[g.c,g.y0,g.a1],[g.c,g.y1,g.a1],[g.c,g.y1,g.a0]];
+  const m=pts.reduce((a,p)=>[a[0]+p[0]/4,a[1]+p[1]/4,a[2]+p[2]/4],[0,0,0]);
+  v.q.push({d:v.P(m[0],m[1],m[2])[2]+.02,f:()=>{v.poly(pts,C.acc,.1,C.acc,1)}});
+ }
+ v.flush();
+ // người 1,7 m
+ if((S.mode!=='plan'||(S.ch>1.7&&S.ch<3))&&(S.mode!=='section'||8<S.cz)&&S.mode!=='3d')v.person(2.2,8,1.7,T.person);
+ if(S.mode==='3d')v.person(10,9,1.7,T.person);
+ v.scalebar(-4.2,11.6,2,T.bar);
+ // tên phòng ở mặt bằng
+ if(S.mode==='plan'&&v.pitch>1.1){
+  const r=T.rooms,st=S.ch<3;const lab=st?[[r.lv,4,7.5],[r.kt,3.2,3.4],[r.wc,7,1.2],[r.st,2.5,.7]]:S.ch>3.3?[[r.b1,2,6.5],[r.b2,6,6.5],[r.hl,4,1.6]]:[];
+  lab.forEach(l=>v.label3(l[0],l[1],st?0:3.2,l[2],C.mut,'center',12,600));
+ }
+ // cao độ ở mặt đứng và mặt cắt
+ if(S.mode==='elevation'||S.mode==='section'){
+  const z=S.mode==='section'?S.cz+.05:10.6;
+  LEVELS.forEach(([y,t])=>{v.line([[-1.2,y,z],[8.9,y,z]],C.mut,1,[3,3],.8);v.label3(lv(t),8.95,y+.08,z,C.mut,'left',11.5,600)});
+ }
+ readout();
+}
+function readout(){
+ let m;
+ if(S.mode==='3d')m=T.r3d;
+ else if(S.mode==='elevation')m=T.rEl;
+ else if(S.mode==='plan'){const l=S.ch<3?T.lv1:S.ch>3.3?T.lv2:T.lvs;m=T.rPl(fmt(S.ch.toFixed(1)),l)}
+ else m=T.rSe(fmt(S.cz.toFixed(1)));
+ $('read').innerHTML=m+' <span class="note">'+T.note+'</span>';
+}
+// ---- điều khiển
+const btns=[];
+const setMode=(mode,yaw,pitch)=>{S.mode=mode;v.yaw=yaw;v.pitch=pitch;refresh()};
+btns.push(MC.btn($('views'),T.b3d,()=>{S.mode='3d';v.yaw=v.home.yaw;v.pitch=v.home.pitch;refresh()},()=>S.mode==='3d'));
+btns.push(MC.btn($('views'),T.bEl,()=>setMode('elevation',0,0),()=>S.mode==='elevation'));
+btns.push(MC.btn($('views'),T.bPl,()=>{S.ch=1.2;sPl.set(1.2);setMode('plan',0,Math.PI/2)},()=>S.mode==='plan'));
+btns.push(MC.btn($('views'),T.bSe,()=>{S.cz=2;sSe.set(2);setMode('section',0,0)},()=>S.mode==='section'));
+const sPl=MC.slider($('sliders'),T.sPl,0.3,6.2,1.2,0.1,x=>{S.ch=x;if(S.mode!=='plan'){S.mode='plan';v.yaw=0;v.pitch=Math.PI/2}refresh()},' m',x=>fmt(x.toFixed(1)));
+const sSe=MC.slider($('sliders'),T.sSe,0.5,9.8,2,0.1,x=>{S.cz=x;if(S.mode!=='section'){S.mode='section';v.yaw=0;v.pitch=0}refresh()},' m',x=>fmt(x.toFixed(1)));
+function refresh(){MC.pressed(btns);draw()}
+{const q=new URLSearchParams(location.search),m=q.get('mode');
+ if(m==='elevation')setMode('elevation',0,0);else if(m==='plan'){S.ch=+(q.get('ch')||1.2);sPl.set(S.ch);setMode('plan',0,Math.PI/2)}else if(m==='section'){S.cz=+(q.get('cz')||2);sSe.set(S.cz);setMode('section',0,0)}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>

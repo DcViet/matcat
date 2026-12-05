@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hướng nhà và mặt trời 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="cities"></div>
+  <div class="row" id="dirs"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const vi=lang==='vi';
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều một ngôi nhà một tầng đặt trên mặt đất, có la bàn quanh nhà. Chọn thành phố (Hà Nội hoặc TP.HCM), hướng của mặt chính nhà, tháng và giờ để thấy mặt trời ở đâu trên bầu trời, nắng rọi vào mặt nhà nào, bóng của mái đua đổ xuống bao xa.',
+ cities:[['hn','Hà Nội 21°B',21],['hcm','TP.HCM 10,8°B',10.8]],
+ dirs:['Bắc','Đông Bắc','Đông','Đông Nam','Nam','Tây Nam','Tây','Tây Bắc'],
+ dirLabel:'Mặt chính nhà quay về',
+ cards:['B','Đ','N','T'],
+ sM:'Tháng',sH:'Giờ mặt trời',sP:'Mái đua',
+ months:['1','2','3','4','5','6','7','8','9','10','11','12'],mfmt:m=>'tháng '+m,
+ front:'mặt chính',bar:'2 m',person:'1,7 m',sun:'mặt trời',
+ note:'Nhà minh họa, không phải công trình có thật. Giờ mặt trời lệch giờ đồng hồ ở Việt Nam vài phút đến khoảng 20 phút.',
+ faceN:{f:'mặt chính',b:'mặt sau',r:'mặt bên phải',l:'mặt bên trái'},
+ rNight:(a)=>`<b>${a.city}</b>, ${a.month}, ${a.time}: mặt trời ở dưới đường chân trời (độ cao ${a.alt}°), nên không có nắng trực tiếp. Kéo thanh giờ để thấy mặt trời mọc rồi lặn.`,
+ rDay:(a)=>`<b>${a.city}</b>, ${a.month}, ${a.time}: độ xích vĩ của mặt trời ${a.dec}°, mặt trời cao <b>${a.alt}°</b> ở hướng <b>${a.dir}</b> (${a.az}° tính từ Bắc theo chiều kim đồng hồ). Nắng rọi vào: <b>${a.faces}</b>. Mặt chính quay về ${a.fd}: ${a.fs} Bóng mái nhà dài ${a.sl} m, đổ về hướng ${a.sd}.`,
+ fLit:(a)=>`đang có nắng. Mái đua ${a.P} m che bóng xuống ${a.drop} m dưới mép mái${a.P>0?`, nên cửa sổ còn nhận nắng trực tiếp ${a.pct}%`:`, cửa sổ nhận nắng trực tiếp ${a.pct}%`}.`,
+ fDark:'chưa có nắng trực tiếp.',
+ none:'không mặt nào'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of a one-story house on the ground with a compass around it. Choose the city (Hanoi or Ho Chi Minh City), the direction of the front, the month and the hour to see where the sun is in the sky, which walls the sun hits, and how far the shadow of the roof overhang reaches.',
+ cities:[['hn','Hanoi 21°N',21],['hcm','Ho Chi Minh City 10.8°N',10.8]],
+ dirs:['North','Northeast','East','Southeast','South','Southwest','West','Northwest'],
+ dirLabel:'The front faces',
+ cards:['N','E','S','W'],
+ sM:'Month',sH:'Solar time',sP:'Overhang',
+ months:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],mfmt:m=>m,
+ front:'front',bar:'2 m',person:'1.7 m',sun:'sun',
+ note:'An illustrative house, not a real building. Solar time differs from the clock in Vietnam by a few minutes up to about 20 minutes.',
+ faceN:{f:'the front',b:'the back',r:'the right side',l:'the left side'},
+ rNight:(a)=>`<b>${a.city}</b>, ${a.month}, ${a.time}: the sun is below the horizon (altitude ${a.alt}°), so there is no direct sun. Drag the hour slider to watch it rise and set.`,
+ rDay:(a)=>`<b>${a.city}</b>, ${a.month}, ${a.time}: the sun's declination is ${a.dec}°, its altitude is <b>${a.alt}°</b>, in the <b>${a.dir}</b> (${a.az}° clockwise from north). The sun hits: <b>${a.faces}</b>. The front faces ${a.fd}: ${a.fs} The roof's shadow is ${a.sl} m long, falling toward the ${a.sd}.`,
+ fLit:(a)=>`it is in sun. The ${a.P} m overhang shades ${a.drop} m below the eave${a.P>0?`, so the windows still get ${a.pct}% direct sun`:`, so the windows get ${a.pct}% direct sun`}.`,
+ fDark:'no direct sun right now.',
+ none:'no wall'}}[lang];
+
+const D2R=Math.PI/180,HW=3.3,HX=8,HZ=10,CX=4,CZ=5;
+const CUM=[15,46,74,105,135,166,196,227,258,288,319,349];
+const S={city:0,dir:4,month:6,hour:15,P:1.2};
+const q=new URLSearchParams(location.search);
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[CX,3.6,CZ],span:[27,19],yaw:-0.6,pitch:0.5});
+const n0=x=>fmt(Math.round(x)),n1=x=>fmt((Math.round(x*10)/10).toFixed(1));
+
+function sunVec(){
+ const lat=T.cities[S.city][2],n=CUM[S.month-1];
+ const dec=23.45*Math.sin(2*Math.PI*(284+n)/365),w=15*(S.hour-12)*D2R,d=dec*D2R,p=lat*D2R;
+ const E=-Math.cos(d)*Math.sin(w),N=Math.sin(d)*Math.cos(p)-Math.cos(d)*Math.sin(p)*Math.cos(w),U=Math.sin(d)*Math.sin(p)+Math.cos(d)*Math.cos(p)*Math.cos(w);
+ return{E,N,U,dec,alt:Math.asin(U)/D2R,az:(Math.atan2(E,N)/D2R+360)%360};
+}
+// vector mặt trời trong hệ nhà: x phải, y lên, z ra phía mặt chính
+function toModel(E,N,U,B){
+ const A=Math.atan2(E,N),h=Math.hypot(E,N),b=B*D2R;
+ return[-h*Math.sin(A-b),U,h*Math.cos(A-b)];
+}
+function dirName(deg){const i=Math.round(((deg%360)+360)%360/45)%8;return T.dirs[i]}
+function hull(pts){
+ pts=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);
+ const lo=[],up=[];for(const p of pts){while(lo.length>1&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0)lo.pop();lo.push(p)}
+ for(let i=pts.length-1;i>=0;i--){const p=pts[i];while(up.length>1&&cr(up[up.length-2],up[up.length-1],p)<=0)up.pop();up.push(p)}
+ lo.pop();up.pop();return lo.concat(up);
+}
+const hh=h=>{const m=Math.round(h*60),H=Math.floor(m/60),M=m%60;return String(H).padStart(2,'0')+(vi?':':':')+String(M).padStart(2,'0')};
+const FACES=[
+ {k:'f',n:[0,0,1],pts:(y0,y1)=>[[0,y0,HZ],[HX,y0,HZ],[HX,y1,HZ],[0,y1,HZ]],win:[[1.2,3.2],[4.8,6.8]],ax:'x',c:HZ,off:90},
+ {k:'b',n:[0,0,-1],pts:(y0,y1)=>[[0,y0,0],[HX,y0,0],[HX,y1,0],[0,y1,0]],win:[[1.2,3.2],[4.8,6.8]],ax:'x',c:0,off:90},
+ {k:'r',n:[1,0,0],pts:(y0,y1)=>[[HX,y0,0],[HX,y0,HZ],[HX,y1,HZ],[HX,y1,0]],win:[[1.5,3.5],[6.5,8.5]],ax:'z',c:HX,off:90},
+ {k:'l',n:[-1,0,0],pts:(y0,y1)=>[[0,y0,0],[0,y0,HZ],[0,y1,HZ],[0,y1,0]],win:[[1.5,3.5],[6.5,8.5]],ax:'z',c:0,off:90}];
+// hướng la bàn của từng mặt: mặt chính = B; phải = B+270; sau = B+180; trái = B+90
+const faceBearing=(k,B)=>({f:B,r:B+270,b:B+180,l:B+90})[k];
+
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C,B=S.dir*45,sv=sunVec(),day=sv.alt>0.3;
+ const s=toModel(sv.E,sv.N,sv.U,B),V=v.viewer(),P=S.P;
+ // mặt đất và la bàn
+ const ring=[];for(let i=0;i<=72;i++){const a=i*5*D2R;ring.push([CX+10*Math.sin(a),0,CZ+10*Math.cos(a)])}
+ v.line(ring,C.lin,1,[3,4],.9);
+ for(let k=0;k<8;k++){const bear=k*45,a=bear-B,ux=-Math.sin(a*D2R),uz=Math.cos(a*D2R),r0=k%2?10:9.4;
+  v.line([[CX+ux*r0,0,CZ+uz*r0],[CX+ux*10.6,0,CZ+uz*10.6]],k===0?C.ink:C.mut,k===0?2:1,null,1);
+  if(k%2===0)v.label3(T.cards[k/2],CX+ux*11.8,0,CZ+uz*11.8,k===0?C.ink:C.mut,'center',13,700)}
+ // bóng nhà trên đất
+ if(day&&s[1]>0.02){
+  const pts=[];const add=(x,y,z)=>{const t=Math.min(y/s[1],40);pts.push([x-s[0]*t,z-s[2]*t])};
+  for(const x of[0,HX])for(const z of[0,HZ]){add(x,0,z);add(x,HW,z)}
+  for(const x of[-P,HX+P])for(const z of[-P,HZ+P]){add(x,HW,z);add(x,HW+.2,z)}
+  const hl=hull(pts).map(p=>[p[0],0,p[1]]);
+  v.q.push({d:-9000,f:()=>v.poly(hl,C.ink,.2,null)});
+ }
+ // nhà
+ v.box(-.4,-.15,-.4,HX+.4,0,HZ+.4,{bias:-500,alpha:.5});
+ v.box(0,0,0,HX,HW,HZ,{});
+ v.box(-P,HW,-P,HX+P,HW+.2,HZ+P,{bias:500});
+ v.flush();
+ // nắng trên các mặt, cửa sổ
+ const lit={},pct={};let facesLit=[];
+ for(const f of FACES){
+  const sn=s[0]*f.n[0]+s[1]*f.n[1]+s[2]*f.n[2];
+  const vis=f.n[0]*V[0]+f.n[1]*V[1]+f.n[2]*V[2]>1e-6;
+  let litH=0;
+  if(day&&sn>0.02){const drop=P*s[1]/sn;litH=Math.max(0,Math.min(HW,HW-drop));f.drop=drop;if(litH>.05)facesLit.push(f.k)}
+  lit[f.k]=litH;
+  const frac=Math.max(0,Math.min(2.1,litH)-.9)/1.2;pct[f.k]=frac*100;
+  if(vis){
+   if(litH>0)v.poly(f.pts(0,litH),C.acc,.32,null);
+   for(const w of f.win){
+    const pts=f.ax==='x'?[[w[0],.9,f.c],[w[1],.9,f.c],[w[1],2.1,f.c],[w[0],2.1,f.c]]:[[f.c,.9,w[0]],[f.c,.9,w[1]],[f.c,2.1,w[1]],[f.c,2.1,w[0]]];
+    v.poly(pts,C.bg,.0,C.ink,1.2);
+    if(litH>.9)v.poly(f.ax==='x'?[[w[0],.9,f.c],[w[1],.9,f.c],[w[1],Math.min(2.1,litH),f.c],[w[0],Math.min(2.1,litH),f.c]]:[[f.c,.9,w[0]],[f.c,.9,w[1]],[f.c,Math.min(2.1,litH),w[1]],[f.c,Math.min(2.1,litH),w[0]]],C.acc,.55,null);
+   }
+  }
+ }
+ // cửa chính và nhãn mặt chính
+ if(V[2]>0){v.line([[3.55,0,HZ],[3.55,2.1,HZ],[4.45,2.1,HZ],[4.45,0,HZ]],C.ink,1.2);v.label3(T.front,HX/2,HW+.55,HZ+P,C.ink,'center',12,600)}
+ // quỹ đạo mặt trời trong ngày
+ const R=12,pc=[CX,1.6,CZ];let path=[];
+ for(let h=4;h<=20.001;h+=.25){const o=S.hour;S.hour=h;const w=sunVec();S.hour=o;if(w.alt>0){const m=toModel(w.E,w.N,w.U,B);path.push([pc[0]+R*m[0],pc[1]+R*m[1],pc[2]+R*m[2]])}else if(path.length){v.line(path,C.mut,1.4,[2,3],.9);path=[]}}
+ if(path.length)v.line(path,C.mut,1.4,[2,3],.9);
+ if(day){
+  const sp=[pc[0]+R*s[0],pc[1]+R*s[1],pc[2]+R*s[2]],q=v.P(...sp),ctx=v.ctx;
+  v.line([sp,[CX,1.6,CZ]],C.acc,1.2,[5,4],.9);
+  ctx.beginPath();ctx.arc(q[0],q[1],8,0,7);ctx.fillStyle=C.acc;ctx.fill();ctx.strokeStyle=C.bg;ctx.lineWidth=1.5;ctx.stroke();
+  v.text(T.sun,q[0]+12,q[1]+4,C.acc,'left',12,600);
+ }
+ v.person(-2.2,HZ+1.8,1.7,T.person);
+ v.scalebar(-2.5,HZ+3.4,2,T.bar);
+ readout(sv,s,B,lit,pct,facesLit);
+}
+function readout(sv,s,B,lit,pct,facesLit){
+ const city=T.cities[S.city][1],month=T.mfmt(T.months[S.month-1]),time=hh(S.hour);
+ let m;
+ if(sv.alt<=0.3)m=T.rNight({city,month,time,alt:n1(sv.alt)});
+ else{
+  const faces=facesLit.length?facesLit.map(k=>dirName(faceBearing(k,B))).join(', '):T.none;
+  const fs=lit.f>0?T.fLit({P:n1(S.P),drop:n1(Math.min(HW,FACES[0].drop||0)),pct:n0(pct.f)}):T.fDark;
+  const sl=3.5/Math.tan(Math.max(sv.alt,.5)*D2R),sd=dirName(sv.az+180);
+  m=T.rDay({city,month,time,dec:n1(sv.dec),alt:n1(sv.alt),dir:dirName(sv.az),az:n0(sv.az),faces,fd:dirName(B),fs,sl:sl<10?n1(sl):n0(Math.min(sl,99)),sd});
+ }
+ $('read').innerHTML=m+' <span class="note">'+T.note+'</span>';
+}
+// ---- điều khiển
+const cb=[],db=[];
+T.cities.forEach((c,i)=>cb.push(MC.btn($('cities'),c[1],()=>{S.city=i;refresh()},()=>S.city===i)));
+const lab=document.createElement('span');lab.textContent=T.dirLabel;lab.style.cssText='font-size:13px;color:var(--muted)';$('dirs').appendChild(lab);
+T.dirs.forEach((d,i)=>db.push(MC.btn($('dirs'),d,()=>{S.dir=i;refresh()},()=>S.dir===i)));
+const sM=MC.slider($('sliders'),T.sM,1,12,S.month,1,x=>{S.month=x;refresh()},'',x=>T.mfmt(T.months[x-1]));
+const sH=MC.slider($('sliders'),T.sH,5,19,S.hour,.25,x=>{S.hour=x;refresh()},'',x=>hh(x));
+const sP=MC.slider($('sliders'),T.sP,0,2.5,S.P,.1,x=>{S.P=x;refresh()},' m',x=>fmt(x.toFixed(1)));
+function refresh(){MC.pressed(cb);MC.pressed(db);draw()}
+{const c=q.get('city');if(c==='hcm')S.city=1;
+ if(q.get('dir')!=null&&q.get('dir')!==''){S.dir=+q.get('dir')}
+ if(q.get('month')){S.month=+q.get('month');sM.set(S.month)}
+ if(q.get('hour')){S.hour=+q.get('hour');sH.set(S.hour)}
+ if(q.get('p')!=null&&q.get('p')!==''){S.P=+q.get('p');sP.set(S.P)}
+ if(q.get('yaw')){v.yaw=+q.get('yaw');v.pitch=+(q.get('pitch')||.5)}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>
