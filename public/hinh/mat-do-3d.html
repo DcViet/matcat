@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mật độ xây dựng và diện tích sàn 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="lots"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều một lô đất nhìn từ trên cao xuống một chút, có đường phía trước. Bạn chọn kích thước lô, kéo thanh trượt số tầng và các khoảng lùi để thấy phần đất xây, mật độ xây dựng, tổng diện tích sàn và hệ số sử dụng đất. Chế độ so sánh đặt một nhà ống hẹp cao cạnh một nhà thấp trải rộng cùng diện tích sàn.',
+ bOne:'Một lô đất',bCmp:'So sánh hai nhà',
+ lots:[['ong','Nhà ống 4 × 20 m',4,20],['sq','Lô 8 × 10 m',8,10],['l100','Lô 5 × 20 m',5,20],['l200','Lô 10 × 20 m',10,20]],
+ sN:'Số tầng',sF:'Lùi trước',sR:'Lùi sau',sS:'Lùi hai bên',sG:'Diện tích sàn cần có',
+ street:'đường',lot:'ranh lô đất',front:'lùi trước',rear:'lùi sau',side:'lùi bên',bar:'5 m',person:'1,7 m',
+ floor:'tầng',floors:'tầng',
+ note:'Lô đất minh họa, mỗi tầng cao 3,3 m. Quy định thật tùy từng địa phương, hãy hỏi cơ quan quản lý xây dựng.',
+ rOne:(a)=>`Lô <b>${a.W} × ${a.D} m</b> = ${a.A} m². Phần đất bị nhà chiếm: ${a.fp} m², tức <b>mật độ xây dựng ${a.dens}%</b> (${a.fp} ÷ ${a.A}). Nhà <b>${a.n} tầng</b> có tổng diện tích sàn <b>${a.gfa} m²</b>, nên <b>hệ số sử dụng đất ${a.far} lần</b> (${a.gfa} ÷ ${a.A}); nhà cao ${a.h} m. Bảng trong QCVN 01:2021/BXD ghi mật độ tối đa ${a.max}% cho lô cỡ này: ${a.ok?'chưa vượt':'<b>đã vượt</b>'}.`,
+ rCmp:(a)=>`Cần khoảng <b>${a.S} m²</b> sàn. <b>Nhà ống</b> trên lô 4 × 20 m (${a.A1} m²) phải lên <b>${a.n1} tầng</b>, cao ${a.h1} m, mật độ ${a.d1}%. <b>Nhà thấp trải rộng</b> trên lô 10 × 20 m (${a.A2} m²) chỉ cần <b>${a.n2} tầng</b>, cao ${a.h2} m, mật độ ${a.d2}%, nhưng lô đất rộng gấp ${a.ratio} lần. Cùng diện tích sàn, nhà ống tốn ít đất hơn mà phải đẩy lên cao.`,
+ pA:'nhà ống',pB:'nhà trải rộng'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of a plot seen from slightly above, with a street in front. Choose the plot size and drag the sliders for the number of floors and setbacks to see the built area, the building coverage, the total floor area, and the floor area ratio. The comparison mode puts a tall narrow tube house beside a low spread-out house with the same floor area.',
+ bOne:'One plot',bCmp:'Compare two houses',
+ lots:[['ong','Tube house 4 × 20 m',4,20],['sq','Plot 8 × 10 m',8,10],['l100','Plot 5 × 20 m',5,20],['l200','Plot 10 × 20 m',10,20]],
+ sN:'Floors',sF:'Front setback',sR:'Rear setback',sS:'Side setbacks',sG:'Floor area needed',
+ street:'street',lot:'plot line',front:'front setback',rear:'rear setback',side:'side',bar:'5 m',person:'1.7 m',
+ floor:'floor',floors:'floors',
+ note:'An illustrative plot, each floor 3.3 m tall. Real rules vary by locality, so ask the local building authority.',
+ rOne:(a)=>`The plot is <b>${a.W} × ${a.D} m</b> = ${a.A} m². The house covers ${a.fp} m², a <b>building coverage of ${a.dens}%</b> (${a.fp} ÷ ${a.A}). With <b>${a.n} floors</b> the total floor area is <b>${a.gfa} m²</b>, so the <b>floor area ratio is ${a.far}</b> (${a.gfa} ÷ ${a.A}); the house is ${a.h} m tall. The table in QCVN 01:2021/BXD gives a maximum coverage of ${a.max}% for a plot this size: ${a.ok?'not exceeded':'<b>exceeded</b>'}.`,
+ rCmp:(a)=>`About <b>${a.S} m²</b> of floor area is needed. The <b>tube house</b> on a 4 × 20 m plot (${a.A1} m²) must rise to <b>${a.n1} floors</b>, ${a.h1} m tall, coverage ${a.d1}%. The <b>low spread-out house</b> on a 10 × 20 m plot (${a.A2} m²) needs only <b>${a.n2} floors</b>, ${a.h2} m tall, coverage ${a.d2}%, but the plot is ${a.ratio} times larger. For the same floor area the tube house uses less land and goes up instead.`,
+ pA:'tube house',pB:'spread-out house'}}[lang];
+
+const FH=3.3,PW=3;
+const S={mode:'one',lot:'ong',W:4,D:20,n:3,f:2,r:3,s:0,gfa:180};
+const q=new URLSearchParams(location.search);
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[2,4,10],span:[26,18],yaw:-0.7,pitch:0.65});
+const n0=x=>fmt(Math.round(x)),n1=x=>fmt((Math.round(x*10)/10).toFixed(1)),n2=x=>fmt((Math.round(x*100)/100).toFixed(2));
+const maxDens=A=>A<=90?100:A<=100?90:A<=200?70:A<=300?60:A<=500?50:40;
+const fpOf=(W,D,f,r,s)=>{const w=Math.max(2,W-2*s),d=Math.max(2,D-f-r);return{w,d,x0:(W-w)/2,z0:Math.min(r,D-2),z1:Math.min(r,D-2)+d}};
+
+function bld(ox,W,D,f,r,s,n,lbl){
+ const C=v.C,p=fpOf(W,D,f,r,s);
+ // đất trống
+ const gp=[[ox,0,0],[ox+W,0,0],[ox+W,0,D],[ox,0,D]];
+ v.poly(gp,C.acc,.0,C.ink,1.2);
+ // phần đất trống nhấn nhẹ: bốn dải quanh nhà
+ const strips=[[ox,0,ox+W,p.z0],[ox,p.z1,ox+W,D],[ox,p.z0,ox+p.x0,p.z1],[ox+p.x0+p.w,p.z0,ox+W,p.z1]];
+ strips.forEach(a=>{if(a[2]-a[0]>.01&&a[3]-a[1]>.01)v.poly([[a[0],0,a[1]],[a[2],0,a[1]],[a[2],0,a[3]],[a[0],0,a[3]]],C.acc,.16,null)});
+ v.line([...gp,gp[0]],C.ink,1.4);
+ // nhà
+ for(let i=0;i<n;i++){
+  for(let z=p.z0;z<p.z1-1e-6;z+=PW){const e=Math.min(p.z1,z+PW);v.box(ox+p.x0,i*FH,z,ox+p.x0+p.w,(i+1)*FH,e,{})}
+ }
+ return p;
+}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C;
+ if(S.mode==='one')one();else cmp();
+ readout();
+}
+function street(x0,x1,D){
+ const C=v.C;
+ v.poly([[x0,0,D],[x1,0,D],[x1,0,D+3.5],[x0,0,D+3.5]],C.ink,.06,null);
+ v.line([[x0,0,D+3.5],[x1,0,D+3.5]],C.mut,1,[5,4],.8);
+ v.label3(T.street,x0+(x1-x0)*.3,0,D+2.9,C.mut,'center',11.5,600);
+}
+function one(){
+ const C=v.C,{W,D}=S;
+ // lô lân cận (nét đứt)
+ for(const ox of[-W,W]){const g=[[ox,0,0],[ox+W,0,0],[ox+W,0,D],[ox,0,D]];v.line([...g,g[0]],C.mut,1,[4,4],.6)}
+ street(-W,2*W,D);
+ const p=bld(0,W,D,S.f,S.r,S.s,S.n);
+ v.flush();
+ // nhãn
+ const big=v.sc>=15;
+ if(big&&S.f>0)v.label3(T.front+' '+n1(S.f)+' m',W/2,0,(D+p.z1)/2,C.mut,'center',11.5,600);
+ if(big&&S.r>0)v.label3(T.rear+' '+n1(S.r)+' m',W/2,0,p.z0/2,C.mut,'center',11.5,600);
+ if(big&&S.s>0){v.label3(n1(S.s)+' m',p.x0/2,0,(p.z0+p.z1)/2,C.mut,'center',11,600)}
+ v.label3(fmt(W)+' m',W/2,0,-.9,C.ink,'center',12,600);
+ v.label3(fmt(D)+' m',W+.4,0,D/2,C.ink,'left',12,600);
+ v.label3(S.n+' '+(S.n===1?T.floor:T.floors)+' · '+n1(S.n*FH)+' m',p.x0+p.w/2,S.n*FH+.5,(p.z0+p.z1)/2,C.ink,'center',12,600);
+ v.person(-W+1.2,D+1.6,1.7,T.person);
+ v.scalebar(2*W-6,D+1.2,5,T.bar);
+}
+function cmp(){
+ const C=v.C,A=lotA(),B=lotB();
+ street(-1,19,20);
+ const pa=bld(0,4,20,2,3,0,A.n),pb=bld(7,10,20,3,3,1.5,B.n);
+ v.flush();
+ v.label3(T.pA+' · '+A.n+' '+(A.n===1?T.floor:T.floors),2,A.n*FH+.5,(pa.z0+pa.z1)/2,C.ink,'center',12,600);
+ v.label3(T.pB+' · '+B.n+' '+(B.n===1?T.floor:T.floors),12,B.n*FH+.5,(pb.z0+pb.z1)/2,C.ink,'center',12,600);
+ v.person(-1.2,21,1.7,T.person);
+ v.scalebar(12,22,5,T.bar);
+}
+const lotA=()=>{const p=fpOf(4,20,2,3,0),fp=p.w*p.d,n=Math.max(1,Math.min(8,Math.ceil(S.gfa/fp-1e-9)));return{fp,n,A:80,dens:fp/80*100}};
+const lotB=()=>{const p=fpOf(10,20,3,3,1.5),fp=p.w*p.d,n=Math.max(1,Math.min(8,Math.ceil(S.gfa/fp-1e-9)));return{fp,n,A:200,dens:fp/200*100}};
+function readout(){
+ let m;
+ if(S.mode==='one'){
+  const p=fpOf(S.W,S.D,S.f,S.r,S.s),fp=p.w*p.d,A=S.W*S.D,gfa=fp*S.n,mx=maxDens(A),dens=fp/A*100;
+  m=T.rOne({W:fmt(S.W),D:fmt(S.D),A:n0(A),fp:n0(fp),dens:n0(dens),n:S.n,gfa:n0(gfa),far:n1(gfa/A),h:n1(S.n*FH),max:mx,ok:dens<=mx+.01});
+ }else{
+  const a=lotA(),b=lotB();
+  m=T.rCmp({S:n0(S.gfa),A1:80,A2:200,n1:a.n,h1:n1(a.n*FH),d1:n0(a.dens),n2:b.n,h2:n1(b.n*FH),d2:n0(b.dens),ratio:n1(200/80)});
+ }
+ $('read').innerHTML=m+' <span class="note">'+T.note+'</span>';
+}
+// ---- điều khiển
+const btns=[],lb=[];
+const setView=()=>{
+ if(S.mode==='one'){const h=S.n*FH;v.center=[S.W/2,Math.max(2.5,h/2),S.D*.62];v.span=[Math.max(S.W*3+6,S.D*.95+8),Math.max(S.D*.85+h*.55+4,14)]}
+ else{v.center=[8,4,13];v.span=[31,26]}
+ v.size()};
+const setMode=m=>{S.mode=m;vis();setView();refresh()};
+btns.push(MC.btn($('views'),T.bOne,()=>setMode('one'),()=>S.mode==='one'));
+btns.push(MC.btn($('views'),T.bCmp,()=>setMode('cmp'),()=>S.mode==='cmp'));
+T.lots.forEach(([k,l,W,D])=>lb.push(MC.btn($('lots'),l,()=>{S.mode='one';S.lot=k;S.W=W;S.D=D;S.s=k==='l200'?1.5:0;sS.set(S.s);S.f=k==='l200'?3:2;sF.set(S.f);S.r=3;sR.set(3);vis();setView();refresh()},()=>S.mode==='one'&&S.lot===k)));
+const fm=x=>n1(x);
+const sN=MC.slider($('sliders'),T.sN,1,6,3,1,x=>{S.n=x;setView();refresh()},'',x=>fmt(x));
+const sF=MC.slider($('sliders'),T.sF,0,6,2,.5,x=>{S.f=x;refresh()},' m',x=>fmt(x.toFixed(1)));
+const sR=MC.slider($('sliders'),T.sR,0,8,3,.5,x=>{S.r=x;refresh()},' m',x=>fmt(x.toFixed(1)));
+const sS=MC.slider($('sliders'),T.sS,0,3,0,.5,x=>{S.s=x;refresh()},' m',x=>fmt(x.toFixed(1)));
+const sG=MC.slider($('sliders'),T.sG,60,400,180,10,x=>{S.gfa=x;setView();refresh()},' m²',x=>fmt(x));
+const show=(s,on)=>{s.el.parentElement.style.display=on?'':'none'};
+function vis(){const one=S.mode==='one';[sN,sF,sR,sS].forEach(s=>show(s,one));show(sG,!one);$('lots').style.display=one?'':'none'}
+function refresh(){MC.pressed(btns);MC.pressed(lb);draw()}
+{const m=q.get('mode'),lot=q.get('lot');
+ const L=T.lots.find(a=>a[0]===lot);
+ if(L){S.lot=L[0];S.W=L[2];S.D=L[3];if(L[0]==='l200'){S.s=1.5;S.f=3}}
+ if(q.get('n')){S.n=+q.get('n');sN.set(S.n)}
+ if(q.get('f')!=null&&q.get('f')!==''){S.f=+q.get('f')}
+ if(q.get('r')!=null&&q.get('r')!==''){S.r=+q.get('r')}
+ if(q.get('s')!=null&&q.get('s')!==''){S.s=+q.get('s')}
+ sF.set(S.f);sR.set(S.r);sS.set(S.s);
+ if(q.get('gfa')){S.gfa=+q.get('gfa');sG.set(S.gfa)}
+ if(m==='cmp')S.mode='cmp';
+ if(q.get('yaw')){v.yaw=+q.get('yaw');v.pitch=+(q.get('pitch')||.5)}}
+vis();
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+setView();refresh();
+})();
+</script>
+</body>
+</html>

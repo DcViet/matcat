@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đặc và rỗng 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều hai ngôi nhà ống rộng 6 m, sâu 18 m, cao ba tầng, vẽ đúng tỉ lệ. Nhà thứ nhất đặc, nhà thứ hai bị khoét một sân trời hoặc giếng trời suốt các tầng. Kéo thanh trượt đổi bề rộng, chiều sâu và vị trí chỗ khoét, rồi xem diện tích sàn, độ dài tường có cửa và độ xa nhất từ cửa sổ đến một điểm trong nhà thay đổi ra sao.',
+ bMass:'Khối nhà',bPlan:'Mặt bằng một tầng',pNarrow:'Giếng trời hẹp',pWide:'Sân trời rộng',pNone:'Không khoét',
+ sW:'Bề rộng chỗ khoét',sD:'Chiều sâu chỗ khoét',sP:'Cách mặt phố',
+ person:'1,7 m',bar:'5 m',
+ solid:'Không khoét',holed:'Có khoét',front:'mặt phố',back:'mặt sau',far:'xa cửa nhất',
+ dark:'tối',
+ note:'Nhà minh họa, không phải công trình có thật. Giả định mặt trước, mặt sau và thành chỗ khoét đều có cửa sổ cao mép trên 2,4 m. Tầm ánh sáng ngày lấy bằng 2 lần chiều cao ấy, là quy tắc ước chừng (các nguồn nêu từ 1,5 đến 2,5 lần).',
+ rd:(g,a,b)=>`<b>Không khoét</b>: ${fmt(a.area)} m² sàn mỗi tầng, ${fmt(a.edge)} m tường có cửa, điểm xa cửa nhất cách <b>${fmt(a.dmax)} m</b>, ${a.lit}% sàn nằm trong tầm ánh sáng ngày. `+
+  (g?`<b>Khoét ${g.kind} ${fmt(g.w.toFixed(1))} × ${fmt(g.d.toFixed(1))} m</b>: còn ${fmt(b.area)} m² sàn (mất ${fmt(g.loss)} m² mỗi tầng, ${fmt(+(g.loss*3).toFixed(1))} m² ba tầng), tường có cửa dài ${fmt(b.edge)} m, điểm xa nhất cách <b>${fmt(b.dmax)} m</b>, ${b.lit}% sàn nằm trong tầm ánh sáng ngày.`:'Chưa khoét gì, nên hai nhà giống nhau.'),
+ kg:'giếng trời',ks:'sân trời'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of two three-story tube houses, 6 m wide and 18 m deep, drawn to scale. The first is solid, the second has a courtyard or light well cut through all floors. Drag the sliders to change the width, depth and position of the cut-out and see how floor area, the length of walls with windows and the farthest distance from a window change.',
+ bMass:'Building mass',bPlan:'Plan of one floor',pNarrow:'Narrow light well',pWide:'Wide courtyard',pNone:'No cut-out',
+ sW:'Cut-out width',sD:'Cut-out depth',sP:'Distance from street',
+ person:'1.7 m',bar:'5 m',
+ solid:'Solid',holed:'With cut-out',front:'street side',back:'rear',far:'farthest from a window',
+ dark:'dark',
+ note:'An illustrative house, not a real building. Assumes the front, the back and the sides of the cut-out all have windows with a head height of 2.4 m. Daylight reach is taken as 2 times that height, a rule of thumb (sources give 1.5 to 2.5 times).',
+ rd:(g,a,b)=>`<b>Solid</b>: ${fmt(a.area)} m² of floor per level, ${fmt(a.edge)} m of wall with windows, the farthest point is <b>${fmt(a.dmax)} m</b> from a window, ${a.lit}% of the floor is within daylight reach. `+
+  (g?`<b>With a ${fmt(g.w.toFixed(1))} × ${fmt(g.d.toFixed(1))} m ${g.kind}</b>: ${fmt(b.area)} m² of floor left (${fmt(g.loss)} m² lost per level, ${fmt(+(g.loss*3).toFixed(1))} m² over three levels), ${fmt(b.edge)} m of wall with windows, the farthest point is <b>${fmt(b.dmax)} m</b> away, ${b.lit}% of the floor is within daylight reach.`:'Nothing is cut out, so the two houses are identical.'),
+ kg:'light well',ks:'courtyard'}
+}[lang];
+
+const W=6,D=18,FH=3.3,NF=3,HEAD=2.4,R=2*HEAD,H=FH*NF,OXA=9,OXB=0;
+const S={mode:'mass',w:2.5,d:3,p:7};
+function geom(){
+ const w=Math.min(S.w,W-1.5),d=S.d;if(w<.3||d<.3)return null;
+ const p=Math.max(.9,Math.min(S.p,D-d-.9));
+ const g={x0:(W-w)/2,x1:(W+w)/2,z0:D-p-d,z1:D-p,w,d};
+ g.loss=+(w*d).toFixed(1);g.kind=w*d<=6?T.kg:T.ks;return g}
+const inside=(x,z,g)=>g&&x>g.x0+1e-9&&x<g.x1-1e-9&&z>g.z0+1e-9&&z<g.z1-1e-9;
+function dseg(px,pz,s){const dx=s[2]-s[0],dz=s[3]-s[1],l=dx*dx+dz*dz;let t=l?((px-s[0])*dx+(pz-s[1])*dz)/l:0;t=Math.max(0,Math.min(1,t));
+ const qx=s[0]+t*dx,qz=s[1]+t*dz;return[Math.hypot(px-qx,pz-qz),qx,qz]}
+function analyse(g){
+ const sg=[[0,D,W,D],[0,0,W,0]];
+ if(g)sg.push([g.x0,g.z0,g.x1,g.z0],[g.x1,g.z0,g.x1,g.z1],[g.x1,g.z1,g.x0,g.z1],[g.x0,g.z1,g.x0,g.z0]);
+ const st=.15,nx=Math.round(W/st),nz=Math.round(D/st);let n=0,lit=0,dmax=-1,far=null;const dark=[];
+ for(let j=0;j<=nz;j++){const z=j*st;let run=-1;
+  for(let i=0;i<=nx+1;i++){let dk=false;
+   if(i<=nx){const x=i*st;if(!inside(x,z,g)){n++;let b=1e9,bq=null;for(const s of sg){const r=dseg(x,z,s);if(r[0]<b){b=r[0];bq=r}}
+     if(b<=R+1e-9)lit++;else dk=true;
+     if(b>dmax+1e-9||(Math.abs(b-dmax)<=1e-9&&Math.abs(x-W/2)<Math.abs(far.x-W/2))){dmax=b;far={x,z,q:[bq[1],bq[2]]}}}}
+   if(dk&&run<0)run=i;
+   if(!dk&&run>=0){dark.push([Math.max(0,(run-.5)*st),Math.min(W,(i-1+.5)*st),Math.max(0,z-st/2),Math.min(D,z+st/2)]);run=-1}}}
+ return{area:+(W*D-(g?g.w*g.d:0)).toFixed(1),edge:12+(g?2*(g.w+g.d):0),dmax:+dmax.toFixed(1),lit:Math.round(100*lit/n),dark,far,g}}
+
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[7.5,4,9],span:[22,24],yaw:-.35,pitch:.55});
+const HOME={mass:{yaw:-.35,pitch:.55,center:[7.5,4,9],span:[22,24]},plan:{yaw:Math.PI/2,pitch:Math.PI/2,center:[7,0,9],span:[25,22]}};
+
+const rect=(x0,z0,x1,z1,y,ox)=>[[x0+ox,y,z0],[x1+ox,y,z0],[x1+ox,y,z1],[x0+ox,y,z1]];
+function chunks(b,ox){const [x0,y0,z0,x1,y1,z1]=b,nx=Math.max(1,Math.ceil((x1-x0)/3)),nz=Math.max(1,Math.ceil((z1-z0)/3)),r=[];
+ for(let i=0;i<nx;i++)for(let k=0;k<nz;k++)r.push([x0+(x1-x0)*i/nx+ox,y0,z0+(z1-z0)*k/nz,x0+(x1-x0)*(i+1)/nx+ox,y1,z0+(z1-z0)*(k+1)/nz]);return r}
+function massBlock(ox,g,C){
+ const pc=g?[[0,0,g.z1,W,H,D],[0,0,0,W,H,g.z0],[0,0,g.z0,g.x0,H,g.z1],[g.x1,0,g.z0,W,H,g.z1]]:[[0,0,0,W,H,D]];
+ for(const p of pc)for(const c of chunks(p,ox))v.box(c[0],c[1],c[2],c[3],c[4],c[5],{});
+}
+function levelLines(ox,C){const V=v.viewer();
+ const faces=[[[0,0,1],[[0,D],[W,D]]],[[1,0,0],[[W,0],[W,D]]],[[-1,0,0],[[0,0],[0,D]]],[[0,0,-1],[[0,0],[W,0]]]];
+ for(const f of faces){if(f[0][0]*V[0]+f[0][2]*V[2]<=1e-6)continue;
+  for(let k=1;k<NF;k++)v.line([[f[1][0][0]+ox,k*FH,f[1][0][1]],[f[1][1][0]+ox,k*FH,f[1][1][1]]],C.mut,.8,[4,3],.9)}}
+function hatch(g,ox,C){ // gạch chéo chỗ khoét
+ const x0=g.x0,x1=g.x1,z0=g.z0,z1=g.z1,st=.5;
+ for(let c=-(z1-z0);c<=(x1-x0);c+=st){let a=[Math.max(x0,x0+c),Math.max(z0,z0-c)],b=[Math.min(x1,x0+c+(z1-z0)),Math.min(z1,z0-c+(x1-x0))];
+  // đường chéo x - x0 = (z - z0) + c
+  const pts=[];for(const z of [z0,z1]){const x=x0+(z-z0)+c;if(x>=x0-1e-9&&x<=x1+1e-9)pts.push([x,z])}
+  for(const x of [x0,x1]){const z=z0+(x-x0)-c;if(z>=z0-1e-9&&z<=z1+1e-9)pts.push([x,z])}
+  if(pts.length>=2){const u=[pts[0],pts[pts.length-1]];v.line(u.map(q=>[q[0]+ox,0.03,q[1]]),C.mut,.8,null,.7)}}}
+function planLot(ox,res,C,name){
+ v.poly(rect(0,0,W,D,0,ox),C.ink,.03,C.lin,.8);
+ for(const d of res.dark)v.poly(rect(d[0],d[2],d[1],d[3],.01,ox),C.ink,.2,null);
+ const g=res.g;
+ if(g){v.poly(rect(g.x0,g.z0,g.x1,g.z1,.02,ox),C.bg,1,C.ink,1.2);hatch(g,ox,C)}
+ // đường xa nhất
+ const f=res.far;
+ v.line([[f.x+ox,.05,f.z],[f.q[0]+ox,.05,f.q[1]]],C.acc,2.4);
+ const q=v.P((f.x+f.q[0])/2+ox,.05,(f.z+f.q[1])/2);
+ const c=v.ctx;c.font='600 12px "Segoe UI",system-ui,sans-serif';c.textAlign='center';c.lineJoin='round';c.lineWidth=4;c.strokeStyle=C.bg;
+ const t=fmt(res.dmax.toFixed(1))+' m';c.strokeText(t,q[0],q[1]-12);c.fillStyle=C.acc;c.fillText(t,q[0],q[1]-12);
+ // tường cắt ở 1,2 m
+ const o={cutTop:true};
+ for(const c2 of chunks([-.2,0,-.2,0,1.2,D+.2],ox))v.box(c2[0],c2[1],c2[2],c2[3],c2[4],c2[5],o);
+ for(const c2 of chunks([W,0,-.2,W+.2,1.2,D+.2],ox))v.box(c2[0],c2[1],c2[2],c2[3],c2[4],c2[5],o);
+ for(const zz of [-.2,D])for(const xs of [[0,.6],[W-.6,W]])v.box(xs[0]+ox,0,zz,xs[1]+ox,1.2,zz+.2,o);
+}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C,g=geom(),rA=analyse(null),rB=analyse(g);
+ if(S.mode==='mass'){
+  massBlock(OXA,null,C);massBlock(OXB,g,C);
+  for(const ox of [OXA,OXB])v.line([[ox,0,D],[ox+W,0,D]],C.ink,1.2);
+  v.flush();
+  if(g)v.line([...rect(g.x0,g.z0,g.x1,g.z1,H,OXB),[g.x0+OXB,H,g.z0]],C.acc,2.4);
+  levelLines(OXA,C);levelLines(OXB,C);
+  v.person(-1.6,15,1.7,T.person);
+ }else{
+  planLot(OXA,rA,C);planLot(OXB,rB,C);v.flush();
+ }
+ if(S.mode==='mass')v.scalebar(-1.5,D+2.5,5,T.bar);
+ else{const bx=-3.2;v.line([[bx,0,0],[bx,0,5]],C.ink,2.4);v.line([[bx-.25,0,0],[bx+.25,0,0]],C.ink,2);v.line([[bx-.25,0,5],[bx+.25,0,5]],C.ink,2);
+  const q=v.P(bx,0,2.5);v.text(T.bar,q[0],q[1]+17,C.ink,'center',12,600)}
+ const lab=(txt,x,y,z,col,sz)=>{const q=v.P(x,y,z),c=v.ctx;c.font=`600 ${sz||12}px "Segoe UI",system-ui,sans-serif`;c.textAlign='center';c.lineJoin='round';c.lineWidth=4;c.strokeStyle=C.bg;c.strokeText(txt,q[0],q[1]);c.fillStyle=col||C.ink;c.fillText(txt,q[0],q[1])};
+ if(S.mode==='mass'){lab(T.solid,OXA+W/2,H+.6,D/2);lab(T.holed,OXB+W/2,H+.6,D/2)}
+ else{lab(T.solid+' · '+fmt(rA.area)+' m²',OXA+W+1.1,0,D/2);lab(T.holed+' · '+fmt(rB.area)+' m²',OXB+W+1.1,0,D/2);
+  lab(T.front,7.5,0,D+2,C.mut,11.5);lab(T.back,7.5,0,-2,C.mut,11.5)}
+ info={g,a:rA,b:rB};readout();
+}
+let info={};
+function readout(){$('read').innerHTML=T.rd(info.g,info.a,info.b)+' <span class="note">'+T.note+'</span>'}
+// ---- điều khiển
+const btns=[];
+function setMode(m){S.mode=m;const h=HOME[m];v.yaw=h.yaw;v.pitch=h.pitch;v.center=h.center;v.span=h.span;v.home={yaw:h.yaw,pitch:h.pitch};v.size();refresh()}
+btns.push(MC.btn($('views'),T.bMass,()=>setMode('mass'),()=>S.mode==='mass'));
+btns.push(MC.btn($('views'),T.bPlan,()=>setMode('plan'),()=>S.mode==='plan'));
+function preset(w,d,p){S.w=w;S.d=d;S.p=p;sW.set(w);sD.set(d);sP.set(p);refresh()}
+btns.push(MC.btn($('views'),T.pNarrow,()=>preset(1.2,2.4,8),()=>S.w===1.2&&S.d===2.4));
+btns.push(MC.btn($('views'),T.pWide,()=>preset(3.5,4.5,6),()=>S.w===3.5&&S.d===4.5));
+btns.push(MC.btn($('views'),T.pNone,()=>preset(0,0,7),()=>S.w===0));
+const f1=x=>fmt(x.toFixed(1));
+const sW=MC.slider($('sliders'),T.sW,0,4.5,S.w,.1,x=>{S.w=x;refresh()},' m',f1);
+const sD=MC.slider($('sliders'),T.sD,0,8,S.d,.1,x=>{S.d=x;refresh()},' m',f1);
+const sP=MC.slider($('sliders'),T.sP,.9,14,S.p,.1,x=>{S.p=x;refresh()},' m',f1);
+function refresh(){MC.pressed(btns);draw()}
+{const q=new URLSearchParams(location.search),m=q.get('mode');
+ if(q.get('w')!=null){S.w=+q.get('w');sW.set(S.w)}if(q.get('d')!=null){S.d=+q.get('d');sD.set(S.d)}if(q.get('p')!=null){S.p=+q.get('p');sP.set(S.p)}
+ if(m==='narrow')preset(1.2,2.4,8);else if(m==='wide')preset(3.5,4.5,6);else if(m==='none')preset(0,0,7);
+ if(q.get('view')==='plan'){const h=HOME.plan;S.mode='plan';v.yaw=h.yaw;v.pitch=h.pitch;v.center=h.center;v.span=h.span;v.home={yaw:h.yaw,pitch:h.pitch}}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lực đi từ mái xuống đất 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều một ngôi nhà hai tầng một nhịp, cao 6,6 m, có người cao 1,7 m để so cỡ. Chọn kiểu kết cấu tường chịu lực, khung bê tông hoặc khung gỗ, kéo thanh trượt đổi nhịp và bề cao dầm, và lần theo đường đi của lực từ mái xuống đất.',
+ bWall:'Tường chịu lực',bConc:'Khung bê tông',bWood:'Khung gỗ',
+ sL:'Nhịp',sH:'Bề cao dầm',sT:'Bề dày sàn',sS:'Lần theo lực',
+ stages:{frame:['Cả đường','1 Tải','2 Dầm','3 Cột','4 Móng','5 Đất'],wall:['Cả đường','1 Tải','2 Sàn','3 Tường','4 Móng','5 Đất']},
+ person:'1,7 m',bar:'2 m',span:'nhịp',sag:'võng (vẽ phóng đại)',
+ s0f:'Lực đi một chiều từ trên xuống: tải trên mái và sàn, rồi dầm, cột, móng, và cuối cùng là đất. Kéo thanh <b>Lần theo lực</b> để đi từng chặng.',
+ s0w:'Lực đi một chiều từ trên xuống: tải trên mái và sàn, rồi tường, móng, và cuối cùng là đất. Kéo thanh <b>Lần theo lực</b> để đi từng chặng.',
+ s1:(L,D,a)=>`<b>Chặng 1, tải.</b> Người, đồ đạc, mưa và trọng lượng của chính sàn đè xuống mặt sàn. Mỗi tầng rộng ${L} × ${D} m, tức ${a} m² sàn.`,
+ s2f:(L,h)=>`<b>Chặng 2, dầm.</b> Sàn tựa lên bốn dầm quanh nó. Dầm gom tải rồi uốn nhẹ ở giữa nhịp ${L} m. Dầm cao ${h} cm.`,
+ s2w:(L,t,m)=>`<b>Chặng 2, sàn.</b> Tấm sàn dày ${t} cm bắc từ tường này sang tường kia, nhịp ${L} m, rồi tựa lên tường. Mỗi mét dài tường hứng một dải sàn rộng ${m} m mỗi tầng.`,
+ s3f:(a1,a2)=>`<b>Chặng 3, cột.</b> Dầm đưa tải về bốn cột. Mỗi cột hứng phần sàn ${a1} m² mỗi tầng; cột tầng một hứng cả hai tầng, tức ${a2} m². Cột chủ yếu bị nén.`,
+ s3w:()=>`<b>Chặng 3, tường.</b> Tải đi thẳng xuống theo thân tường, tường chủ yếu bị nén. Chỗ nào khoét cửa sổ thì lực vòng qua hai bên ô cửa, nên tường đặc không khoét tùy ý được.`,
+ s4f:()=>`<b>Chặng 4, móng.</b> Chân cột dồn tải vào một điểm nhỏ. Móng trải tải ra một mặt rộng hơn để đất chịu nổi. Móng vẽ ở đây (1,2 × 1,2 m) chỉ để minh họa.`,
+ s4w:()=>`<b>Chặng 4, móng.</b> Dưới chân tường chạy một dải móng băng, trải tải ra rộng hơn bề dày tường. Bề rộng vẽ ở đây chỉ để minh họa.`,
+ s5:()=>`<b>Chặng 5, đất.</b> Đất đỡ toàn bộ nhà. Đất yếu hay lún lệch thì cả đường đi phía trên đều bị ảnh hưởng, nên kỹ sư cần biết đất ở lô của bạn.`,
+ defl:(dr,lim)=>`Độ võng tương đối: <b>${dr} lần</b> mức chuẩn${lim?' (hình vẽ đã chặn ở mức tối đa)':''}.`,
+ note:'Mức chuẩn = bê tông, nhịp 4 m, dầm cao 30 cm rộng 20 cm (hoặc sàn dày 12 cm) là 1. Độ võng tỉ lệ với L⁴ chia cho E·I, I = b·h³/12; đây chỉ là so sánh tương đối, độ võng vẽ phóng đại nhiều lần. Nhà minh họa, không phải công trình có thật; nhà thật cần kỹ sư kết cấu tính.',
+ woodnote:' Gỗ có độ cứng chỉ khoảng một phần ba bê tông (mức minh họa), dầm gỗ rộng 10 cm.'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of a two-story, single-bay building 6.6 m tall with a 1.7 m person for scale. Choose load-bearing walls, a concrete frame or a timber frame, drag the sliders to change the span and beam depth, and follow the path of the load from roof to ground.',
+ bWall:'Bearing walls',bConc:'Concrete frame',bWood:'Timber frame',
+ sL:'Span',sH:'Beam depth',sT:'Slab thickness',sS:'Follow the load',
+ stages:{frame:['Whole path','1 Load','2 Beams','3 Columns','4 Footings','5 Soil'],wall:['Whole path','1 Load','2 Slab','3 Walls','4 Footings','5 Soil']},
+ person:'1.7 m',bar:'2 m',span:'span',sag:'sag (drawn exaggerated)',
+ s0f:'The load travels one way, from top to bottom: roof and floor loads, then beams, columns, footings, and finally the soil. Drag <b>Follow the load</b> to go step by step.',
+ s0w:'The load travels one way, from top to bottom: roof and floor loads, then walls, footings, and finally the soil. Drag <b>Follow the load</b> to go step by step.',
+ s1:(L,D,a)=>`<b>Step 1, load.</b> People, furniture, rain and the weight of the slab itself press on the floor. Each story is ${L} × ${D} m, which is ${a} m² of floor.`,
+ s2f:(L,h)=>`<b>Step 2, beams.</b> The slab rests on the four beams around it. The beams gather the load and bend slightly at midspan, ${L} m across. The beam is ${h} cm deep.`,
+ s2w:(L,t,m)=>`<b>Step 2, slab.</b> A slab ${t} cm thick spans from one wall to the other, ${L} m, and rests on the walls. Each meter of wall collects a strip of floor ${m} m wide on every story.`,
+ s3f:(a1,a2)=>`<b>Step 3, columns.</b> The beams bring the load to four columns. Each column collects ${a1} m² of floor per story; a first-floor column carries both stories, ${a2} m². Columns are mostly in compression.`,
+ s3w:()=>`<b>Step 3, walls.</b> The load goes straight down the body of the wall, which is mostly in compression. Where a window is cut, the force goes around both sides of the opening, so a solid wall cannot be pierced anywhere you like.`,
+ s4f:()=>`<b>Step 4, footings.</b> A column's foot funnels the load into a small point. The footing spreads it over a wider area so the soil can take it. The footing drawn here (1.2 × 1.2 m) is only an illustration.`,
+ s4w:()=>`<b>Step 4, footings.</b> A strip footing runs under the wall and spreads the load wider than the wall's thickness. The width drawn here is only an illustration.`,
+ s5:()=>`<b>Step 5, soil.</b> The soil carries the whole building. Weak soil or uneven settlement affects the entire path above it, which is why an engineer needs to know the soil on your plot.`,
+ defl:(dr,lim)=>`Relative deflection: <b>${dr} times</b> the reference${lim?' (the drawing is capped at its maximum)':''}.`,
+ note:'Reference = concrete, 4 m span, beam 30 cm deep and 20 cm wide (or a 12 cm slab) is 1. Deflection is proportional to L⁴ divided by E·I, with I = b·h³/12; this is only a relative comparison, and the sag is drawn many times too large. An illustrative building, not a real one; a real building needs a structural engineer.',
+ woodnote:' Timber is only about a third as stiff as concrete (an illustrative figure), and the timber beam is 10 cm wide.'}}[lang];
+
+// ---- hằng số hình học (m)
+const D=4,H=3.3,NF=2,TW=0.22;
+const S={type:'conc',L:4,hb:.3,ts:.12,stage:0};
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[4,3.2,2],span:[15,11.5],yaw:-0.6,pitch:0.45});
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const f1=x=>fmt((+x).toFixed(1));
+const isWall=()=>S.type==='wall';
+const dims=()=>{const wood=S.type==='wood';return{ b:wood?.1:.2, c:wood?.15:.3, t:wood?.06:S.ts, E:wood?1/3:1}};
+function defl(){
+ const {b,E}=dims();let dr;
+ if(isWall())dr=Math.pow(S.L/4,4)*Math.pow(.12/S.ts,3);
+ else dr=Math.pow(S.L/4,4)*Math.pow(.3/S.hb,3)*(.2/b)/E;
+ return dr;
+}
+const sagVis=dr=>Math.min(.06*dr,.9);
+const wShape=x=>{const u=clamp(x/S.L,0,1);return 3.2*(u-2*u*u*u+u*u*u*u)};
+const hl=n=>S.stage===n?{cutTop:true,cutFront:true,cutRight:true}:{};
+
+function build(){
+ const L=S.L,{b,c,t}=dims(),sv=sagVis(defl()),B=[];
+ const put=(x0,y0,z0,x1,y1,z1,st,extra)=>B.push([x0,y0,z0,x1,y1,z1,st,extra||{}]);
+ const nSeg=Math.max(8,Math.round(L*2.5));
+ const slabSegs=(xa,xb,za,zb,ya,yb)=>{for(let i=0;i<nSeg;i++){const x0=xa+(xb-xa)*i/nSeg,x1=xa+(xb-xa)*(i+1)/nSeg,s=sv*wShape((x0+x1)/2);
+  put(x0,ya-s,za,x1,yb-s,zb,1)}};
+ if(isWall()){
+  for(let k=1;k<=NF;k++){
+   const yf=H*k,yp=H*(k-1),ytop=yf-t;
+   const opens=[1.4,2.6];
+   for(const xs of [[-TW,0],[L,L+TW]]){
+    put(xs[0],yp,0,xs[1],ytop,opens[0],3);
+    put(xs[0],yp,opens[1],xs[1],ytop,D,3);
+    put(xs[0],yp,opens[0],xs[1],yp+.9,opens[1],3);
+    put(xs[0],yp+2.1,opens[0],xs[1],ytop,opens[1],3);
+   }
+   slabSegs(-TW,L+TW,0,D,ytop,yf);
+  }
+  for(const xs of [[-TW/2-.45,-TW/2+.45],[L+TW/2-.45,L+TW/2+.45]]){put(xs[0],-.5,0,xs[1],0,D/2,4);put(xs[0],-.5,D/2,xs[1],0,D,4)}
+ }else{
+  const cs=[[0,0],[L,0],[0,D],[L,D]];
+  for(let k=1;k<=NF;k++){
+   const yf=H*k,yp=k===1?0:H*(k-1),yb1=yf-t,yb0=yb1-S.hb;
+   cs.forEach(p=>put(p[0]-c/2,yp,p[1]-c/2,p[0]+c/2,yb0,p[1]+c/2,3));
+   for(const z of [0,D])for(let i=0;i<nSeg;i++){const x0=-b/2+(L+b)*i/nSeg,x1=-b/2+(L+b)*(i+1)/nSeg,s=sv*wShape((x0+x1)/2);
+    put(x0,yb0-s,z-b/2,x1,yb1-s,z+b/2,2)}
+   for(const x of [0,L])put(x-b/2,yb0,b/2,x+b/2,yb1,D-b/2,2);
+   slabSegs(-b/2,L+b/2,-b/2,D+b/2,yb1,yf);
+  }
+  cs.forEach(p=>put(p[0]-.6,-.5,p[1]-.6,p[0]+.6,0,p[1]+.6,4));
+ }
+ return B;
+}
+function arrow(p0,p1,col,w,al){
+ const ctx=v.ctx;ctx.globalAlpha=al;v.arrow(p0,p1,col,w);ctx.globalAlpha=1;
+}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C,L=S.L,dr=defl();
+ for(let x=-1;x<=9;x++)v.line([[x,0,-1.5],[x,0,5.5]],C.lin,.6,null,.25);
+ for(let z=-1;z<=5;z++)v.line([[-1,0,z],[9,0,z]],C.lin,.6,null,.25);
+ if(S.stage===5){const y=-.5;v.poly([[-1,y,-1],[L+1.4,y,-1],[L+1.4,y,D+1],[-1,y,D+1]],C.acc,.12,C.acc,1)}
+ for(const q of build()){const st=q[6];const o=Object.assign({bias:0},q[7],hl(st));
+  v.box(q[0],q[1],q[2],q[3],q[4],q[5],o)}
+ v.flush();
+ // người 1,7 m, thanh tỉ lệ, đo nhịp
+ v.person(-1.7,2.2,1.7,T.person);
+ v.scalebar(L+1.2,-1.2,2,T.bar);
+ const xa=isWall()?0:0;
+ v.line([[xa,0,-1.2],[L,0,-1.2]],C.mut,1,[3,3],.9);
+ v.label3(T.span+' '+f1(L)+' m',(xa+L)/2,-.2,-1.2,C.mut,'center',12,600);
+ // võng
+ const sv=sagVis(dr),{t}=dims(),yfm=H*NF,top=isWall()?yfm-t:yfm-t-S.hb;
+ if(sv>0.05){const zz=isWall()?D*.5:D+.25,xm=L/2,y0=isWall()?yfm-t:yfm-t-S.hb;
+  v.line([[xm,y0,zz],[xm,y0-sv,zz]],C.acc,2.4,null,1);
+  v.text('│ '+T.sag,10,40,C.acc,'left',12,600)}
+ // mũi tên lực
+ const A=[];
+ const colx=isWall()?[-TW/2,L+TW/2]:[0,L],colz=isWall()?[.7,3.3]:[0,D];
+ for(const xx of [L*.2,L*.5,L*.8])for(const zz of [D*.3,D*.7]){A.push([1,[xx,H*NF+1,zz],[xx,H*NF+.12,zz]]);A.push([1,[xx,H*NF-H+1.0,zz],[xx,H*NF-H+.12,zz]])}
+ for(let k=1;k<=NF;k++){const yf=H*k;
+  if(isWall()){A.push([2,[L*.5,yf+.06,D*.5],[.05,yf+.06,D*.5]]);A.push([2,[L*.5,yf+.06,D*.5],[L-.05,yf+.06,D*.5]])}
+  else{[[L/2,0],[L/2,D],[0,D/2],[L,D/2]].forEach(p=>A.push([2,[L/2,yf+.06,D/2],[p[0],yf+.06,p[1]]]))}}
+ for(const xx of colx)for(const zz of colz){
+  if(isWall())A.push([3,[xx,H*NF-.3,zz],[xx,.3,zz]]);
+  else A.push([3,[xx,H*NF-.6,zz],[xx,.4,zz]])}
+ const fx=isWall()?colx:[0,L],fz=isWall()?[1.0,3.0]:[0,D];
+ for(const xx of fx)for(const zz of fz){
+  [[-.55,0],[.55,0],[0,-.55],[0,.55]].forEach(d=>A.push([4,[xx,.0,zz],[xx+d[0],-.75,zz+d[1]*(isWall()?1.4:1)]]));
+  A.push([5,[xx,-.55,zz],[xx,-1.6,zz]])}
+ for(const a of A){const on=S.stage===0||S.stage===a[0];arrow(a[1],a[2],on&&S.stage?C.acc:C.mut,on?(S.stage?2.4:1.6):1.2,on?(S.stage?1:.8):.22)}
+ // nhãn cao độ
+ readout(dr);
+}
+function readout(dr){
+ const L=S.L,a=L*D,fl=isWall()?'w':'f',st=S.stage;let m;
+ const drs=fmt(dr<10?dr.toFixed(1):Math.round(dr)),lim=sagVis(dr)>=.9;
+ if(st===0)m=isWall()?T.s0w:T.s0f;
+ else if(st===1)m=T.s1(f1(L),f1(D),f1(a));
+ else if(st===2)m=isWall()?T.s2w(f1(L),Math.round(S.ts*100),f1(L/2)):T.s2f(f1(L),Math.round(S.hb*100));
+ else if(st===3)m=isWall()?T.s3w():T.s3f(f1(a/4),f1(a/2));
+ else if(st===4)m=isWall()?T.s4w():T.s4f();
+ else m=T.s5();
+ m+=' '+T.defl(drs,lim);
+ $('read').innerHTML=m+' <span class="note">'+T.note+(S.type==='wood'?T.woodnote:'')+'</span>';
+}
+// ---- điều khiển
+const btns=[];
+const setType=(t,keep)=>{S.type=t;
+ if(!keep){S.hb=t==='wood'?.25:.3}
+ sH.set(S.hb);sH.el.parentNode.style.display=t==='wall'?'none':'';sT.el.parentNode.style.display=t==='wall'?'':'none';
+ relabel();refresh()};
+btns.push(MC.btn($('views'),T.bWall,()=>setType('wall'),()=>S.type==='wall'));
+btns.push(MC.btn($('views'),T.bConc,()=>setType('conc'),()=>S.type==='conc'));
+btns.push(MC.btn($('views'),T.bWood,()=>setType('wood'),()=>S.type==='wood'));
+const sL=MC.slider($('sliders'),T.sL,2.5,8,4,.1,x=>{S.L=x;refresh()},' m',x=>f1(x));
+const sH=MC.slider($('sliders'),T.sH,.15,.6,.3,.01,x=>{S.hb=x;refresh()},' cm',x=>fmt(Math.round(x*100)));
+const sT=MC.slider($('sliders'),T.sT,.08,.3,.12,.01,x=>{S.ts=x;refresh()},' cm',x=>fmt(Math.round(x*100)));
+sT.el.parentNode.style.display='none';
+let sS;
+function relabel(){
+ const names=T.stages[isWall()?'wall':'frame'];
+ if(sS){sS.el.parentNode.querySelector('output').textContent=names[S.stage]}
+}
+sS=MC.slider($('sliders'),T.sS,0,5,0,1,x=>{S.stage=x;relabel();refresh()},'',x=>T.stages[isWall()?'wall':'frame'][x]);
+sS.el.parentNode.querySelector('output').style.minWidth='6em';
+function refresh(){MC.pressed(btns);relabel();draw()}
+{const q=new URLSearchParams(location.search),m=q.get('mode');
+ if(m==='wall'||m==='conc'||m==='wood'){S.type=m}
+ if(q.get('L'))S.L=clamp(+q.get('L'),2.5,8);
+ if(q.get('stage'))S.stage=clamp(+q.get('stage'),0,5);
+ S.hb=q.get('h')?clamp(+q.get('h'),.15,.6):(S.type==='wood'?.25:.3);
+ if(q.get('t'))S.ts=clamp(+q.get('t'),.08,.3);
+ sL.set(S.L);sS.set(S.stage);sT.set(S.ts);setType(S.type,true);
+ if(q.get('yaw')){v.yaw=+q.get('yaw');v.pitch=+(q.get('pitch')||.45)}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>

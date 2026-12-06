@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dòng di chuyển trong nhà 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="lay"></div>
+  <div class="row" id="kit"></div>
+  <div class="row" id="tgt"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều hai cách bố trí cùng một mặt bằng 8 m × 12 m: hành lang giữa và phòng thông nhau, vẽ đúng tỉ lệ, có người cao 1,7 m. Chọn chỗ đặt bếp và điểm cần đến để xem đường đi từ cổng, độ dài bằng mét và số cửa phải qua.',
+ lA:'Hành lang giữa',lB:'Phòng thông nhau',
+ k:['Bếp ở phía trước','Bếp ở giữa','Bếp ở phía sau'],
+ tg:{kt:'Cổng đến bếp',n2:'Cổng đến phòng ngủ 2',wc:'Cổng đến WC'},
+ names:{kh:'phòng khách',kt:'bếp',n1:'ngủ 1',n2:'ngủ 2',wc:'WC',lv:'làm việc'},
+ corridor:'hành lang',gate:'cổng',person:'1,7 m',bar:'2 m',
+ desA:(c,p)=>`<b>Hành lang giữa</b>: mọi phòng mở ra một lối chung rộng 1,2 m, chiếm ${c} m² (${p}% sàn).`,
+ desB:()=>`<b>Phòng thông nhau</b>: không có hành lang, nhưng đi tới phòng sâu phải xuyên qua các phòng khác.`,
+ route:(n,l,d,sel)=>`${sel?'<b>':''}${n}: ${l} m, qua ${d} cửa${sel?'</b>':''}`,
+ sum:(s)=>`Cộng ba tuyến: <b>${s} m</b>.`,
+ note:'Mặt bằng minh họa 8 × 12 m (96 m²), không phải công trình có thật. Đường đi tính theo đường thẳng ngắn nhất giữa các cửa; cửa vào tính là một cửa.'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of two ways to lay out the same 8 m by 12 m plan: a central corridor and connected rooms, drawn to scale with a 1.7 m person. Choose where the kitchen goes and where you are heading to see the path from the gate, its length in meters, and the number of doors you pass.',
+ lA:'Central corridor',lB:'Connected rooms',
+ k:['Kitchen at the front','Kitchen in the middle','Kitchen at the back'],
+ tg:{kt:'Gate to kitchen',n2:'Gate to bedroom 2',wc:'Gate to WC'},
+ names:{kh:'living',kt:'kitchen',n1:'bed 1',n2:'bed 2',wc:'WC',lv:'study'},
+ corridor:'corridor',gate:'gate',person:'1.7 m',bar:'2 m',
+ desA:(c,p)=>`<b>Central corridor</b>: every room opens onto a shared passage 1.2 m wide that takes ${c} m² (${p}% of the floor).`,
+ desB:()=>`<b>Connected rooms</b>: there is no corridor, but reaching a deep room means walking through other rooms.`,
+ route:(n,l,d,sel)=>`${sel?'<b>':''}${n}: ${l} m, through ${d} door${d===1?'':'s'}${sel?'</b>':''}`,
+ sum:(s)=>`All three routes together: <b>${s} m</b>.`,
+ note:'An illustrative 8 × 12 m plan (96 m²), not a real building. Paths are shortest straight lines between doors; the front door counts as one door.'}}[lang];
+
+const W=8,Dp=12,DW=.9,WH=1.2;
+// các ô: [x0,z0,x1,z1]
+const LAY={
+ A:{slots:{LF:[0,8,3.4,12],LM:[0,4,3.4,8],LB:[0,0,3.4,4],RF:[4.6,8,8,12],RM:[4.6,4,8,8],RB:[4.6,0,8,4]},
+    corr:[3.4,0,4.6,12],gate:[4,12],front:'C',
+    doors:[['LF','C',[3.4,10]],['LM','C',[3.4,6]],['LB','C',[3.4,2]],['RF','C',[4.6,10]],['RM','C',[4.6,6]],['RB','C',[4.6,2]]],
+    init:{LF:'kh',LM:'kt',LB:'n1',RF:'lv',RM:'wc',RB:'n2'},kit:['LF','LM','LB']},
+ B:{slots:{FL:[0,8,4,12],FR:[4,8,8,12],ML:[0,4,4,8],MR:[4,4,8,8],BL:[0,0,4,4],BR:[4,0,8,4]},
+    corr:null,gate:[2,12],front:'FL',
+    doors:[['FL','FR',[4,10]],['FL','ML',[2,8]],['FR','MR',[6,8]],['ML','BL',[2,4]],['BL','BR',[4,2]]],
+    init:{FL:'kh',FR:'lv',ML:'kt',MR:'wc',BL:'n1',BR:'n2'},kit:['FL','ML','BL']}};
+const S={lay:'A',kit:1,tgt:'kt',assign:{A:Object.assign({},LAY.A.init),B:Object.assign({},LAY.B.init)}};
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[4,.3,6.3],span:[16,17.5],yaw:0,pitch:1.15,minPitch:.3});
+const f1=x=>fmt((+x).toFixed(1)),dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+
+function route(layKey,target){
+ const L=LAY[layKey],as=S.assign[layKey];
+ const reg={};Object.keys(L.slots).forEach(k=>reg[k]=L.slots[k]);if(L.corr)reg.C=L.corr;
+ const nodes=[],add=(id,p,rs)=>nodes.push({id,p,rs});
+ const g=L.gate,start=[g[0],g[1]+1.4];
+ add('S',start,['O']);add('F',g,['O',L.front]);
+ L.doors.forEach((d,i)=>add('D'+i,d[2],[d[0],d[1]]));
+ const fn=Object.keys(as).find(k=>as[k]===target),r=L.slots[fn],tp=[(r[0]+r[2])/2,(r[1]+r[3])/2];
+ add('T',tp,[fn]);
+ const dd={S:0},prev={},q=nodes.map(n=>n.id);
+ while(q.length){q.sort((a,b)=>(dd[a]??1e9)-(dd[b]??1e9));const u=q.shift();if(dd[u]==null)break;if(u==='T')break;
+  const nu=nodes.find(n=>n.id===u);
+  nodes.forEach(m=>{if(m.id===u||!m.rs.some(r=>nu.rs.includes(r)))return;const w=dd[u]+dist(nu.p,m.p);if(dd[m.id]==null||w<dd[m.id]-1e-9){dd[m.id]=w;prev[m.id]=u}})}
+ const path=[];let c='T';while(c){path.unshift(nodes.find(n=>n.id===c));c=prev[c]}
+ return{path:path.map(n=>n.p),len:dd.T,doors:path.filter(n=>n.id[0]==='D'||n.id==='F').length};
+}
+function cutSegs(a,b,fixed,horiz,doors){
+ // đoạn tường thẳng, cắt theo cửa nằm trên nó
+ const cuts=[];doors.forEach(d=>{const p=d[2];const on=horiz?Math.abs(p[1]-fixed)<1e-6&&p[0]>a&&p[0]<b:Math.abs(p[0]-fixed)<1e-6&&p[1]>a&&p[1]<b;if(on){const c=horiz?p[0]:p[1];cuts.push([c-DW/2,c+DW/2])}});
+ cuts.sort((p,q)=>p[0]-q[0]);const out=[];let cur=a;cuts.forEach(c=>{if(c[0]>cur)out.push([cur,c[0]]);cur=c[1]});if(cur<b)out.push([cur,b]);return out;
+}
+function wall(a,b,fixed,horiz){const n=Math.max(1,Math.ceil((b-a)/2.5));for(let i=0;i<n;i++){const s=a+(b-a)*i/n,e=a+(b-a)*(i+1)/n;
+ if(horiz)v.box(s,0,fixed-.07,e,WH,fixed+.07,{alpha:.7});else v.box(fixed-.07,0,s,fixed+.07,WH,e,{alpha:.7})}}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C,L=LAY[S.lay],as=S.assign[S.lay];
+ for(let x=-2;x<=10;x++)v.line([[x,0,-2],[x,0,15]],C.lin,.6,null,.2);
+ for(let z=-2;z<=15;z++)v.line([[-2,0,z],[10,0,z]],C.lin,.6,null,.2);
+ const doors=L.doors.concat([['O',L.front,[L.gate[0],L.gate[1]]]]);
+ // sàn
+ const fl=(r,a)=>v.poly([[r[0],.01,r[1]],[r[2],.01,r[1]],[r[2],.01,r[3]],[r[0],.01,r[3]]],C.ink,a);
+ Object.values(L.slots).forEach(r=>fl(r,.035));if(L.corr)fl(L.corr,.1);
+ // tường
+ const segs=new Set();const addSeg=(a,b,c,d)=>segs.add([a,b,c,d].join(','));
+ const edges=r=>{addSeg(r[0],r[1],r[2],r[1]);addSeg(r[0],r[3],r[2],r[3]);addSeg(r[0],r[1],r[0],r[3]);addSeg(r[2],r[1],r[2],r[3])};
+ Object.values(L.slots).forEach(edges);if(L.corr)edges(L.corr);addSeg(0,0,W,0);addSeg(0,Dp,W,Dp);addSeg(0,0,0,Dp);addSeg(W,0,W,Dp);
+ segs.forEach(s=>{const [x0,z0,x1,z1]=s.split(',').map(Number);
+  if(z0===z1)cutSegs(x0,x1,z0,true,doors).forEach(p=>wall(p[0],p[1],z0,true));
+  else cutSegs(z0,z1,x0,false,doors).forEach(p=>wall(p[0],p[1],x0,false))});
+ v.flush();
+ // tên phòng
+ Object.entries(L.slots).forEach(([k,r])=>{const ar=(r[2]-r[0])*(r[3]-r[1]);const cx=(r[0]+r[2])/2,cz=(r[1]+r[3])/2;
+  v.label3(T.names[as[k]],cx,.02,cz-1.35,as[k]===S.tgt||as[k]==='kt'?C.ink:C.mut,'center',12,600);v.label3(f1(ar)+' m²',cx,.02,cz-.85,C.mut,'center',11,400)});
+ if(L.corr)v.label3(T.corridor,4,.02,.7,C.mut,'center',11,600);
+ // tuyến
+ const tg=['kt','n2','wc'];const R={};tg.forEach(t=>R[t]=route(S.lay,t));
+ tg.forEach(t=>{if(t===S.tgt)return;v.line(R[t].path.map(p=>[p[0],.05,p[1]]),C.mut,1.4,[5,4],.8)});
+ const sel=R[S.tgt];v.line(sel.path.map(p=>[p[0],.06,p[1]]),C.acc,3.2,null,1);
+ const e=sel.path[sel.path.length-1];v.poly([[e[0]-.18,.07,e[1]-.18],[e[0]+.18,.07,e[1]-.18],[e[0]+.18,.07,e[1]+.18],[e[0]-.18,.07,e[1]+.18]],C.acc,1);
+ v.label3(T.gate,sel.path[0][0],.02,sel.path[0][1]+.75,C.ink,'center',12,600);
+ v.person(L.gate[0]+1.6,L.gate[1]+1.4,1.7,T.person);
+ v.scalebar(5.7,15.2,2,T.bar);
+ readout(R,sel);
+}
+function readout(R,sel){
+ const L=LAY[S.lay];let d;
+ if(S.lay==='A'){const c=1.2*Dp;d=T.desA(f1(c),fmt(Math.round(c/(W*Dp)*100)))}else d=T.desB();
+ const names={kt:T.tg.kt,n2:T.tg.n2,wc:T.tg.wc};
+ const parts=['kt','n2','wc'].map(t=>T.route(names[t],f1(R[t].len),R[t].doors,t===S.tgt));
+ const sum=['kt','n2','wc'].reduce((a,t)=>a+R[t].len,0);
+ $('read').innerHTML=d+' '+parts.join('; ')+'. '+T.sum(f1(sum))+' <span class="note">'+T.note+'</span>';
+}
+const btns=[];
+btns.push(MC.btn($('lay'),T.lA,()=>{S.lay='A';refresh()},()=>S.lay==='A'));
+btns.push(MC.btn($('lay'),T.lB,()=>{S.lay='B';refresh()},()=>S.lay==='B'));
+T.k.forEach((t,i)=>btns.push(MC.btn($('kit'),t,()=>setKit(i),()=>kitIdx()===i)));
+['kt','n2','wc'].forEach(t=>btns.push(MC.btn($('tgt'),T.tg[t],()=>{S.tgt=t;refresh()},()=>S.tgt===t)));
+function kitIdx(){const as=S.assign[S.lay],ks=LAY[S.lay].kit;return ks.findIndex(k=>as[k]==='kt')}
+function setKit(i){const as=S.assign[S.lay],ks=LAY[S.lay].kit,to=ks[i],from=Object.keys(as).find(k=>as[k]==='kt');if(from!==to){const t=as[to];as[to]='kt';as[from]=t}refresh()}
+function refresh(){MC.pressed(btns);draw()}
+{const q=new URLSearchParams(location.search);
+ if(q.get('lay')==='B')S.lay='B';if(q.get('tgt'))S.tgt=q.get('tgt');
+ if(q.get('kit')!=null)setKit(+q.get('kit'));
+ if(q.get('yaw')){v.yaw=+q.get('yaw');v.pitch=+(q.get('pitch')||1.1)}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>
