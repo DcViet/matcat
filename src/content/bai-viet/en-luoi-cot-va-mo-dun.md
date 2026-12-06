@@ -1,7 +1,7 @@
 ---
 title: "Column Grids and Modules: The Invisible Chessboard Under Every House"
 description: "Beneath the plan of almost every house lies an even grid of columns. Change the column spacing from 3 to 7.2 m on a 3D model to see how the number of columns, beam spans, and room placement change, then compare with the traditional three-bay house."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 lang: "en"
 cover: "/images/luoi-cot-va-mo-dun-spekking.jpg"

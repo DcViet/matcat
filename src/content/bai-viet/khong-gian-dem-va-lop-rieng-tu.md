@@ -1,7 +1,7 @@
 ---
 title: "Giữa lề đường và phòng ngủ, ngôi nhà cần mấy lớp đệm?"
 description: "Riêng tư trong nhà không đến từ một bức tường kín mà từ nhiều lớp đệm nối tiếp: hiên, sân, phòng khách, hành lang. Kéo mô hình ba chiều để xem người đi đường nhìn thấy gì khi bạn đổi độ sâu hiên, độ hở hàng rào và vị trí cánh cửa."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 cover: "/images/khong-gian-dem-savannah-rivka.jpg"
 coverAlt: "Hiên gỗ engawa của một ngôi nhà Nhật: sàn gỗ nhô ra dưới mái hiên, cửa trượt mở vào gian trong, bên ngoài là khu vườn đá và cây thông."

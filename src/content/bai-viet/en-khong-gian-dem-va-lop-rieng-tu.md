@@ -1,7 +1,7 @@
 ---
 title: "How Many Layers of Buffer Does a House Need Between the Curb and the Bedroom?"
 description: "Privacy in a house does not come from one solid wall but from several buffer layers in a row: porch, yard, living room, corridor. Drag the 3D model to see what a passerby can see as you change the depth of the porch, the openness of the fence and the position of the doors."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 lang: "en"
 cover: "/images/khong-gian-dem-savannah-rivka.jpg"

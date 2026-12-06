@@ -1,7 +1,7 @@
 ---
 title: "How Many Bays Should a Facade Have, and How Tall Should a Window Be?"
 description: "A facade looks graceful or clumsy mostly because of two numbers: the number of bays between columns and the height-to-width ratio of the windows. Drag the 3D model to change the bays and window sizes, try symmetrical and lopsided facades, and see where the golden ratio of 1.618 really stands."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 lang: "en"
 cover: "/images/nhip-mat-dung-rosbach.jpg"

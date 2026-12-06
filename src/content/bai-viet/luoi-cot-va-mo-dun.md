@@ -1,7 +1,7 @@
 ---
 title: "Lưới cột và mô-đun: vì sao ngôi nhà nào cũng có một cái bàn cờ vô hình"
 description: "Dưới mặt bằng của hầu hết ngôi nhà có một lưới cột đều đặn. Đổi bước cột từ 3 đến 7,2 m trên mô hình ba chiều để thấy số cột, nhịp dầm và chỗ đặt phòng thay đổi ra sao, rồi so với nhà ba gian hai chái."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 cover: "/images/luoi-cot-va-mo-dun-spekking.jpg"
 coverAlt: "Nhìn từ trên cao xuống Neue Nationalgalerie ở Berlin: mái thép phẳng hình vuông của Mies van der Rohe nằm trên một khối kính, đặt trên bệ đá."

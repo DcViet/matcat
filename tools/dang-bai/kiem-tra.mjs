@@ -13,7 +13,7 @@ import { join, resolve, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const goc = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const MAX_BAI = Number(process.env.MAX_BAI ?? 4);
+const MAX_BAI = Number(process.env.MAX_BAI ?? 6);
 const KHU = ['bai-viet', 'cong-trinh', 'nghe-thuat'];
 const loi = [];
 const canhBao = [];

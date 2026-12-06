@@ -1,7 +1,7 @@
 ---
 title: "Căn nhà vừa với ai? Cửa, bếp, thang và trần đều đo từ cơ thể"
 description: "Cùng một cái cửa, một mặt bếp, một cầu thang, nhưng bé năm tuổi, người cao 1,9 m và người ngồi xe lăn thấy chúng khác hẳn nhau. Kéo mô hình ba chiều đúng tỉ lệ để thấy chỗ nào vừa, chỗ nào chật, và vì sao."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 cover: "/images/ti-le-co-the-nguoi-cesariano.jpg"
 coverAlt: "Bản khắc gỗ đen trắng hình một người đàn ông dang tay dang chân, nằm gọn trong một hình tròn và một hình vuông có kẻ ô vuông nhỏ; chữ La-tinh ở phía trên và phía dưới."

@@ -1,7 +1,7 @@
 ---
 title: "Mặt tiền có mấy nhịp, ô cửa cao bao nhiêu thì vừa mắt?"
 description: "Mặt tiền đẹp hay vụng thường đến từ hai con số: số nhịp cột và tỉ lệ cao trên rộng của ô cửa. Kéo mô hình ba chiều để đổi số nhịp, cỡ ô cửa, thử mặt tiền đối xứng và lệch, và xem tỉ lệ vàng 1,618 thật ra đứng ở đâu."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 cover: "/images/nhip-mat-dung-rosbach.jpg"
 coverAlt: "Mặt chính biệt thự Foscari của Palladio: sáu cột Ionic trước hiên có đầu hồi, hai bên là hai mảng tường đá có cửa sổ đặt đối xứng, hai ống khói tròn cao hai đầu."

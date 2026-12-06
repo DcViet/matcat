@@ -1,7 +1,7 @@
 ---
 title: "Who Does the House Fit? Doors, Kitchens, Stairs, and Ceilings All Start from the Body"
 description: "The same door, kitchen counter, and staircase look very different to a five-year-old, a 1.9 m adult, and a wheelchair user. Drag a 3D model drawn to scale to see what fits, what feels tight, and why."
-date: 2026-12-05
+date: 2026-12-06
 draft: false
 lang: "en"
 cover: "/images/ti-le-co-the-nguoi-cesariano.jpg"
