@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhịp mặt đứng 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="ratios"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều mặt tiền một tòa nhà ba tầng rộng 12 m, cao 9,9 m, vẽ đúng tỉ lệ, có người cao 1,7 m để so cỡ. Kéo thanh trượt để đổi số nhịp, bề rộng và chiều cao ô cửa, chọn mặt tiền đối xứng hoặc lệch, và xem tỉ lệ cao trên rộng của ô cửa cùng phần trăm ô cửa trên mặt tiền.',
+ b3d:'Mặt tiền ba chiều',bEl:'Mặt đứng',aS:'Đối xứng',aA:'Lệch',
+ r1:'Ô cửa 1:1',r2:'3:2',r3:'Tỉ lệ vàng 1,618',r4:'2:1',
+ sN:'Số nhịp',sR:'Ô cửa rộng bằng',sH:'Ô cửa cao',
+ person:'1,7 m',bar:'2 m',
+ note:'Mặt tiền minh họa, không phải công trình có thật. Tỉ lệ vàng chỉ là một ví dụ để so, không phải luật.',
+ nm:{gold:', gần với 1,618 của tỉ lệ vàng',sq:', gần như ô vuông',r32:', gần với 3:2',r21:', gần với 2:1'},
+ rd:(N,bw,asym,a,h,ratio,pct,near,off)=>`Mặt tiền rộng 12 m, cao 9,9 m (ba tầng, mỗi tầng 3,3 m), chia <b>${N} nhịp</b>${N<2?'':asym?`, nhịp đầu rộng gấp đôi các nhịp còn lại`:`, mỗi nhịp rộng ${bw} m`}. Mỗi ô cửa trong nhịp rộng ${a} m, cao ${h} m: tỉ lệ cao trên rộng là <b>${ratio}</b>${near}. Ô cửa chiếm <b>${pct}%</b> mặt tiền, phần còn lại là tường và cột. `+
+  (off<.05?'Mặt tiền đối xứng qua trục giữa.':`Trọng tâm các ô cửa lệch <b>${off} m</b> về phía nhịp rộng so với trục giữa.`)},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of the facade of a three-story building 12 m wide and 9.9 m tall, drawn to scale, with a 1.7 m person for scale. Drag the sliders to change the number of bays and the width and height of the windows, choose a symmetrical or lopsided facade, and see the height-to-width ratio of the windows and the percentage of window on the facade.',
+ b3d:'3D facade',bEl:'Elevation',aS:'Symmetrical',aA:'Lopsided',
+ r1:'Window 1:1',r2:'3:2',r3:'Golden ratio 1.618',r4:'2:1',
+ sN:'Number of bays',sR:'Window width is',sH:'Window height',
+ person:'1.7 m',bar:'2 m',
+ note:'An illustrative facade, not a real building. The golden ratio is only one example to compare, not a law.',
+ nm:{gold:', close to the 1.618 of the golden ratio',sq:', almost a square',r32:', close to 3:2',r21:', close to 2:1'},
+ rd:(N,bw,asym,a,h,ratio,pct,near,off)=>`The facade is 12 m wide and 9.9 m tall (three stories of 3.3 m), divided into <b>${N} ${N===1?'bay':'bays'}</b>${N<2?'':asym?`, the first bay twice as wide as the others`:`, each bay ${bw} m wide`}. Each window is ${a} m wide and ${h} m tall: a height-to-width ratio of <b>${ratio}</b>${near}. Windows take up <b>${pct}%</b> of the facade, the rest is wall and piers. `+
+  (off<.05?'The facade is symmetrical about its centre line.':`The centre of the windows is <b>${off} m</b> off the centre line, toward the wide bay.`)}
+}[lang];
+
+const W=12,FH=3.3,NF=3,H=FH*NF,PIER=.4,TH=.3;
+const S={n:4,r:50,h:1.6,asym:false};
+function bays(){const N=S.n,w=[];for(let i=0;i<N;i++)w.push(S.asym&&N>1&&i===0?2:1);const sum=w.reduce((a,b)=>a+b,0);let x=0;const r=[];
+ for(let i=0;i<N;i++){const b=W*w[i]/sum;r.push({x0:x,x1:x+b,b});x+=b}return r}
+const hMax=()=>FH-.5;
+function layout(){const bs=bays(),h=Math.min(S.h,hMax());
+ const wins=bs.map(b=>{const avail=b.b-PIER,a=S.r/100*avail,cx=(b.x0+b.x1)/2;return{x0:cx-a/2,x1:cx+a/2,a,cx}});
+ return{bs,wins,h}}
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const HOME3={yaw:-.5,pitch:.18},HOMEE={yaw:0,pitch:0};
+const v=new MC.View(cv,{center:[6,4.9,0],span:[20,13.5],yaw:HOME3.yaw,pitch:HOME3.pitch});
+let mode='3d',info={};
+function split(x0,x1){const n=Math.max(1,Math.ceil((x1-x0)/3)),r=[];for(let i=0;i<n;i++)r.push([x0+(x1-x0)*i/n,x0+(x1-x0)*(i+1)/n]);return r}
+function box(x0,y0,x1,y1,o){for(const s of split(x0,x1))v.box(s[0],y0,0,s[1],y1,TH,o||{})}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C,L=layout(),{bs,wins,h}=L;
+ // nền
+ v.line([[-3,0,-2],[15,0,-2]],C.lin,.8,null,.5);v.line([[-3,0,2],[15,0,2]],C.lin,.8,null,.5);
+ // cột
+ box(0,0,PIER/2,H);box(W-PIER/2,0,W,H);
+ for(let i=0;i<bs.length-1;i++)box(bs[i].x1-PIER/2,0,bs[i].x1+PIER/2,H);
+ const glass=[];
+ for(let f=0;f<NF;f++){const fy=f*FH,y0=fy+(FH-h)/2,y1=y0+h;
+  bs.forEach((b,i)=>{const bx0=i===0?PIER/2:b.x0+PIER/2,bx1=i===bs.length-1?W-PIER/2:b.x1-PIER/2,w=wins[i];
+   box(bx0,fy,w.x0,fy+FH);box(w.x1,fy,bx1,fy+FH);
+   box(w.x0,fy,w.x1,y0);box(w.x0,y1,w.x1,fy+FH);
+   glass.push([w.x0,y0,w.x1,y1])})}
+ box(-.1,H,W+.1,H+.25,{bias:500});
+ for(const g of glass){const pts=[[g[0],g[1],.1],[g[2],g[1],.1],[g[2],g[3],.1],[g[0],g[3],.1]];
+  v.q.push({d:v.P((g[0]+g[2])/2,(g[1]+g[3])/2,.1)[2]-.05,f:()=>v.poly(pts,C.ink,.14,C.ink,.8)})}
+ v.flush();
+ // trục giữa và trọng tâm ô cửa
+ const sumA=wins.reduce((a,w)=>a+w.a,0),cen=wins.reduce((a,w)=>a+w.a*w.cx,0)/sumA,off=Math.abs(cen-W/2);
+ v.line([[W/2,-.2,TH+.02],[W/2,H+1,TH+.02]],C.mut,1,[5,4],.9);
+ if(off>=.05)v.line([[cen,-.2,TH+.02],[cen,H+1,TH+.02]],C.acc,2);
+ if(mode==='el'){
+  // kích thước nhịp
+  const y=H+1.1;
+  bs.forEach(b=>{v.line([[b.x0,y,TH],[b.x1,y,TH]],C.ink,1);v.line([[b.x0,y-.2,TH],[b.x0,y+.2,TH]],C.ink,1);v.line([[b.x1,y-.2,TH],[b.x1,y+.2,TH]],C.ink,1);
+   v.label3(fmt(b.b.toFixed(1)),(b.x0+b.x1)/2,y+.2,TH,C.ink,'center',11.5,600)});
+  // kích thước ô cửa tầng hai
+  const w=wins[0],y0=FH+(FH-h)/2,y1=y0+h,xq=w.x1+.15;
+  v.line([[xq,y0,TH],[xq,y1,TH]],C.acc,1.4);v.line([[w.x0,y0-.25,TH],[w.x1,y0-.25,TH]],C.acc,1.4);
+  v.label3(fmt(h.toFixed(2))+' m',xq+.12,(y0+y1)/2,TH,C.acc,'left',11.5,600);
+  v.label3(fmt(w.a.toFixed(2))+' m',(w.x0+w.x1)/2,y0-.65,TH,C.acc,'center',11.5,600);
+ }
+ v.person(-1.8,2.5,1.7,T.person);
+ v.scalebar(W+1,3.6,2,T.bar);
+ // số liệu
+ const win=wins.reduce((a,w)=>a+w.a*h*NF,0),pct=Math.round(100*win/(W*H)),w0=wins[0],ratio=h/w0.a;
+ let near='';const nm=T.nm;
+ if(Math.abs(ratio-1.618)<.05)near=nm.gold;else if(Math.abs(ratio-1)<.04)near=nm.sq;else if(Math.abs(ratio-1.5)<.04)near=nm.r32;else if(Math.abs(ratio-2)<.05)near=nm.r21;
+ info={ratio};
+ $('read').innerHTML=T.rd(S.n,fmt((W/S.n).toFixed(1)),S.asym&&S.n>1,fmt(w0.a.toFixed(2)),fmt(h.toFixed(2)),fmt(ratio.toFixed(2)),pct,near,+off.toFixed(2)>0?+off.toFixed(1):0)+' <span class="note">'+T.note+'</span>';
+ if(typeof btns!=='undefined')MC.pressed(btns);
+}
+// ---- điều khiển
+const btns=[];
+function setMode(m){mode=m;const h=m==='el'?HOMEE:HOME3;v.yaw=h.yaw;v.pitch=h.pitch;v.home={yaw:h.yaw,pitch:h.pitch};draw()}
+btns.push(MC.btn($('views'),T.b3d,()=>setMode('3d'),()=>mode==='3d'));
+btns.push(MC.btn($('views'),T.bEl,()=>setMode('el'),()=>mode==='el'));
+btns.push(MC.btn($('views'),T.aS,()=>{S.asym=false;draw()},()=>!S.asym));
+btns.push(MC.btn($('views'),T.aA,()=>{S.asym=true;draw()},()=>S.asym));
+function ratioBtn(label,target){btns.push(MC.btn($('ratios'),label,()=>{const L=layout();S.h=Math.min(hMax(),Math.max(.6,+(target*L.wins[0].a).toFixed(2)));sH.set(S.h);draw()},()=>Math.abs(info.ratio-target)<.03))}
+ratioBtn(T.r1,1);ratioBtn(T.r2,1.5);ratioBtn(T.r3,1.618);ratioBtn(T.r4,2);
+const sN=MC.slider($('sliders'),T.sN,1,8,S.n,1,x=>{S.n=Math.round(x);draw()},'',x=>String(Math.round(x)));
+const sR=MC.slider($('sliders'),T.sR,20,90,S.r,5,x=>{S.r=x;draw()},'% nhịp'.replace('% nhịp',lang==='vi'?'% nhịp':'% of bay'),x=>String(Math.round(x)));
+const sH=MC.slider($('sliders'),T.sH,.6,2.8,S.h,.05,x=>{S.h=x;draw()},' m',x=>fmt(x.toFixed(2)));
+{const q=new URLSearchParams(location.search),m=q.get('mode');
+ if(q.get('n'))S.n=Math.max(1,Math.min(8,+q.get('n'))),sN.set(S.n);
+ if(q.get('r'))S.r=+q.get('r'),sR.set(S.r);
+ if(q.get('h'))S.h=+q.get('h'),sH.set(S.h);
+ if(q.get('sym')==='asym')S.asym=true;
+ if(m==='el')setMode('el');
+ if(q.get('ratio')){const L=layout();S.h=Math.min(hMax(),+(+q.get('ratio')*L.wins[0].a).toFixed(2));sH.set(S.h)}}
+v.onsize=draw;v.bindDrag(draw);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();draw();
+})();
+</script>
+</body>
+</html>

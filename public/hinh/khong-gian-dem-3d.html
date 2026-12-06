@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Các lớp đệm 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều mặt bằng một ngôi nhà rộng 8 m đi từ vỉa hè vào phòng ngủ qua hiên, sân, phòng khách và hành lang, vẽ đúng tỉ lệ, có người đi đường cao 1,7 m. Kéo thanh trượt để đổi chiều sâu hiên và sân, độ hở của hàng rào, vị trí người nhìn, và xem người ấy nhìn thấy những phần nào trong nhà.',
+ pFlush:'Nhà sát đường',pPorch:'Có hiên',pDeep:'Hiên và sân',aStr:'Cửa thẳng trục',aOff:'Cửa lệch trục',
+ sH:'Hiên sâu',sS:'Sân sâu',sO:'Độ hở của hàng rào',sX:'Người đi đường đứng ở',
+ person:'1,7 m',bar:'2 m',
+ z:{hien:'hiên',san:'sân',lv:'phòng khách',hl:'hành lang',bed:'phòng ngủ',he:'vỉa hè',rd:'đường'},
+ ln:['lớp','lớp'],
+ note:'Nhà minh họa, không phải công trình có thật. Tầm nhìn tính trên mặt bằng, mắt cao 1,6 m, cửa sổ không rèm.',
+ rd:(n,L,a,b,c,far,nofence)=>`Từ ranh đất đến cửa phòng ngủ là <b>${n} lớp</b> không gian và <b>${L} m</b> đường đi. Người đi đường đứng trên vỉa hè thấy được <b>${a}%</b> sàn phòng khách, <b>${b}%</b> hành lang và <b>${c}%</b> phòng ngủ. `+
+  (c>0?`Điểm xa nhất họ thấy trong phòng ngủ cách họ ${far} m, gần hơn mức khoảng 30 m mà Jan Gehl nói là còn nhìn rõ nét mặt người khác.`:'Phòng ngủ khuất hẳn khỏi tầm nhìn từ ngoài đường.')+
+  (nofence?' Nhà sát đường thì không có hàng rào, nên thanh "độ hở" chưa dùng tới.':'')}
+,
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional plan model of a house 8 m wide, from the sidewalk to the bedroom through a porch, a yard, a living room and a corridor, drawn to scale with a 1.7 m passerby. Drag the sliders to change the depth of the porch and yard, how open the fence is and where the passerby stands, and see which parts of the house the passerby can see.',
+ pFlush:'House on the street',pPorch:'With a porch',pDeep:'Porch and yard',aStr:'Doors in line',aOff:'Doors offset',
+ sH:'Porch depth',sS:'Yard depth',sO:'Fence openness',sX:'Passerby stands at',
+ person:'1.7 m',bar:'2 m',
+ z:{hien:'porch',san:'yard',lv:'living room',hl:'corridor',bed:'bedroom',he:'sidewalk',rd:'street'},
+ note:'An illustrative house, not a real building. Sight is computed on the plan, with eyes at 1.6 m and windows without curtains.',
+ rd:(n,L,a,b,c,far,nofence)=>`From the lot line to the bedroom door there are <b>${n} layers</b> of space and <b>${L} m</b> of walking. A passerby on the sidewalk can see <b>${a}%</b> of the living-room floor, <b>${b}%</b> of the corridor and <b>${c}%</b> of the bedroom. `+
+  (c>0?`The farthest point they can see in the bedroom is ${far} m away, closer than the roughly 30 m at which Jan Gehl says faces are still clear.`:'The bedroom is completely out of sight from the street.')+
+  (nofence?' A house on the street has no fence, so the "openness" slider has no effect yet.':'')}
+}[lang];
+
+// ---- hình học (m). Nhà rộng 8 m, trục z hướng ra đường
+const W=8,TH=.15,HC=1.6,ZB=3.575,ZC=4.925,ZF=8.7,Z0=8.8;
+const S={h:1.5,s:2,o:50,axis:'straight',xp:4};
+const dep=()=>S.h+S.s,zL=()=>Z0+dep();
+const bedOps=()=>S.axis==='straight'?[[3.55,4.45,0]]:[[.9,1.8,0]];
+const lvOps=()=>S.axis==='straight'?[[3.5,4.5,0]]:[[6.2,7.2,0]];
+const facOps=[[3.5,4.5,0],[1.0,2.6,.9],[5.4,7.0,.9]];
+const fenceOps=()=>{const w=S.o/100*W/2;return w>0?[[W/2-w,W/2+w,0]]:[]};
+function solids(z,ops){const s=[...ops].sort((a,b)=>a[0]-b[0]);let x=0;const r=[];
+ for(const o of s){if(o[0]>x)r.push([x,z,o[0],z]);x=Math.max(x,o[1])}
+ if(x<W)r.push([x,z,W,z]);return r}
+function segments(){
+ const L=zL(),g=[[0,0,W,0],[0,0,0,L],[W,0,W,L]];
+ g.push(...solids(ZB,bedOps()),...solids(ZC,lvOps()),...solids(ZF,facOps));
+ if(dep()>.05)g.push(...solids(L,fenceOps()));
+ return g}
+function hit(px,pz,qx,qz,s){
+ const rx=qx-px,rz=qz-pz,sx=s[2]-s[0],sz=s[3]-s[1],d=rx*sz-rz*sx;if(Math.abs(d)<1e-9)return null;
+ const t=((s[0]-px)*sz-(s[1]-pz)*sx)/d,u=((s[0]-px)*rz-(s[1]-pz)*rx)/d;
+ return(t>1e-6&&t<1-1e-6&&u>=-1e-9&&u<=1+1e-9)?t:null}
+function zones(){const L=zL(),a=Z0+TH/2-.1,z=[];
+ if(S.h>.05)z.push({k:'hien',x0:.075,x1:W-.075,z0:ZF+TH/2,z1:ZF+TH/2+S.h});
+ if(S.s>.05)z.push({k:'san',x0:.075,x1:W-.075,z0:ZF+TH/2+S.h,z1:L-TH/2});
+ z.push({k:'lv',x0:.075,x1:W-.075,z0:ZC+TH/2,z1:ZF-TH/2,stat:1},
+  {k:'hl',x0:.075,x1:W-.075,z0:ZB+TH/2,z1:ZC-TH/2,stat:1},
+  {k:'bed',x0:.075,x1:W-.075,z0:TH/2,z1:ZB-TH/2,stat:1});
+ return z}
+function visZone(zn,segs,P){
+ const nx=Math.max(1,Math.round((zn.x1-zn.x0)/.2)),nz=Math.max(1,Math.round((zn.z1-zn.z0)/.2)),dx=(zn.x1-zn.x0)/nx,dz=(zn.z1-zn.z0)/nz;
+ const runs=[];let vis=0,far=0;
+ for(let j=0;j<nz;j++){const z=zn.z0+(j+.5)*dz;let st=-1;
+  for(let i=0;i<=nx;i++){let ok=false;
+   if(i<nx){const x=zn.x0+(i+.5)*dx;ok=true;for(const s of segs){if(hit(P[0],P[1],x,z,s)!==null){ok=false;break}}
+    if(ok){vis++;far=Math.max(far,Math.hypot(x-P[0],z-P[1]))}}
+   if(ok&&st<0)st=i;
+   if(!ok&&st>=0){runs.push([zn.x0+st*dx,zn.x0+i*dx,z-dz/2,z+dz/2]);st=-1}}}
+ return{pct:Math.round(100*vis/(nx*nz)),runs,far}}
+
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[4,.8,10.3],span:[22,11.6],yaw:1.2,pitch:.85});
+
+function box(x0,y0,z0,x1,y1,z1){v.box(x0,y0,z0,x1,y1,z1,{})}
+function hwall(z,ops,top){
+ const bp=new Set([0,W]);ops.forEach(o=>{bp.add(o[0]);bp.add(o[1])});for(let x=3;x<W;x+=3)bp.add(x);
+ const xs=[...bp].sort((a,b)=>a-b);
+ for(let i=0;i<xs.length-1;i++){const a=xs[i],b=xs[i+1],m=(a+b)/2,o=ops.find(q=>m>q[0]&&m<q[1]);
+  if(!o)box(a,0,z-TH/2,b,top,z+TH/2);else if(o[2]>0)box(a,0,z-TH/2,b,o[2],z+TH/2)}}
+function vwall(x,z0,z1,top){const n=Math.max(1,Math.ceil((z1-z0)/3));
+ for(let i=0;i<n;i++)box(x-TH/2,0,z0+(z1-z0)*i/n,x+TH/2,top,z0+(z1-z0)*(i+1)/n)}
+const rect=(x0,z0,x1,z1,y)=>[[x0,y,z0],[x1,y,z0],[x1,y,z1],[x0,y,z1]];
+
+let info={};
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C,L=zL(),P=[S.xp,L+1];
+ // vỉa hè và đường
+ v.poly(rect(-3,L,11,L+2,0),C.ink,.05,C.lin,.6);
+ v.poly(rect(-3,L+2,11,L+5,0),C.ink,.12,C.lin,.6);
+ v.line([[-3,0,L+3.5],[11,0,L+3.5]],C.mut,1,[6,6],.7);
+ // sàn các lớp và vùng nhìn thấy
+ const segs=segments(),zs=zones();info={};
+ for(const zn of zs){
+  v.poly(rect(zn.x0,zn.z0,zn.x1,zn.z1,0),C.ink,.04,C.lin,.6);
+  const r=visZone(zn,segs,P);info[zn.k]=r;
+  for(const q of r.runs)v.poly(rect(q[0],q[2],q[1],q[3],.01),C.acc,.4,null);
+ }
+ // tường (cắt ở độ cao mắt 1,6 m), hàng rào cao 1,8 m
+ vwall(0,0,L,HC);vwall(W,0,L,HC);
+ hwall(0,[],HC);hwall(ZB,bedOps(),HC);hwall(ZC,lvOps(),HC);hwall(ZF,facOps,HC);
+ if(dep()>.05)hwall(L,fenceOps(),1.8);
+ if(S.h>.05){const zz=ZF+TH/2+S.h-.15;box(.2,0,zz-.1,.4,3,zz+.1);box(W-.4,0,zz-.1,W-.2,3,zz+.1)}
+ v.flush();
+ if(S.h>.05){const a=ZF+TH/2,b=a+S.h;v.line([...rect(0,a,W,b,3),[0,3,a]],C.mut,1,[4,3],.9)}
+ // tia nhìn
+ const eye=1.6;
+ for(let x=0;x<=W;x+=.5){const qx=x,qz=.2;let tb=1;
+  for(const s of segs){const t=hit(P[0],P[1],qx,qz,s);if(t!==null&&t<tb)tb=t}
+  v.line([[P[0],eye,P[1]],[P[0]+(qx-P[0])*tb,eye,P[1]+(qz-P[1])*tb]],C.acc,1,null,.28)}
+ // chữ
+ const lab=(txt,x,y,z)=>{const q=v.P(x,y,z),c=v.ctx;c.font='600 12px "Segoe UI",system-ui,sans-serif';c.textAlign='center';c.lineJoin='round';c.lineWidth=4;c.strokeStyle=C.bg;c.strokeText(txt,q[0],q[1]);c.fillStyle=C.ink;c.fillText(txt,q[0],q[1])};
+ for(const zn of zs){const txt=T.z[zn.k]+(zn.stat?' '+fmt(info[zn.k].pct)+'%':'');
+  if(zn.z1-zn.z0<1.4)lab(txt,W,2.1,(zn.z0+zn.z1)/2);else lab(txt,4,.02,(zn.z0+zn.z1)/2)}
+ v.label3(T.z.he,9.6,.02,L+1,C.mut,'center',12,600);v.label3(T.z.rd,9.6,.02,L+3.5,C.mut,'center',12,600);
+ v.person(P[0],P[1],1.7,T.person);
+ v.scalebar(-2.6,-1.4,2,T.bar);
+ readout();
+}
+function readout(){
+ const n=3+(S.h>.05?1:0)+(S.s>.05?1:0),Lp=(zL()-ZB).toFixed(1),far=fmt(info.bed.far.toFixed(0));
+ $('read').innerHTML=T.rd(n,fmt(Lp),info.lv.pct,info.hl.pct,info.bed.pct,far,dep()<=.05)+' <span class="note">'+T.note+'</span>';
+}
+// ---- điều khiển
+const btns=[];
+function preset(h,s,o){S.h=h;S.s=s;S.o=o;sH.set(h);sS.set(s);sO.set(o);refresh()}
+btns.push(MC.btn($('views'),T.pFlush,()=>preset(0,0,50),()=>S.h===0&&S.s===0));
+btns.push(MC.btn($('views'),T.pPorch,()=>preset(2,0,50),()=>S.h===2&&S.s===0));
+btns.push(MC.btn($('views'),T.pDeep,()=>preset(2,3,30),()=>S.h===2&&S.s===3));
+btns.push(MC.btn($('views'),T.aStr,()=>{S.axis='straight';refresh()},()=>S.axis==='straight'));
+btns.push(MC.btn($('views'),T.aOff,()=>{S.axis='offset';refresh()},()=>S.axis==='offset'));
+const f1=x=>fmt(x.toFixed(1));
+const sH=MC.slider($('sliders'),T.sH,0,3,S.h,.1,x=>{S.h=x;refresh()},' m',f1);
+const sS=MC.slider($('sliders'),T.sS,0,3.5,S.s,.1,x=>{S.s=x;refresh()},' m',f1);
+const sO=MC.slider($('sliders'),T.sO,0,100,S.o,5,x=>{S.o=x;refresh()},'%',x=>fmt(Math.round(x)));
+const sX=MC.slider($('sliders'),T.sX,-1,9,S.xp,.5,x=>{S.xp=x;refresh()},' m',f1);
+function refresh(){MC.pressed(btns);draw()}
+{const q=new URLSearchParams(location.search),m=q.get('mode');
+ if(m==='flush')preset(0,0,50);else if(m==='porch')preset(2,0,50);else if(m==='deep')preset(2,3,30);
+ if(q.get('axis')==='offset')S.axis='offset';
+ if(q.get('h')!=null){S.h=+q.get('h');sH.set(S.h)}if(q.get('s')!=null){S.s=+q.get('s');sS.set(S.s)}
+ if(q.get('o')!=null){S.o=+q.get('o');sO.set(S.o)}if(q.get('x')!=null){S.xp=+q.get('x');sX.set(S.xp)}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>

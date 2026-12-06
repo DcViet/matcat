@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tỉ lệ cơ thể người 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="people"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều một căn phòng đúng tỉ lệ gồm cửa cao 2,1 m, quầy bếp, cầu thang sáu bậc và trần. Một người đứng hoặc ngồi xe lăn, chọn chiều cao từ bé năm tuổi đến người cao 1,9 m, để xem chỗ nào vừa và chỗ nào chật.',
+ fAll:'Cả phòng',fKit:'Bếp',fDoor:'Cửa',fStair:'Thang',fCeil:'Trần',
+ pl:[['Bé 5 tuổi',1.10],['Bé 10 tuổi',1.38],['Người thấp 1,55 m',1.55],['Người lớn 1,70 m',1.70],['Người cao 1,90 m',1.90]],chair:'Ngồi xe lăn',
+ sH:'Chiều cao người',sC:'Trần cao',sK:'Mặt bếp cao',sR:'Bậc cao',sG:'Mặt bậc sâu',sW:'Cửa rộng',
+ bar:'2 m',lvDoor:'cửa 2,1 m',elbow:'khuỷu',reach:'với tay',counter:'mặt bếp',ceil:'trần',rail:'tay vịn 0,9 m',
+ note:'Phòng minh họa, không phải công trình có thật.',
+ rAll:(h,ch)=>`Một căn phòng vẽ đúng tỉ lệ: cửa cao 2,1 m, thang sáu bậc, mặt bếp và trần. ${ch?'Người ngồi xe lăn, thân người cao':'Người đứng trong phòng cao'} <b>${h} m</b>. Bấm <b>Bếp</b>, <b>Cửa</b>, <b>Thang</b> hoặc <b>Trần</b>, rồi đổi người để xem chỗ nào vừa, chỗ nào chật.`,
+ rKit:(a)=>a.chair
+  ?`Người ngồi xe lăn cần mặt làm việc khoảng 0,76 đến 0,81 m và một gầm trống cho đầu gối (Panero và Zelnik). Mặt bếp đang ở <b>${a.Hc} m</b>: ${a.vc}. Tầm với về phía trước tối đa khoảng 1,22 m (chuẩn ADA 2010); đáy tủ treo ở <b>${a.botS} m</b>, ${a.bot<=1.22?'còn trong tầm':'ở ngoài tầm'}.`
+  :`Khuỷu tay người cao ${a.H} m ở khoảng <b>${a.E} m</b>. Theo Panero và Zelnik, mặt làm việc khi đứng nên thấp hơn khuỷu khoảng 7,6 cm, tức ${a.ideal} m. Mặt bếp đang ở <b>${a.Hc} m</b>: ${a.vk}. Với tay thẳng lên tới khoảng <b>${a.R} m</b>; ngăn cao nhất của tủ treo ở ${a.S} m, ${a.ok?'với tới được':'phải kê ghế mới với tới'}.`,
+ vcOk:'vừa tầm',vcHigh:'cao quá, khó làm việc từ ghế xe lăn',vcLow:'thấp hơn mức sách khuyên, đầu gối không vào gầm được',
+ vkOk:'vừa tay',vkHigh:d=>`cao hơn mức vừa tay ${d} cm, vai phải nhướn lên`,vkLow:d=>`thấp hơn mức vừa tay ${d} cm, lưng phải cúi`,
+ rDoor:(a)=>a.chair
+  ?`Cửa rộng <b>${a.w} m</b>. Xe lăn rộng khoảng 0,65 m kể cả bánh, nên mỗi bên còn chừa ${a.side} m. Chuẩn ADA 2010 yêu cầu cửa rộng thông thủy ít nhất 0,815 m: ${a.w>=0.815?'đạt':'chưa đạt'}.`
+  :`Cửa cao 2,1 m, rộng <b>${a.w} m</b>. Người cao ${a.H} m còn cách đỉnh cửa <b>${a.gap} m</b>${a.gap<0.1?' (sát đầu, dễ đụng)':''}. Cửa cao gấp ${a.ratio} lần chiều cao người. Vai rộng khoảng ${a.sw} m, mỗi bên còn chừa ${a.side} m.`,
+ rStair:(a)=>a.chair
+  ?`Xe lăn không lên được bậc. Sáu bậc cao ${a.r} m nâng lên <b>${a.rise} m</b>; dốc 1:12 (độ dốc tối đa theo chuẩn ADA) cho độ cao ấy phải dài <b>${a.L} m</b>${a.L>8?', dài hơn cả bề ngang căn phòng này':''}.`
+  :`Bậc cao <b>${a.r} m</b>, mặt bậc sâu <b>${a.g} m</b>. Hai lần bậc cao cộng mặt bậc là ${a.b} m; công thức Blondel cho mức dễ đi khoảng 0,63 đến 0,65 m: ${a.vb}. Bậc cao bằng ${a.pk}% chiều cao đầu gối của người này. Tay vịn 0,9 m ${a.d>=0?'cao hơn':'thấp hơn'} khuỷu ${a.ad} cm${a.d>0.1?', bé phải giơ tay lên mới nắm được':''}.`,
+ vbOk:'nằm trong khoảng',vbLow:'ngắn hơn mức ấy, bậc có phần dốc',vbHigh:'dài hơn mức ấy, bước dài và mau mỏi',
+ rCeil:(a)=>a.chair
+  ?`Trần cao ${a.C} m, người ngồi xe lăn không chạm trần. Điều cần để ý là tầm với: công tắc, ổ cắm, tay nắm nên nằm trong khoảng 0,38 đến 1,22 m (chuẩn ADA 2010).`
+  :`Trần cao <b>${a.C} m</b>. Đỉnh đầu người cao ${a.H} m cách trần <b>${a.g1} m</b>; giơ tay thẳng lên với tới khoảng ${a.R} m, ${a.g2n?'vượt quá trần '+a.g2+' m nên tay chạm trần':'cách trần '+a.g2+' m'}. Le Corbusier lấy người cao 1,83 m làm chuẩn, giơ tay tới 2,26 m.`
+ },
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of a room drawn to scale with a 2.1 m door, a kitchen counter, a six-step staircase and a ceiling. One person, standing or in a wheelchair, from a five-year-old to a 1.9 m adult, to see what fits and what feels tight.',
+ fAll:'Whole room',fKit:'Kitchen',fDoor:'Door',fStair:'Stairs',fCeil:'Ceiling',
+ pl:[['Child, 5',1.10],['Child, 10',1.38],['Short adult 1.55 m',1.55],['Adult 1.70 m',1.70],['Tall adult 1.90 m',1.90]],chair:'Wheelchair',
+ sH:'Person height',sC:'Ceiling height',sK:'Counter height',sR:'Riser height',sG:'Tread depth',sW:'Door width',
+ bar:'2 m',lvDoor:'door 2.1 m',elbow:'elbow',reach:'reach',counter:'counter',ceil:'ceiling',rail:'handrail 0.9 m',
+ note:'An illustrative room, not a real building.',
+ rAll:(h,ch)=>`A room drawn to scale: a 2.1 m door, six stairs, a kitchen counter and a ceiling. ${ch?'A wheelchair user whose body height is':'A standing person'} <b>${h} m</b>. Press <b>Kitchen</b>, <b>Door</b>, <b>Stairs</b> or <b>Ceiling</b>, then change the person to see what fits and what feels tight.`,
+ rKit:(a)=>a.chair
+  ?`A wheelchair user needs a work surface of about 0.76 to 0.81 m and a clear space underneath for the knees (Panero and Zelnik). The counter is at <b>${a.Hc} m</b>: ${a.vc}. Forward reach is at most about 1.22 m (2010 ADA Standards); the underside of the wall cabinet is at <b>${a.botS} m</b>, ${a.bot<=1.22?'within reach':'out of reach'}.`
+  :`The elbow of a ${a.H} m person is at about <b>${a.E} m</b>. According to Panero and Zelnik, a standing work surface should sit about 7.6 cm below the elbow, so ${a.ideal} m. The counter is at <b>${a.Hc} m</b>: ${a.vk}. The straight-up reach is about <b>${a.R} m</b>; the top shelf of the wall cabinet is at ${a.S} m, ${a.ok?'within reach':'reachable only with a stool'}.`,
+ vcOk:'a good height',vcHigh:'too high to work from a wheelchair',vcLow:'lower than the book recommends, and the knees will not fit underneath',
+ vkOk:'about right',vkHigh:d=>`${d} cm above the comfortable level, so the shoulders hike up`,vkLow:d=>`${d} cm below the comfortable level, so the back must bend`,
+ rDoor:(a)=>a.chair
+  ?`The door is <b>${a.w} m</b> wide. A wheelchair is about 0.65 m wide including the wheels, which leaves ${a.side} m on each side. The 2010 ADA Standards ask for at least 0.815 m of clear width: ${a.w>=0.815?'met':'not met'}.`
+  :`The door is 2.1 m tall and <b>${a.w} m</b> wide. A ${a.H} m person has <b>${a.gap} m</b> of clearance above the head${a.gap<0.1?' (very close, easy to bump)':''}. The door is ${a.ratio} times the person's height. Shoulders are about ${a.sw} m wide, leaving ${a.side} m on each side.`,
+ rStair:(a)=>a.chair
+  ?`A wheelchair cannot climb steps. Six risers of ${a.r} m add up to <b>${a.rise} m</b>; a 1:12 ramp (the maximum slope in the ADA Standards) for that height must be <b>${a.L} m</b> long${a.L>8?', longer than this whole room is wide':''}.`
+  :`The riser is <b>${a.r} m</b> and the tread <b>${a.g} m</b>. Twice the riser plus the tread is ${a.b} m; Blondel's formula gives an easy stair at about 0.63 to 0.65 m: ${a.vb}. The riser is ${a.pk}% of this person's knee height. The 0.9 m handrail is ${a.ad} cm ${a.d>=0?'above':'below'} the elbow${a.d>0.1?', so a child must reach up to grip it':''}.`,
+ vbOk:'inside that range',vbLow:'below that, so the stair feels steep',vbHigh:'above that, so the stride is long and tiring',
+ rCeil:(a)=>a.chair
+  ?`The ceiling is ${a.C} m high and a wheelchair user will not touch it. What matters is reach: switches, outlets and handles belong between about 0.38 and 1.22 m (2010 ADA Standards).`
+  :`The ceiling is <b>${a.C} m</b> high. The top of a ${a.H} m person's head is <b>${a.g1} m</b> below it; a straight arm reaches about ${a.R} m, ${a.g2n?a.g2+' m above the ceiling, so the hand touches it':a.g2+' m below the ceiling'}. Le Corbusier took a 1.83 m man as his standard, with a raised hand reaching 2.26 m.`
+ }}[lang];
+
+// ---- tỉ lệ cơ thể trung bình theo chiều cao H (Drillis và Contini 1966)
+const K={eye:.936,shoulder:.818,elbow:.630,hip:.530,knee:.285,sw:.259,arm:.440,foot:.152};
+// ---- mô hình (m)
+const S={focus:'all',H:1.70,chair:false,C:2.7,Hc:.90,r:.17,g:.29,w:.90};
+const ROOM={x1:8,z1:3.5},DOORX=0.3,DOORH=2.1,CH_W=0.65,N=6,SX=5.3;
+const q=new URLSearchParams(location.search);
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[4,1.5,1.5],span:[11.5,6.5],yaw:-0.45,pitch:0.28});
+const VIEW={all:[[4,1.5,1.5],[11.5,6.5]],kit:[[3.4,1.3,1],[6.4,4.4]],door:[[1.1,1.2,.8],[4.6,4]],stair:[[6.4,1.3,1],[6.6,4.4]],ceil:[[3.6,1.4,1.2],[8,5.2]]};
+const n2=x=>fmt(x.toFixed(2)),n1=x=>fmt(x.toFixed(1)),n0=x=>fmt(Math.round(x));
+const personX=()=>({all:1.5,kit:3.4,door:DOORX+S.w/2,stair:S.chair?SX-.9:SX+S.g*2.5,ceil:3.4})[S.focus];
+const personZ=()=>({all:1.7,kit:1.2,door:.08,stair:.9,ceil:1.9})[S.focus];
+const baseY=()=>S.focus==='stair'&&!S.chair?S.r*3:0;
+
+function wall(){
+ const C=S.C,p=[];
+ const seg=(a,b,y0,y1)=>{for(let x=a;x<b-1e-6;x+=1){const e=Math.min(b,x+1);v.box(x,y0,0,e,y1,.15,{alpha:.9})}};
+ seg(0,DOORX,0,C);
+ if(C>DOORH+.01)seg(DOORX,DOORX+S.w,DOORH,C);
+ seg(DOORX+S.w,ROOM.x1,0,C);
+}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C;
+ for(let x=-1;x<=9;x++)v.line([[x,0,-.5],[x,0,4.5]],C.lin,.6,null,.2);
+ for(let z=0;z<=4;z++)v.line([[-1,0,z],[9,0,z]],C.lin,.6,null,.2);
+ v.box(-.4,-.12,-.2,8.4,0,3.9,{bias:-500,alpha:.6});
+ wall();
+ // quầy bếp
+ for(const[a,b]of[[2.2,3.4],[3.4,4.6]]){v.box(a,0,.15,b,S.Hc-.04,.75,{});v.box(a,S.Hc-.04,.15,b,S.Hc,.8,{bias:3})}
+ // tủ treo
+ const bot=Math.min(S.Hc+.5,S.C-.4),top=Math.min(bot+.75,S.C-.02);
+ for(const[a,b]of[[2.2,3.4],[3.4,4.6]])v.box(a,bot,.15,b,top,.5,{bias:2});
+ // bậc thang
+ for(let i=0;i<N;i++)v.box(SX+S.g*i,0,.3,SX+S.g*(i+1),S.r*(i+1),1.5,{});
+ v.flush();
+ const f=S.focus,ac=C.acc;
+ // trần: mặt phẳng nét đứt
+ const cp=[[0,S.C,0],[8,S.C,0],[8,S.C,3.5],[0,S.C,3.5]];
+ v.poly(cp,f==='ceil'?ac:C.ink,f==='ceil'?.1:.03,null);
+ for(let i=0;i<4;i++)v.line([cp[i],cp[(i+1)%4]],f==='ceil'?ac:C.mut,f==='ceil'?1.6:1,[5,4],.9);
+ v.label3(T.ceil+' '+n2(S.C)+' m',personX()+1.5,S.C+.08,0,f==='ceil'?ac:C.mut,'center',11.5,600);
+ // cửa: khung 2,1 m
+ const dl=[[DOORX,0,.16],[DOORX,DOORH,.16],[DOORX+S.w,DOORH,.16],[DOORX+S.w,0,.16]];
+ v.line(dl,f==='door'?ac:C.mut,f==='door'?2:1.1,f==='door'?null:[4,3],1);
+ v.label3(T.lvDoor,DOORX+S.w/2,DOORH+.1,.16,f==='door'?ac:C.mut,'center',11.5,600);
+ // tay vịn
+ const L0=[SX,S.r+.9,.3],L1=[SX+N*S.g,S.r*N+.9,.3];
+ v.line([L0,L1],f==='stair'?ac:C.ink,f==='stair'?2.2:1.4);
+ v.line([[SX,S.r,.3],L0],C.ink,1.2);v.line([[SX+N*S.g,S.r*N,.3],L1],C.ink,1.2);
+ if(f==='stair'){const m=[SX+S.g*2.5,S.r*3.5+.9,.3];v.label3(T.rail,SX+N*S.g+.1,S.r*N+.95,.3,ac,'left',11.5,600)}
+ // mặt bếp nhấn
+ if(f==='kit'){v.line([[2.2,S.Hc,.8],[4.6,S.Hc,.8]],ac,2.4);v.label3(T.counter+' '+n2(S.Hc)+' m',2.15,S.Hc+.02,.8,ac,'right',11.5,600)}
+ // người
+ const px=personX(),pz=personZ(),by=baseY();
+ figure(px,pz,by);
+ // đường dóng
+ guides(px,pz,by);
+ // thang đo
+ v.scalebar(-.6,4.2,2,T.bar);
+ readout();
+}
+function figure(x,z,by){
+ const H=S.H,P=(dx,y)=>v.P(x+dx,by+y,z),ctx=v.ctx,C=v.C,sc=v.sc;
+ const L=(a,b,w,col)=>{const p=P(a[0],a[1]),q=P(b[0],b[1]);ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.strokeStyle=col||C.ink;ctx.lineWidth=w;ctx.lineCap='round';ctx.stroke();ctx.lineCap='butt'};
+ const lw=Math.max(2,.045*sc),thin=Math.max(1.6,.03*sc);
+ const head=(cy,r)=>{const p=P(0,cy);ctx.beginPath();ctx.arc(p[0],p[1],Math.max(3,r*sc),0,7);ctx.fillStyle=C.bg;ctx.fill();ctx.strokeStyle=C.ink;ctx.lineWidth=thin;ctx.stroke()};
+ if(!S.chair){
+  const sh=K.shoulder*H,hip=K.hip*H,el=K.elbow*H,kn=K.knee*H,sw=K.sw*H/2;
+  ctx.globalAlpha=.1;ctx.fillStyle=C.ink;ctx.beginPath();[[-sw,sh],[sw,sh],[sw*.75,hip],[-sw*.75,hip]].forEach((a,i)=>{const p=P(a[0],a[1]);i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])});ctx.fill();ctx.globalAlpha=1;
+  L([-sw*.75,hip],[sw*.75,hip],thin);L([-sw,sh],[sw,sh],thin);L([-sw,sh],[-sw*.75,hip],thin);L([sw,sh],[sw*.75,hip],thin);
+  L([-.4*sw,hip],[-.5*sw,0],lw);L([.4*sw,hip],[.5*sw,0],lw);
+  L([0,sh],[0,K.eye*H-.02*H],thin);
+  head(H-.065*H,.062*H);
+  const raise=S.focus==='ceil'||S.focus==='kit';
+  L([-sw,sh],[-sw-.02*H,el],thin);L([-sw-.02*H,el],[-sw-.03*H,K.knee*H+.09*H],thin);
+  if(raise){L([sw,sh],[sw+.05*H,sh+K.arm*H],thin);}
+  else{L([sw,sh],[sw+.02*H,el],thin);L([sw+.02*H,el],[sw+.03*H,K.knee*H+.09*H],thin)}
+ }else{
+  const seat=.48,hip=seat+.02,sh=hip+(K.shoulder-K.hip)*H,top=hip+(1-K.hip)*H,sw=K.sw*H/2;
+  // bánh xe và ghế
+  L([-CH_W/2,0],[-CH_W/2,.62],Math.max(3,.05*sc));L([CH_W/2,0],[CH_W/2,.62],Math.max(3,.05*sc));
+  L([-.24,seat],[.24,seat],lw);L([-.22,seat],[-.22,.1],thin);L([.22,seat],[.22,.1],thin);
+  ctx.globalAlpha=.1;ctx.fillStyle=C.ink;ctx.beginPath();[[-sw,sh],[sw,sh],[sw*.75,hip],[-sw*.75,hip]].forEach((a,i)=>{const p=P(a[0],a[1]);i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])});ctx.fill();ctx.globalAlpha=1;
+  L([-sw,sh],[sw,sh],thin);L([-sw,sh],[-sw*.75,hip],thin);L([sw,sh],[sw*.75,hip],thin);L([-sw*.75,hip],[sw*.75,hip],thin);
+  head(top-.065*H,.062*H);
+  L([-sw,sh],[-sw-.03,hip+.1*H],thin);L([sw,sh],[sw+.03,hip+.1*H],thin);
+ }
+}
+function guides(x,z,by){
+ const C=v.C,H=S.H,f=S.focus,ac=C.acc;
+ if(S.chair){
+  if(f==='kit'||f==='ceil'||f==='all'){v.line([[x-1,1.22,z],[x+1,1.22,z]],C.mut,1,[4,3],.9);v.label3((lang==='en'?'max reach ':'tầm với tối đa ')+n2(1.22)+' m',x+1.05,1.2,z,C.mut,'left',11.5,600)}
+  return;
+ }
+ const el=K.elbow*H,R=(K.shoulder+K.arm)*H;
+ if(f==='kit'){
+  v.line([[x-.9,by+el,z],[x+.9,by+el,z]],C.mut,1,[4,3],.9);v.label3(T.elbow+' '+n2(el)+' m',x+.95,el-.04,z,C.mut,'left',11.5,600);
+  v.line([[x-.9,by+R,z],[x+.9,by+R,z]],C.mut,1,[4,3],.9);v.label3(T.reach+' '+n2(R)+' m',x+.95,R-.04,z,C.mut,'left',11.5,600);
+ }
+ if(f==='ceil'){
+  v.line([[x-.9,H,z],[x+.9,H,z]],C.mut,1,[4,3],.9);v.label3(n2(H)+' m',x+.95,H-.04,z,C.mut,'left',11.5,600);
+  v.line([[x-.9,R,z],[x+.9,R,z]],C.mut,1,[4,3],.9);v.label3(T.reach+' '+n2(R)+' m',x+.95,R-.04,z,C.mut,'left',11.5,600);
+ }
+ if(f==='door'){v.line([[x-.9,H,z],[x+.9,H,z]],C.mut,1,[4,3],.9);v.label3(n2(H)+' m',DOORX+S.w+.1,H-.04,z,C.mut,'left',11.5,600)}
+ if(f==='stair'){v.line([[x-.9,by+el,z],[x+.9,by+el,z]],C.mut,1,[4,3],.9);v.label3(T.elbow+' '+n2(el)+' m',x-.95,by+el-.04,z,C.mut,'right',11.5,600)}
+ if(f==='all'){v.line([[x-.8,H,z],[x+.8,H,z]],C.mut,1,[4,3],.9);v.label3(n2(H)+' m',x+.85,H-.04,z,C.mut,'left',11.5,600)}
+}
+function readout(){
+ const H=S.H,f=S.focus,ch=S.chair;let m;
+ const E=K.elbow*H,R=(K.shoulder+K.arm)*H;
+ if(f==='all')m=T.rAll(n2(H),ch);
+ else if(f==='kit'){
+  const bot=Math.min(S.Hc+.5,S.C-.4),top=Math.min(bot+.75,S.C-.02),Sh=top-.35,ideal=E-.076,d=S.Hc-ideal;
+  const a={chair:ch,H:n2(H),E:n2(E),R:n2(R),Hc:n2(S.Hc),ideal:n2(ideal),bot:bot,botS:n2(bot),S:n2(Sh),ok:Sh<=R-.1,
+   vc:S.Hc>.81+.03?T.vcHigh:S.Hc<.76-.02?T.vcLow:T.vcOk,
+   vk:Math.abs(d)<=.03?T.vkOk:d>0?T.vkHigh(n0(d*100)):T.vkLow(n0(-d*100))};
+  m=T.rKit(a);
+ }
+ else if(f==='door'){const sw=K.sw*H,wd=ch?CH_W:sw;m=T.rDoor({chair:ch,w:n2(S.w),H:n2(H),gap:n2(DOORH-H),ratio:n1(DOORH/H),sw:n2(sw),side:n2((S.w-wd)/2)})}
+ else if(f==='stair'){
+  const b=2*S.r+S.g,kn=K.knee*H,d=.9-E;
+  m=T.rStair({chair:ch,r:n2(S.r),g:n2(S.g),b:n2(b),rise:n2(S.r*N),L:n1(S.r*N*12),vb:b<.63-.005?T.vbLow:b>.65+.005?T.vbHigh:T.vbOk,pk:n0(S.r/kn*100),d,ad:n0(Math.abs(d)*100)});
+ }
+ else m=T.rCeil({chair:ch,C:n2(S.C),H:n2(H),g1:n2(S.C-H),R:n2(R),g2:n2(Math.abs(S.C-R)),g2n:R>S.C});
+ $('read').innerHTML=m+' <span class="note">'+T.note+'</span>';
+}
+// ---- điều khiển
+const btns=[];
+const setFocus=(f)=>{S.focus=f;const w=VIEW[f];v.center=w[0];v.span=w[1];v.home={yaw:-.45,pitch:.28};v.yaw=-.45;v.pitch=.28;v.size();vis();refresh()};
+[['all',T.fAll],['kit',T.fKit],['door',T.fDoor],['stair',T.fStair],['ceil',T.fCeil]].forEach(([k,l])=>btns.push(MC.btn($('views'),l,()=>setFocus(k),()=>S.focus===k)));
+const pbtn=[];
+T.pl.forEach(([l,h])=>{const b=MC.btn($('people'),l,()=>{S.H=h;S.chair=false;sH.set(h);refresh()},()=>!S.chair&&Math.abs(S.H-h)<.005);pbtn.push(b)});
+pbtn.push(MC.btn($('people'),T.chair,()=>{S.chair=true;S.H=Math.max(S.H,1.5);if(S.H>1.9)S.H=1.7;sH.set(S.H);refresh()},()=>S.chair));
+const f2=x=>n2(x);
+const sH=MC.slider($('sliders'),T.sH,.9,2,1.7,.01,x=>{S.H=x;refresh()},' m',f2);
+const sC=MC.slider($('sliders'),T.sC,2.2,3.6,2.7,.05,x=>{S.C=x;refresh()},' m',f2);
+const sK=MC.slider($('sliders'),T.sK,.7,1.1,.9,.01,x=>{S.Hc=x;refresh()},' m',f2);
+const sR=MC.slider($('sliders'),T.sR,.1,.24,.17,.005,x=>{S.r=x;refresh()},' m',f2);
+const sG=MC.slider($('sliders'),T.sG,.18,.34,.29,.01,x=>{S.g=x;refresh()},' m',f2);
+const sW=MC.slider($('sliders'),T.sW,.6,1.3,.9,.05,x=>{S.w=x;refresh()},' m',f2);
+const show=(s,on)=>{s.el.parentElement.style.display=on?'':'none'};
+function vis(){const f=S.focus;show(sC,f==='ceil');show(sK,f==='kit');show(sR,f==='stair');show(sG,f==='stair');show(sW,f==='door')}
+function refresh(){MC.pressed(btns);MC.pressed(pbtn);draw()}
+{const m=q.get('mode');
+ if(q.get('h')){S.H=+q.get('h');sH.set(S.H)}
+ if(q.get('chair')==='1'){S.chair=true}
+ if(q.get('c')){S.C=+q.get('c');sC.set(S.C)}
+ if(q.get('hc')){S.Hc=+q.get('hc');sK.set(S.Hc)}
+ if(q.get('r')){S.r=+q.get('r');sR.set(S.r)}
+ if(q.get('g')){S.g=+q.get('g');sG.set(S.g)}
+ if(q.get('w')){S.w=+q.get('w');sW.set(S.w)}
+ if(['kit','door','stair','ceil'].includes(m)){S.focus=m;const w=VIEW[m];v.center=w[0];v.span=w[1]}
+ if(q.get('yaw')){v.yaw=+q.get('yaw');v.pitch=+(q.get('pitch')||.28)}}
+vis();
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>

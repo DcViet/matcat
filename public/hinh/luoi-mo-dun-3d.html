@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lưới cột và mô-đun 3D</title>
+<link rel="stylesheet" href="lib/mc3d.css">
+</head>
+<body>
+<div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
+<div class="panel">
+  <div class="row" id="views"></div>
+  <div class="row" id="opts"></div>
+  <div class="row" id="sliders"></div>
+  <div class="read" id="read" aria-live="polite"></div>
+</div>
+<script src="lib/mc3d.js"></script>
+<script>
+(()=>{
+const {lang,fmt,$}=MC;
+const T={vi:{
+ hint:'Kéo để xoay. Nhấp đúp để về lại.',
+ aria:'Mô hình ba chiều một sàn nhà rộng 12 m, sâu 9 m, có lưới cột đổi được bước từ 3 đến 7,2 m, hoặc một nhà ba gian hai chái bằng khung gỗ, vẽ đúng tỉ lệ, có người cao 1,7 m để so cỡ. Kéo thanh trượt để đổi bước cột hoặc số gian.',
+ bGrid:'Lưới cột đều',bTrad:'Nhà gian và chái',b3d:'Nhìn 3D',bTop:'Nhìn từ trên',
+ oKeep:'Phòng giữ nguyên',oSnap:'Phòng bám lưới',
+ sStep:'Bước cột',sGian:'Số gian',
+ rooms:{lv:'phòng khách',kt:'bếp',b1:'ngủ 1',b2:'ngủ 2',wc:'WC, thang'},
+ person:'1,7 m',bar:'2 m',
+ gian:'gian',chai:'chái',
+ g:(s,nx,nz,N,mx,k)=>`Bước cột <b>${s} m</b>. Lưới có ${nx} × ${nz} = <b>${N} cột</b>, nhịp dầm lớn nhất <b>${mx} m</b>. Phòng giữ nguyên chỗ cũ nên có <b>${k} cột</b> đứng giữa phòng (cột tô nhấn). Bước ngắn thì cột nhiều nhưng dầm gọn, bước dài thì ít cột nhưng nhịp lớn và dầm phải cao hơn.`,
+ gs:(s,nx,nz,N,mx,a0,a1)=>`Bước cột <b>${s} m</b>. Lưới có ${nx} × ${nz} = <b>${N} cột</b>, nhịp dầm lớn nhất <b>${mx} m</b>. Phòng được kéo tường cho bám lưới nên không còn cột nào giữa phòng; đổi lại phòng khách đổi từ ${a0} m² thành <b>${a1} m²</b>. Mô-đun càng thưa thì phòng càng phải nhường lưới.`,
+ t:(N,ng,cols,wd,dp,ar,add)=>`Nhà <b>${ng} gian hai chái</b>: ${N} hàng cột ngang, <b>${cols} cột</b>, rộng ${wd} m, sâu ${dp} m, ${ar} m² mặt nền. Muốn nhà lớn hơn, thêm một gian: thêm ${add} m bề ngang và vẫn giữ nguyên các vì kèo cũ. Gian là đơn vị đếm của nhà.`,
+ note:'Nhà minh họa, không phải công trình có thật. Kích thước phòng, gian và chái là ví dụ; nhà gian ngoài đời không có số đo cố định.'},
+en:{
+ hint:'Drag to rotate. Double-click to reset.',
+ aria:'Three-dimensional model of a floor plate 12 m wide and 9 m deep with a column grid whose spacing you can change from 3 to 7.2 m, or a timber-frame three-bay house with two end bays, drawn to scale with a 1.7 m person. Drag the sliders to change the column spacing or the number of bays.',
+ bGrid:'Regular column grid',bTrad:'Traditional bays',b3d:'3D view',bTop:'From above',
+ oKeep:'Rooms stay put',oSnap:'Rooms snap to grid',
+ sStep:'Column spacing',sGian:'Number of bays',
+ rooms:{lv:'living',kt:'kitchen',b1:'bed 1',b2:'bed 2',wc:'WC, stairs'},
+ person:'1.7 m',bar:'2 m',
+ gian:'bay',chai:'end bay',
+ g:(s,nx,nz,N,mx,k)=>`Column spacing <b>${s} m</b>. The grid has ${nx} × ${nz} = <b>${N} columns</b> and the longest beam spans <b>${mx} m</b>. The rooms stay where they were, so <b>${k} columns</b> stand in the middle of rooms (tinted). A short spacing means many columns but slim beams; a long spacing means fewer columns but larger spans and deeper beams.`,
+ gs:(s,nx,nz,N,mx,a0,a1)=>`Column spacing <b>${s} m</b>. The grid has ${nx} × ${nz} = <b>${N} columns</b> and the longest beam spans <b>${mx} m</b>. Walls are pulled onto the grid, so no column stands in a room; in return the living room goes from ${a0} m² to <b>${a1} m²</b>. The coarser the module, the more the rooms must give way to the grid.`,
+ t:(N,ng,cols,wd,dp,ar,add)=>`A house of <b>${ng} bays and two end bays</b>: ${N} cross frames, <b>${cols} columns</b>, ${wd} m wide, ${dp} m deep, ${ar} m² of floor. To make it bigger, add one bay: ${add} m more width, and the old frames stay as they are. The bay is the counting unit of the house.`,
+ note:'An illustrative building, not a real one. Room, bay and end-bay sizes are examples; real traditional houses have no fixed measurements.'}}[lang];
+
+const W=12,D=9,CH=3,BH=.4;
+const ROOMS=[['lv',[0,0,6.5,5.5]],['kt',[6.5,0,12,5.5]],['b1',[0,5.5,5.8,9]],['b2',[5.8,5.5,12,9]]];
+const S={mode:'grid',step:3,snap:false,gian:3,top:false};
+const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
+const v=new MC.View(cv,{center:[6,0.4,5.6],span:[23,17],yaw:-0.5,pitch:0.95});
+const f1=x=>fmt((+x).toFixed(1)),f0=x=>fmt(Math.round(x));
+const near=(a,x)=>a.reduce((b,y)=>Math.abs(y-x)<Math.abs(b-x)?y:b,a[0]);
+
+function lines(len,step){
+ const a=[0];for(let x=step;x<len-1e-6;x+=step)a.push(+x.toFixed(3));
+ if(a.length>1&&len-a[a.length-1]<.4*step)a.pop();
+ a.push(len);return a;
+}
+function gridData(){
+ const xs=lines(W,S.step),zs=lines(D,S.step);
+ const gaps=[...xs.slice(1).map((x,i)=>x-xs[i]),...zs.slice(1).map((z,i)=>z-zs[i])];
+ const mx=Math.max(...gaps);
+ const map=S.snap?{x:c=>near(xs,c),z:c=>near(zs,c)}:{x:c=>c,z:c=>c};
+ const rooms=ROOMS.map(r=>[r[0],r[1].map((c,i)=>i%2===0?map.x(c):map.z(c))]);
+ const cols=[];let bad=0;
+ xs.forEach(x=>zs.forEach(z=>{
+  const peri=x===0||x===W||z===0||z===D;let inside=false;
+  if(!peri)rooms.forEach(r=>{const b=r[1];if(x>b[0]+.25&&x<b[2]-.25&&z>b[1]+.25&&z<b[3]-.25)inside=true});
+  if(inside)bad++;cols.push([x,z,inside]);
+ }));
+ return{xs,zs,mx,rooms,cols,bad};
+}
+function tradData(){
+ const N=S.gian,ch=2.4,dz=[0,2.4,4.8,7.2];
+ const bays=[];for(let i=0;i<N;i++)bays.push(3.3);
+ const w=[ch,...bays,ch],xs=[0];w.forEach(a=>xs.push(+(xs[xs.length-1]+a).toFixed(3)));
+ return{xs,zs:dz,wd:xs[xs.length-1],dp:7.2,w};
+}
+function box(x0,y0,z0,x1,y1,z1,o){v.box(x0,y0,z0,x1,y1,z1,o||{})}
+function beamX(x0,x1,y0,y1,z,t,o){const n=Math.max(1,Math.ceil((x1-x0)/2.5));for(let i=0;i<n;i++)box(x0+(x1-x0)*i/n,y0,z-t/2,x0+(x1-x0)*(i+1)/n,y1,z+t/2,o)}
+function beamZ(z0,z1,y0,y1,x,t,o){const n=Math.max(1,Math.ceil((z1-z0)/2.5));for(let i=0;i<n;i++)box(x-t/2,y0,z0+(z1-z0)*i/n,x+t/2,y1,z0+(z1-z0)*(i+1)/n,o)}
+function draw(){
+ if(!v.W)return;
+ v.begin();const C=v.C;
+ for(let x=-2;x<=14;x++)v.line([[x,0,-2],[x,0,11]],C.lin,.6,null,.2);
+ for(let z=-2;z<=11;z++)v.line([[-2,0,z],[14,0,z]],C.lin,.6,null,.2);
+ if(S.mode==='grid')drawGrid();else drawTrad();
+ readout();
+}
+function drawGrid(){
+ const C=v.C,g=gridData();
+ box(-.1,-.15,-.1,W+.1,0,D+.1,{bias:-500});
+ // tường: biên và vách phòng
+ const ws=new Set();const add=(a,b,c,d)=>ws.add([a,b,c,d].map(x=>+x.toFixed(2)).join(','));
+ add(0,0,W,0);add(0,D,W,D);add(0,0,0,D);add(W,0,W,D);
+ g.rooms.forEach(r=>{const b=r[1];add(b[0],b[1],b[2],b[1]);add(b[0],b[3],b[2],b[3]);add(b[0],b[1],b[0],b[3]);add(b[2],b[1],b[2],b[3])});
+ ws.forEach(s=>{const [x0,z0,x1,z1]=s.split(',').map(Number);
+  if(z0===z1){const n=Math.max(1,Math.ceil((x1-x0)/2.5));for(let i=0;i<n;i++)box(x0+(x1-x0)*i/n,0,z0-.06,x0+(x1-x0)*(i+1)/n,1.2,z0+.06,{alpha:.7})}
+  else{const n=Math.max(1,Math.ceil((z1-z0)/2.5));for(let i=0;i<n;i++)box(x0-.06,0,z0+(z1-z0)*i/n,x0+.06,1.2,z0+(z1-z0)*(i+1)/n,{alpha:.7})}});
+ // dầm
+ g.zs.forEach(z=>beamX(0,W,CH,CH+BH,z,.2));
+ g.xs.forEach(x=>beamZ(0,D,CH,CH+BH,x,.2));
+ g.cols.forEach(c=>box(c[0]-.15,0,c[1]-.15,c[0]+.15,CH,c[1]+.15,c[2]?{cutTop:true,cutFront:true,cutRight:true,bias:50}:{bias:50}));
+ v.flush();
+ // tên phòng + diện tích, đặt trên sàn
+ if(v.pitch>.55)g.rooms.forEach(r=>{const b=r[1],cx=(b[0]+b[2])/2,cz=(b[1]+b[3])/2,ar=(b[2]-b[0])*(b[3]-b[1]);
+  v.label3(T.rooms[r[0]],cx,.02,cz-.15,C.mut,'center',12,600);v.label3(f1(ar)+' m²',cx,.02,cz+.45,C.mut,'center',11.5,400)});
+ // nhịp
+ g.xs.slice(1).forEach((x,i)=>{const a=g.xs[i];v.line([[a,0,D+.9],[x,0,D+.9]],C.mut,1,null,.9);v.line([[a,0,D+.7],[a,0,D+1.1]],C.mut,1,null,.9);v.label3(f1(x-a),(a+x)/2,.02,D+1.6,C.ink,'center',12,600)});
+ v.line([[W,0,D+.7],[W,0,D+1.1]],C.mut,1,null,.9);
+ g.zs.slice(1).forEach((z,i)=>{const a=g.zs[i];v.line([[-.9,0,a],[-.9,0,z]],C.mut,1,null,.9);v.label3(f1(z-a),-1.3,.02,(a+z)/2+.15,C.ink,'right',12,600)});
+ v.person(13.6,3,1.7,T.person);v.scalebar(-2.2,D+1.9,2,T.bar);
+}
+function drawTrad(){
+ const C=v.C,t=tradData(),h=3.4,xo=(W-t.wd)/2-0;
+ const X=x=>x-t.wd/2+6;
+ box(X(-.4),-.15,-.4,X(t.wd+.4),0,t.dp+.4,{bias:-500});
+ t.xs.forEach(x=>t.zs.forEach(z=>box(X(x)-.1,0,z-.1,X(x)+.1,h,z+.1,{bias:50})));
+ t.zs.forEach(z=>beamX(X(0),X(t.wd),h,h+.2,z,.15,{bias:60}));
+ t.xs.forEach(x=>beamZ(0,t.dp,h,h+.2,X(x),.15,{bias:60}));
+ v.flush();
+ // mái hai dốc (mờ)
+ const rh=h+2,ov=.8,x0=X(0)-ov,x1=X(t.wd)+ov,zm=t.dp/2;
+ v.poly([[x0,h,-ov],[x1,h,-ov],[x1,rh,zm],[x0,rh,zm]],C.ink,.07,C.mut,1);
+ v.poly([[x0,h,t.dp+ov],[x1,h,t.dp+ov],[x1,rh,zm],[x0,rh,zm]],C.ink,.07,C.mut,1);
+ v.line([[x0,rh,zm],[x1,rh,zm]],C.mut,1.6);
+ // tên gian và nhịp
+ const lab=[];t.w.forEach((w,i)=>{const a=t.xs[i],b=t.xs[i+1],isCh=i===0||i===t.w.length-1;lab.push([isCh?T.chai:T.gian,(a+b)/2,f1(w),isCh])});
+ lab.forEach((l,i)=>{const o=(i%2)*1.5;v.label3(l[0],X(l[1]),.02,t.dp+1.0+o,l[3]?C.acc:C.mut,'center',12,600);v.label3(l[2]+' m',X(l[1]),.02,t.dp+1.6+o,C.ink,'center',12,600)});
+ t.xs.slice(1).forEach((x,i)=>{const a=t.xs[i];v.line([[X(a),0,t.dp+.5],[X(x),0,t.dp+.5]],C.mut,1,null,.9)});
+ v.person(X(t.wd)+2,3,1.7,T.person);v.scalebar(-2.2,D+1.9,2,T.bar);
+}
+function readout(){
+ let m;
+ if(S.mode==='grid'){const g=gridData(),nx=g.xs.length,nz=g.zs.length,N=nx*nz;
+  if(!S.snap)m=T.g(f1(S.step),nx,nz,N,f1(g.mx),g.bad);
+  else{const r=ROOMS[0][1],a0=(r[2]-r[0])*(r[3]-r[1]),b=g.rooms[0][1],a1=(b[2]-b[0])*(b[3]-b[1]);m=T.gs(f1(S.step),nx,nz,N,f1(g.mx),f1(a0),f1(a1))}}
+ else{const t=tradData(),ng=S.gian,add=(()=>{const g=S.gian;S.gian=g+1;const w=tradData().wd;S.gian=g;return w-t.wd})();
+  m=T.t(t.xs.length,ng,t.xs.length*4,f1(t.wd),f1(t.dp),f1(t.wd*t.dp),f1(add))}
+ $('read').innerHTML=m+' <span class="note">'+T.note+'</span>';
+}
+const btns=[];
+const setMode=m=>{S.mode=m;v.span=m==='grid'?[23,17]:[31,19];v.center=m==='grid'?[6,0.4,5.6]:[6,1.2,4.6];v.size();opts.style.display=m==='grid'?'':'none';sStep.el.parentNode.style.display=m==='grid'?'':'none';sG.el.parentNode.style.display=m==='grid'?'none':'';refresh()};
+const setTop=t=>{S.top=t;if(t){v.yaw=0;v.pitch=Math.PI/2}else{v.yaw=v.home.yaw;v.pitch=v.home.pitch}refresh()};
+btns.push(MC.btn($('views'),T.bGrid,()=>setMode('grid'),()=>S.mode==='grid'));
+btns.push(MC.btn($('views'),T.bTrad,()=>setMode('trad'),()=>S.mode==='trad'));
+btns.push(MC.btn($('views'),T.b3d,()=>setTop(false),()=>!S.top));
+btns.push(MC.btn($('views'),T.bTop,()=>setTop(true),()=>S.top));
+const opts=$('opts');
+btns.push(MC.btn(opts,T.oKeep,()=>{S.snap=false;refresh()},()=>!S.snap));
+btns.push(MC.btn(opts,T.oSnap,()=>{S.snap=true;refresh()},()=>S.snap));
+const sStep=MC.slider($('sliders'),T.sStep,3,7.2,3,.6,x=>{S.step=+x.toFixed(1);refresh()},' m',x=>f1(x));
+const sG=MC.slider($('sliders'),T.sGian,1,5,3,1,x=>{S.gian=x;refresh()},'',x=>fmt(x));
+function refresh(){MC.pressed(btns);draw()}
+{const q=new URLSearchParams(location.search),m=q.get('mode');
+ if(q.get('step'))S.step=+q.get('step');if(q.get('gian'))S.gian=+q.get('gian');
+ if(q.get('snap')==='1')S.snap=true;
+ sStep.set(S.step);sG.set(S.gian);
+ if(m==='trad'||m==='top'&&q.get('t')==='trad'){S.mode='trad'}
+ setMode(S.mode);
+ if(m==='top'||q.get('top')==='1')setTop(true);
+ if(q.get('yaw')){v.yaw=+q.get('yaw');v.pitch=+(q.get('pitch')||.95);refresh()}}
+v.onsize=draw;v.bindDrag(refresh);
+matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',draw);
+v.size();refresh();
+})();
+</script>
+</body>
+</html>
