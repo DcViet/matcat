@@ -31,6 +31,8 @@ export interface DuAn {
   challenges: Chu[];
   solutions: Chu[];
   cover: string;
+  // Ảnh mở đầu trang dự án, nếu muốn khác ảnh bìa ở trang danh sách.
+  anhDau?: string;
   gallery: string[];
   // Ảnh phụ: hiện nhỏ ở cuối trang, bên dưới các ảnh chính.
   phu?: string[];

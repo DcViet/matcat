@@ -1,16 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { CHE_DO, DU_AN, NHOM_LOC, nhomCua, kichThuoc } from '../lib/portfolio';
+import { CHE_DO, DU_AN, NHOM_LOC, nhomCua } from '../lib/portfolio';
 import { duong, duongNgon } from '../lib/khu';
 import type { Lang } from '../lib/i18n';
 import '../styles/portfolio.css';
 
 interface Props {
   lang: Lang;
-  slug?: string;
 }
 
-const { lang, slug } = Astro.props;
+const { lang } = Astro.props;
 const T = {
   vi: {
     ten: 'Portfolio',
@@ -20,31 +19,9 @@ const T = {
     hienThi: (n: number, tong: number) => (n === tong ? `${n} dự án` : `${n} / ${tong} dự án`),
     loc: 'Lọc theo loại hình',
     tatCa: 'Tất cả',
-    quayLai: 'Tất cả dự án',
-    loai: 'Loại hình',
-    diaDiem: 'Địa điểm',
-    tinhTrang: 'Tình trạng',
     hoanThanh: 'Đã hoàn thành',
     thietKe: 'Hoàn thành thiết kế',
-    yTuong: 'Ý tưởng',
-    yeuCau: 'Đề bài',
-    thachGiai: 'Chỗ khó và cách giải',
-    thach: 'Chỗ khó',
-    giaiPhap: 'Cách giải',
-    thuVien: 'Hình ảnh',
-    themAnh: 'Thêm hình ảnh',
-    quyTrinh: 'Quy trình thiết kế',
     cachLam: 'Quy trình làm việc →',
-    anhDienHoa: 'ảnh diễn họa',
-    tiepTheo: 'Dự án tiếp theo',
-    truocDo: 'Dự án trước',
-    cuon: 'Cuộn xuống',
-    muc: 'Các phần của dự án',
-    xemAnh: 'Xem ảnh lớn',
-    dong: 'Đóng',
-    anhTruoc: 'Ảnh trước',
-    anhSau: 'Ảnh sau',
-    lenDau: 'Lên đầu trang',
   },
   en: {
     ten: 'Portfolio',
@@ -54,327 +31,76 @@ const T = {
     hienThi: (n: number, tong: number) => `Showing ${n} of ${tong} projects`,
     loc: 'Filter by type',
     tatCa: 'All',
-    quayLai: 'All projects',
-    loai: 'Type',
-    diaDiem: 'Location',
-    tinhTrang: 'Status',
     hoanThanh: 'Completed',
     thietKe: 'Design completed',
-    yTuong: 'Concept',
-    yeuCau: 'Brief',
-    thachGiai: 'Challenges / Solutions',
-    thach: 'Challenge',
-    giaiPhap: 'Solution',
-    thuVien: 'Images',
-    themAnh: 'More images',
-    quyTrinh: 'Design process',
     cachLam: 'How we work →',
-    anhDienHoa: 'renderings',
-    tiepTheo: 'Next project',
-    truocDo: 'Previous project',
-    cuon: 'Scroll down',
-    muc: 'Project sections',
-    xemAnh: 'View larger image',
-    dong: 'Close',
-    anhTruoc: 'Previous image',
-    anhSau: 'Next image',
-    lenDau: 'Back to top',
   },
 }[lang];
 
-const idx = slug ? DU_AN.findIndex((d) => d.slug === slug) : -1;
-const du = idx >= 0 ? DU_AN[idx] : undefined;
-const tiep = du ? DU_AN[(idx + 1) % DU_AN.length] : undefined;
-const truoc = du ? DU_AN[(idx - 1 + DU_AN.length) % DU_AN.length] : undefined;
 const noindex = CHE_DO !== 'hien';
 const gocPf = duongNgon(lang, '/portfolio/');
 const tinhTrang = (s: string) => (s === 'completed' ? T.hoanThanh : T.thietKe);
-const dd = (n: number) => String(n).padStart(2, '0');
-const coQt = !!du?.quyTrinh?.length;
-const coPhu = !!du?.phu?.length;
-const soQt = coQt ? 3 : 0;
-const soTv = coQt ? 4 : 3;
-const soPhu = soTv + 1;
-const diaDiem = du ? [du.location[lang], du.country[lang]].filter(Boolean).join(', ') : '';
-
-// Kích thước thật của từng ảnh trong dự án, để giữ chỗ trước khi ảnh tải xong.
-const cacAnh = du ? [...du.gallery, ...(du.phu ?? []), ...(du.quyTrinh ?? []).flatMap((b) => b.anh)] : [];
-const kt: Record<string, { w: number; h: number } | null> = {};
-for (const a of cacAnh) kt[a] = await kichThuoc(a);
-const wh = (a: string) => (kt[a] ? { width: kt[a]!.w, height: kt[a]!.h } : {});
-
-const mucDieuHuong = du
-  ? [
-      { id: 'y-tuong', ten: T.yTuong },
-      { id: 'cho-kho', ten: T.thach },
-      ...(coQt ? [{ id: 'quy-trinh', ten: T.quyTrinh }] : []),
-      { id: 'hinh-anh', ten: T.thuVien },
-      ...(coPhu ? [{ id: 'them-anh', ten: T.themAnh }] : []),
-    ]
-  : [];
 const demNhom = (ma: string) => DU_AN.filter((d) => nhomCua(d.slug) === ma).length;
 ---
 
-{
-  du && tiep && truoc ? (
-    <Base lang={lang} title={`${du.title[lang]} · ${T.ten}`} description={du.summary[lang]} image={du.cover} noindex={noindex} fontThem>
-      <article
-        class="pf"
-        data-lb-dong={T.dong}
-        data-lb-truoc={T.anhTruoc}
-        data-lb-sau={T.anhSau}
-        data-lb-nhan={T.xemAnh}
-      >
-        <header class="pf-hero" id="dau-trang-du-an">
-          <img src={duong(du.cover)} alt="" fetchpriority="high" decoding="async" />
-          <div class="pf-hero-lop" />
-          <div class="pf-wrap pf-hero-khung">
-            <div class="pf-hero-tren pf-mono">
-              <a href={gocPf}>← {T.quayLai}</a>
-              <span>{du.so}</span>
-            </div>
-            <div class="pf-hero-duoi">
-              <p class="pf-mono pf-hero-loai">
-                {du.typology[lang]} · {tinhTrang(du.status)}
-              </p>
-              <h1 class="pf-disp pf-hero-ten">{du.title[lang]}</h1>
-              <p class="pf-lead pf-hero-lead">{du.summary[lang]}</p>
-              <a class="pf-mono pf-cuon" href="#y-tuong">
-                {T.cuon} <span aria-hidden="true">↓</span>
-              </a>
-            </div>
-          </div>
-        </header>
-
-        <nav class="pf-nav" aria-label={T.muc}>
-          <div class="pf-wrap pf-nav-trong">
-            <ul class="pf-nav-ds pf-mono">
-              {mucDieuHuong.map((m, i) => (
-                <li>
-                  <a href={`#${m.id}`} data-muc={m.id}>
-                    <span aria-hidden="true">{dd(i + 1)}</span> {m.ten}
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <a class="pf-nav-lenxuong pf-mono" href="#dau-trang-du-an">
-              {T.lenDau} <span aria-hidden="true">↑</span>
-            </a>
-          </div>
-          <div class="pf-nav-tien" aria-hidden="true">
-            <i />
-          </div>
-        </nav>
-
-        <section class="pf-muc" id="y-tuong">
-          <div class="pf-wrap pf-y-tuong">
-            <aside class="pf-ben">
-              <dl class="pf-thong-so">
-                <dt class="pf-mono">{T.loai}</dt>
-                <dd>{du.typology[lang]}</dd>
-                {diaDiem && (
-                  <>
-                    <dt class="pf-mono">{T.diaDiem}</dt>
-                    <dd>{diaDiem}</dd>
-                  </>
-                )}
-                <dt class="pf-mono">{T.tinhTrang}</dt>
-                <dd>{tinhTrang(du.status)}</dd>
-                <dt class="pf-mono">&nbsp;</dt>
-                <dd class="pf-mono"><a class="pf-lien-ket-nho" href={`${gocPf}quy-trinh/`}>{T.cachLam}</a></dd>
-              </dl>
-            </aside>
-            <div class="pf-chinh">
-              <p class="pf-mono pf-nhan-muc">01 — {T.yTuong}</p>
-              <p class="pf-disp pf-y-chinh pf-rv">{du.concept[lang]}</p>
-              <div class="pf-yeu-cau pf-rv">
-                <h2 class="pf-mono">{T.yeuCau}</h2>
-                <p>{du.brief[lang]}</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="pf-muc pf-muc-nen" id="cho-kho">
-          <div class="pf-wrap">
-            <p class="pf-mono pf-nhan-muc">02 — {T.thachGiai}</p>
-            <div class="pf-cap">
-              {du.challenges.map((c, i) => (
-                <div class="pf-hang pf-rv">
-                  <span class="pf-disp pf-so-lon" aria-hidden="true">
-                    0{i + 1}
-                  </span>
-                  <div>
-                    <h3 class="pf-mono">{T.thach}</h3>
-                    <p>{c[lang]}</p>
-                  </div>
-                  <div>
-                    <h3 class="pf-mono pf-do">{T.giaiPhap}</h3>
-                    <p>{du.solutions[i]?.[lang]}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {
-          coQt && (
-            <section class="pf-muc pf-muc-nen" id="quy-trinh">
-              <div class="pf-wrap">
-                <p class="pf-mono pf-nhan-muc">{dd(soQt)} — {T.quyTrinh}</p>
-                <ol class="pf-qt">
-                  {du.quyTrinh!.map((b, i) => (
-                    <li class="pf-qt-buoc pf-rv">
-                      <div class="pf-qt-dau">
-                        <span class="pf-disp pf-qt-so" aria-hidden="true">{dd(i + 1)}</span>
-                        <h3 class="pf-mono">{b.ten[lang]}</h3>
-                      </div>
-                      <div class={b.banVe ? 'pf-qt-anh pf-qt-ban-ve' : 'pf-qt-anh'}>
-                        {b.anh.map((g, k) => (
-                          <a href={duong(g)} data-lb data-lb-cap={`${b.ten[lang]} ${k + 1}/${b.anh.length}`} aria-label={`${T.xemAnh}: ${b.ten[lang]} ${k + 1}/${b.anh.length}`}>
-                            <img
-                              src={duong(g)}
-                              alt={`${du.title[lang]}, ${b.ten[lang]} ${k + 1}/${b.anh.length}`}
-                              loading="lazy"
-                              decoding="async"
-                              {...wh(g)}
-                            />
-                          </a>
-                        ))}
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            </section>
-          )
-        }
-
-        <section class="pf-muc" id="hinh-anh">
-          <div class="pf-wrap">
-            <p class="pf-mono pf-nhan-muc">
-              {dd(soTv)} — {T.thuVien}{du.imageKind === 'render' ? ` · ${T.anhDienHoa}` : ''}
-            </p>
-            <div class="pf-tv">
-              {du.gallery.map((g, i) => (
-                <figure class={i % 3 === 0 ? 'pf-tv-rong pf-rv' : 'pf-rv'}>
-                  <a href={duong(g)} class="pf-zoom" data-lb data-lb-cap={`${dd(i + 1)} / ${dd(du.gallery.length)}`} aria-label={`${T.xemAnh} ${i + 1}/${du.gallery.length}`}>
-                    <img
-                      src={duong(g)}
-                      alt={`${du.title[lang]}, ${i + 1}/${du.gallery.length}`}
-                      loading={i === 0 ? 'eager' : 'lazy'}
-                      decoding="async"
-                      {...wh(g)}
-                    />
-                  </a>
-                  <figcaption class="pf-mono">
-                    {dd(i + 1)} / {dd(du.gallery.length)}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {
-          coPhu && (
-            <section class="pf-muc pf-phu" id="them-anh">
-              <div class="pf-wrap">
-                <p class="pf-mono pf-nhan-muc">{dd(soPhu)} — {T.themAnh}</p>
-                <div class="pf-luoi-phu">
-                  {du.phu!.map((g, i) => (
-                    <a href={duong(g)} data-lb data-lb-cap={`${T.themAnh} ${i + 1}/${du.phu!.length}`} class="pf-rv" aria-label={`${T.xemAnh}: ${T.themAnh} ${i + 1}/${du.phu!.length}`}>
-                      <img
-                        src={duong(g)}
-                        alt={`${du.title[lang]}, ${T.themAnh} ${i + 1}/${du.phu!.length}`}
-                        loading="lazy"
-                        decoding="async"
-                        {...wh(g)}
-                      />
-                    </a>
-                  ))}
-                </div>
-              </div>
-            </section>
-          )
-        }
-
-        <div class="pf-wrap pf-truoc-khung">
-          <a class="pf-truoc pf-mono" href={`${gocPf}${truoc.slug}/`}>
-            <span aria-hidden="true">←</span> {T.truocDo}: {truoc.title[lang]}
-          </a>
-        </div>
-
-        <a class="pf-tiep" href={`${gocPf}${tiep.slug}/`}>
-          <div class="pf-wrap">
-            <p class="pf-mono">{T.tiepTheo} → {tiep.so}</p>
-            <p class="pf-disp pf-tiep-ten">{tiep.title[lang]}</p>
-          </div>
-        </a>
-      </article>
-    </Base>
-  ) : (
-    <Base lang={lang} title={T.ten} description={T.mota} noindex={noindex} fontThem>
-      <div class="pf" data-tong={DU_AN.length}>
-        <section class="pf-wrap pf-dau-trang">
-          <p class="pf-mono pf-nhan-muc pf-nhan-gach">
-            <span class="pf-do">⌀</span>
-            <i />
-            {T.ten}
+<Base lang={lang} title={T.ten} description={T.mota} noindex={noindex} fontThem>
+  <div class="pf" data-tong={DU_AN.length}>
+    <section class="pf-wrap pf-dau-trang">
+      <p class="pf-mono pf-nhan-muc pf-nhan-gach">
+        <span class="pf-do">⌀</span>
+        <i />
+        {T.ten}
+      </p>
+      <div class="pf-dau-luoi">
+        <h1 class="pf-disp pf-tieu-de">{T.tieuDe}</h1>
+        <div>
+          <p class="pf-lead pf-lead-mot-dong">{T.dan}</p>
+          <p class="pf-mono pf-lien-ket">
+            <a href={`${gocPf}quy-trinh/`}>{T.cachLam}</a>
           </p>
-          <div class="pf-dau-luoi">
-            <h1 class="pf-disp pf-tieu-de">{T.tieuDe}</h1>
-            <div>
-              <p class="pf-lead pf-lead-mot-dong">{T.dan}</p>
-              <p class="pf-mono pf-lien-ket">
-                <a href={`${gocPf}quy-trinh/`}>{T.cachLam}</a>
-              </p>
-            </div>
-          </div>
-        </section>
-        <div class="pf-ke" />
-        <section class="pf-wrap pf-ds">
-          <div class="pf-thanh-loc">
-            <div class="pf-loc" role="group" aria-label={T.loc} hidden>
-              <button type="button" class="pf-chip pf-mono" data-nhom="all" aria-pressed="true">
-                {T.tatCa} <span>{DU_AN.length}</span>
-              </button>
-              {NHOM_LOC.map((n) => (
-                <button type="button" class="pf-chip pf-mono" data-nhom={n.ma} aria-pressed="false">
-                  {n[lang]} <span>{demNhom(n.ma)}</span>
-                </button>
-              ))}
-            </div>
-            <p class="pf-mono pf-dem" id="pf-dem" role="status" aria-live="polite">
-              {T.hienThi(DU_AN.length, DU_AN.length)}
-            </p>
-          </div>
-          <ul class="pf-luoi" id="pf-luoi">
-            {DU_AN.map((d) => (
-              <li class="pf-rv" data-nhom={nhomCua(d.slug)}>
-                <a class="pf-the" href={`${gocPf}${d.slug}/`}>
-                  <div class="pf-the-dau pf-mono">
-                    <span>
-                      <b class="pf-do">{d.so}</b> — {tinhTrang(d.status)}
-                    </span>
-                    <span>{d.typology[lang]}</span>
-                  </div>
-                  <div class="pf-the-anh">
-                    <img src={duong(d.cover)} alt="" loading="lazy" decoding="async" width="1200" height="900" />
-                  </div>
-                  <h2 class="pf-disp pf-the-ten">{d.title[lang]}</h2>
-                  <p class="pf-the-tomtat">{d.summary[lang]}</p>
-                  <span class="pf-the-xem pf-mono" aria-hidden="true">{lang === 'vi' ? 'Xem dự án' : 'View project'} →</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
+        </div>
       </div>
-    </Base>
-  )
-}
+    </section>
+    <div class="pf-ke" />
+    <section class="pf-wrap pf-ds">
+      <div class="pf-thanh-loc">
+        <div class="pf-loc" role="group" aria-label={T.loc} hidden>
+          <button type="button" class="pf-chip pf-mono" data-nhom="all" aria-pressed="true">
+            {T.tatCa} <span>{DU_AN.length}</span>
+          </button>
+          {NHOM_LOC.map((n) => (
+            <button type="button" class="pf-chip pf-mono" data-nhom={n.ma} aria-pressed="false">
+              {n[lang]} <span>{demNhom(n.ma)}</span>
+            </button>
+          ))}
+        </div>
+        <p class="pf-mono pf-dem" id="pf-dem" role="status" aria-live="polite">
+          {T.hienThi(DU_AN.length, DU_AN.length)}
+        </p>
+      </div>
+      <ul class="pf-luoi" id="pf-luoi">
+        {DU_AN.map((d) => (
+          <li class="pf-rv" data-nhom={nhomCua(d.slug)}>
+            <a class="pf-the" href={`${gocPf}${d.slug}/`}>
+              <div class="pf-the-dau pf-mono">
+                <span>
+                  <b class="pf-do">{d.so}</b> — {tinhTrang(d.status)}
+                </span>
+                <span>{d.typology[lang]}</span>
+              </div>
+              <div class="pf-the-anh">
+                <img src={duong(d.cover)} alt="" loading="lazy" decoding="async" width="1200" height="900" />
+              </div>
+              <h2 class="pf-disp pf-the-ten">{d.title[lang]}</h2>
+              <p class="pf-the-tomtat">{d.summary[lang]}</p>
+              <span class="pf-the-xem pf-mono" aria-hidden="true">{lang === 'vi' ? 'Xem dự án' : 'View project'} →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>
 
 <script>
   const giam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -431,149 +157,5 @@ const demNhom = (ma: string) => DU_AN.filter((d) => nhomCua(d.slug) === ma).leng
     cacChip.forEach((c) => c.addEventListener('click', () => loc(c.dataset.nhom!, true)));
     window.addEventListener('hashchange', () => loc(location.hash.slice(1) || 'all', false));
     if (location.hash.length > 1) loc(location.hash.slice(1), false);
-  }
-
-  /* 3. Trang dự án: mục lục dính, tô sáng phần đang đọc, thanh tiến độ. */
-  const thanhNav = document.querySelector<HTMLElement>('.pf-nav');
-  if (thanhNav) {
-    const lienKet = Array.from(thanhNav.querySelectorAll<HTMLAnchorElement>('a[data-muc]'));
-    const cacMuc = lienKet.map((a) => document.getElementById(a.dataset.muc!)).filter(Boolean) as HTMLElement[];
-    const tien = thanhNav.querySelector<HTMLElement>('.pf-nav-tien i');
-    const danhDau = () => {
-      // Phần đang đọc: phần cuối cùng có mép trên đã lên quá 40% chiều cao màn hình.
-      const moc = window.innerHeight * 0.4;
-      let dang: HTMLElement | null = null;
-      for (const m of cacMuc) if (m.getBoundingClientRect().top <= moc) dang = m;
-      const ds = thanhNav.querySelector<HTMLElement>('.pf-nav-ds');
-      for (const a of lienKet) {
-        if (dang && a.dataset.muc === dang.id) {
-          if (a.getAttribute('aria-current') !== 'true') {
-            a.setAttribute('aria-current', 'true');
-            // Trên màn hình hẹp, đưa mục đang đọc vào giữa thanh mục lục.
-            if (ds && ds.scrollWidth > ds.clientWidth) {
-              ds.scrollTo({ left: a.offsetLeft - (ds.clientWidth - a.offsetWidth) / 2, behavior: giam ? 'auto' : 'smooth' });
-            }
-          }
-        } else a.removeAttribute('aria-current');
-      }
-      const cao = document.documentElement.scrollHeight - window.innerHeight;
-      if (tien && cao > 0) tien.style.transform = `scaleX(${Math.min(1, Math.max(0, window.scrollY / cao))})`;
-    };
-    let cho = false;
-    window.addEventListener(
-      'scroll',
-      () => {
-        if (cho) return;
-        cho = true;
-        requestAnimationFrame(() => {
-          cho = false;
-          danhDau();
-        });
-      },
-      { passive: true },
-    );
-    window.addEventListener('resize', danhDau);
-    danhDau();
-  }
-
-  /* 4. Trang dự án: xem ảnh lớn (phím mũi tên, Esc, vuốt ngang, bấm nền để đóng). */
-  const cacAnhLon = Array.from(document.querySelectorAll<HTMLAnchorElement>('a[data-lb]'));
-  if (goc && cacAnhLon.length > 0) {
-    const hop = document.createElement('div');
-    hop.className = 'pf-lb';
-    hop.hidden = true;
-    hop.setAttribute('role', 'dialog');
-    hop.setAttribute('aria-modal', 'true');
-    hop.setAttribute('aria-label', goc.dataset.lbNhan || 'Image viewer');
-    hop.innerHTML = `
-      <button type="button" class="pf-lb-nut pf-lb-dong" aria-label="${goc.dataset.lbDong}"><span aria-hidden="true">✕</span></button>
-      <button type="button" class="pf-lb-nut pf-lb-truoc" aria-label="${goc.dataset.lbTruoc}"><span aria-hidden="true">←</span></button>
-      <figure class="pf-lb-khung"><img alt="" /><figcaption class="pf-mono"></figcaption></figure>
-      <button type="button" class="pf-lb-nut pf-lb-sau" aria-label="${goc.dataset.lbSau}"><span aria-hidden="true">→</span></button>`;
-    document.body.appendChild(hop);
-    const anh = hop.querySelector<HTMLImageElement>('img')!;
-    const chuThich = hop.querySelector<HTMLElement>('figcaption')!;
-    const nutDong = hop.querySelector<HTMLButtonElement>('.pf-lb-dong')!;
-    const nutTruoc = hop.querySelector<HTMLButtonElement>('.pf-lb-truoc')!;
-    const nutSau = hop.querySelector<HTMLButtonElement>('.pf-lb-sau')!;
-    let vt = 0;
-    let nguoiMo: HTMLElement | null = null;
-    const dd = (n: number) => String(n).padStart(2, '0');
-
-    const hien = (i: number) => {
-      vt = (i + cacAnhLon.length) % cacAnhLon.length;
-      const a = cacAnhLon[vt];
-      const nho = a.querySelector('img');
-      anh.classList.remove('pf-lb-xong');
-      anh.onload = () => anh.classList.add('pf-lb-xong');
-      anh.src = a.href;
-      anh.alt = nho?.alt || '';
-      chuThich.textContent = `${dd(vt + 1)} / ${dd(cacAnhLon.length)}${a.dataset.lbCap ? ' · ' + a.dataset.lbCap : ''}`;
-      // Tải trước ảnh kế bên để lật nhanh.
-      for (const k of [vt + 1, vt - 1]) {
-        const b = cacAnhLon[(k + cacAnhLon.length) % cacAnhLon.length];
-        new Image().src = b.href;
-      }
-    };
-    const mo = (i: number, tu: HTMLElement) => {
-      nguoiMo = tu;
-      hien(i);
-      hop.hidden = false;
-      document.documentElement.classList.add('pf-khoa-cuon');
-      nutDong.focus();
-    };
-    const dong = () => {
-      hop.hidden = true;
-      document.documentElement.classList.remove('pf-khoa-cuon');
-      anh.removeAttribute('src');
-      nguoiMo?.focus({ preventScroll: true });
-    };
-
-    cacAnhLon.forEach((a, i) =>
-      a.addEventListener('click', (e) => {
-        // Giữ nguyên hành vi mở tab mới khi người đọc bấm kèm Ctrl, Cmd, Shift hoặc chuột giữa.
-        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return;
-        e.preventDefault();
-        mo(i, a);
-      }),
-    );
-    nutDong.addEventListener('click', dong);
-    nutTruoc.addEventListener('click', () => hien(vt - 1));
-    nutSau.addEventListener('click', () => hien(vt + 1));
-    hop.addEventListener('click', (e) => {
-      const t = e.target as HTMLElement;
-      if (t === hop || t.classList.contains('pf-lb-khung')) dong();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (hop.hidden) return;
-      if (e.key === 'Escape') dong();
-      else if (e.key === 'ArrowLeft') hien(vt - 1);
-      else if (e.key === 'ArrowRight') hien(vt + 1);
-      else if (e.key === 'Tab') {
-        // Giữ con trỏ bàn phím trong hộp ảnh.
-        const cacNut = [nutDong, nutTruoc, nutSau];
-        const dau = cacNut[0];
-        const cuoi = cacNut[cacNut.length - 1];
-        if (e.shiftKey && document.activeElement === dau) {
-          e.preventDefault();
-          cuoi.focus();
-        } else if (!e.shiftKey && document.activeElement === cuoi) {
-          e.preventDefault();
-          dau.focus();
-        }
-      }
-    });
-    let x0 = 0;
-    let y0 = 0;
-    hop.addEventListener('touchstart', (e) => {
-      x0 = e.changedTouches[0].clientX;
-      y0 = e.changedTouches[0].clientY;
-    }, { passive: true });
-    hop.addEventListener('touchend', (e) => {
-      const dx = e.changedTouches[0].clientX - x0;
-      const dy = e.changedTouches[0].clientY - y0;
-      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) hien(vt + (dx < 0 ? 1 : -1));
-      else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.5) dong();
-    }, { passive: true });
   }
 </script>

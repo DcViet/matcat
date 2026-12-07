@@ -1,5 +1,6 @@
 ---
 import TrangPortfolio from '../../components/TrangPortfolio.astro';
+import TrangDuAn from '../../components/TrangDuAn.astro';
 import TrangQuyTrinh from '../../components/TrangQuyTrinh.astro';
 import { CO_PORTFOLIO, DU_AN } from '../../lib/portfolio';
 
@@ -12,4 +13,4 @@ export function getStaticPaths() {
 const { slug } = Astro.params;
 ---
 
-{slug === 'quy-trinh' ? <TrangQuyTrinh lang="vi" /> : <TrangPortfolio lang="vi" slug={slug} />}
+{slug === 'quy-trinh' ? <TrangQuyTrinh lang="vi" /> : slug ? <TrangDuAn lang="vi" slug={slug} /> : <TrangPortfolio lang="vi" />}

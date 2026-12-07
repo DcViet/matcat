@@ -1,0 +1,357 @@
+---
+// Trang một dự án: ảnh mở đầu chia đôi màn hình, cột chữ hẹp cạnh mặt bằng, lưới ảnh to nhỏ theo hàng.
+import Base from '../layouts/Base.astro';
+import { CHE_DO, DU_AN, kichThuoc } from '../lib/portfolio';
+import { duong, duongNgon } from '../lib/khu';
+import type { Lang } from '../lib/i18n';
+import '../styles/portfolio.css';
+
+interface Props {
+  lang: Lang;
+  slug: string;
+}
+
+const { lang, slug } = Astro.props;
+const T = {
+  vi: {
+    hoanThanh: 'Đã hoàn thành',
+    thietKe: 'Hoàn thành thiết kế',
+    dienHoa: 'Ảnh diễn họa',
+    cuon: 'Cuộn xuống',
+    quyTrinh: 'Quy trình thiết kế',
+    themAnh: 'Thêm hình ảnh',
+    cachLam: 'Quy trình làm việc',
+    quayLai: 'Trở lại các dự án',
+    truoc: 'Dự án trước',
+    tiep: 'Dự án tiếp theo',
+    xemAnh: 'Xem ảnh lớn',
+    dong: 'Đóng',
+    anhTruoc: 'Ảnh trước',
+    anhSau: 'Ảnh sau',
+  },
+  en: {
+    hoanThanh: 'Completed',
+    thietKe: 'Design completed',
+    dienHoa: 'Renderings',
+    cuon: 'Scroll',
+    quyTrinh: 'Design process',
+    themAnh: 'More images',
+    cachLam: 'How we work',
+    quayLai: 'Back to projects',
+    truoc: 'Previous project',
+    tiep: 'Next project',
+    xemAnh: 'View larger image',
+    dong: 'Close',
+    anhTruoc: 'Previous image',
+    anhSau: 'Next image',
+  },
+}[lang];
+
+const idx = DU_AN.findIndex((d) => d.slug === slug);
+const du = DU_AN[idx];
+const tiep = DU_AN[(idx + 1) % DU_AN.length];
+const truoc = DU_AN[(idx - 1 + DU_AN.length) % DU_AN.length];
+const gocPf = duongNgon(lang, '/portfolio/');
+const ten = du.title[lang];
+const diaDiem = [du.location[lang], du.country[lang]].filter(Boolean).join(', ');
+
+const anhDau = du.anhDau ?? du.cover;
+const buoc = du.quyTrinh ?? [];
+const matBang = buoc.find((b) => b.banVe && b.ten.vi === 'Mặt bằng')?.anh[0];
+
+// Ảnh chụp: phối cảnh và thi công đã có trong phần quy trình nên không lặp lại ở lưới ảnh chính.
+const trongQuyTrinh = new Set(du.imageKind === 'photo' ? buoc.filter((b) => b.ten.vi !== 'Hoàn thiện').flatMap((b) => b.anh) : []);
+const luoi = du.gallery.filter((a) => a !== anhDau && !trongQuyTrinh.has(a));
+const daHien = new Set([anhDau, matBang, ...luoi]);
+const cacBuoc = buoc.map((b) => ({ ...b, anh: b.anh.filter((a) => !daHien.has(a)) })).filter((b) => b.anh.length);
+const phu = (du.phu ?? []).filter((a) => a !== matBang);
+
+const kt: Record<string, { w: number; h: number }> = {};
+for (const a of [anhDau, ...(matBang ? [matBang] : []), ...luoi, ...phu, ...cacBuoc.flatMap((b) => b.anh)]) kt[a] = (await kichThuoc(a)) ?? { w: 4, h: 3 };
+const wh = (a: string) => ({ width: kt[a].w, height: kt[a].h });
+const tiLe = (a: string) => kt[a].w / kt[a].h;
+const tong = (h: string[]) => h.reduce((s, a) => s + tiLe(a), 0);
+
+// Xếp ảnh thành hàng theo đúng thứ tự. Trong một hàng các ảnh cao bằng nhau nên không ảnh nào bị cắt.
+// "Ngưỡng" đổi luân phiên để có hàng hai ảnh, hàng một ảnh lớn, hàng ba ảnh đứng.
+function xepHang(ds: string[], nguong: number[]) {
+  const hang: string[][] = [];
+  let h: string[] = [];
+  for (const a of ds) {
+    h.push(a);
+    if (tong(h) >= nguong[hang.length % nguong.length] || h.length === 4) {
+      hang.push(h);
+      h = [];
+    }
+  }
+  if (h.length) {
+    const cuoi = hang[hang.length - 1];
+    if (cuoi && tong(cuoi) + tong(h) <= 3.2) cuoi.push(...h);
+    else hang.push(h);
+  }
+  return hang;
+}
+const cacHang = xepHang(luoi, [1.6, 1.3, 1.9]);
+---
+
+<Base lang={lang} title={`${ten} · Portfolio`} description={du.summary[lang]} image={du.cover} noindex={CHE_DO !== 'hien'} fontThem>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet" />
+  <article class="pf da" data-lb-dong={T.dong} data-lb-truoc={T.anhTruoc} data-lb-sau={T.anhSau} data-lb-nhan={T.xemAnh}>
+    <header class="da-dau">
+      <div class="da-dau-anh"><img src={duong(anhDau)} alt={ten} {...wh(anhDau)} fetchpriority="high" /></div>
+      <div class="da-dau-chu">
+        <div>
+          <h1>{ten}</h1>
+          <p>{du.typology[lang]}</p>
+          {diaDiem && <p>{diaDiem}</p>}
+          <p>{du.status === 'completed' ? T.hoanThanh : T.thietKe}</p>
+          {du.imageKind === 'render' && <p>{T.dienHoa}</p>}
+        </div>
+        <a class="da-nhan da-gach" href="#cau-chuyen">{T.cuon}</a>
+      </div>
+    </header>
+
+    <section class:list={['da-ke', { 'da-ke-mot': !matBang }]} id="cau-chuyen">
+      {matBang && (
+        <figure class="da-mat-bang">
+          <a href={duong(matBang)} data-lb aria-label={T.xemAnh}><img src={duong(matBang)} alt={`${ten}: ${buoc.find((b) => b.anh[0] === matBang)!.ten[lang]}`} {...wh(matBang)} loading="lazy" /></a>
+          <figcaption class="da-nhan">{buoc.find((b) => b.anh[0] === matBang)!.ten[lang]}</figcaption>
+        </figure>
+      )}
+      <div class="da-van">
+        <p>{du.brief[lang]}</p>
+        <p>{du.concept[lang]}</p>
+        {du.challenges.map((c, i) => <p>{c[lang]} {du.solutions[i]?.[lang]}</p>)}
+      </div>
+    </section>
+
+    <section class="da-anh">
+      {cacHang.map((h) => (
+        <div class="da-hang" style={`--tong:${tong(h).toFixed(4)}`}>
+          {h.map((a) => (
+            <a href={duong(a)} data-lb aria-label={T.xemAnh} style={`--r:${tiLe(a).toFixed(4)}`}><img src={duong(a)} alt={ten} {...wh(a)} loading="lazy" decoding="async" /></a>
+          ))}
+        </div>
+      ))}
+    </section>
+
+    {cacBuoc.length > 0 && (
+      <section class="da-khoi">
+        <h2>{T.quyTrinh}</h2>
+        {cacBuoc.map((b) => (
+          <div class="da-buoc">
+            <h3 class="da-nhan">{b.ten[lang]}</h3>
+            <div class:list={[b.banVe ? 'da-ban-ve' : 'da-hang da-hang-nho']}>
+              {b.anh.map((a) => (
+                <a href={duong(a)} data-lb data-lb-cap={b.ten[lang]} aria-label={T.xemAnh} style={`--r:${tiLe(a).toFixed(4)}`}><img src={duong(a)} alt={`${ten}, ${b.ten[lang]}`} {...wh(a)} loading="lazy" decoding="async" /></a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+    )}
+
+    {phu.length > 0 && (
+      <section class="da-khoi">
+        <h2>{T.themAnh}</h2>
+        <div class="da-phu">
+          {phu.map((a) => (
+            <a href={duong(a)} data-lb data-lb-cap={T.themAnh} aria-label={T.xemAnh}><img src={duong(a)} alt={`${ten}, ${T.themAnh}`} {...wh(a)} loading="lazy" decoding="async" /></a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <nav class="da-cuoi">
+      <a class="da-ben" href={`${gocPf}${truoc.slug}/`}><span class="da-nhan">{T.truoc}</span><span>{truoc.title[lang]}</span></a>
+      <div class="da-giua">
+        <a class="da-nhan da-gach" href={gocPf}>{T.quayLai}</a>
+        <a class="da-nhan" href={`${gocPf}quy-trinh/`}>{T.cachLam}</a>
+      </div>
+      <a class="da-ben da-phai" href={`${gocPf}${tiep.slug}/`}><span class="da-nhan">{T.tiep}</span><span>{tiep.title[lang]}</span></a>
+    </nav>
+  </article>
+</Base>
+
+<script>
+  const giam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const goc = document.querySelector<HTMLElement>('.pf');
+
+  /* xem ảnh lớn (phím mũi tên, Esc, vuốt ngang, bấm nền để đóng). */
+  const cacAnhLon = Array.from(document.querySelectorAll<HTMLAnchorElement>('a[data-lb]'));
+  if (goc && cacAnhLon.length > 0) {
+    const hop = document.createElement('div');
+    hop.className = 'pf-lb';
+    hop.hidden = true;
+    hop.setAttribute('role', 'dialog');
+    hop.setAttribute('aria-modal', 'true');
+    hop.setAttribute('aria-label', goc.dataset.lbNhan || 'Image viewer');
+    hop.innerHTML = `
+      <button type="button" class="pf-lb-nut pf-lb-dong" aria-label="${goc.dataset.lbDong}"><span aria-hidden="true">✕</span></button>
+      <button type="button" class="pf-lb-nut pf-lb-truoc" aria-label="${goc.dataset.lbTruoc}"><span aria-hidden="true">←</span></button>
+      <figure class="pf-lb-khung"><img alt="" /><figcaption class="pf-mono"></figcaption></figure>
+      <button type="button" class="pf-lb-nut pf-lb-sau" aria-label="${goc.dataset.lbSau}"><span aria-hidden="true">→</span></button>`;
+    document.body.appendChild(hop);
+    const anh = hop.querySelector<HTMLImageElement>('img')!;
+    const chuThich = hop.querySelector<HTMLElement>('figcaption')!;
+    const nutDong = hop.querySelector<HTMLButtonElement>('.pf-lb-dong')!;
+    const nutTruoc = hop.querySelector<HTMLButtonElement>('.pf-lb-truoc')!;
+    const nutSau = hop.querySelector<HTMLButtonElement>('.pf-lb-sau')!;
+    let vt = 0;
+    let nguoiMo: HTMLElement | null = null;
+    const dd = (n: number) => String(n).padStart(2, '0');
+
+    const hien = (i: number) => {
+      vt = (i + cacAnhLon.length) % cacAnhLon.length;
+      const a = cacAnhLon[vt];
+      const nho = a.querySelector('img');
+      anh.classList.remove('pf-lb-xong');
+      anh.onload = () => anh.classList.add('pf-lb-xong');
+      anh.src = a.href;
+      anh.alt = nho?.alt || '';
+      chuThich.textContent = `${dd(vt + 1)} / ${dd(cacAnhLon.length)}${a.dataset.lbCap ? ' · ' + a.dataset.lbCap : ''}`;
+      // Tải trước ảnh kế bên để lật nhanh.
+      for (const k of [vt + 1, vt - 1]) {
+        const b = cacAnhLon[(k + cacAnhLon.length) % cacAnhLon.length];
+        new Image().src = b.href;
+      }
+    };
+    const mo = (i: number, tu: HTMLElement) => {
+      nguoiMo = tu;
+      hien(i);
+      hop.hidden = false;
+      document.documentElement.classList.add('pf-khoa-cuon');
+      nutDong.focus();
+    };
+    const dong = () => {
+      hop.hidden = true;
+      document.documentElement.classList.remove('pf-khoa-cuon');
+      anh.removeAttribute('src');
+      nguoiMo?.focus({ preventScroll: true });
+    };
+
+    cacAnhLon.forEach((a, i) =>
+      a.addEventListener('click', (e) => {
+        // Giữ nguyên hành vi mở tab mới khi người đọc bấm kèm Ctrl, Cmd, Shift hoặc chuột giữa.
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return;
+        e.preventDefault();
+        mo(i, a);
+      }),
+    );
+    nutDong.addEventListener('click', dong);
+    nutTruoc.addEventListener('click', () => hien(vt - 1));
+    nutSau.addEventListener('click', () => hien(vt + 1));
+    hop.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === hop || t.classList.contains('pf-lb-khung')) dong();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (hop.hidden) return;
+      if (e.key === 'Escape') dong();
+      else if (e.key === 'ArrowLeft') hien(vt - 1);
+      else if (e.key === 'ArrowRight') hien(vt + 1);
+      else if (e.key === 'Tab') {
+        // Giữ con trỏ bàn phím trong hộp ảnh.
+        const cacNut = [nutDong, nutTruoc, nutSau];
+        const dau = cacNut[0];
+        const cuoi = cacNut[cacNut.length - 1];
+        if (e.shiftKey && document.activeElement === dau) {
+          e.preventDefault();
+          cuoi.focus();
+        } else if (!e.shiftKey && document.activeElement === cuoi) {
+          e.preventDefault();
+          dau.focus();
+        }
+      }
+    });
+    let x0 = 0;
+    let y0 = 0;
+    hop.addEventListener('touchstart', (e) => {
+      x0 = e.changedTouches[0].clientX;
+      y0 = e.changedTouches[0].clientY;
+    }, { passive: true });
+    hop.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - x0;
+      const dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) hien(vt + (dx < 0 ? 1 : -1));
+      else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.5) dong();
+    }, { passive: true });
+  }
+</script>
+
+<style is:global>
+  body:has(.da) { background: #fff; }
+  .pf.da {
+    margin-top: 0;
+    --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+    background: #fff;
+    color: #55524f;
+    font-family: var(--serif);
+    font-weight: 300;
+    overflow-x: clip;
+  }
+  .da img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
+  .da figure { margin: 0; }
+  .da h1, .da h2, .da h3 { font-family: var(--serif); font-weight: 300; color: #111; margin: 0; border: 0; padding: 0; }
+  .da .da-nhan {
+    font-family: 'Be Vietnam Pro', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #4f4945;
+  }
+  .da .da-gach { border-bottom: 1px solid #4f4945; padding-bottom: 8px; }
+
+  .da-dau { display: grid; grid-template-columns: 54fr 46fr; height: min(calc(100svh - 108px), 900px); min-height: 520px; }
+  .da-dau-anh { min-height: 0; min-width: 0; }
+  .da .da-dau-anh img { height: 100%; object-fit: cover; }
+  .da-dau-chu { display: grid; grid-template-rows: 1fr auto; align-items: center; justify-items: center; text-align: center; padding: 24px 24px 32px; }
+  .da .da-dau-chu h1 { font-size: clamp(36px, 4.8vw, 64px); text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.15; margin-bottom: 22px; text-wrap: balance; }
+  .da-dau-chu p { margin: 2px 0; font-size: 20px; font-weight: 400; }
+
+  .da-ke { display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; padding: 112px 5vw; }
+  .da-ke-mot { grid-template-columns: minmax(0, 34em); justify-content: center; font-size: 21px; }
+  .da-van { max-width: 34em; font-weight: 400; font-size: 21px; line-height: 1.55; }
+  .da-van p { margin: 0 0 1.1em; }
+  .da-mat-bang { align-self: end; }
+  .da figcaption { margin-top: 14px; }
+
+  .da-anh { display: flex; flex-direction: column; gap: clamp(20px, 7vw, 92px); padding: 0 20px; max-width: 1360px; margin: 0 auto; }
+  .da-hang { display: flex; gap: clamp(12px, 3vw, 42px); align-items: flex-start; }
+  .da-anh .da-hang { width: 100%; max-width: calc(var(--tong) * 88vh); margin: 0 auto; }
+  .da-hang > a { flex: var(--r) 1 0; min-width: 0; }
+
+  .da-khoi { max-width: 1360px; margin: 0 auto; padding: 128px 20px 0; }
+  .da .da-khoi h2 { font-size: 40px; text-align: center; margin-bottom: 48px; }
+  .da-buoc + .da-buoc { margin-top: 72px; }
+  .da .da-buoc h3 { margin-bottom: 18px; }
+  .da .da-hang-nho { gap: 14px; }
+  .da .da-hang-nho > a { max-width: calc(var(--r) * 420px); }
+  .da-ban-ve { max-width: 820px; margin: 0 auto; display: grid; gap: 32px; }
+  .da-phu { columns: 4 220px; column-gap: 14px; }
+  .da-phu a { display: block; margin-bottom: 14px; break-inside: avoid; }
+
+  .da-cuoi { display: grid; grid-template-columns: 1fr auto 1fr; gap: 24px; align-items: center; max-width: 1360px; margin: 0 auto; padding: 128px 20px 72px; }
+  .da-ben { display: grid; gap: 6px; font-size: 26px; color: #111; }
+  .da-phai { text-align: right; }
+  .da-giua { display: grid; justify-items: center; gap: 22px; text-align: center; }
+
+  @media (max-width: 760px) {
+    .da-dau { grid-template-columns: 1fr; height: auto; }
+    .da-dau-anh { height: 68svh; }
+    .da-dau-chu { padding: 48px 20px 0; gap: 36px; }
+    .da-ke { grid-template-columns: 1fr; padding: 64px 20px; gap: 48px; }
+    .da-van { order: -1; font-size: 20px; }
+    .da-anh { padding: 0 12px; }
+    .da-hang { flex-direction: column; gap: 20px; }
+    .da-hang > a { flex: none; width: 100%; }
+    .da .da-hang-nho { flex-direction: row; flex-wrap: wrap; gap: 8px; }
+    .da .da-hang-nho > a { flex: 1 1 calc(50% - 8px); width: auto; max-width: none; }
+    .da-khoi { padding-top: 80px; }
+    .da-phu { columns: 2; column-gap: 8px; }
+    .da-phu a { margin-bottom: 8px; }
+    .da-cuoi { grid-template-columns: 1fr 1fr; padding-top: 80px; }
+    .da-giua { grid-column: 1 / -1; grid-row: 1; margin-bottom: 24px; }
+  }
+</style>
