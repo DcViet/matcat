@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+  <rect width="760" height="345" fill="#ffffff"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Bốn thứ làm bạn thấy nóng, và nhà hay máy chỉnh được thứ nào</text>
+  <rect x="24" y="50" width="170" height="34" rx="3" fill="#1c1b19"/>
+  <text x="109" y="72" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Nhiệt độ không khí</text>
+  <rect x="24" y="94" width="170" height="96" rx="3" fill="#ffffff" stroke="#b4472e" stroke-width="1.25"/>
+  <text x="36" y="116" font-size="11" font-weight="600" fill="#b4472e">NHÀ CHỈNH BẰNG</text>
+  <text x="36" y="140" fill="#1c1b19">bóng che, vật liệu,</text>
+  <text x="36" y="158" fill="#1c1b19">hướng mái và tường</text>
+  <rect x="24" y="200" width="170" height="96" rx="3" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="36" y="222" font-size="11" font-weight="600" fill="#5f5b53">MÁY CHỈNH BẰNG</text>
+  <text x="36" y="246" fill="#1c1b19">làm lạnh không khí</text>
+  <rect x="206" y="50" width="170" height="34" rx="3" fill="#1c1b19"/>
+  <text x="291" y="72" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Độ ẩm</text>
+  <rect x="206" y="94" width="170" height="96" rx="3" fill="#ffffff" stroke="#b4472e" stroke-width="1.25"/>
+  <text x="218" y="116" font-size="11" font-weight="600" fill="#b4472e">NHÀ CHỈNH BẰNG</text>
+  <text x="218" y="140" fill="#1c1b19">cho gió đi xuyên nhà,</text>
+  <text x="218" y="158" fill="#1c1b19">hơi ẩm dễ thoát ra</text>
+  <rect x="206" y="200" width="170" height="96" rx="3" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="218" y="222" font-size="11" font-weight="600" fill="#5f5b53">MÁY CHỈNH BẰNG</text>
+  <text x="218" y="246" fill="#1c1b19">hút ẩm khi làm lạnh</text>
+  <rect x="388" y="50" width="170" height="34" rx="3" fill="#1c1b19"/>
+  <text x="473" y="72" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Nhiệt từ bề mặt</text>
+  <rect x="388" y="94" width="170" height="96" rx="3" fill="#ffffff" stroke="#b4472e" stroke-width="1.25"/>
+  <text x="400" y="116" font-size="11" font-weight="600" fill="#b4472e">NHÀ CHỈNH BẰNG</text>
+  <text x="400" y="140" fill="#1c1b19">che nắng cho mái,</text>
+  <text x="400" y="158" fill="#1c1b19">tường và cửa kính</text>
+  <rect x="388" y="200" width="170" height="96" rx="3" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="400" y="222" font-size="11" font-weight="600" fill="#5f5b53">MÁY CHỈNH BẰNG</text>
+  <text x="400" y="246" fill="#1c1b19">ít chạm tới bề mặt</text>
+  <text x="400" y="264" fill="#1c1b19">đang nóng</text>
+  <rect x="570" y="50" width="170" height="34" rx="3" fill="#1c1b19"/>
+  <text x="655" y="72" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Gió</text>
+  <rect x="570" y="94" width="170" height="96" rx="3" fill="#ffffff" stroke="#b4472e" stroke-width="1.25"/>
+  <text x="582" y="116" font-size="11" font-weight="600" fill="#b4472e">NHÀ CHỈNH BẰNG</text>
+  <text x="582" y="140" fill="#1c1b19">cửa đón gió vào,</text>
+  <text x="582" y="158" fill="#1c1b19">cửa cho gió ra</text>
+  <rect x="570" y="200" width="170" height="96" rx="3" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="582" y="222" font-size="11" font-weight="600" fill="#5f5b53">MÁY CHỈNH BẰNG</text>
+  <text x="582" y="246" fill="#1c1b19">quạt, thổi gió lạnh</text>
+  <text x="24" y="322" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Cột "máy" là cách hiểu của người viết, không phải bảng của sách.</text>
+</svg>

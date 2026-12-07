@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/>
+    </marker>
+  </defs>
+  <rect width="760" height="350" fill="#ffffff"/>
+
+  <!-- Trái: mặt cắt ngang thân gỗ -->
+  <text x="24" y="34" font-size="14" font-weight="600" fill="#1c1b19">Gỗ co dãn không đều theo mọi hướng</text>
+  <circle cx="110" cy="160" r="75" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.5"/>
+  <circle cx="110" cy="160" r="56" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <circle cx="110" cy="160" r="38" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <circle cx="110" cy="160" r="20" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <circle cx="110" cy="160" r="4" fill="#5f5b53"/>
+  <line x1="114" y1="160" x2="184" y2="160" stroke="#b4472e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="196" y="156" fill="#1c1b19">theo bán kính:</text>
+  <text x="196" y="172" fill="#5f5b53">co ít</text>
+  <path d="M60 235 A92 92 0 0 0 160 235" fill="none" stroke="#b4472e" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="24" y="282" fill="#1c1b19">theo vòng năm: co nhiều, gấp khoảng hai</text>
+  <text x="24" y="298" fill="#5f5b53">theo chiều dọc thớ: rất ít, thường bỏ qua</text>
+
+  <line x1="360" y1="52" x2="360" y2="300" stroke="#e4e1d9" stroke-width="1"/>
+
+  <!-- Phải: mộng và chốt -->
+  <text x="384" y="34" font-size="14" font-weight="600" fill="#1c1b19">Mộng và chốt: gỗ khóa vào gỗ</text>
+  <!-- cột -->
+  <rect x="400" y="90" width="60" height="170" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.5"/>
+  <rect x="415" y="155" width="30" height="40" fill="#ffffff" stroke="#5f5b53" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <circle cx="430" cy="175" r="5" fill="#b4472e"/>
+  <line x1="430" y1="170" x2="430" y2="124" stroke="#b4472e" stroke-width="1"/>
+  <text x="430" y="116" text-anchor="middle" fill="#1c1b19">chốt gỗ</text>
+  <text x="430" y="80" text-anchor="middle" fill="#5f5b53">cột</text>
+  <!-- dầm với mộng -->
+  <rect x="545" y="140" width="185" height="70" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.5"/>
+  <rect x="480" y="155" width="65" height="40" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.5"/>
+  <line x1="476" y1="175" x2="464" y2="175" stroke="#b4472e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="637" y="180" text-anchor="middle" fill="#5f5b53">dầm</text>
+  <text x="490" y="232" fill="#1c1b19">mộng ở đầu dầm</text>
+  <text x="396" y="282" fill="#1c1b19">lỗ mộng trên cột</text>
+  <line x1="440" y1="270" x2="436" y2="198" stroke="#a8a498" stroke-width="1"/>
+
+  <text x="24" y="324" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ; vòng năm và mộng vẽ lược cho dễ thấy, hai thanh được tách ra để nhìn rõ.</text>
+  <text x="24" y="340" font-size="11.5" fill="#5f5b53">Hướng co dãn theo Wood Handbook của Forest Products Laboratory (Mỹ).</text>
+</svg>
