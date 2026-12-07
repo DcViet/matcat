@@ -1,4 +1,5 @@
 ---
+// Trang danh sách dự án: cột giới thiệu bên trái, các dự án là những cột cao ngăn bằng đường kẻ mảnh.
 import Base from '../layouts/Base.astro';
 import { CHE_DO, DU_AN, NHOM_LOC, nhomCua } from '../lib/portfolio';
 import { duong, duongNgon } from '../lib/khu';
@@ -16,146 +17,165 @@ const T = {
     mota: 'Một số dự án thiết kế kiến trúc và nội thất.',
     tieuDe: 'Dự án',
     dan: 'Một vài dự án đã thực hiện.',
-    hienThi: (n: number, tong: number) => (n === tong ? `${n} dự án` : `${n} / ${tong} dự án`),
     loc: 'Lọc theo loại hình',
     tatCa: 'Tất cả',
     hoanThanh: 'Đã hoàn thành',
     thietKe: 'Hoàn thành thiết kế',
-    cachLam: 'Quy trình làm việc →',
+    dienHoa: 'Ảnh diễn họa',
+    cachLam: 'Quy trình làm việc',
+    dem: (n: number) => `${n} dự án`,
   },
   en: {
     ten: 'Portfolio',
     mota: 'A selection of architecture and interior design projects.',
     tieuDe: 'Work',
     dan: 'A few projects I have worked on.',
-    hienThi: (n: number, tong: number) => `Showing ${n} of ${tong} projects`,
     loc: 'Filter by type',
     tatCa: 'All',
     hoanThanh: 'Completed',
     thietKe: 'Design completed',
-    cachLam: 'How we work →',
+    dienHoa: 'Renderings',
+    cachLam: 'How we work',
+    dem: (n: number) => `${n} projects`,
   },
 }[lang];
 
 const noindex = CHE_DO !== 'hien';
 const gocPf = duongNgon(lang, '/portfolio/');
-const tinhTrang = (s: string) => (s === 'completed' ? T.hoanThanh : T.thietKe);
-const demNhom = (ma: string) => DU_AN.filter((d) => nhomCua(d.slug) === ma).length;
 ---
 
 <Base lang={lang} title={T.ten} description={T.mota} noindex={noindex} fontThem>
-  <div class="pf" data-tong={DU_AN.length}>
-    <section class="pf-wrap pf-dau-trang">
-      <p class="pf-mono pf-nhan-muc pf-nhan-gach">
-        <span class="pf-do">⌀</span>
-        <i />
-        {T.ten}
-      </p>
-      <div class="pf-dau-luoi">
-        <h1 class="pf-disp pf-tieu-de">{T.tieuDe}</h1>
-        <div>
-          <p class="pf-lead pf-lead-mot-dong">{T.dan}</p>
-          <p class="pf-mono pf-lien-ket">
-            <a href={`${gocPf}quy-trinh/`}>{T.cachLam}</a>
-          </p>
-        </div>
-      </div>
-    </section>
-    <div class="pf-ke" />
-    <section class="pf-wrap pf-ds">
-      <div class="pf-thanh-loc">
-        <div class="pf-loc" role="group" aria-label={T.loc} hidden>
-          <button type="button" class="pf-chip pf-mono" data-nhom="all" aria-pressed="true">
-            {T.tatCa} <span>{DU_AN.length}</span>
-          </button>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet" />
+  <div class="pf dsa">
+    <div class="dsa-khung">
+      <header class="dsa-dau">
+        <h1>{T.tieuDe}</h1>
+        <p>{T.dan}</p>
+        <a class="dsa-nhan" href={`${gocPf}quy-trinh/`}>{T.cachLam}</a>
+      </header>
+
+      <div class="dsa-phai">
+        <div class="dsa-loc" role="group" aria-label={T.loc} hidden>
+          <button type="button" data-nhom="all" aria-pressed="true">{T.tatCa}</button>
           {NHOM_LOC.map((n) => (
-            <button type="button" class="pf-chip pf-mono" data-nhom={n.ma} aria-pressed="false">
-              {n[lang]} <span>{demNhom(n.ma)}</span>
-            </button>
+            <button type="button" data-nhom={n.ma} aria-pressed="false">{n[lang]}</button>
           ))}
         </div>
-        <p class="pf-mono pf-dem" id="pf-dem" role="status" aria-live="polite">
-          {T.hienThi(DU_AN.length, DU_AN.length)}
-        </p>
+        <p class="dsa-an" id="dsa-dem" role="status" aria-live="polite">{T.dem(DU_AN.length)}</p>
+
+        <ul class="dsa-luoi" id="dsa-luoi">
+          {DU_AN.map((d, i) => (
+            <li data-nhom={nhomCua(d.slug)}>
+              <a href={`${gocPf}${d.slug}/`}>
+                <h2>{d.title[lang]}</h2>
+                <p class="dsa-ghi">
+                  <span>{d.typology[lang]}</span>
+                  {d.location[lang] && <span>{d.location[lang]}</span>}
+                  <span>{d.status === 'completed' ? T.hoanThanh : T.thietKe}</span>
+                  {d.imageKind === 'render' && <span>{T.dienHoa}</span>}
+                </p>
+                <div class="dsa-anh">
+                  <img src={duong(d.cover)} alt="" loading={i < 3 ? 'eager' : 'lazy'} decoding="async" width="600" height="600" />
+                  <span aria-hidden="true">{String(Number(d.so)).padStart(2, '0')}</span>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
-      <ul class="pf-luoi" id="pf-luoi">
-        {DU_AN.map((d) => (
-          <li class="pf-rv" data-nhom={nhomCua(d.slug)}>
-            <a class="pf-the" href={`${gocPf}${d.slug}/`}>
-              <div class="pf-the-dau pf-mono">
-                <span>
-                  <b class="pf-do">{d.so}</b> — {tinhTrang(d.status)}
-                </span>
-                <span>{d.typology[lang]}</span>
-              </div>
-              <div class="pf-the-anh">
-                <img src={duong(d.cover)} alt="" loading="lazy" decoding="async" width="1200" height="900" />
-              </div>
-              <h2 class="pf-disp pf-the-ten">{d.title[lang]}</h2>
-              <p class="pf-the-tomtat">{d.summary[lang]}</p>
-              <span class="pf-the-xem pf-mono" aria-hidden="true">{lang === 'vi' ? 'Xem dự án' : 'View project'} →</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
+    </div>
   </div>
 </Base>
 
 <script>
-  const giam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const goc = document.querySelector<HTMLElement>('.pf');
-
-  /* 1. Hiện dần khi cuộn. Không có JavaScript hoặc chọn giảm chuyển động: hiện ngay. */
-  const cacPhanTu = document.querySelectorAll<HTMLElement>('.pf-rv');
-  let theoDoi: IntersectionObserver | null = null;
-  if (!giam && 'IntersectionObserver' in window && cacPhanTu.length > 0) {
-    document.documentElement.classList.add('pf-js');
-    theoDoi = new IntersectionObserver(
-      (cacMuc) => {
-        for (const m of cacMuc) {
-          if (m.isIntersecting) {
-            m.target.classList.add('pf-hien');
-            theoDoi!.unobserve(m.target);
-          }
-        }
-      },
-      { threshold: 0.12 },
-    );
-    cacPhanTu.forEach((e) => theoDoi!.observe(e));
-  }
-
-  /* 2. Trang danh sách: lọc theo loại hình, nhớ lựa chọn trong địa chỉ (#noi-that). */
-  const thanhLoc = document.querySelector<HTMLElement>('.pf-loc');
-  const luoi = document.getElementById('pf-luoi');
-  if (thanhLoc && luoi && goc) {
+  /* Lọc theo loại hình, nhớ lựa chọn trong địa chỉ (#noi-that). */
+  const thanhLoc = document.querySelector<HTMLElement>('.dsa-loc');
+  const luoi = document.getElementById('dsa-luoi');
+  if (thanhLoc && luoi) {
     thanhLoc.hidden = false;
     const cacThe = Array.from(luoi.children) as HTMLElement[];
-    const cacChip = Array.from(thanhLoc.querySelectorAll<HTMLButtonElement>('.pf-chip'));
-    const dem = document.getElementById('pf-dem')!;
-    const tong = Number(goc.dataset.tong) || cacThe.length;
+    const cacNut = Array.from(thanhLoc.querySelectorAll<HTMLButtonElement>('button'));
+    const dem = document.getElementById('dsa-dem')!;
     const vi = document.documentElement.lang.startsWith('vi');
-    const chuDem = (n: number) => (vi ? (n === tong ? `${n} dự án` : `${n} / ${tong} dự án`) : `Showing ${n} of ${tong} projects`);
 
     const loc = (ma: string, ghiDiaChi: boolean) => {
-      if (!cacChip.some((c) => c.dataset.nhom === ma)) ma = 'all';
+      if (!cacNut.some((c) => c.dataset.nhom === ma)) ma = 'all';
       let n = 0;
       for (const the of cacThe) {
-        const hop = ma === 'all' || the.dataset.nhom === ma;
-        the.hidden = !hop;
-        the.classList.toggle('pf-chan', hop && n % 2 === 1);
-        if (hop) {
-          n++;
-          the.classList.add('pf-hien');
-        }
+        the.hidden = !(ma === 'all' || the.dataset.nhom === ma);
+        if (!the.hidden) n++;
       }
-      luoi.classList.toggle('pf-dang-loc', true);
-      for (const c of cacChip) c.setAttribute('aria-pressed', String(c.dataset.nhom === ma));
-      dem.textContent = chuDem(n);
+      for (const c of cacNut) c.setAttribute('aria-pressed', String(c.dataset.nhom === ma));
+      dem.textContent = vi ? `${n} dự án` : `${n} projects`;
       if (ghiDiaChi) history.replaceState(null, '', ma === 'all' ? location.pathname + location.search : `#${ma}`);
     };
-    cacChip.forEach((c) => c.addEventListener('click', () => loc(c.dataset.nhom!, true)));
+    cacNut.forEach((c) => c.addEventListener('click', () => loc(c.dataset.nhom!, true)));
     window.addEventListener('hashchange', () => loc(location.hash.slice(1) || 'all', false));
     if (location.hash.length > 1) loc(location.hash.slice(1), false);
   }
 </script>
+
+<style is:global>
+  body:has(.dsa) { background: #fff; }
+  .pf.dsa {
+    --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+    margin-top: 0;
+    background: #fff;
+    color: #55524f;
+    font-family: var(--serif);
+    font-weight: 400;
+  }
+  .dsa-khung { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); gap: 28px; max-width: 1360px; margin: 0 auto; padding: 40px 34px 112px; }
+  .dsa h1, .dsa h2 { font-family: var(--serif); font-weight: 400; margin: 0; border: 0; padding: 0; }
+
+  .dsa-dau { align-self: start; position: sticky; top: 32px; }
+  .dsa-dau::before { content: ''; display: block; width: 142px; height: 2px; background: #4f4945; margin-bottom: 26px; }
+  .dsa .dsa-dau h1 { font-size: 50px; font-weight: 300; line-height: 1.2; color: #111; margin-bottom: 40px; }
+  .dsa-dau p { font-size: 21px; line-height: 1.5; margin: 0 0 36px; max-width: 12em; }
+  .dsa .dsa-nhan {
+    font-family: 'Be Vietnam Pro', Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #4f4945;
+    border-bottom: 1px solid #4f4945;
+    padding-bottom: 8px;
+  }
+
+  .dsa-loc { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 32px; margin-top: 112px; }
+  .dsa-loc[hidden] { display: none; }
+  .dsa-loc button { background: none; border: 0; border-bottom: 1px solid transparent; border-radius: 0; padding: 4px 0; cursor: pointer; font-family: var(--serif); font-size: 18px; color: #333; }
+  .dsa-loc button:hover { border-bottom-color: #bbb; }
+  .dsa-loc button[aria-pressed='true'] { border-bottom-color: #111; color: #111; }
+  .dsa-an { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+
+  .dsa-luoi { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); column-gap: 0; row-gap: 44px; list-style: none; margin: 32px 0 0; padding: 0; }
+  /* Tên, thông tin, ảnh của các dự án cùng hàng thẳng nhau. */
+  .dsa-luoi li { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; margin: 0; border-left: 1px solid #a9a6a3; }
+  .dsa-luoi li[hidden] { display: none; }
+  .dsa-luoi li > a { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; padding: 0 22px; color: inherit; min-width: 0; }
+  .dsa .dsa-luoi h2 { font-size: 25px; line-height: 1.25; text-transform: uppercase; color: #333; padding: 2px 0 28px; overflow-wrap: break-word; }
+  .dsa-ghi { margin: 0; padding-bottom: 20px; text-align: right; font-size: 15px; line-height: 1.35; }
+  .dsa-ghi span { display: block; }
+  .dsa-anh { position: relative; overflow: hidden; aspect-ratio: 1; align-self: end; }
+  .dsa .dsa-anh img { display: block; width: 100%; height: 100%; margin: 0; border-radius: 0; object-fit: cover; filter: grayscale(1); transition: filter 0.4s, transform 0.6s; }
+  .dsa-anh span { position: absolute; left: 0; right: 0; bottom: -0.36em; text-align: center; font-size: 120px; font-weight: 300; line-height: 1; color: #fff; text-shadow: 0 0 18px rgb(0 0 0 / 0.25); pointer-events: none; font-variant-numeric: lining-nums; }
+  .dsa-luoi a:hover img, .dsa-luoi a:focus-visible img { filter: none; transform: scale(1.03); }
+  /* Màn hình cảm ứng không rê chuột được nên hiện ảnh màu ngay. */
+  @media (hover: none) {
+    .dsa .dsa-anh img { filter: none; }
+  }
+
+  @media (max-width: 820px) {
+    .dsa-khung { grid-template-columns: minmax(0, 1fr); padding: 24px 20px 80px; gap: 32px; }
+    .dsa-dau { position: static; }
+    .dsa .dsa-dau h1 { margin-bottom: 18px; }
+    .dsa-dau p { max-width: none; margin-bottom: 24px; }
+    .dsa-loc { margin-top: 0; justify-content: flex-start; gap: 6px 22px; }
+    .dsa-luoi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 520px) {
+    .dsa-luoi { grid-template-columns: minmax(0, 1fr); }
+    .dsa-luoi li > a { padding: 0 0 0 18px; }
+  }
+</style>
