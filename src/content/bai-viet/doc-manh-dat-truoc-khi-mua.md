@@ -16,7 +16,7 @@ tags: ["mua đất", "khu đất", "hướng nhà", "xây nhà", "Francis Ching"
 (5) Chỗ chưa chắc: quy tắc "mặt dài quay bắc nam" rút từ Singapore và Kuala Lumpur gần xích đạo, áp cho Việt Nam phải tính lại theo vĩ độ (bài đã nói rõ); số "dốc dưới khoảng 5%" và "mặt đất dốc ra xa nhà" là của sách Mỹ; dữ liệu gió của Gehl là Bắc Âu; chưa tra tên tác giả cuốn The Fundamentals of Architecture nên chỉ ghi nhà xuất bản và năm; năm 1848 và tên tác giả của tranh Hokusai theo trang mô tả trên Wikimedia Commons (nguồn Bảo tàng Anh); tên Nhật 地方測量之図 có hai cách đọc nên không ghi phiên âm.
 -->
 
-Một ví dụ mình tự đặt ra, không phải chuyện có thật: chín giờ sáng chủ nhật, người môi giới dẫn bạn tới một mảnh đất trong hẻm. Trời còn mát, hẻm vắng, nắng xiên qua hàng cau nhà bên trông rất dễ chịu. Nửa tiếng sau bạn đã muốn gật đầu.
+Chín giờ sáng chủ nhật, người môi giới dẫn bạn tới một mảnh đất trong hẻm. Trời còn mát, hẻm vắng, nắng xiên qua hàng cau nhà bên trông rất dễ chịu. Nửa tiếng sau bạn đã muốn gật đầu.
 
 Có điều, đó mới là mảnh đất lúc chín giờ sáng chủ nhật. Còn mảnh đất lúc hai giờ chiều tháng Sáu, mảnh đất sau một trận mưa lớn, mảnh đất lúc sáu giờ chiều thứ Hai khi cả hẻm đi làm về. Căn nhà xây xong mà chưa ưng thì còn sửa được. Hướng nắng, chỗ trũng, con đường và ông hàng xóm thì theo bạn suốt mấy chục năm.
 

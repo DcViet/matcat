@@ -16,7 +16,7 @@ tags: ["màu sắc", "sơn tường", "Rasmussen", "Venice", "Le Corbusier", "Pe
 (5) Chỗ chưa chắc: số trang chỉ có trang đầu chương của bản Việt, chưa có trang từng đoạn; năm "khoảng 1500" và chiều dài "khoảng 150 m" của Procuratie Vecchie là số Rasmussen ghi (tòa nhà hiện nay xây lại trong nửa đầu thế kỷ 16); "màu xám cạnh màu đỏ ngả xanh": bản Việt ghi "xanh", bản Anh của bài dịch là "greenish" theo luật tương phản màu, chưa đối chiếu nguyên bản; năm 1926 của Pessac theo sách (khu nhà xây 1924–1926); tranh bìa được Harvard ghi khoảng 1730–1734.
 -->
 
-Bạn cầm hai thẻ màu sơn ở cửa hàng, mỗi thẻ to bằng bàn tay: một xám ấm, một trắng ngà. Dưới đèn tuýp của tiệm, hai màu trông rất hiền. Về nhà sơn lên cả bức tường phòng khách thì màu xám bỗng ngả lạnh, còn bức tường như dày thêm ra và tiến sát lại chỗ mình ngồi... Chuyện này mình tự nghĩ ra để làm ví dụ, không phải kỷ niệm của ai.
+Bạn cầm hai thẻ màu sơn ở cửa hàng, mỗi thẻ to bằng bàn tay: một xám ấm, một trắng ngà. Dưới đèn tuýp của tiệm, hai màu trông rất hiền. Về nhà sơn lên cả bức tường phòng khách thì màu xám bỗng ngả lạnh, còn bức tường như dày thêm ra và tiến sát lại chỗ mình ngồi...
 
 Steen Eiler Rasmussen, kiến trúc sư người Đan Mạch, có nhiều trang viết về đúng chuyện ấy trong cuốn *Trải nghiệm kiến trúc* (1959). Ông không đưa ra bảng phối màu nào, chỉ cho thấy màu làm được gì với một bức tường: làm nó nặng hay nhẹ, là một khối dày hay chỉ là một mặt phẳng.
 

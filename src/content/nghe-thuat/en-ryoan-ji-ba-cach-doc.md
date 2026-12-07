@@ -21,7 +21,7 @@ tags: ["dry garden", "kare-sansui", "Ryoan-ji", "Japanese art", "reading artwork
 
 Try sitting down on the veranda of a Japanese temple and looking out at a flat courtyard of white gravel. The gravel has been raked into parallel lines, and fifteen stones lie scattered across it. There are no trees and no water. At first you may see almost nothing. Sit a little longer and each person starts to see something different: one sees the sea, another sees mountains, another sees only a stillness.
 
-I am picturing this scene from photographs and books. It is not a memory. But it is exactly what books on Japanese gardens keep coming back to: a small courtyard that nobody can agree on how to read.
+It is exactly what books on Japanese gardens keep coming back to: a small courtyard that nobody can agree on how to read.
 
 ## A Gravel Courtyard, Fifteen Stones
 

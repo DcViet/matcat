@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the coverage table in the article only has the 90, 100, 200, 300, 500, and 1,000 m² steps; plots between steps, plots in already-built areas, setbacks, height limits, and how floor area is counted all depend on local planning, and the article says to ask the authority.
 -->
 
-Suppose you have bought a plot 4 × 20 m, exactly 80 m². A friend in construction says, "You can build wall to wall, four floors." The architect asks back, "What is the allowed coverage for this plot? How is the floor area ratio counted?" You nod, though you are not sure what the two questions are asking. I made that situation up, but the two concepts are real, and understanding them takes a few minutes.
+Suppose you have bought a plot 4 × 20 m, exactly 80 m². A friend in construction says, "You can build wall to wall, four floors." The architect asks back, "What is the allowed coverage for this plot? How is the floor area ratio counted?" You nod, though you are not sure what the two questions are asking. Behind it are two concepts, and understanding them takes a few minutes.
 
 ## Two Numbers, Two Divisions
 

@@ -71,7 +71,7 @@ Với một căn nhà bình thường, ý ấy có thể thành việc chọn m�
 
 Rasmussen bác các quy tắc cứng. Ông kể một lý thuyết gia Đức đề nghị sàn màu đất, tường nhiều màu và trần sáng, rồi nói trong nhà ông có thảm trải sàn màu xanh mà ông chẳng thấy bất an gì. Theo ông, không quy tắc nào đảm bảo được kiến trúc tốt.
 
-Nên cách thật nhất là thử. Dán ba mẫu sơn lên ba chỗ khác nhau trong phòng, mỗi mẫu một khổ đủ lớn chứ đừng chỉ một ô nhỏ. Xem vào buổi sáng, buổi trưa, buổi tối, và xem dưới bóng đèn đang dùng, đặt sát sàn, cánh cửa, đồ gỗ. Cách thử này mình nghĩ ra, không lấy từ sách nào.
+Nên cách thật nhất là thử. Dán ba mẫu sơn lên ba chỗ khác nhau trong phòng, mỗi mẫu một khổ đủ lớn chứ đừng chỉ một ô nhỏ. Xem vào buổi sáng, buổi trưa, buổi tối, và xem dưới bóng đèn đang dùng, đặt sát sàn, cánh cửa, đồ gỗ.
 
 Tối nay, bạn thử tắt đèn trần, bật đèn bàn rồi nhìn lại bức tường phòng khách. Màu ấy còn là màu bạn đã chọn không?
 

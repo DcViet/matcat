@@ -16,7 +16,7 @@ tags: ["không gian đệm", "riêng tư", "hiên", "sân trước", "nhà ở",
 (5) Chưa chắc: số đo của Gehl lấy từ bối cảnh Tây Âu và Bắc Mỹ; mô hình tính tầm nhìn trên mặt bằng ở độ cao mắt 1,6 m, không tính ánh sáng ban đêm hay rèm.
 -->
 
-Hình dung bạn đi bộ qua một dãy nhà sát đường vào buổi tối, lúc đèn phòng khách đã bật. Không cố ý, bạn vẫn thấy bộ ghế, cái tivi, một người đang ăn cơm. Chủ nhà không làm gì sai. Họ chỉ không có chỗ nào ở giữa mình và con đường. Ví dụ này là của mình, nhưng chắc bạn đã gặp những cảnh gần giống.
+Hình dung bạn đi bộ qua một dãy nhà sát đường vào buổi tối, lúc đèn phòng khách đã bật. Không cố ý, bạn vẫn thấy bộ ghế, cái tivi, một người đang ăn cơm. Chủ nhà không làm gì sai. Họ chỉ không có chỗ nào ở giữa mình và con đường. Chắc bạn đã gặp những cảnh gần giống.
 
 Câu hỏi của bài này là: phải có bao nhiêu thứ nằm giữa lề đường và phòng ngủ thì người trong nhà thấy yên tâm, mà nhà vẫn không thành cái hộp kín?
 

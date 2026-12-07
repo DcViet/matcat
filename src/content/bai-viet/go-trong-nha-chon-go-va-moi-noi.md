@@ -1,5 +1,5 @@
 ---
-title: "Gỗ trong nhà: chọn loại gỗ chưa đủ, còn phải xem chỗ hai thanh gặp nhau"
+title: "Gỗ trong nhà: chọn loại gỗ chưa đủ, còn phải xem chỗ mối nối giữa 2 thanh"
 description: "Gỗ co dãn theo mùa và theo hướng thớ, nên nhà gỗ bền hay không thường quyết định ở mối nối. Vài điều về gỗ, cách nhà truyền thống dùng mộng thay đinh, và những câu nên hỏi thợ trước khi làm."
 date: 2026-12-07
 draft: false
@@ -16,7 +16,7 @@ tags: ["gỗ", "mối nối", "mộng gỗ", "vật liệu", "chọn vật liệ
 (5) Chỗ chưa chắc: vault không ghi số trang cho Ching và Mehta; Ching là sách Mỹ, mình chỉ lấy nguyên lý, không lấy kích thước; hai nguồn web về nhà rường và mộng Nhật là bài phổ thông, mình chỉ lấy điều các nguồn nhất quán; loại gỗ dùng trong nhà rường các nguồn không thống nhất nên bài không nêu; không nêu giá hay tỉ lệ nào ngoài những con số có nguồn.
 -->
 
-Mình thử một ví dụ (của mình, không phải kỷ niệm của ai). Bạn đặt làm cái bàn ăn bằng gỗ nguyên tấm, vân chạy suốt, đẹp. Tháng đầu mọi thứ vừa khít. Đến mùa nồm, nhà ẩm, mặt bàn nở ra và đẩy vào chân bàn. Sang mùa hanh, mặt bàn co lại, giữa hai tấm ghép hở một đường mảnh như sợi chỉ. Bạn gọi thợ, thợ bảo: "Gỗ nó vậy mà." Nghe như lời thoái thác, nhưng đó là sự thật đầu tiên về gỗ.
+Mình thử một ví dụ. Bạn đặt làm cái bàn ăn bằng gỗ nguyên tấm, vân chạy suốt, đẹp. Tháng đầu mọi thứ vừa khít. Đến mùa nồm, nhà ẩm, mặt bàn nở ra và đẩy vào chân bàn. Sang mùa hanh, mặt bàn co lại, giữa hai tấm ghép hở một đường mảnh như sợi chỉ. Bạn gọi thợ, thợ bảo: "Gỗ nó vậy mà." Nghe như lời thoái thác, nhưng đó là sự thật đầu tiên về gỗ.
 
 ## Gỗ là vật liệu vẫn còn thở
 

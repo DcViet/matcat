@@ -23,7 +23,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a hot midday, and you are sitting on the veranda of an old house. The front door is open, the back door is open too, and a current of air runs all the way from the front yard to the garden behind, right past where you sit. At that moment you don't remember what the house looks like from the street. You remember a cool back, the tile floor under your feet, and a bright patch of garden at the end of your view.
 
-I made this scene up as an example. But it is close to how people describe the houses of Geoffrey Bawa (1919–2003), the Sri Lankan architect. He finished his studies at the Architectural Association in London in 1957 and then went home.
+It is close to how people describe the houses of Geoffrey Bawa (1919–2003), the Sri Lankan architect. He finished his studies at the Architectural Association in London in 1957 and then went home.
 
 ## Houses That Are "Only a Roof and Columns"
 

@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture three generations walking into the same kitchen. The five-year-old stands on tiptoe and still cannot reach the cup on the shelf. Mom's shoulders ache after washing vegetables, because the counter is too low for her. Grandpa stops at the first step of the stairs, hunting for a handrail that is somewhere above his shoulder. Three people, three kinds of discomfort, one kitchen.
 
-That example is mine, but the reasoning behind it is old. We use a house with our bodies, so a house's dimensions have to start from them.
+The reasoning behind this is old. We use a house with our bodies, so a house's dimensions have to start from them.
 
 ## People Have Measured Houses for a Long Time
 

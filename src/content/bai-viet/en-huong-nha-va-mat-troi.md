@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: dates when the sun passes the zenith are computed from an approximate formula and may be off by a day or two from an almanac; the model's hours are solar time, which differs from the clock in Vietnam by a few minutes up to about 20; the model counts only direct sun on walls, not trees, neighboring buildings, reflected light, or the sky.
 -->
 
-Picture two identical houses on either side of a street running north to south. The one on the left faces east, the one on the right faces west. At nine in the morning the left house takes sun into its living room. At four in the afternoon the sun moves to the right house and pours onto its glass. The owner of the right house will probably switch on the air conditioner much earlier. That example is mine, but it shows something real: orientation decides which wall gets sun and at what hour.
+Picture two identical houses on either side of a street running north to south. The one on the left faces east, the one on the right faces west. At nine in the morning the left house takes sun into its living room. At four in the afternoon the sun moves to the right house and pours onto its glass. The owner of the right house will probably switch on the air conditioner much earlier. The scene shows something real: orientation decides which wall gets sun and at what hour.
 
 ## The Sun Can Be Calculated from Three Numbers
 

@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: Panero and Zelnik's publication year is unverified, so it is not given; the 122 cm figure is recorded as the space between two appliances used at once, read here as the aisle when both sides are in use; Nutsch's "cooking zone about 80 cm" is read as a height; Ching's figures are US standards, Nutsch's European.
 -->
 
-I made this example up. A couple share the cooking: he is tall, she is nearly a head shorter. Their new kitchen was built to the cabinet shop's "standard" height. When he chops onions he has to stoop, and when she stirs the soup she goes up on her toes to see into the pot. Nobody did anything wrong. The catalog number just isn't his measurement, and it isn't hers either.
+A couple share the cooking: he is tall, she is nearly a head shorter. Their new kitchen was built to the cabinet shop's "standard" height. When he chops onions he has to stoop, and when she stirs the soup she goes up on her toes to see into the pot. Nobody did anything wrong. The catalog number just isn't his measurement, and it isn't hers either.
 
 The kitchen is where people stand longest in a house and repeat the same motions most often. So I think kitchen dimensions should start from the main cook, and only then get to the cabinets.
 

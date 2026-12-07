@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: "about 1500" and "about 150 m" for the Procuratie Vecchie are Rasmussen's figures (the present building was rebuilt in the first half of the 16th century); "gray beside red turns greenish": the Vietnamese edition says "xanh", which can mean green or blue, and I chose "greenish" from the logic of color contrast without checking the original; 1926 for Pessac follows the book (the estate was built 1924–1926); Harvard dates the cover painting c. 1730–1734.
 -->
 
-You pick up two paint cards at the store, each the size of your palm: a warm gray and an ivory white. Under the shop's fluorescent tubes both look gentle. Back home, spread over the whole living room wall, the gray suddenly turns cold, and the wall seems to thicken and move closer to where you sit. I made this up as an example; it is nobody's memory.
+You pick up two paint cards at the store, each the size of your palm: a warm gray and an ivory white. Under the shop's fluorescent tubes both look gentle. Back home, spread over the whole living room wall, the gray suddenly turns cold, and the wall seems to thicken and move closer to where you sit.
 
 Steen Eiler Rasmussen, a Danish architect, wrote many pages about exactly this in *Experiencing Architecture* (1959). He offers no color chart, only a demonstration of what color can do to a wall: make it heavy or light, a thick mass or merely a plane.
 

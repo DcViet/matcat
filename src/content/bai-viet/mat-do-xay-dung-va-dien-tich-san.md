@@ -16,7 +16,7 @@ tags: ["mật độ xây dựng", "diện tích sàn", "hệ số sử dụng đ
 (5) Chưa chắc: bảng mật độ trong bài chỉ có các mốc 90, 100, 200, 300, 500, 1000 m²; lô có diện tích ở giữa các mốc, lô trong khu đã xây (cải tạo), khoảng lùi, chiều cao tối đa và cách tính diện tích sàn đều tùy quy hoạch từng nơi; bài nói rõ là phải hỏi cơ quan quản lý.
 -->
 
-Giả sử bạn mua được một lô đất 4 × 20 m, vừa 80 m². Người bạn làm xây dựng bảo "xây kín được, lên bốn tầng". Kiến trúc sư thì hỏi lại: "Mật độ cho phép của lô này là bao nhiêu? Hệ số sử dụng đất tính sao?" Bạn gật đầu, nhưng trong bụng chưa chắc hai câu đó hỏi cái gì. Tình huống này mình nghĩ ra, còn hai khái niệm thì có thật, và hiểu chúng chỉ mất vài phút.
+Giả sử bạn mua được một lô đất 4 × 20 m, vừa 80 m². Người bạn làm xây dựng bảo "xây kín được, lên bốn tầng". Kiến trúc sư thì hỏi lại: "Mật độ cho phép của lô này là bao nhiêu? Hệ số sử dụng đất tính sao?" Bạn gật đầu, nhưng trong bụng chưa chắc hai câu đó hỏi cái gì. Đằng sau là hai khái niệm, và hiểu chúng chỉ mất vài phút.
 
 ## Hai con số, hai phép chia
 

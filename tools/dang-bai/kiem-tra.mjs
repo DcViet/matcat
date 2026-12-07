@@ -137,6 +137,10 @@ for (const b of bai) {
   const phanHienThi = `${Object.entries(d).filter(([k]) => !['cover', 'tags'].includes(k)).map(([, v]) => v).join('\n')}\n${sach}`;
   const mLo = phanHienThi.match(loQuyTrinh);
   if (mLo) ghiLoi(p, `lộ quy trình soạn bài với người đọc: "${mLo[0]}" (hãy trích thẳng sách, hoặc tra web để điền thông tin còn thiếu)`);
+  // Chủ trang dặn 2026-12-07: ví dụ thì cứ kể ("Giả sử...", "Hình dung..."), không rào đón rằng mình bịa ra nó.
+  const raoDon = /không phải (là )?(một )?kỷ niệm|không phải chuyện (có thật|của nhà)|ví dụ (này )?(là )?(do |của )mình|(ví dụ|tình huống|chuyện) (này )?mình (tự )?(nghĩ|đặt|dựng)|mình (tự )?(nghĩ|đặt) ra một ví dụ|not (a|anyone's) memory|nobody's memory|example is (mine|my own)|I made (this|that|it|the) ?\w* ?up|my own example|example I made up/i;
+  const mRao = sach.match(raoDon);
+  if (mRao) ghiLoi(p, `câu rào đón về ví dụ: "${mRao[0]}" (bỏ câu đó, mở thẳng bằng "Giả sử" hoặc "Hình dung")`);
   if (/\b(TODO|TBD|lorem ipsum)\b|\[\.\.\.\]|\[…\]/i.test(sach)) ghiLoi(p, 'còn chỗ giữ chỗ (TODO, [...])');
 
   // Khối lưu ý cuối bài (không còn bắt buộc câu "soạn tự động": chủ trang đã bỏ yêu cầu này ngày 2026-11-18).

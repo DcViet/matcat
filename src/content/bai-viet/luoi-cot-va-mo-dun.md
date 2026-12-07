@@ -57,7 +57,7 @@ Nhà Nhật truyền thống cũng thế, nhưng ở quy mô con người: chi�
 
 Người Việt có mô-đun riêng từ lâu. Trong nhà gỗ truyền thống, gian là khoảng không gian giữa hai hàng cột, và chái là gian phụ ở hai đầu nhà. Các nghiên cứu về nhà rường Huế và bài của Cổng thông tin Di sản Hội An đều mô tả theo hướng đó. Theo cách nói của người xưa, nhà "ba gian hai chái" là ba gian chính cộng hai chái. Gian giữa thường rộng nhất, dùng tiếp khách và đặt bàn thờ tổ tiên.
 
-Bấm nút "Nhà gian và chái" rồi kéo thanh "Số gian" từ 1 đến 5. Mỗi gian thêm vào là một vì kèo nữa cùng các cột của nó, và các vì cũ giữ nguyên. Ở ba gian, nhà có 6 hàng cột ngang, 24 cột, rộng 14,7 m, sâu 7,2 m. Gian 3,3 m và chái 2,4 m là số ví dụ của mình; nhà gian ngoài đời không có số đo cố định, kích thước của nó đổi theo từng nhà.
+Bấm nút "Nhà gian và chái" rồi kéo thanh "Số gian" từ 1 đến 5. Mỗi gian thêm vào là một vì kèo nữa cùng các cột của nó, và các vì cũ giữ nguyên. Ở ba gian, nhà có 6 hàng cột ngang, 24 cột, rộng 14,7 m, sâu 7,2 m. Gian 3,3 m và chái 2,4 m là số lấy làm ví dụ; nhà gian ngoài đời không có số đo cố định, kích thước của nó đổi theo từng nhà.
 
 Cách đếm cũng khác. Chủ nhà không nói "nhà rộng 14 m" mà nói "ba gian hai chái". Đơn vị đo đồng thời là đơn vị xây và đơn vị mở rộng.
 

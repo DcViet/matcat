@@ -16,7 +16,7 @@ Mục tiêu là bài đọc tốt và đúng với người viết, không phả
 ## Khi viết
 
 - **Chi tiết trước, nhận định sau.** Mỗi đoạn có ít nhất một thứ kiểm chứng được: tên người, năm, trang sách, một cảnh cụ thể. Đoạn nào chỉ có ý chung chung thì viết lại hoặc bỏ.
-- **Không bịa trải nghiệm của người viết.** Không viết "tôi đã đến", "tôi từng thấy" nếu người dùng chưa nói. Ví dụ tự nghĩ ra thì ghi rõ là ví dụ ("ví dụ này của tôi").
+- **Không bịa trải nghiệm của người viết.** Không viết "tôi đã đến", "tôi từng thấy" nếu người dùng chưa nói. Với bài Mặt Cắt, ví dụ tự nghĩ ra thì mở bằng "Giả sử" hoặc "Hình dung", TUYỆT ĐỐI không thêm câu kiểu "ví dụ này của mình, không phải kỷ niệm của ai" (chủ trang dặn 2026-12-07).
 - **Đoạn văn nối ý với ý.** Không nhồi đề mục, gạch đầu dòng hay bảng khi một đoạn là đủ. Đừng ép mọi thứ thành ba ý.
 - **Để nhịp câu tự lệch.** Câu dài đi cùng câu ngắn vì ý cần vậy, không vì chỉ tiêu.
 - **Từ thường thay từ hoa mỹ.** Nói thẳng việc gì, ai làm, ở đâu, bao nhiêu.

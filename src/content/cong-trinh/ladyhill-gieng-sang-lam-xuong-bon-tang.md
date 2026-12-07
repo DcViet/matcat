@@ -16,7 +16,7 @@ tags: ["Soo Chan", "SCDA", "giếng trời", "riêng tư", "chung cư", "nhà li
 (5) Chưa chắc: sách không nêu bề rộng, độ cao giếng hay cách các sân xếp nhau, nên sơ đồ chỉ là sơ đồ ý; sách không nói khối kính có mở được để thông gió hay không; không có số đo ánh sáng; quy định cháy tùy nơi.
 -->
 
-Hình dung bạn ở tầng một của một dãy nhà bốn tầng, và cả dãy lấy sáng từ một giếng trời chung ở giữa. Buổi sáng, nắng đổ xuống thật đẹp. Rồi bạn đứng rửa chén bên cửa sổ bếp, ngẩng lên và thấy người ở tầng bốn đang tựa lan can, nhìn thẳng xuống. Cái giếng cho bạn ánh sáng, và cũng cho cả tòa nhà một ô cửa nhìn vào nhà bạn. Ví dụ này là của mình, nhưng nỗi ngại thì ai ở nhà liền kề, hay căn hộ có giếng thông tầng, cũng đoán ra.
+Hình dung bạn ở tầng một của một dãy nhà bốn tầng, và cả dãy lấy sáng từ một giếng trời chung ở giữa. Buổi sáng, nắng đổ xuống thật đẹp. Rồi bạn đứng rửa chén bên cửa sổ bếp, ngẩng lên và thấy người ở tầng bốn đang tựa lan can, nhìn thẳng xuống. Cái giếng cho bạn ánh sáng, và cũng cho cả tòa nhà một ô cửa nhìn vào nhà bạn. Nỗi ngại ấy thì ai ở nhà liền kề, hay căn hộ có giếng thông tầng, cũng đoán ra.
 
 Một kiến trúc sư ở Singapore đã giải đúng bài toán ấy cho cả một chung cư, vào cuối thập niên 1990. Ông là Soo Chan, người lập SCDA Architects. Nếu bạn đã đọc bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/) thì sẽ thấy đây là bước kế tiếp: từ giếng sáng trong một căn nhà phố, ông đem ý ấy sang nhà nhiều căn.
 

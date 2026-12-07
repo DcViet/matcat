@@ -19,7 +19,7 @@ tags: ["Soo Chan", "SCDA", "nội thất", "cửa hiệu", "rèm hạt", "vách 
 (5) Chưa chắc: sách không ghi kích thước cửa hiệu, vị trí chính xác bốn hàng rèm, hay số liệu doanh thu và hiệu quả dẫn khách; sách do kiến trúc sư cùng làm nên giọng thiên về khen; sơ đồ là sơ đồ ý, không phải mặt bằng thật.
 -->
 
-Hình dung một căn hộ liền bếp, phòng khách và lối vào chung một khoảng. Bạn muốn góc ngồi tiếp khách tách khỏi cửa ra vào, nhưng xây một bức tường thì phòng tối đi, còn đặt một cái tủ gỗ thì chắn cả gió lẫn người. Ví dụ này là của mình, nhưng chắc bạn từng gặp chuyện tương tự ở nhà mình hay nhà người quen.
+Hình dung một căn hộ liền bếp, phòng khách và lối vào chung một khoảng. Bạn muốn góc ngồi tiếp khách tách khỏi cửa ra vào, nhưng xây một bức tường thì phòng tối đi, còn đặt một cái tủ gỗ thì chắn cả gió lẫn người. Chắc bạn từng gặp chuyện tương tự ở nhà mình hay nhà người quen.
 
 Có một cửa hiệu thời trang ở Singapore đã gỡ đúng bài toán ấy bằng thứ nhẹ nhất có thể: những tấm rèm hạt bạc.
 

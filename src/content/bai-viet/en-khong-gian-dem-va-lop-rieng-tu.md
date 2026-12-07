@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: Gehl's distances come from Western European and North American settings; the model computes sight on the plan at an eye height of 1.6 m and ignores night light and curtains.
 -->
 
-Picture yourself walking past a row of houses built right up to the street on an evening when the living-room lights are on. Without trying, you see the sofa, the television, someone eating dinner. The owners did nothing wrong. They simply have nothing between themselves and the road. This example is my own, but you have probably met scenes like it.
+Picture yourself walking past a row of houses built right up to the street on an evening when the living-room lights are on. Without trying, you see the sofa, the television, someone eating dinner. The owners did nothing wrong. They simply have nothing between themselves and the road. You have probably met scenes like it.
 
 The question of this article is: how many things must sit between the curb and the bedroom before the people inside feel at ease, and yet the house does not turn into a closed box?
 

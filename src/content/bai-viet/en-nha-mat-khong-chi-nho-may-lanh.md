@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: Ching's comfort zone rests on surveys of Americans and Canadians; Carrier's date is told two ways (Banham ties dew point control to 1906, Carrier's own history page places the first system at a Brooklyn printing plant in 1902), so the article says only "early 20th century"; Milam Building year (1928) follows Banham, some sources say 1927; Banham page numbers are chapter start pages; Hawkes builds on temperate northern European climate; the cover photo shows the building today, not checked whether the original system remains.
 -->
 
-Here is an example I made up, not a real story. You step into a cafe at three in the afternoon. The air conditioner is running flat out and the air inside is cool. You pick a table right against the west-facing glass because you like watching the street. Ten minutes later the cheek next to the window feels hot and the other one feels cold. You move to a table in the back corner, same machine, and you feel fine at once.
+You step into a cafe at three in the afternoon. The air conditioner is running flat out and the air inside is cool. You pick a table right against the west-facing glass because you like watching the street. Ten minutes later the cheek next to the window feels hot and the other one feels cold. You move to a table in the back corner, same machine, and you feel fine at once.
 
 The machine did not change, and neither did the air temperature in the cafe. So what was different?
 
@@ -45,7 +45,7 @@ This suggests a different question. Instead of asking "how many horsepower does 
 
 In *Tropical Sustainable Architecture* (edited by Bay and Ong, 2006), Dean Hawkes separates two ways of controlling the environment in chapter 3 (pp. 31 to 43). One is **exclusive**: the machine does almost everything, the form is compact, the windows are small, and orientation barely matters. The other is **selective**: conditions inside change with the day and the season, the form spreads out thin, orientation matters, and the occupants actively choose where and when.
 
-The "choosing" here belongs to the people who live in the house. A selective house gives you several different zones: this spot is cool in the morning, that one in the afternoon, and you move between them. My own example: breakfast at the table by the east door, then in the afternoon carry your laptop out to the north room under the shade of a tree. No machine has to be switched on.
+The "choosing" here belongs to the people who live in the house. A selective house gives you several different zones: this spot is cool in the morning, that one in the afternoon, and you move between them. For instance, breakfast at the table by the east door, then in the afternoon carry your laptop out to the north room under the shade of a tree. No machine has to be switched on.
 
 Hawkes leans on Humphreys's "adaptive" model: people in free-running buildings, meaning buildings without machines, accept a wider range of temperature than people in sealed ones. They can change seats, open a door, switch on a fan. He gives many examples to show this approach is old: the [Pantheon](/en/cong-trinh/pantheon-anh-sang-tu-tren/), Wren's library at Cambridge, and works by Aalto, Kahn, Murcutt and Zumthor. Ken Yeang, in chapter 4 (pp. 45 to 56), is blunter: optimize the passive side first and think about machines afterwards, and he criticizes the "eco-gadgetry" bolted onto buildings for show.
 

@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the 1979 publication year is unverified in the notes, so the article gives no year; page numbers in the book note (PDF/OCR numbering) differ from those in the knowledge notes and have not been checked against print; the Hertzberg figures come through the notes, not the original; the "three real people" figure and the national height chart are described from the notes.
 -->
 
-I made this example up, but you have probably met it somewhere. A newly built kitchen, the wall cabinets hung in a neat row, the paint still fresh. The homeowner is a woman about a meter and a half tall. She can't reach the top shelf, so the spice jars all end up down on the counter and the top shelf stays empty year-round. The carpenter was not careless. He hung the cabinets at a number his hands knew well, the number that "suits a normal person."
+A newly built kitchen, the wall cabinets hung in a neat row, the paint still fresh. The homeowner is a woman about a meter and a half tall. She can't reach the top shelf, so the spice jars all end up down on the counter and the top shelf stays empty year-round. The carpenter was not careless. He hung the cabinets at a number his hands knew well, the number that "suits a normal person."
 
 So who is that normal person?
 

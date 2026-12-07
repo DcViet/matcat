@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture an ancestral house in the countryside. The grandfather pours the foundation and raises the middle bay, then dies with the roof half done. His son carries on, but wants to drop the wide porch the old man left, to save money. By the grandchildren's time the family is large and needs another bay. In the end the house still stands, still one house, though the three of them never sat down together to draw it.
 
-I made this example up. But it is a small version of what happened in the Vatican, where St. Peter's took more than a hundred and twenty years to finish.
+It is a small version of what happened in the Vatican, where St. Peter's took more than a hundred and twenty years to finish.
 
 ## One Foundation Stone, Over a Hundred Years of Building
 

@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the "long sides face north and south" rule comes from Singapore and Kuala Lumpur near the equator and must be recalculated for Vietnam's latitude (the article says so); "under about 5%" and "ground slopes away from the house" come from an American textbook; Gehl's wind observations are Northern European; the author of The Fundamentals of Architecture was not looked up, so only publisher and year are given; the 1848 date and attribution of the Hokusai print follow its Wikimedia Commons page (source: British Museum).
 -->
 
-Here is an example I made up, not something that happened: nine o'clock on a Sunday morning, an agent walks you to a plot of land down a lane. The air is still cool, the lane is quiet, and the sun slants through the neighbor's row of areca palms. Half an hour later you are ready to say yes.
+Nine o'clock on a Sunday morning, an agent walks you to a plot of land down a lane. The air is still cool, the lane is quiet, and the sun slants through the neighbor's row of areca palms. Half an hour later you are ready to say yes.
 
 The trouble is that this is only the plot at nine on a Sunday morning. There is also the plot at two in the afternoon in June, the plot after a heavy downpour, and the plot at six on a Monday evening when the whole lane comes home from work. If the finished house disappoints you, you can still change it. The sun, the low corner, the street and the neighbor stay with you for decades.
 

@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the book gives no store dimensions, exact positions of the four curtains, or data on sales or on how well shoppers were steered; the book was made with the architect's involvement and leans toward praise; the diagram is an idea sketch, not a real plan.
 -->
 
-Picture an apartment where the kitchen, living room and entrance share one open space. You want the sofa corner set apart from the front door, but a wall would darken the room, and a wooden cabinet would block both the breeze and the people. This example is mine, but you have probably met the same problem in your own home or a friend's.
+Picture an apartment where the kitchen, living room and entrance share one open space. You want the sofa corner set apart from the front door, but a wall would darken the room, and a wooden cabinet would block both the breeze and the people. You have probably met the same problem in your own home or a friend's.
 
 A fashion store in Singapore solved exactly that with the lightest thing it could: silver bead curtains.
 

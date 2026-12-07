@@ -16,7 +16,7 @@ tags: ["tiện nghi nhiệt", "máy lạnh", "Banham", "Hawkes", "nhà nhiệt �
 (5) Chỗ chưa chắc: Ching dựng vùng tiện nghi trên khảo sát người Mỹ và Canada; mốc của Carrier có hai cách kể (Banham gắn điều khiển điểm sương với 1906, trang lịch sử của hãng Carrier ghi hệ thống đầu tiên ở một nhà in tại Brooklyn năm 1902), bài chỉ ghi "đầu thế kỷ 20" nên không nêu năm; năm Milam Building (1928) theo Banham, có tài liệu ghi 1927; số trang Banham là trang đầu chương; Hawkes xây trên khí hậu ôn đới bắc Âu; ảnh bìa là tòa nhà hiện nay, chưa kiểm tra còn nguyên hệ thống ban đầu hay không.
 -->
 
-Một ví dụ mình tự nghĩ ra, không phải chuyện có thật. Bạn vào một quán cà phê lúc ba giờ chiều, máy lạnh chạy hết công suất, không khí trong quán mát rượi. Bạn chọn bàn sát cửa kính hướng tây vì thích nhìn ra đường. Mười phút sau, bên má sát kính nóng ran, bên kia thì lạnh. Chuyển vào bàn trong góc, vẫn cái máy ấy, bạn thấy dễ chịu ngay.
+Bạn vào một quán cà phê lúc ba giờ chiều, máy lạnh chạy hết công suất, không khí trong quán mát rượi. Bạn chọn bàn sát cửa kính hướng tây vì thích nhìn ra đường. Mười phút sau, bên má sát kính nóng ran, bên kia thì lạnh. Chuyển vào bàn trong góc, vẫn cái máy ấy, bạn thấy dễ chịu ngay.
 
 Máy lạnh không đổi, nhiệt độ không khí trong quán cũng không đổi. Vậy cái gì đã khác?
 
@@ -43,7 +43,7 @@ Từ đây ta có một cách hỏi khác. Thay vì hỏi "phòng này cần má
 
 Trong *Tropical Sustainable Architecture* (Bay và Ong chủ biên, 2006), Dean Hawkes ở chương 3 (tr. 31 đến 43) tách hai cách kiểm soát môi trường. Cách thứ nhất là **kín**: máy làm gần hết, hình khối gọn, cửa sổ nhỏ, ít quan tâm hướng nhà. Cách thứ hai là **chọn lọc**: điều kiện trong nhà đổi theo ngày và theo mùa, hình khối trải mỏng ra, hướng nhà quan trọng, và người ở chủ động chọn chỗ, chọn lúc.
 
-Chữ "chọn" ở đây là việc của người ở. Ngôi nhà chọn lọc cho bạn nhiều vùng khác nhau: buổi sáng chỗ này mát, buổi chiều chỗ kia mát, và bạn dời qua dời lại. Ví dụ của mình: sáng ăn điểm tâm ở bàn cạnh cửa hướng đông, chiều ôm laptop ra gian phía bắc có cây che. Không cái máy nào phải bật.
+Chữ "chọn" ở đây là việc của người ở. Ngôi nhà chọn lọc cho bạn nhiều vùng khác nhau: buổi sáng chỗ này mát, buổi chiều chỗ kia mát, và bạn dời qua dời lại. Chẳng hạn, sáng ăn điểm tâm ở bàn cạnh cửa hướng đông, chiều ôm laptop ra gian phía bắc có cây che. Không cái máy nào phải bật.
 
 Hawkes dựa vào mô hình "thích nghi" của Humphreys: người sống trong nhà tự vận hành, tức không dùng máy, chấp nhận khoảng nhiệt rộng hơn người ở trong nhà kín. Họ có quyền đổi chỗ ngồi, mở cửa, bật quạt. Ông dẫn nhiều ví dụ để cho thấy cách làm này có từ rất lâu: [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), thư viện của Wren ở Cambridge, và công trình của Aalto, Kahn, Murcutt, Zumthor. Ken Yeang ở chương 4 (tr. 45 đến 56) nói thẳng hơn: phải tối ưu phần thụ động trước rồi mới tính đến máy, và ông chê những món "đồ chơi sinh thái" gắn vào nhà cho có tiếng.
 

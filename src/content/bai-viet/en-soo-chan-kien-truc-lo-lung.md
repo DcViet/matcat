@@ -15,7 +15,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: publication year of the book (catalogs disagree, so none is given); Bishopsgate is dated 1995 in one place and 1996 in another, so no year is used; the book was made with the architect's help and leans toward praise; it gives no measured thermal, daylight, or wind figures.
 -->
 
-Picture yourself standing in the street, looking at a two-story house. The upper floor is a white plane. Under it is a row of slim timber posts, and above it a thin roof reaches out. You look up and cannot quite say what is holding what. Yet the house does not look shaky at all. It just looks light, as if it had been set down gently on the ground. That example is mine, but the feeling is real, and it runs through a book about an architect in Singapore.
+Picture yourself standing in the street, looking at a two-story house. The upper floor is a white plane. Under it is a row of slim timber posts, and above it a thin roof reaches out. You look up and cannot quite say what is holding what. Yet the house does not look shaky at all. It just looks light, as if it had been set down gently on the ground. The feeling is real, and it runs through a book about an architect in Singapore.
 
 Aaron Betsky wrote the foreword to Robert Powell's *SCDA Architects* (Images Publishing, Master Architect Series VI). It is titled "The Suspended Architecture of Soo Chan." He found exactly one word for that feeling: suspended.
 

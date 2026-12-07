@@ -15,7 +15,7 @@ tags: ["Bedok Court", "Singapore", "kampong", "semi-open space", "high-rise hous
 
 Picture the end of a workday. You step out of the elevator on the 12th floor and walk along the corridor. In front of your door there is a patch that is half indoors and half outdoors, with a chair and two potted plants. A few steps away, a neighbor sits in a similar spot outside her door and nods at you.
 
-I made this scene up as an example. But it comes close to what a Singapore architect set out to do more than forty years ago. Cheng Jian Fenn, of Design Link Architects, designed Bedok Court in 1982, and it was finished in 1985. It has 280 apartments in three blocks, from 4 to 20 stories tall, on a 3.4-hectare site in Bedok. He drew on Singapore's kampong villages, and his firm sums the idea up in four words: "landed living in the sky."
+It comes close to what a Singapore architect set out to do more than forty years ago. Cheng Jian Fenn, of Design Link Architects, designed Bedok Court in 1982, and it was finished in 1985. It has 280 apartments in three blocks, from 4 to 20 stories tall, on a 3.4-hectare site in Bedok. He drew on Singapore's kampong villages, and his firm sums the idea up in four words: "landed living in the sky."
 
 The cover photo shows a house in Kampong Lorong Buangkok, one of the kampong villages still standing in Singapore, with a wide roofed veranda opening onto the village lane. At Bedok Court, that veranda is lifted up to every floor.
 

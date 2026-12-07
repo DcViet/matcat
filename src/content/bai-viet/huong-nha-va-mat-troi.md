@@ -16,7 +16,7 @@ tags: ["hướng nhà", "mặt trời", "quỹ đạo mặt trời", "che nắng
 (5) Chưa chắc: ngày mặt trời qua thiên đỉnh tính từ công thức gần đúng nên có thể lệch một hai ngày so với niên giám; giờ trong mô hình là giờ mặt trời, lệch giờ đồng hồ ở Việt Nam từ vài phút đến khoảng 20 phút; mô hình chỉ tính nắng trực tiếp lên mặt tường, chưa tính cây, nhà bên cạnh, ánh sáng phản xạ hay bầu trời.
 -->
 
-Hình dung hai căn nhà giống hệt nhau, đặt hai bên một con đường chạy bắc nam. Căn bên trái quay mặt chính về phía đông, căn bên phải quay về phía tây. Chín giờ sáng, nhà bên trái đón nắng vào phòng khách. Bốn giờ chiều, nắng chuyển sang nhà bên phải và dội thẳng vào cửa kính. Chủ nhà bên phải nhiều khả năng sẽ bật máy lạnh sớm hơn hẳn. Ví dụ này của mình, nhưng nó cho thấy một điều có thật: hướng nhà quyết định mặt nào bị nắng và vào giờ nào.
+Hình dung hai căn nhà giống hệt nhau, đặt hai bên một con đường chạy bắc nam. Căn bên trái quay mặt chính về phía đông, căn bên phải quay về phía tây. Chín giờ sáng, nhà bên trái đón nắng vào phòng khách. Bốn giờ chiều, nắng chuyển sang nhà bên phải và dội thẳng vào cửa kính. Chủ nhà bên phải nhiều khả năng sẽ bật máy lạnh sớm hơn hẳn. Chuyện ấy cho thấy một điều có thật: hướng nhà quyết định mặt nào bị nắng và vào giờ nào.
 
 ## Mặt trời tính được bằng ba con số
 

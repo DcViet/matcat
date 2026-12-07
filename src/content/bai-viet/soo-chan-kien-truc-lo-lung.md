@@ -13,7 +13,7 @@ tags: ["Soo Chan", "SCDA", "Aaron Betsky", "mái nhẹ", "nhà nhiệt đới", 
 (5) Chưa chắc: năm xuất bản cuốn sách (các danh mục ghi lệch nhau, nên không ghi); Bishopsgate có chỗ ghi 1995 có chỗ 1996 nên bỏ năm; sách do kiến trúc sư cùng làm, giọng thiên về khen; không có số đo hiệu quả nhiệt, sáng, gió.
 -->
 
-Hình dung bạn đứng ngoài đường nhìn một ngôi nhà hai tầng. Tầng hai là một mặt phẳng trắng, bên dưới là hàng cột gỗ mảnh, bên trên là mái chìa ra mỏng nhẹ. Bạn ngẩng lên và không chắc cái gì đang đỡ cái gì. Vậy mà nhà chẳng hề chênh vênh. Nó chỉ nhẹ nhàng, như thể được đặt khẽ xuống đất. Ví dụ này là của mình, nhưng cảm giác ấy có thật trong một cuốn sách về kiến trúc sư ở Singapore.
+Hình dung bạn đứng ngoài đường nhìn một ngôi nhà hai tầng. Tầng hai là một mặt phẳng trắng, bên dưới là hàng cột gỗ mảnh, bên trên là mái chìa ra mỏng nhẹ. Bạn ngẩng lên và không chắc cái gì đang đỡ cái gì. Vậy mà nhà chẳng hề chênh vênh. Nó chỉ nhẹ nhàng, như thể được đặt khẽ xuống đất. Cảm giác ấy có thật trong một cuốn sách về kiến trúc sư ở Singapore.
 
 Aaron Betsky viết lời tựa cho cuốn *SCDA Architects* của Robert Powell (Images Publishing, Master Architect Series VI). Bài tựa có tên "Kiến trúc lơ lửng của Soo Chan". Ông tìm được cho cảm giác kia đúng một chữ: lơ lửng.
 

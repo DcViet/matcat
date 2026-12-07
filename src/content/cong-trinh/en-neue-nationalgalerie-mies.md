@@ -23,7 +23,7 @@ English edition of the Vietnamese article of the same slug.
 
 A neighborhood community hall usually has just one big room. On Saturday morning people set out chairs for a residents' meeting, in the afternoon the chairs are cleared for the kids' martial arts class, and on Sunday night a backdrop goes up for a wedding. The room can take all of it, precisely because it is empty. But try hanging a photograph the size of a notebook page on its wall and you see the problem right away: the photo is lost, sun from the row of windows glares off the glass, and hardly anyone stops to look.
 
-I made this example up. I bring it up because Berlin has a very famous empty room, and it ran into exactly what happened to that photograph.
+I bring it up because Berlin has a very famous empty room, and it ran into exactly what happened to that photograph.
 
 It is the Neue Nationalgalerie, the museum Mies van der Rohe worked on from 1962 to 1968. According to a small book by Laura Pavia and Mario Ferrari (2013), the Berlin Senate approached him around 1960–61, through Rolf Schwedler and Werner Düttmann. The site is in the Kulturforum, next to Scharoun's Philharmonie concert hall. The museum opened on September 15, 1968, with a Mondrian exhibition. Less than a year later, on August 17, 1969, Mies died, and this became his last building.
 

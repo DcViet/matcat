@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: page numbers for Ching and Mehta are not recorded; Ching is an American book, so I take principles, not dimensions; the web sources on rường houses and Japanese joinery are popular articles, so I use only what they agree on; sources disagree on the species used in rường houses, so the article does not name any; no prices or percentages beyond sourced figures.
 -->
 
-Here is an example (mine, not anyone's memory). You order a dining table from one solid slab of wood, with the grain running all the way across. It is beautiful, and for the first month it fits perfectly. When the humid season arrives, the top swells and pushes against the legs. When the dry season comes, it shrinks, and a hairline gap opens between two boards. You call the carpenter, and he says, "That's just what wood does." It sounds like an excuse, but it is the first truth about wood.
+Here is an example. You order a dining table from one solid slab of wood, with the grain running all the way across. It is beautiful, and for the first month it fits perfectly. When the humid season arrives, the top swells and pushes against the legs. When the dry season comes, it shrinks, and a hairline gap opens between two boards. You call the carpenter, and he says, "That's just what wood does." It sounds like an excuse, but it is the first truth about wood.
 
 ## Wood is a material that still breathes
 
