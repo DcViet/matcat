@@ -62,7 +62,7 @@ Kiến trúc sư Alves Costa gọi kết quả là "một thế giới nhân t�
 
 Trong cuốn *Architects' Drawings* (2005), Kendra Schank Smith nhắc một chi tiết cùng hướng khi bàn về các bản phác của Siza. Tiếng Bồ Đào Nha có hai chữ, *olhar* là nhìn và *ver* là thấy và hiểu; theo Siza, công cụ của kiến trúc sư là khả năng "thấy". Với một bãi đá như Leça, "thấy" nghĩa là biết đá nào đã đủ làm tường rồi.
 
-## Một công trình được giữ bằng cách sửa ít
+## Một công trình được giữ lại bằng cách sửa sang tối thiểu nhất
 
 Công trình được xếp hạng di tích quốc gia năm 2011, và năm 2017 được đưa vào danh sách dự kiến của Bồ Đào Nha để xin UNESCO công nhận, cùng quán trà Boa Nova cũng của Siza ở cách đó khoảng một cây số. Nó còn là công trình Bồ Đào Nha duy nhất trong cuốn *100 Buildings: 1900-2000* do Thom Mayne chủ biên.
 

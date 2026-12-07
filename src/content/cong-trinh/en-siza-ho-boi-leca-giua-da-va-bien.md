@@ -59,7 +59,7 @@ The architect Alves Costa called the result "an artificial world within the natu
 
 In *Architects' Drawings* (2005), Kendra Schank Smith mentions a detail that points the same way in her discussion of Siza's sketches. Portuguese has two words, *olhar* for looking and *ver* for seeing and understanding; for Siza, the architect's tool is the ability to "see." On a rocky beach like Leça, "seeing" means knowing which rock is already enough to be a wall.
 
-## A building kept by repairing little
+## A building preserved by keeping the repairs to an absolute minimum
 
 The pools were classified as a national monument in 2011, and in 2017 they were added to Portugal's tentative list for UNESCO recognition, together with the Boa Nova tea house, also by Siza, about a kilometer away. They are also the only Portuguese building in the book *100 Buildings: 1900-2000*, edited by Thom Mayne.
 
