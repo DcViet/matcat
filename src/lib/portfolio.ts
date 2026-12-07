@@ -5,7 +5,8 @@ import type { Lang } from './i18n';
 export type CheDo = 'tat' | 'an' | 'hien';
 export const CHE_DO = (['tat', 'an', 'hien'].includes(cauHinh.cheDo) ? cauHinh.cheDo : 'tat') as CheDo;
 
-// "tat": không tạo trang. "an": có trang nhưng không công khai. "hien": công khai.
+// "tat": không tạo trang. "an": không có trên menu, sitemap, Google; chỉ vào bằng ký hiệu nhỏ ở chân trang.
+// "hien": công khai, có trên menu.
 export const CO_PORTFOLIO = CHE_DO !== 'tat';
 export const HIEN_TREN_MENU = CHE_DO === 'hien';
 

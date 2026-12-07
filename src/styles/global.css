@@ -716,6 +716,37 @@ h3 {
   margin: 0;
 }
 
+.chan-trang .khung {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Lối vào Portfolio: mờ, lên màu khi rê chuột. Vùng bấm 42px để chạm được trên điện thoại. */
+.loi-nho {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  margin: -10px -10px -10px 0;
+  color: var(--muc-nhat);
+  opacity: 0.4;
+  transition: opacity 0.3s, color 0.3s;
+}
+
+.loi-nho:hover,
+.loi-nho:focus-visible {
+  color: #b4472e;
+  opacity: 1;
+}
+
+body:has(.pf.da) .chan-trang,
+body:has(.pf.dsa) .chan-trang {
+  --nen-chan: #fff;
+}
+
 @media (max-width: 640px) {
   body {
     font-size: 18px;
