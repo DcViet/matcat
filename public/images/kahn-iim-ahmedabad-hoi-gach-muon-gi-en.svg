@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">One opening, two ways of asking the brick</text>
+
+  <text x="30" y="68" font-size="13.5" font-weight="600" fill="#5f5b53">Asking the cautious way</text>
+  <rect x="30" y="86" width="320" height="214" fill="#e6e2d8" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="115" y="190" width="150" height="110" fill="#ffffff" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="100" y="178" width="180" height="14" fill="#b4472e"/>
+  <text x="190" y="252" text-anchor="middle" fill="#5f5b53">brick = infill</text>
+  <line x1="190" y1="165" x2="190" y2="144" stroke="#b4472e" stroke-width="1.5"/>
+  <text x="190" y="136" text-anchor="middle" fill="#b4472e">a concrete beam carries it all</text>
+
+  <text x="410" y="68" font-size="13.5" font-weight="600" fill="#5f5b53">Asking Kahn's way</text>
+  <rect x="410" y="86" width="320" height="214" fill="#e6e2d8" stroke="#1c1b19" stroke-width="2"/>
+  <path d="M495 200 L495 300 L645 300 L645 200 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="2"/>
+  <path d="M495 200 Q570 130 645 200 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="2"/>
+  <path d="M495 200 Q570 130 645 200" fill="none" stroke="#1c1b19" stroke-width="9" stroke-linecap="butt" opacity="0.55"/>
+  <rect x="480" y="198" width="180" height="9" fill="#b4472e"/>
+  <path d="M478 192 L452 192 M662 192 L688 192" stroke="#b4472e" stroke-width="1.5"/>
+  <path d="M472 186 L478 192 L472 198 M668 186 L662 192 L668 198" fill="none" stroke="#b4472e" stroke-width="1.5"/>
+  <text x="570" y="262" text-anchor="middle" fill="#5f5b53">brick arches over</text>
+  <line x1="570" y1="222" x2="570" y2="214" stroke="#b4472e" stroke-width="0"/>
+  <text x="570" y="122" text-anchor="middle" fill="#b4472e">thrust pushes sideways</text>
+  <line x1="570" y1="128" x2="570" y2="150" stroke="#b4472e" stroke-width="1.5"/>
+
+  <text x="24" y="340" font-size="12" fill="#5f5b53">Brick wall, brick arch, red concrete tie</text>
+  <text x="24" y="360" font-size="12" fill="#5f5b53">Left: brick as infill. Right: brick carries the load as an arch; a tie takes the thrust.</text>
+</svg>
