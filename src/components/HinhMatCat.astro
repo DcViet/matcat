@@ -1,8 +1,12 @@
 ---
-// Hình mặt cắt A–A của một ngôi nhà nhỏ, dùng ở đầu trang chủ.
-// Phần bị cắt qua tô đặc (mái, tường, sàn), phần nhìn thấy phía sau vẽ nét mảnh.
-// Ý thiết kế của ngôi nhà: mái dốc một phía, cửa vào mở ra sảnh trước chân thang, giếng trời rọi nắng xuống cầu thang,
-// gác lửng đọc sách nhìn xuống khoảng thông tầng có treo một bức tranh lớn.
+// Mặt cắt ngang một gian vòm của bảo tàng Kimbell (Louis Kahn, 1972), dùng ở đầu trang chủ.
+// Phần bị cắt qua tô đặc, phần nhìn thấy phía sau vẽ nét mảnh. Mọi kích thước khai bằng MÉT rồi nhân một hệ số duy nhất.
+//
+// Số đo có nguồn (Wikipedia "Kimbell Art Museum" và bài thuyết minh của bảo tàng được chép lại trên Flickr):
+//   vỏ vòm cycloid rộng 23 ft (7,0 m), đỉnh trần cao 20 ft (6,1 m), vỏ dày 5 in (0,127 m),
+//   khe sáng ở đỉnh 2,5 ft (0,76 m), máng bằng giữa hai vòm rộng 6 ft (1,8 m), cột góc 2 ft (0,61 m).
+// Suy ra từ hình học cycloid: độ vồng = bề rộng / π = 2,23 m, chân vòm ở cao độ 3,86 m.
+// Vẽ theo dáng, chưa có số đo: tấm phản xạ, bề dày máng, tường ngăn, sàn, hộp kỹ thuật, đường đi của tia sáng.
 import type { Lang } from '../lib/i18n';
 
 interface Props {
@@ -12,93 +16,147 @@ interface Props {
 const { lang = 'vi' } = Astro.props;
 const nhan = {
   vi: {
-    aria: 'Hình vẽ mặt cắt một ngôi nhà mái dốc: cửa vào mở ra sảnh trước chân cầu thang, nắng qua giếng trời rọi xuống cầu thang, gác lửng có ghế và đèn đọc sách, khoảng thông tầng treo một bức tranh lớn màu đỏ, bên dưới có một người đang đứng.',
-    gieng: 'GIẾNG TRỜI',
-    ten: 'MẶT CẮT A–A',
+    aria: 'Mặt cắt một gian vòm của bảo tàng Kimbell vẽ đúng tỉ lệ: nắng lọt qua khe hẹp ở đỉnh vòm cycloid, gặp tấm phản xạ, hắt lên mặt trong của vòm rồi tỏa xuống phòng; một người đứng ngắm tranh.',
+    khe: 'KHE SÁNG',
+    tam: 'TẤM PHẢN XẠ',
+    ten: 'KIMBELL · MẶT CẮT A–A',
   },
   en: {
-    aria: 'Section drawing of a house with a sloping roof: the front door opens onto a hall at the foot of the stairs, sunlight falls through a skylight onto the staircase, the mezzanine has a chair and a reading lamp, a large red painting hangs in the double-height space, and a person stands below.',
-    gieng: 'SKYLIGHT',
-    ten: 'SECTION A–A',
+    aria: 'Section through one vault of the Kimbell Art Museum drawn to scale: daylight enters a narrow slit at the top of the cycloid vault, meets a reflector, bounces onto the underside of the vault and spreads into the room; a person stands looking at a painting.',
+    khe: 'SKYLIGHT SLIT',
+    tam: 'REFLECTOR',
+    ten: 'KIMBELL · SECTION A–A',
   },
 }[lang];
+
+const M = 32; // 1 mét = 32 đơn vị hình
+const ft = 0.3048;
+const RONG = 23 * ft;
+const CAO = 20 * ft;
+const DAY = (5 / 12) * ft;
+const KHE = 2.5 * ft;
+const MANG = 6 * ft;
+const COT = 2 * ft;
+const r = RONG / (2 * Math.PI); // bán kính vòng tròn sinh ra cycloid
+const CHAN = CAO - 2 * r; // cao độ chân vòm
+
+const X0 = 12 + MANG * M; // mép trái của vòm
+const SAN = 248; // đường mặt sàn
+const so = (n: number) => Number(n.toFixed(2));
+// (u, h): u mét tính từ mép trái vòm, h mét tính từ mặt sàn.
+const p = (u: number, h: number) => `${so(X0 + u * M)} ${so(SAN - h * M)}`;
+const X = (u: number) => so(X0 + u * M);
+const Y = (h: number) => so(SAN - h * M);
+
+const uT = (t: number) => r * (t - Math.sin(t));
+const hT = (t: number) => CHAN + r * (1 - Math.cos(t));
+const tTai = (u: number) => {
+  let a = 0;
+  let b = 2 * Math.PI;
+  for (let i = 0; i < 50; i++) {
+    const m = (a + b) / 2;
+    if (uT(m) < u) a = m;
+    else b = m;
+  }
+  return a;
+};
+// Điểm ở mặt ngoài vỏ vòm: đẩy ra theo pháp tuyến đúng bằng bề dày vỏ.
+const ngoai = (t: number): [number, number] => {
+  const [dx, dy] = t < 0.001 ? [0, 1] : [1 - Math.cos(t), Math.sin(t)];
+  const d = Math.hypot(dx, dy);
+  return [uT(t) - (DAY * dy) / d, hT(t) + (DAY * dx) / d];
+};
+const doan = (t1: number, t2: number, n = 60) => Array.from({ length: n + 1 }, (_, i) => t1 + ((t2 - t1) * i) / n);
+const vo = (t1: number, t2: number) => {
+  const ts = doan(t1, t2);
+  const trong = ts.map((t) => p(uT(t), hT(t)));
+  const ngoaiDs = ts.map((t) => p(...ngoai(t))).reverse();
+  return `M${[...trong, ...ngoaiDs].join('L')}Z`;
+};
+const GIUA = RONG / 2;
+const tTraiKhe = tTai(GIUA - KHE / 2);
+const voTrai = vo(0, tTraiKhe);
+const voPhai = vo(2 * Math.PI - tTraiKhe, 2 * Math.PI);
+const hKhe = hT(tTraiKhe);
+// Đường cong nhìn thấy ở đầu hồi phía xa.
+const xa = `M${doan(0.35, 2 * Math.PI - 0.35).map((t) => p(uT(t), hT(t) - 0.28)).join('L')}`;
+const tren = (u: number): [number, number] => [u, hT(tTai(u))];
+
+// Tấm phản xạ: hai cánh cong xòe xuống từ ngay dưới khe.
+const dinhTam: [number, number] = [GIUA, CAO - 0.22];
+const canh = (dau: number) => `M${p(...dinhTam)}Q${p(GIUA + dau * 0.3, CAO - 0.95)} ${p(GIUA + dau * 1.15, CAO - 0.78)}`;
+const cham = (dau: number): [number, number] => [GIUA + dau * 0.44, CAO - 0.752];
+
+const net = (...ds: [number, number][]) => `M${ds.map((d) => p(...d)).join('L')}`;
+const tiaTrai = net([GIUA - 0.05, CAO + 1.05], cham(-1), tren(GIUA - 2.1), [0.12, 1.75]);
+const tiaPhai = net([GIUA + 0.3, CAO + 1.05], cham(1), tren(GIUA + 2.1), [RONG - 1.5, 0]);
+
+const nguoi = RONG * 0.3; // người cao 1,7 m
 ---
 
 <svg class="hinh-mat-cat" viewBox="0 0 420 310" role="img" aria-label={nhan.aria}>
-  <defs>
-    <pattern id="gach-dat" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="9" class="net-manh" />
-    </pattern>
-  </defs>
-
-  <!-- Đất -->
-  <rect x="0" y="248" width="420" height="62" fill="url(#gach-dat)" />
-  <line x1="0" y1="248" x2="420" y2="248" class="net-dam" />
-
-  <!-- Cây ngoài sân -->
-  <circle cx="44" cy="188" r="24" class="net-manh" fill="none" />
-  <line x1="44" y1="212" x2="44" y2="248" class="net-manh" />
-
-  <!-- Phần bị cắt qua: mái dốc (chừa ô giếng trời), tường, gác lửng, sàn, móng -->
+  <!-- Phần bị cắt qua: hai nửa vỏ vòm, gờ khe sáng, máng bằng hai bên, tường ngăn, sàn -->
   <g class="cat-qua">
-    <polygon points="82,56 150,64.5 150,74.5 82,66" />
-    <polygon points="185,68.9 338,88 338,98 185,78.9" />
-    <rect x="92" y="64" width="10" height="126" />
-    <rect x="72" y="186" width="20" height="4" />
-    <rect x="318" y="94" width="10" height="26" />
-    <rect x="318" y="204" width="10" height="44" />
-    <rect x="203" y="158" width="59" height="8" />
-    <rect x="82" y="248" width="256" height="8" />
-    <rect x="84" y="256" width="26" height="20" />
-    <rect x="310" y="256" width="26" height="20" />
+    <path d={voTrai} />
+    <path d={voPhai} />
+    <rect x={X(GIUA - KHE / 2 - 0.1)} y={Y(hKhe + 0.34)} width={so(0.1 * M)} height={so(0.34 * M)} />
+    <rect x={X(GIUA + KHE / 2)} y={Y(hKhe + 0.34)} width={so(0.1 * M)} height={so(0.34 * M)} />
+    <path d={`M${p(-MANG, CHAN)}H${X(0.05)}V${Y(CHAN - 0.55)}H${X(-0.3)}V${Y(CHAN - 0.25)}H${X(-MANG)}Z`} />
+    <path d={`M${p(RONG + MANG, CHAN)}H${X(RONG - 0.05)}V${Y(CHAN - 0.55)}H${X(RONG + 0.3)}V${Y(CHAN - 0.25)}H${X(RONG + MANG)}Z`} />
+    <rect x={X(-0.3)} y={Y(CHAN - 0.85)} width={so(0.35 * M)} height={so((CHAN - 0.85) * M)} />
+    <path fill-rule="evenodd" d={`M${p(-MANG, 0)}H${X(RONG + MANG)}V${Y(-0.55)}H${X(-MANG)}Z ${Array.from({ length: 8 }, (_, i) => `M${p(-MANG + 0.45 + i * 1.28, -0.16)}h${so(0.9 * M)}v${so(0.24 * M)}h${so(-0.9 * M)}Z`).join('')}`} />
   </g>
 
-  <!-- Kính giếng trời và kính khoảng thông tầng -->
-  <line x1="150" y1="67" x2="185" y2="71.4" class="net-manh" />
-  <line x1="323" y1="120" x2="323" y2="204" class="net-manh" />
+  <!-- Kính: vòm nhỏ trên khe và dải kính giữa tường với máng -->
+  <path class="net-manh" fill="none" d={`M${p(GIUA - KHE / 2 - 0.05, hKhe + 0.34)}Q${p(GIUA, hKhe + 0.82)} ${p(GIUA + KHE / 2 + 0.05, hKhe + 0.34)}`} />
+  <path class="net-manh" fill="none" d={net([-0.12, CHAN - 0.55], [-0.12, CHAN - 0.85])} />
 
-  <!-- Cửa vào: mở ra sảnh trước chân thang -->
-  <line x1="97" y1="190" x2="97" y2="248" class="net-manh" />
+  <!-- Nhìn thấy phía sau: đường vòm đầu hồi và cột góc -->
+  <path class="net-manh net-xa" fill="none" d={xa} />
+  <path class="net-manh net-xa" fill="none" d={`M${p(RONG - COT, 0)}V${Y(CHAN - 0.55)}H${X(RONG - 0.05)}`} />
 
-  <!-- Nắng qua giếng trời -->
+  <!-- Hộp kỹ thuật dưới máng -->
+  <path class="net-manh" fill="none" d={`M${p(RONG + 0.5, CHAN - 0.25)}V${Y(CHAN - 0.8)}H${X(RONG + 1.6)}V${Y(CHAN - 0.25)}M${p(RONG + 0.5, CHAN - 0.25)}L${p(RONG + 1.6, CHAN - 0.8)}M${p(RONG + 0.5, CHAN - 0.8)}L${p(RONG + 1.6, CHAN - 0.25)}`} />
+
+  <!-- Tấm phản xạ -->
+  <g class="net-manh tam-phan-xa" fill="none">
+    <path d={canh(-1)} />
+    <path d={canh(1)} />
+  </g>
+
+  <!-- Đường đi của ánh sáng -->
   <g class="tia-nang">
-    <line x1="143" y1="26" x2="188.2" y2="176.5" />
-    <line x1="160" y1="28.5" x2="200" y2="161.8" />
+    <path d={tiaTrai} />
+    <path d={tiaPhai} />
   </g>
 
-  <!-- Cầu thang: chân thang lùi vào, chừa sảnh sau cửa; tám bậc lên đúng mặt gác lửng -->
-  <path class="net-manh" fill="none" d="M140 248v-11.25h9v-11.25h9v-11.25h9v-11.25h9v-11.25h9v-11.25h9v-11.25h9v-11.25" />
-  <!-- Tay vịn chạy theo thang rồi nối liền thành lan can gác lửng -->
-  <path class="net-manh" fill="none" d="M140 212.75L203 134H262" />
-  <path class="net-manh" fill="none" d="M140 236.75v-24M158 214.25v-24M176 191.75v-24M194 169.25v-24M203 158v-24M262 158v-24" />
+  <!-- Bức tranh trên tường, nhìn nghiêng -->
+  <rect x={X(0.08)} y={Y(2.15)} width="3" height={so(0.95 * M)} class="diem-do" />
 
-  <!-- Gác lửng: ghế đọc sách và đèn thả -->
-  <path class="net-manh" fill="none" d="M218 146h22M221 158l2-12M239 158l-2-12M240 146l7-22" />
-  <path class="net-manh" fill="none" d="M226 85v23" />
-  <path class="net-manh" fill="none" d="M218 115a8 8 0 0 1 16 0z" />
-
-  <!-- Bức tranh lớn ở khoảng thông tầng -->
-  <rect x="272" y="118" width="34" height="60" class="net-manh" fill="none" />
-  <rect x="277" y="123" width="24" height="50" class="diem-do" />
-
-  <!-- Người đứng dưới bức tranh -->
+  <!-- Người đứng ngắm tranh, cao 1,7 m -->
   <g class="net-manh" fill="none">
-    <circle cx="289" cy="207" r="5.5" />
-    <path d="M289 213v20M289 233l-6 15M289 233l6 15M289 219l-8 9M289 219l8 7" />
+    <circle cx={X(nguoi)} cy={Y(1.57)} r={so(0.13 * M)} />
+    <path d={`M${p(nguoi, 1.44)}V${Y(0.8)}L${p(nguoi - 0.22, 0)}M${p(nguoi, 0.8)}L${p(nguoi + 0.22, 0)}M${p(nguoi - 0.28, 0.9)}L${p(nguoi, 1.3)}L${p(nguoi + 0.28, 0.96)}`} />
   </g>
 
   <!-- Ghi chú và cốt cao độ -->
   <g class="chu-ky-thuat">
-    <text x="84" y="46">{nhan.gieng}</text>
-    <path d="M352 248h44M352 158h44M352 88h44" class="net-manh" />
-    <text x="398" y="244" text-anchor="end">±0.00</text>
-    <text x="398" y="154" text-anchor="end">+3.30</text>
-    <text x="398" y="84" text-anchor="end">+5.90</text>
+    <text x={X(GIUA - 1.5)} y={Y(CAO + 0.85)} text-anchor="end">{nhan.khe}</text>
+    <path class="net-manh" fill="none" d={net([GIUA - 1.42, CAO + 0.92], [GIUA - 0.5, CAO + 0.45])} />
+    <text x={X(GIUA)} y={Y(CAO - 1.35)} text-anchor="middle">{nhan.tam}</text>
+    <path d={`M362 ${SAN}h46M362 ${Y(CHAN)}h46M362 ${Y(CAO)}h46`} class="net-manh" />
+    <text x="408" y={SAN - 4} text-anchor="end">±0.00</text>
+    <text x="408" y={Y(CHAN) - 4} text-anchor="end">+{CHAN.toFixed(2)}</text>
+    <text x="408" y={Y(CAO) - 4} text-anchor="end">+{CAO.toFixed(2)}</text>
+    <!-- Thước tỉ lệ 2 m -->
+    <path class="net-manh" fill="none" d={`M${X(RONG + MANG) - 2 * M} 290h${2 * M}M${X(RONG + MANG) - 2 * M} 286v8M${X(RONG + MANG) - M} 287v6M${X(RONG + MANG)} 286v8`} />
+    <text x={X(RONG + MANG) - 2 * M} y="303" text-anchor="middle">0</text>
+    <text x={X(RONG + MANG)} y="303" text-anchor="middle">2 m</text>
   </g>
 
   <!-- Tên hình -->
   <g class="ten-hinh">
-    <line x1="150" y1="298" x2="270" y2="298" />
-    <text x="150" y="292">{nhan.ten}</text>
+    <line x1="12" y1="298" x2="176" y2="298" />
+    <text x="12" y="292">{nhan.ten}</text>
   </g>
 </svg>
