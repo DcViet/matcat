@@ -29,7 +29,7 @@ Công viên Serralves rộng chừng 18 hecta. Giữa công viên là một bi�
 
 Siza không chọn chỗ đẹp nhất. Bảo tàng nằm trên khu vườn rau và vườn quả cũ của điền trang, tức là chỗ vốn để trồng trọt chứ không phải chỗ để ngắm, trên một nền đất dốc thoải. Tháng 6 năm 1998, trả lời Dominique Machabert (bài in lại trên tạp chí *Kiến trúc* số 1 năm 1999), ông đặt Serralves cạnh bảo tàng ông làm ở Santiago de Compostela. Ở Santiago, hình dáng ngôi nhà đến từ tu viện, khu vườn và sườn đồi quanh nó. Ở Serralves, nó đến từ một khoảng trống trong công viên. Thái độ là một, hình dáng thì khác hẳn.
 
-Cách nghĩ ấy bạn đã gặp nếu từng đọc bài [Siza ở Leça: cái hồ bơi nằm im giữa đá và biển](/cong-trinh/siza-ho-boi-leca-giua-da-va-bien/): đọc đất trước, vẽ sau. Ở đây thứ phải đọc là một khu vườn và một ngôi nhà cũ.
+Cách nghĩ ấy bạn đã gặp nếu từng đọc bài [Siza ở Leça: hồ bơi nằm im giữa đá và biển](/cong-trinh/siza-ho-boi-leca-giua-da-va-bien/): đọc đất trước, vẽ sau. Ở đây thứ phải đọc là một khu vườn và một ngôi nhà cũ.
 
 ## Không mặt nào là mặt tiền
 

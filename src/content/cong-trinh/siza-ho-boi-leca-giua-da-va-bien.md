@@ -1,5 +1,5 @@
 ---
-title: "Siza ở Leça: cái hồ bơi nằm im giữa đá và biển"
+title: "Siza ở Leça: hồ bơi nằm im giữa đá và biển"
 description: "Hồ bơi thủy triều ở Leça da Palmeira của Álvaro Siza gần như khuất khỏi con đường ven biển: tường bê tông ôm theo mỏm đá, lối đi hạ dần xuống nước. Đọc công trình qua cách ông làm theo địa hình."
 date: 2026-11-24
 draft: false
