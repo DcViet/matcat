@@ -1,6 +1,6 @@
 ---
-title: "Nhà mát không chỉ nhờ máy lạnh: nhà tự chọn chỗ mát, và cái giá khi giao hết cho máy"
-description: "Trước khi chọn công suất máy lạnh, nên hiểu cảm giác nóng đến từ những gì. Bốn yếu tố của tiện nghi nhiệt, cách một ngôi nhà tự chọn chỗ mát theo giờ, câu chuyện máy điều hòa đã đổi cách ta nghĩ về nhà, và năm câu hỏi cho kiến trúc sư."
+title: "Để ngôi nhà tự mát lành trước khi cần đến máy lạnh"
+description: "Trước khi chọn công suất máy lạnh, hãy hiểu cảm giác nóng đến từ đâu. Một ngôi nhà khéo thiết kế có thể dành sẵn những góc mát cho từng giờ trong ngày, và đây là năm câu nên hỏi kiến trúc sư."
 date: 2026-12-07
 draft: false
 cover: "/images/nha-mat-khong-chi-nho-may-lanh-renegomez.jpg"
@@ -12,69 +12,63 @@ tags: ["tiện nghi nhiệt", "máy lạnh", "Banham", "Hawkes", "nhà nhiệt �
 (1) Ý chính: trước khi hỏi máy lạnh bao nhiêu ngựa, hiểu cảm giác nóng gồm bốn yếu tố (nhiệt độ khí, độ ẩm, nhiệt bức xạ của bề mặt, gió); nhà "chọn lọc" cho ta chỗ mát thay đổi theo giờ, nhà "kín" giao hết cho máy; Banham kể máy điều hòa thành hình thế nào và làm nhà giống nhau ra sao; kết bằng năm câu hỏi cho kiến trúc sư.
 (2) Sách nguồn + trang: Francis D.K. Ching, Building Construction Illustrated (ấn bản 4, Wiley 2008), mục 11.03 đến 11.05; Joo-Hwa Bay và Boon Lay Ong (chủ biên), Tropical Sustainable Architecture (Architectural Press, 2006), tr. 3 (chương 1), chương 3 của Dean Hawkes tr. 31 đến 43, chương 4 của Ken Yeang tr. 45 đến 56; Reyner Banham, The Architecture of the Well-Tempered Environment (1969), chương 3 (tr. 29), chương 5 (tr. 71), chương 9 (tr. 171).
 (3) Tệp nguồn đã dùng: KHÍ HẬU - TIỆN NGHI NHIỆT VÀ BỐN YẾU TỐ; KHÍ HẬU - MÔI TRƯỜNG CHỌN LỌC; KHÍ HẬU - MÔI TRƯỜNG ĐƯỢC ĐIỀU HÒA (BANHAM); KHÍ HẬU - LỊCH SỬ ĐIỀU HÒA KHÔNG KHÍ; SÁCH - BUILDING CONSTRUCTION ILLUSTRATED (CHING 2008); SÁCH - TROPICAL SUSTAINABLE ARCHITECTURE (BAY & ONG 2006); SÁCH - THE ARCHITECTURE OF THE WELL-TEMPERED ENVIRONMENT (BANHAM 1969).
-(4) Ý của người viết ngoài sách: cảnh quán cà phê cạnh cửa kính hướng tây ở đầu bài (ví dụ tự nghĩ ra); cột "máy chỉnh bằng" trong sơ đồ; ví dụ đổi chỗ ngồi theo giờ trong nhà; phép thử mất điện; năm câu hỏi cho kiến trúc sư; lời mời thử ở cuối bài.
+(4) Ý của người viết ngoài sách: cảnh về nhà giữa trưa ở đầu bài; cột "máy chỉnh bằng" trong sơ đồ; ví dụ đổi chỗ ngồi theo giờ trong nhà; phép thử mất điện; năm câu hỏi cho kiến trúc sư; lời mời thử ở cuối bài.
 (5) Chỗ chưa chắc: Ching dựng vùng tiện nghi trên khảo sát người Mỹ và Canada; mốc của Carrier có hai cách kể (Banham gắn điều khiển điểm sương với 1906, trang lịch sử của hãng Carrier ghi hệ thống đầu tiên ở một nhà in tại Brooklyn năm 1902), bài chỉ ghi "đầu thế kỷ 20" nên không nêu năm; năm Milam Building (1928) theo Banham, có tài liệu ghi 1927; số trang Banham là trang đầu chương; Hawkes xây trên khí hậu ôn đới bắc Âu; ảnh bìa là tòa nhà hiện nay, chưa kiểm tra còn nguyên hệ thống ban đầu hay không.
 -->
 
-Bạn vào một quán cà phê lúc ba giờ chiều, máy lạnh chạy hết công suất, không khí trong quán mát rượi. Bạn chọn bàn sát cửa kính hướng tây vì thích nhìn ra đường. Mười phút sau, bên má sát kính nóng ran, bên kia thì lạnh. Chuyển vào bàn trong góc, vẫn cái máy ấy, bạn thấy dễ chịu ngay.
+Giữa một buổi trưa tháng Tư, bạn về đến nhà, người còn hâm hấp hơi nắng ngoài đường, và việc đầu tiên là với tay tìm chiếc điều khiển máy lạnh. Thói quen ấy quen thuộc đến mức khi tính chuyện xây nhà, nhiều người chỉ hỏi một câu: phòng này lắp máy mấy ngựa thì đủ?
 
-Máy lạnh không đổi, nhiệt độ không khí trong quán cũng không đổi. Vậy cái gì đã khác?
+Nhưng mà bạn thử nhớ lại xem. Có những căn nhà cũ ở quê, chẳng máy móc gì, bước vào hiên đã thấy dịu hẳn người. Lại có những căn phòng máy chạy ầm ầm cả buổi, ngồi cạnh cửa kính vẫn thấy rát một bên má. Vậy thì điều gì làm nên cảm giác mát? Mình nghĩ trước khi chọn máy, chúng ta nên hiểu chuyện này đã.
 
-## Nóng là cảm giác ghép từ bốn thứ
+## Cảm giác nóng đến từ bốn phía
 
-Trong *Building Construction Illustrated* (ấn bản 4, 2008, mục 11.03 đến 11.05), Francis Ching coi tiện nghi nhiệt là một bài toán thải nhiệt. Cơ thể lúc nào cũng sinh nhiệt và hơi ẩm: ngồi nghỉ cũng sinh chừng 400 Btu mỗi giờ, vận động mạnh có thể gấp ba. Ta thấy dễ chịu khi cơ thể thải được lượng ấy ra ngoài, qua dẫn nhiệt, đối lưu, bức xạ và bay hơi mồ hôi, để thân nhiệt đứng yên.
+Trong cuốn *Building Construction Illustrated* (ấn bản thứ tư, 2008), Francis Ching giải thích rằng cơ thể con người lúc nào cũng tỏa nhiệt và hơi ẩm, ngay cả khi đang ngồi nghỉ. Chúng ta thấy dễ chịu khi lượng nhiệt ấy thoát ra được một cách nhẹ nhàng, qua không khí, qua mồ hôi và qua những bề mặt quanh mình. Khi nhiệt bị giữ lại, người bắt đầu bứt rứt.
 
-Ching gom những thứ quyết định chuyện đó thành bốn yếu tố:
+Theo Ching, có bốn yếu tố cùng quyết định chuyện đó:
 
-| Yếu tố | Nó làm gì | Quan hệ với ba thứ còn lại |
-|---|---|---|
-| Nhiệt độ không khí | Quyết định cơ thể trao nhiệt với khí quanh mình nhanh hay chậm | Độ ẩm càng cao thì khí càng phải mát mới dễ chịu |
-| Độ ẩm | Quyết định mồ hôi bay hơi được bao nhiêu | Ẩm cao thì mồ hôi khó bay, nóng nặng nề hơn |
-| Nhiệt bức xạ của các bề mặt quanh người | Mặt kính, tường, mái nóng tỏa nhiệt thẳng vào người | Bề mặt quanh càng nóng thì khí phải mát hơn |
-| Chuyển động không khí | Gió lấy bớt nhiệt qua đối lưu và bay hơi | Giúp nhiều nhất khi nóng ẩm; sách khuyên chừng 0,05 đến 0,25 mét mỗi giây để khỏi bị gió lùa |
+| Yếu tố | Bạn cảm thấy thế nào |
+|---|---|
+| Nhiệt độ không khí | Không khí càng nóng, cơ thể càng khó tỏa bớt nhiệt |
+| Độ ẩm | Trời ẩm thì mồ hôi khó bay hơi, cái nóng trở nên nặng nề, dính dấp |
+| Nhiệt tỏa ra từ các bề mặt | Mái, tường, ô kính bị nắng nung sẽ phả hơi nóng thẳng vào người |
+| Sự chuyển động của không khí | Một làn gió nhẹ nhàng đi qua giúp da khô ráo và mát mẻ hơn |
 
-Đọc lại quán cà phê: tấm kính hướng tây là một bề mặt nóng đang tỏa bức xạ vào má bạn. Nhiệt độ không khí thì máy đã lo, còn yếu tố thứ ba thì máy gần như không chạm tới. Vùng tiện nghi của Ching dựng trên khảo sát người Mỹ và Canada, nên áp vào khí hậu nóng ẩm của mình thì phải đọc có chừng mực.
+![Sơ đồ bốn yếu tố làm ta thấy nóng, và nhà hay máy chỉnh được yếu tố nào](/images/nha-mat-khong-chi-nho-may-lanh.svg)
 
-![Sơ đồ khái niệm bốn yếu tố làm ta thấy nóng, và nhà hay máy chỉnh được yếu tố nào](/images/nha-mat-khong-chi-nho-may-lanh.svg)
+Giờ thì chuyện ngồi cạnh cửa kính đã rõ ràng hơn. Máy lạnh làm mát được không khí, còn tấm kính đang hứng nắng tây vẫn cứ âm thầm tỏa nhiệt vào người bạn. Những con số về vùng tiện nghi trong sách được khảo sát trên người Mỹ và Canada, nên đem về xứ nóng ẩm thì mình chỉ nên mượn cách nghĩ, đừng bê nguyên con số.
 
-Từ đây ta có một cách hỏi khác. Thay vì hỏi "phòng này cần máy bao nhiêu ngựa", ta hỏi: trong bốn thứ kia, nhà đã lo được thứ nào trước khi máy vào cuộc?
+## Ngôi nhà biết dành sẵn những góc mát
 
-## Một ngôi nhà biết chọn chỗ mát
+Dean Hawkes, trong một chương của cuốn *Tropical Sustainable Architecture* (2006, tr. 31 đến 43), phân biệt hai kiểu nhà. Kiểu thứ nhất đóng kín và giao gần hết mọi việc cho máy móc. Kiểu thứ hai ông gọi là kiểu "chọn lọc": ngôi nhà đón lấy phần nắng gió dễ chịu, ngăn bớt phần khắc nghiệt, và để người ở tự tìm cho mình chỗ ngồi thích hợp theo từng giờ trong ngày.
 
-Trong *Tropical Sustainable Architecture* (Bay và Ong chủ biên, 2006), Dean Hawkes ở chương 3 (tr. 31 đến 43) tách hai cách kiểm soát môi trường. Cách thứ nhất là **kín**: máy làm gần hết, hình khối gọn, cửa sổ nhỏ, ít quan tâm hướng nhà. Cách thứ hai là **chọn lọc**: điều kiện trong nhà đổi theo ngày và theo mùa, hình khối trải mỏng ra, hướng nhà quan trọng, và người ở chủ động chọn chỗ, chọn lúc.
+Mình thích cách nghĩ này lắm. Buổi sáng, cả nhà quây quần ăn điểm tâm bên khung cửa hướng đông, nắng còn hiền. Đến trưa, mọi người dạt vào gian giữa râm mát. Chiều muộn lại kéo ghế ra hiên, nơi có bóng cây và chút gió lùa... Ngôi nhà như một người bạn hiểu ý, lúc nào cũng để dành cho bạn một góc dễ chịu.
 
-Chữ "chọn" ở đây là việc của người ở. Ngôi nhà chọn lọc cho bạn nhiều vùng khác nhau: buổi sáng chỗ này mát, buổi chiều chỗ kia mát, và bạn dời qua dời lại. Chẳng hạn, sáng ăn điểm tâm ở bàn cạnh cửa hướng đông, chiều ôm laptop ra gian phía bắc có cây che. Không cái máy nào phải bật.
+Hawkes còn nhắc đến một nhận xét đáng suy ngẫm: những người sống trong nhà mở cửa tự nhiên thường chịu được khoảng nhiệt độ rộng hơn người quen ở phòng kín, bởi họ được quyền đổi chỗ, mở cửa, bật quạt theo ý mình. Cũng trong cuốn sách ấy, kiến trúc sư Ken Yeang khuyên rằng hãy làm cho thật tốt phần nắng gió tự nhiên trước, rồi mới tính đến máy móc.
 
-Hawkes dựa vào mô hình "thích nghi" của Humphreys: người sống trong nhà tự vận hành, tức không dùng máy, chấp nhận khoảng nhiệt rộng hơn người ở trong nhà kín. Họ có quyền đổi chỗ ngồi, mở cửa, bật quạt. Ông dẫn nhiều ví dụ để cho thấy cách làm này có từ rất lâu: [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), thư viện của Wren ở Cambridge, và công trình của Aalto, Kahn, Murcutt, Zumthor. Ken Yeang ở chương 4 (tr. 45 đến 56) nói thẳng hơn: phải tối ưu phần thụ động trước rồi mới tính đến máy, và ông chê những món "đồ chơi sinh thái" gắn vào nhà cho có tiếng.
+## Từ ngày có máy lạnh
 
-Bản gốc của Hawkes xây trên khí hậu ôn đới bắc Âu, nên tinh thần dùng được, còn con số thì phải tính lại cho xứ mình. Từ đó có một phép thử đơn giản: nếu mất điện cả buổi chiều, ngôi nhà này còn chỗ nào ở được không?
+Reyner Banham, trong cuốn *The Architecture of the Well-Tempered Environment* (1969), kể lại câu chuyện của những thiết bị vốn giấu mình trong tường và trần nhà. Đầu thế kỷ XX, kỹ sư Willis Carrier tìm ra cách kiểm soát độ ẩm của không khí. Kỹ thuật ấy đi từ nhà máy vào rạp hát, vào cao ốc văn phòng như tòa Milam ở San Antonio khoảng năm 1928, chính là tòa nhà trong ảnh đầu bài. Đến khoảng năm 1950, máy lạnh gắn cửa sổ đã có mặt trong nhiều gia đình bình thường.
 
-## Máy điều hòa đã đổi cách ta nghĩ về nhà
+Theo Banham, từ đó khí hậu thôi là điều kiện bắt buộc mà người xây nhà phải thuận theo. Ai trả nổi tiền điện đều có thể dựng một khối kính kín mít ở bất cứ đâu. Tiện lợi thì rất tiện lợi, nhưng nhà cửa khắp nơi cũng dần hao hao giống nhau. Câu chuyện dựng lều hay đốt lửa của ông, mình đã kể riêng trong bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/).
 
-Reyner Banham, trong *The Architecture of the Well-Tempered Environment* (1969), kể một lịch sử mà ít sách kiến trúc nhắc tới: lịch sử của những thứ giấu trong nhà. Thế kỷ 19, các bác sĩ thiết kế cả ngôi nhà quanh chuyện thông gió; ông dẫn tòa Octagon ở Liverpool năm 1867, có hầm lọc khí và hành lang cấp gió (chương 3, tr. 29). Bệnh viện Royal Victoria ở Belfast, 1903, đã lọc, sưởi, tưới ẩm và điều khiển ẩm trên toàn mặt bằng từ trước khi người ta có chữ "điều hòa không khí" (chương 5, tr. 71).
+## Khi phó mặc hết cho máy
 
-Sang đầu thế kỷ 20, Willis Carrier tìm ra cách điều khiển điểm sương: cho không khí đi qua nước để làm khô nó (chương 9, tr. 171). Từ nhà máy, kỹ thuật ấy vào rạp hát năm 1922, rồi vào tòa văn phòng Milam ở San Antonio khoảng năm 1928 và tòa PSFS ở Philadelphia năm 1932. Sau 1945, ống gió nhỏ lại và trần treo giấu được chúng. Đến khoảng 1950, máy lạnh cửa sổ vào nhà thường dân.
+Ngay chương mở đầu cuốn *Tropical Sustainable Architecture* (tr. 3), hai chủ biên Joo-Hwa Bay và Boon Lay Ong cho rằng máy điều hòa vừa là phương thuốc, vừa là cái cớ để kiến trúc chỉ còn lo chuyện phong cách. Ngẫm lại thì đúng thật. Hôm nào mất điện, căn nhà đóng kín hóa thành chiếc lò hầm hập. Và khi đã trông cậy hết vào máy, chẳng còn ai buồn hỏi nắng chiếu hướng nào, gió vào từ đâu, nên trồng cây ở chỗ nào.
 
-Hệ quả, theo Banham, là khí hậu thôi làm ràng buộc và trở thành một lựa chọn. Ai trả nổi tiền điện đều dựng được hộp kính kín ở bất cứ đâu, với mặt bằng kín cả tầng và cục nóng bám ngoài mặt đứng. Cái giá đầu tiên là các tòa nhà giống nhau. Chuyện lều với lửa của Banham mình đã kể ở bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/), nên ở đây mình không kể lại. Nhà tự lo một phần khí hậu thì có thể xem [nhà thảo nguyên của Wright](/bai-viet/wright-nha-lien-voi-dat/) để so.
+Mình không khuyên bạn bỏ máy lạnh đâu, giữa cái nóng xứ mình thì có nó vẫn dễ chịu hơn nhiều. Điều mình mong là một thứ tự hợp lý hơn: để ngôi nhà gánh trước phần việc nó làm được, bằng mái che, bóng cây, cửa đón gió, rồi phần còn lại mới nhờ đến máy. Muốn xem một ngôi nhà tự lo khí hậu khéo léo ra sao, bạn có thể ghé qua bài [nhà thảo nguyên của Wright](/bai-viet/wright-nha-lien-voi-dat/).
 
-## Cái giá khi giao hết cho máy
+## Năm câu nên hỏi kiến trúc sư
 
-Bay và Ong viết ngay chương đầu (tr. 3) rằng máy điều hòa vừa là thuốc chữa, vừa là cái cớ để kiến trúc chỉ còn là phong cách. Câu ấy gói được hai cái giá. Một là nhà phụ thuộc vào điện: hết điện, nó thành cái hộp nóng, vì đã bỏ hết khả năng tự lo. Hai là nhà bỏ mất dịp học khí hậu nơi nó đứng: hướng nắng, đường gió, bóng cây không còn nằm trong câu hỏi thiết kế, bởi máy đã trả lời thay.
+Nếu bạn đang chuẩn bị làm nhà, hãy mang theo năm câu này đến buổi gặp đầu tiên:
 
-Sách của Banham ra năm 1969, chưa bàn tới carbon hay chi phí vận hành lâu dài, và có lúc ông nhìn điều hòa như một sự giải phóng. Cho nên mình không rút ra rằng đừng dùng máy lạnh. Mình rút ra một thứ tự: hiểu bốn yếu tố, để nhà làm phần nhà làm được, rồi mới chọn máy cho phần còn lại.
+1. Trong bốn yếu tố gây nóng, ngôi nhà của tôi giải quyết được những yếu tố nào bằng thiết kế?
+2. Phòng nào mát nhất, vào khoảng mấy giờ, và vì sao?
+3. Gió sẽ vào nhà từ đâu, đi qua những chỗ nào rồi thoát ra ở đâu?
+4. Nếu mất điện cả buổi chiều, gia đình tôi có thể ngồi ở đâu?
+5. Cục nóng và đường ống đặt ở vị trí nào, đã tính ngay từ bản phác chưa?
 
-## Năm câu hỏi cho kiến trúc sư
+## Cuối tuần này bạn thử nhé
 
-Nếu bạn sắp xây nhà, thử đem năm câu này tới buổi họp đầu tiên:
-
-1. Trong bốn yếu tố gây nóng, nhà này chỉnh được yếu tố nào bằng thiết kế, và yếu tố nào để cho máy?
-2. Phòng nào mát nhất vào giờ nào, và vì sao?
-3. Gió vào nhà từ đâu, đi qua chỗ nào, ra ở đâu?
-4. Nếu mất điện cả buổi chiều, cả nhà ngồi ở đâu?
-5. Cục nóng và đường ống đặt ở chỗ nào, ngay từ bản phác, chứ không phải đợi nhà xong rồi mới tính?
-
-## Bạn thử xem
-
-Cuối tuần này, hãy chọn ba chỗ trong nhà đang ở, rồi ngồi mỗi chỗ mười phút vào ba giờ khác nhau: sáng, đầu giờ chiều, chiều muộn. Mỗi lần ghi bốn dòng: khí mát hay nóng, ẩm hay khô, bề mặt quanh mình ấm hay mát, có gió hay không. Nếu có chỗ nào lúc nào cũng dễ chịu mà bạn chưa biết vì sao, rất có thể đó là chỗ nhà đã làm việc của máy từ lâu. Bạn tìm thấy chỗ nào thì kể cho mình nghe nhé.
+Hãy chọn ba góc trong ngôi nhà đang ở, rồi ngồi mỗi góc chừng mười phút vào buổi sáng, đầu giờ chiều và lúc chiều muộn. Bạn để ý xem không khí nóng hay mát, ẩm hay khô, bức tường bên cạnh có đang tỏa hơi ấm không, và có làn gió nào ghé qua không. Biết đâu bạn sẽ tìm ra một góc nhỏ lúc nào cũng dễ chịu mà bấy lâu nay mình đi ngang qua chẳng để ý! Tìm được rồi thì kể cho mình nghe với.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.
