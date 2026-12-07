@@ -68,7 +68,7 @@ Năm 1994, Powell trò chuyện với Bawa ở Lunuganga, rồi tóm thành mư�
 
 Mặt cắt này gom vài điều trong danh sách, không phải ngôi nhà nào của Bawa. Còn vì sao bỏ máng xối thì Powell không giải thích, nên mình không đoán thay.
 
-## Đọc cho tỉnh
+## Đọc với một cái đầu tỉnh táo
 
 Jazeel là nhà địa lý, ông không chấm điểm thiết kế. Cũng chưa ai đo xem cái khung cửa không kính kia làm mát được bao nhiêu. Ông còn cảnh báo rằng các chủ khách sạn đã đóng khung lối kiến trúc này thành "rất Sri Lanka", khiến người muốn làm khác đi gặp khó.
 

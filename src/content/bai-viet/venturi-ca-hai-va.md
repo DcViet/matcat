@@ -44,7 +44,7 @@ Có thể ví dụ đơn giản hơn. Nhà bạn có cái bậc thềm trước 
 
 Nhưng Venturi không cổ vũ mơ hồ bừa bãi. Ông nhắc lại lời Empson rằng có mơ hồ tốt và mơ hồ xấu. Xấu là khi nó cho thấy người làm đang nghĩ lộn xộn. Tốt là khi nó sinh ra "căng thẳng", cái làm người xem phải dừng lại nhìn.
 
-## Nhiều không phải ít
+## Phong phú không có nghĩa là kém đi
 
 Chương đầu cuốn sách (tr. 16-18) trả lời thẳng câu "ít là nhiều" của Mies van der Rohe bằng câu "nhiều không phải ít". Ông trích Paul Rudolph: Mies làm được những tòa đẹp vì đã bỏ qua nhiều bài toán. Nếu giải nhiều bài toán hơn, tòa nhà sẽ kém đẹp đi.
 
@@ -52,7 +52,7 @@ Lập luận của Venturi nằm ở chỗ này. Kiến trúc sư có thể quy�
 
 Câu "Less is a bore" (ít thì chán), thường gắn với Venturi, cũng nằm ngay chương đầu, trong phần ông gọi là "một bản tuyên ngôn nhẹ nhàng" (*A Gentle Manifesto*), cạnh câu "More is not less". Muốn xem Mies làm gì với căn phòng gần như trống của ông, bạn có thể đọc bài [Neue Nationalgalerie](/cong-trinh/neue-nationalgalerie-mies/).
 
-## Cái toàn thể khó
+## Cái khó của một tổng thể trọn vẹn
 
 Có người sẽ hỏi: giữ nhiều thứ trái nhau thế thì nhà thành cái chợ à? Venturi lường trước câu ấy. Ông đòi "nghĩa vụ với cái toàn thể", nhưng là cái toàn thể *khó*, gồm nhiều yếu tố đa dạng, quan hệ giữa chúng không dễ dãi (tr. 88-89, 102-105).
 
@@ -60,7 +60,7 @@ Có người sẽ hỏi: giữ nhiều thứ trái nhau thế thì nhà thành c
 
 Với ông, thống nhất ở đây là thống nhất "chỉ vừa đủ giữ" những thứ đang kéo nhau đi hai hướng, chứ không phải thống nhất dễ dàng của chỗ nào cũng giống chỗ nào.
 
-## Đọc cho tỉnh
+## Đọc với một cái đầu tỉnh táo
 
 Mình giữ vài điều khi đọc Venturi. Ông tự nói sách của mình thiên về Mannerism, Baroque, Rococo, nên các ví dụ chọn để chứng minh luận điểm, chứ không phải bản khảo sát công bằng. Cuốn sách không dùng chữ "hậu hiện đại"; gắn nhãn ấy là cách đọc của người đời sau. Và trong lời tựa bản 1977, tác giả thừa nhận có người ủng hộ đã hiểu sai ý ông, hoặc thổi lên đến mức nhại.
 

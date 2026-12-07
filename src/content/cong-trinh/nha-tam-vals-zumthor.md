@@ -75,13 +75,13 @@ Trong văn phòng, ông hay hỏi người vẽ một câu: "Bạn đang nhìn n
 
 Trong xưởng dạy học của ông, sinh viên không làm mô hình bìa. Họ làm thẳng bằng đất sét, đá, đồng, gỗ, thạch cao, và dựng vật thể trước rồi mới vẽ tỉ lệ. Thứ tự quen thuộc là ý tưởng, bản vẽ, rồi vật thể. Ông đảo nó lại.
 
-## Một công trình không nói to
+## Một công trình lặng lẽ, khiêm nhường
 
 Zumthor chê những công trình mà kiến trúc sư "nói không ngừng ở từng chi tiết", lặp đi lặp lại một ý cho tới khi người xem mất hứng. Ông muốn người ta có thể sống trong công trình mà không phải nghe thuyết trình. Lý thuyết cần lúc bắt đầu, ông nói, nhưng phải tan vào công trình và không còn lộ ra.
 
 Vì thế người ta hay xếp ông vào nhóm "tối giản". Ông từ chối nhãn đó. Vals ít hình khối, nhưng nó đầy những thứ dành cho thân thể: hơi nước, tiếng vang, mặt đá, nước ấm.
 
-## Đọc có phê phán
+## Đọc với con mắt phản biện
 
 Mình thích Zumthor, nên càng phải nói rõ những chỗ cần dè chừng.
 

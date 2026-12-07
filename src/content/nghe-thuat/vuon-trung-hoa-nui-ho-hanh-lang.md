@@ -37,7 +37,7 @@ Trong *Kiến trúc cảnh quan* (1999), Hàn Tất Ngạn cho rằng mọi cả
 
 Hàn nhấn mạnh hai điều: bố cục tự do, xuất phát từ tình yêu núi sông của người Hán, và tính tượng trưng sâu sắc. Một hòn đá ở đây đứng thay cho cả một ngọn núi.
 
-## Chuyết Chính Viên: năm hecta và một cái hồ
+## Chuyết Chính Viên: năm hecta quây quần bên hồ nước
 
 Muốn thấy bố cục ấy ở một chỗ cụ thể, hãy nhìn Chuyết Chính Viên ở Tô Châu. Vườn do Vương Hiến Thần, một viên quan nhà Minh cáo quan về quê, dựng vào đầu thế kỷ XVI. Tên vườn lấy ý từ một câu của văn nhân Phan Nhạc: trồng cây, dựng nhà, sống thong dong. Chữ "chuyết" là vụng về; ông tự nhận mình vụng việc chính sự nên về làm vườn. Năm 1997, vườn được UNESCO ghi vào danh sách di sản cùng các khu vườn cổ khác của Tô Châu.
 

@@ -31,11 +31,11 @@ Lâu đài do nhà Scaliger dựng giữa thế kỷ 14 (1354 đến 1356), về
 
 Sách AVA định nghĩa tái sinh công trình khá gọn: nhà bỏ trống được giao một chức năng mới mà không phá đặc trưng của nó. Cách này thường bền vững hơn, vì giữ lại được vật liệu và hình khối. Trong cùng mục ấy, Castelvecchio đứng cạnh Tate Modern, nhà máy điện được Herzog & de Meuron cải tạo (1998–2000).
 
-Mục ấy còn nhắc hai kiến trúc sư khác. Souto de Moura ở Santa Maria do Bouro (1989–97) coi phế tích quan trọng hơn cái tên “tu viện”, và thêm vật liệu mới “giữa các sự vật”. Kengo Kuma thì chừa một khoảng đệm giữa cũ và mới, như một ngưỡng thời gian. Mình đã kể về hai người này ở các bài [Souto de Moura: bức tường đá cứ để là đá](/cong-trinh/souto-de-moura-buc-tuong-da/) và [Kengo Kuma và nghệ thuật làm nhẹ công trình](/cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe/).
+Mục ấy còn nhắc hai kiến trúc sư khác. Souto de Moura ở Santa Maria do Bouro (1989–97) coi phế tích quan trọng hơn cái tên “tu viện”, và thêm vật liệu mới “giữa các sự vật”. Kengo Kuma thì chừa một khoảng đệm giữa cũ và mới, như một ngưỡng thời gian. Mình đã kể về hai người này ở các bài [Souto de Moura: để bức tường đá được là chính nó](/cong-trinh/souto-de-moura-buc-tuong-da/) và [Kengo Kuma và nghệ thuật làm nhẹ công trình](/cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe/).
 
 Sách AVA còn phân biệt *space* với *place*. Place là nơi có hoạt động, sự kiện, ký ức, và Castelvecchio là ví dụ sách chọn cho điều họ gọi là *memory of place*. Mình hiểu thế này: giữ một nơi là giữ cả ký ức của nó, nên thêm gì vào cũng phải để ký ức ấy còn đọc được.
 
-## Lớp mới nói nhỏ
+## Lớp mới lên tiếng thật khẽ khàng
 
 Một cuốn sách khác nói gần như cùng ý, nhưng từ phía người làm trưng bày. Bertron, Schwarz và Frey, trong *Designing Exhibitions* (2006), chủ trương đặt một lớp trưng bày đương đại lên các phòng sẵn có, sao cho lớp ấy không che mất phần lịch sử quý (tr. 20–21). Trong ba sự tôn trọng họ nêu, sự tôn trọng công trình nghĩa là chấp nhận không gian lịch sử và không lấn át nó bằng đồ lắp thêm (tr. 22–23). Nhóm tác giả này cũng gọi Scarpa là kiến trúc sư và nhà thiết kế triển lãm.
 
@@ -49,7 +49,7 @@ Sách không nói Scarpa đã làm theo hai nguyên tắc ấy ở Castelvecchio
 
 Đọc xuống từng hàng, bạn sẽ thấy cùng một câu hỏi: cái mới nên nói to đến đâu?
 
-## Cái mép nằm giữa hai bên
+## Đường ranh giữa cũ và mới
 
 Chỗ cũ gặp mới luôn có một đường mép. Mình có một cách đọc mép: khi đọc một công trình, hãy đánh dấu mép bằng nét dày, rồi hỏi ba câu. Mép làm bằng gì (bậc, dốc, tường hay mặt nước)? Nó nối hai bên theo kiểu nào (liên tục, đứt hay lõm)? Người đứng ở đâu để cảm được mép? Ba câu này mượn từ cách đọc mép trong bài giảng của Antje Steinmüller (CCA, 2010–2011).
 

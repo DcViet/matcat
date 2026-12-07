@@ -68,7 +68,7 @@ Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sán
 
 Dòng cuối lấy từ chương "The Lesson of Rome" trong *Towards a New Architecture* (1923, tr. 149–173), nơi Le Corbusier khen Pantheon, Colosseum và các thủy đạo La Mã bằng đúng mấy chữ ấy. Ông cũng chê người La Mã làm "khung gầm tuyệt vời nhưng thân xe thì tồi", ý nói phần trang trí rườm rà.
 
-## Cái vòm
+## Mái vòm phía trên
 
 Ngôi đền hôm nay không phải bản đầu. Agrippa dựng một đền ở đây vào cuối thế kỷ I trước Công nguyên, nhưng nó cháy năm 80, được dựng lại dưới thời Domitian, rồi cháy một lần nữa năm 110. Bản ta thấy bây giờ là bản của Hadrian, thường được cho là dâng khoảng năm 126. Dòng chữ trên mặt tiền vẫn ghi tên Agrippa, vì Hadrian cho khắc lại dòng chữ cũ. Cũng vì thế mà mốc xây khó chốt: dựa vào dấu đóng trên gạch, nhà nghiên cứu Lise Hetland cho rằng việc xây đã bắt đầu từ khoảng năm 114, dưới thời Trajan.
 

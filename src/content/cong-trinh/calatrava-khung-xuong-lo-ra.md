@@ -1,5 +1,5 @@
 ---
-title: "Calatrava: để khung xương lộ ra và trả giá cho nó"
+title: "Calatrava: phô bày khung xương công trình và cái giá phải trả"
 description: "Cầu Alamillo ở Seville lấy cột tháp thép và dây cáp làm hình khối chính. Vì sao Santiago Calatrava để kết cấu lộ ra, và người bỏ tiền xây sẽ gánh những gì sau khi công trình xong?"
 date: 2026-11-30
 draft: false

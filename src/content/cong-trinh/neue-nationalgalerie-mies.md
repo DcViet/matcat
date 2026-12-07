@@ -49,7 +49,7 @@ Bản tiếng Ý của cuốn sách viết thêm rằng thân cột hơi phình 
 
 Chữ "cổ điển" ở đây cũng nên đọc cho tỉnh. Cohen kể một chuyện ở chung cư 860–880 Lake Shore Drive, Chicago: luật an toàn buộc bọc khung thép trong 5 cm bê tông, Mies bèn hàn thêm những thanh thép chữ I không chịu lực ra mặt ngoài, để người xem vẫn cảm được đường đi của lực (tr. 108–118). Theo Cohen, Mies sẵn sàng giấu kết cấu thật để giữ hình ảnh. Ở Berlin thì thép của mái và cột để lộ, sơn đen. Dù vậy, khi nhìn tấm mái mình vẫn mang theo một câu hỏi: mình đang thấy kết cấu, hay hình ảnh của kết cấu?
 
-## Cái giá khi phải treo tranh
+## Cái khó mỗi khi cần treo tranh
 
 Chính cuốn sách khen công trình cũng chép lại những lời chê: sảnh quá hoành tráng so với tranh, ánh sáng tự nhiên qua vách kính thì chói và không hợp để trưng bày, người ta phải miễn cưỡng thêm rèm, còn bảo tàng thật thì bị đẩy xuống tầng dưới.
 

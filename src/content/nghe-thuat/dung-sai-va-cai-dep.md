@@ -1,5 +1,5 @@
 ---
-title: "Vẽ sai so với cái gì?"
+title: "Vẽ thế nào là sai, và sai so với điều gì?"
 description: "Bàn về đúng, sai và cái đẹp trong nghệ thuật: ba kiểu \"đúng\" khác nhau, bốn nơi người ta từng đặt cái đẹp, và vì sao câu \"đẹp hay xấu là tùy mỗi người\" chỉ đúng một nửa."
 date: 2026-11-10
 cover: "/images/monet-impression-soleil-levant.jpg"

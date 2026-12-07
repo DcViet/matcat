@@ -56,7 +56,7 @@ Nhiều chủ nhà bây giờ vẫn phân vân: để gạch trần, bê tông t
 
 Ở Anh thế kỷ 18, người ta đúc chi tiết bằng thạch cao thay cho đá rồi sơn chung một màu. Đầu thế kỷ 19, cả mặt đứng nhà ở London được sơn sáng; riêng phố Regent có quy định lau rửa mỗi năm và sơn lại bốn năm một lần. Đến cuối thế kỷ, các kiến trúc sư thời Victoria quay sang chê sơn là lớp phấn đánh lên gương mặt già, và chỉ chịu vật liệu "trung thực".
 
-Rasmussen nghiêng về phía sơn. Theo ông, sơn che chở cho vật liệu bên dưới, cho ta một bề mặt dễ chịu khi chạm tay, và tự nó là một nghề. Ở Hà Lan, người ta sơn đen phần chân tường, quét sơn lên cả gạch lẫn đá, và sơn cánh cửa xanh lá đều tay tới mức trông như đúc liền một khối. Nhờ vậy cả thị trấn nhìn thuận mắt, dù mỗi nhà xây bằng một thứ. Ông vẫn quý vật liệu để trần khi nó gắn thật với kết cấu, như ở bài [Souto de Moura: bức tường đá cứ để là đá](/cong-trinh/souto-de-moura-buc-tuong-da/).
+Rasmussen nghiêng về phía sơn. Theo ông, sơn che chở cho vật liệu bên dưới, cho ta một bề mặt dễ chịu khi chạm tay, và tự nó là một nghề. Ở Hà Lan, người ta sơn đen phần chân tường, quét sơn lên cả gạch lẫn đá, và sơn cánh cửa xanh lá đều tay tới mức trông như đúc liền một khối. Nhờ vậy cả thị trấn nhìn thuận mắt, dù mỗi nhà xây bằng một thứ. Ông vẫn quý vật liệu để trần khi nó gắn thật với kết cấu, như ở bài [Souto de Moura: để bức tường đá được là chính nó](/cong-trinh/souto-de-moura-buc-tuong-da/).
 
 ## Cùng một màu, mỗi bức tường một khác
 

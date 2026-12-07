@@ -20,7 +20,7 @@ Thử chụp một tô phở. Bật đèn flash chiếu thẳng, tô phở hiệ
 
 Steen Eiler Rasmussen, kiến trúc sư người Đan Mạch, nói gần như vậy ở chương VIII cuốn *Trải nghiệm kiến trúc* (bản Việt 2007, chương bắt đầu ở tr. 209): nhiều người nghĩ ánh sáng tốt là ánh sáng nhiều, trong khi người chụp ảnh giỏi cứ xoay hướng đèn cho tới khi thấy hình khối hiện ra.
 
-## Hai bức tường trắng và một cái góc
+## Hai bức tường trắng và một góc phòng
 
 Hai mặt phẳng trắng gặp nhau ở góc phòng, nếu sáng đều như nhau thì đường góc biến mất. Chỉ cần một mặt tối hơn một chút là góc hiện rõ. Ánh sáng rọi thẳng vào mặt tường thì ít bóng, ít chất cảm; ánh sáng xiên mới làm nổi chỗ lồi chỗ lõm.
 
@@ -28,7 +28,7 @@ Gary Gordon, tác giả giáo trình chiếu sáng nội thất, đi đến ch�
 
 Gordon còn phân tích cả một nhà hàng: bàn nào là tiêu điểm thì sáng, những bàn khác lùi làm nền (ch. 2 và 13). Cảnh văn phòng đèn huỳnh quang phủ kín trần, hay quán cà phê chỉ một ngọn đèn trên mỗi bàn, là cách ví của mình.
 
-## Dời cái cửa sổ ra góc
+## Dời ô cửa sổ về phía góc phòng
 
 Rasmussen nhận xét: chỉ cần dời cửa sổ từ giữa tường ra sát góc là tính cách căn phòng đổi hẳn. Cửa sát tường bên cho ánh sáng chạy dọc theo mặt tường, và nếu thành cửa khoét xiên thì nó trở thành tấm phản xạ. Ông cũng chỉ ra một lỗi quen thuộc ở lớp học: một dãy cửa chính đối diện một dãy cửa cao, nên chỗ ngồi sát tường bị tối.
 

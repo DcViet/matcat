@@ -63,7 +63,7 @@ Từ đó ông nói rằng vật chất là ánh sáng đã tiêu hao, và bóng
 
 Cách đọc này gần với những gì Kahn làm ở Luanda, mà mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Ở đó ông dựng một bức tường rời cách cửa sổ vài bước để nắng chạm vào tường trước. Ở đây là tấm phản xạ đặt dưới khe. Cả hai đều không cho nắng đi thẳng vào mắt hay vào tranh, mà đặt giữa đường đi một bề mặt để biến nắng thành thứ ánh sáng dịu hơn. Đó là liên tưởng của mình, không phải của Kahn.
 
-## Chỗ chưa trọn
+## Những điều còn chưa trọn vẹn
 
 Filler gọi Kimbell là bảo tàng nghệ thuật được yêu mến nhất, "luxe, calme et volupté" (xa hoa, tĩnh lặng, khoái cảm), mượn tên một bức tranh của Matisse. Nên nhớ đó là đánh giá của một nhà phê bình (Verdaguer cũng nghĩ tương tự), chứ không phải phán quyết chung.
 

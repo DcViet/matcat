@@ -24,7 +24,7 @@ Hai căn dùng cùng loại máy. Khác nhau nằm ở lớp vỏ, và bài này
 
 Lớp vỏ chặn được bao nhiêu nhiệt thì máy lạnh bớt phải gánh bấy nhiêu. Joo-Hwa Bay và Boon Lay Ong, hai biên tập viên cuốn *Tropical Sustainable Architecture* (2006), viết rằng máy điều hòa vừa là thuốc chữa, vừa là cái cớ để kiến trúc chỉ còn là phong cách. Khi có máy lạnh, người ta dễ quên hỏi mái và tường đang làm gì.
 
-## Mái: chỗ nóng nhất mà ít ai nhìn
+## Mái nhà: nơi nóng nhất mà hiếm khi được để ý
 
 Ching, trong *Building Construction Illustrated* (2008), viết rằng mái cần lớp cách nhiệt dày hơn tường và sàn, vì chênh lệch nhiệt thường lớn nhất ở vùng mái.
 
@@ -66,7 +66,7 @@ Hiên phải đủ sâu. Các tác giả thấy hiên sâu khoảng 2 m, cộng 
 
 Robert Powell ghi lại mười tiêu chí nhà ở nhiệt đới ẩm, trong *The Tropical Asian House* (1996) và in lại ở *Singapore Houses* (2009). Phần liên quan đến vỏ gồm mái hiên nhô rộng, không gian ở giữa như hiên và ban công che, phòng cao, tường thấm gió, và dùng ít kính. Bài [Geoffrey Bawa: ngôi nhà nhiệt đới là nơi để đi qua và ở lại](/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/) có thêm chi tiết.
 
-## Gió: cho gió có đường đi
+## Gió: mở lối cho gió lưu thông
 
 Ở tòa Mahaweli ở Colombo, Bawa đặt ô thông gió bê tông đúc sẵn ngang tầm người, nên gió vẫn vào khi cửa đóng. Phía trên cửa sổ có ô cao, còn gờ sàn đua ra che mưa. Mình đọc thấy ở đây ba việc cùng lúc: đón gió ở tầm người, mở ô cao, và che mưa bằng gờ.
 

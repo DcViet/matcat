@@ -61,7 +61,7 @@ Hai ý này đặt cạnh nhau thành một chuyện khá thú vị. Dòng hữu
 
 Ở bài [Nhà thờ Ánh sáng](/cong-trinh/nha-tho-anh-sang-ando/), Ando bắt đầu từ bản phác không tẩy, gọt dần một hình ảnh trong đầu. Gaudí đi đường khác: ông để vật liệu, là sợi dây và quả cân, nói trước hình sẽ ra sao. Hai cách này không loại nhau. Chỉ là người thì hỏi tay mình, người thì hỏi trọng lực.
 
-## Điều còn lại rất ít
+## Những gì còn lưu lại chẳng được bao nhiêu
 
 Có một điều cần nói thẳng. Mô hình, bản vẽ và hồ sơ cá nhân của Gaudí gần như bị phá hủy năm 1936. Vì vậy bản phác nhà thờ Colonia Güell chỉ là một trong số ít còn lại, và mỗi kiến trúc sư trong sách của Smith cũng chỉ có một bản phác được chọn. Vì thế mình nghĩ ta không nên suy ra toàn bộ quá trình làm việc của ông từ một mẫu này. Bài này cũng chỉ kể đúng một cách làm, không kể hết người đàn ông ấy.
 

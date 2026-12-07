@@ -1,5 +1,5 @@
 ---
-title: "Souto de Moura: bức tường đá cứ để là đá"
+title: "Souto de Moura: để bức tường đá được là chính nó"
 description: "Eduardo Souto de Moura không dùng đá như lớp ốp cho đẹp mà để nó hiện nguyên là đá, đặt cạnh bê tông sơn màu. Ba thời kỳ của ông theo Eduard Bru, và những việc nhỏ có thể mang về nhà."
 date: 2026-11-18
 draft: false

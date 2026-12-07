@@ -57,7 +57,7 @@ Chuyện tiền bạc cũng đi theo. Sách có hình ảnh "quán 10.000 đô l
 
 Để chứng minh, họ đem chính công trình của mình ra so (tr. 90–103). Guild House của Venturi và Rauch (1960–63) với Crawford Manor của Paul Rudolph (1962–66) đều là chung cư cho người già, cỡ chín chục căn. Guild House xây gạch tối màu cho hợp với phố, dùng loại cửa sổ trượt quen mắt nhưng phóng to lên, có một tấm biển tên lớn. Crawford Manor thì không có món trang trí nào, bê tông thô, trông rất mới dù bộ khung bên trong cũng bình thường như ai. Họ gọi bên mình là "xấu và bình thường", bên kia là "anh hùng và độc bản". Ở phần kết, họ buông một câu khá nặng, rằng kiến trúc Hiện đại đã thiết kế ra những con vịt chết.
 
-## Đọc cho tỉnh
+## Đọc với một cái đầu tỉnh táo
 
 Cũng nên giữ một khoảng cách với cuốn sách. Mình thấy họ chọn cặp so sánh ấy để tranh luận cho thắng, và có lúc nặng tay với Rudolph.
 

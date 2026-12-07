@@ -1,5 +1,5 @@
 ---
-title: "Nhà phố Heeren ở Malacca: để nguyên cái đổ nát, chỉ đặt vào bốn khối đặc"
+title: "Nhà phố Heeren ở Malacca: giữ nguyên vẻ đổ nát, chỉ đặt thêm bốn khối đặc"
 description: "Soo Chan nhận một nhà phố ở Malacca đã sập mái, sập sàn, tường chung chực đổ. Ông không dựng lại mà để trời mở, giữ tường như vật tìm thấy và đặt vào bốn khối mái bằng. Chủ nhà cải tạo nhà cũ học được gì từ cách làm ấy?"
 date: 2026-12-06
 draft: false

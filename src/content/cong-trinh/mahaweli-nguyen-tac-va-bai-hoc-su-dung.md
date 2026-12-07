@@ -39,7 +39,7 @@ Hình trên tóm gọn mô tả trong bài PLEA. Cột bên trái là phần nà
 
 Một chi tiết nhỏ mình thích: mặt dốc và máng trên sàn đua xả nước vào ống sau cột chữ U, kèm rãnh trên mặt đứng để nước không để lại vệt đen. Nhà nhiệt đới nào cũng phải tính chuyện nước chảy và nấm mốc.
 
-## Rồi người ta vào ở
+## Đến khi người dân dọn vào sinh sống
 
 Theo cùng bài báo, ngay sau khi xây xong năm 1978, những người dùng đầu tiên là các chuyên gia nước ngoài của Bộ Mahaweli. Họ chia nhỏ mặt bằng đang để mở và lắp điều hòa cửa sổ. Tòa nhà chưa bao giờ được dùng đúng như dự kiến, và cũng chưa bao giờ có đợt đánh giá sau khi sử dụng. Bawa nản và bỏ nó ra khỏi các ấn phẩm của mình. Mãi đến năm 1998, Robson và Daswatte mới công bố tòa nhà lần đầu.
 

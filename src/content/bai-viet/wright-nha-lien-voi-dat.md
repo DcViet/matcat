@@ -20,7 +20,7 @@ Bạn bước vào phòng khách nhà một người bạn vào chiều hè oi �
 
 Bây giờ thử đổi cảnh sang năm 1908, một vùng ngoại ô của Chicago, nơi mùa đông lạnh buốt và mùa hè nóng ẩm. Căn phòng mát và ghế ấm ấy không còn là chuyện tưởng tượng, vì Banham mô tả đúng điều đó ở một phòng khách do Frank Lloyd Wright thiết kế.
 
-## Cái người ta hay kể về nhà thảo nguyên
+## Điều người ta thường kể về nhà thảo nguyên
 
 Nói đến Wright, người ta thường kể mấy điều quen thuộc: ngôi nhà nằm thấp, các đường ngang kéo dài, mái dốc nhẹ đua ra thật xa. Ảnh bìa bài này là nhà Robie ở Chicago, và bạn thấy đủ cả: hàng gạch mỏng chạy ngang, tấm đá phẳng đặt trên thành tường, tầng trên che dưới một mái vươn dài.
 

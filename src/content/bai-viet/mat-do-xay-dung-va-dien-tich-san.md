@@ -46,7 +46,7 @@ Steen Eiler Rasmussen, trong *Trải nghiệm kiến trúc* (1959), kể về nh
 
 Nhà phố nhỏ thì thường ở đầu thứ nhất. Townhouse 3 × 9 của MIA Design Studio, một ngôi nhà rộng 3 m và sâu 9 m, chỉ chiếm 27 m² đất, nhưng nhờ nhiều tầng và khoảng thông tầng, nó vẫn có chỗ chơi piano, góc đọc sách, hai phòng ngủ và kho.
 
-## Sàn nhiều chưa chắc ở dễ chịu
+## Nhiều diện tích sàn chưa chắc đã dễ chịu
 
 Mật độ cao đồng nghĩa phần đất trống còn lại nhỏ, mà phần đất trống ấy là chỗ lấy sáng, gió và cây của nhà phố. Ở mô hình, giữ lùi trước 2 m rồi kéo thanh "Lùi sau" từ 0 lên 3 m, mật độ rơi từ 90% xuống 75%. Mỗi mét lùi bỏ đi một phần sàn mỗi tầng, nhưng đổi lại cả ngôi nhà có một khoảng thở. Bài [nhà ống phố cổ Hà Nội, hẹp mà sâu](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) cho thấy sân trời và giếng trời từng làm việc ấy ra sao, và bài [ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nói thêm vì sao chỗ trống cần đặt đúng vị trí.
 

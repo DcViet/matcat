@@ -44,7 +44,7 @@ Thử kéo thanh "Bề rộng chỗ khoét" lên 4 m và "Chiều sâu" lên 6 m
 
 Còn khoảng cách bao nhiêu thì đủ sáng? Các tài liệu về chiếu sáng tự nhiên hay dùng một quy tắc ước chừng: ánh sáng ngày vào được khoảng 1,5 đến 2,5 lần chiều cao mép trên cửa sổ (các nguồn như CIB hay bài "Daylight rules of thumb experimentally examined" nêu khoảng này). Mô hình lấy 2 lần, với cửa cao 2,4 m, tức 4,8 m. Phần xám trên mặt bằng là chỗ vượt mức ấy. Nhà đặc có một dải xám dài 8,4 m ngay giữa nhà, 45% sàn nằm ngoài tầm ánh sáng ngày. Đây là con số ước chừng, chưa phải phép tính ánh sáng thật.
 
-## Khoét ở đâu cũng được?
+## Phải chăng khoét ở đâu cũng được?
 
 Hãy kéo thanh "Cách mặt phố" với ô khoét 2,5 × 3 m. Đặt ô khoét cách mặt phố 1 m, điểm xa cửa sổ nhất là 7,0 m. Đặt cách 7 m, tức gần giữa nhà, con số xuống 4,2 m. Đẩy ra cách 13 m, gần mặt sau, nó lại lên 6,6 m. Cùng một ô khoét, đặt ở giữa nhà thì cắt được khúc tối nhất, vì điểm xa nhất khi ấy bị kéo lại từ cả hai phía.
 

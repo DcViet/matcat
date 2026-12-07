@@ -12,13 +12,13 @@ tags: ["phác thảo", "bản vẽ kiến trúc", "học vẽ", "urban sketching
 (1) Ý chính: bản phác được đánh giá bằng việc nó làm, không bằng vẻ đẹp; sáu chức năng theo Smith; các cách dùng của Scarpa, Ando, Zumthor, Boullée, Ferriss; cách tập của Holmes.
 (2) Sách nguồn + trang: Kendra Schank Smith, Architects' Drawings (2005), dẫn nhập tr. 1–5 (sáu chức năng) và các trang dẫn trong ghi chú: Boullée tr. 79, Ferriss tr. 109, Griffin tr. 177, Fontana tr. 61, Sant'Elia tr. 145, Tatlin tr. 153; Marc Taro Holmes, The Urban Sketcher, tr. 8–14, 26, 40–65; Zumthor, Thinking Architecture (Birkhäuser), mục "Preliminary promises".
 (3) Ghi chú vault dùng: PHƯƠNG PHÁP - SÁU CHỨC NĂNG CỦA PHÁC THẢO VÀ VẼ ĐỂ THẤY; PHƯƠNG PHÁP - BA LƯỢT VỚI MỰC; PHƯƠNG PHÁP - URBAN SKETCHING LÀ GÌ VÀ THÓI QUEN PHÁC HẰNG NGÀY; PHƯƠNG PHÁP - BẢN VẼ ĐỂ THUYẾT PHỤC; TRIẾT LÝ - BẢN VẼ NHƯ BẢN PHỔ VÀ LỜI HỨA SƠ BỘ; KIẾN TRÚC SƯ - TADAO ANDO (phần Architects' Drawings).
-(4) Ý chưa có trong sách đã đọc: so sánh với bài tập nháp ra giấy; cách diễn đạt "bản phác thêm một kiểu đúng nữa" (nối với bài Vẽ sai so với cái gì?); các câu diễn giải từng chức năng bằng lời thường; bài tập ba phút cái ghế; sơ đồ sáu chức năng. Bản Boullée ở ảnh bìa là bản mình chọn vì nó là một mặt cắt; ví dụ Boullée mà sách dẫn (đài kim tự tháp phủ bóng giông bão) là bản khác.
+(4) Ý chưa có trong sách đã đọc: so sánh với bài tập nháp ra giấy; cách diễn đạt "bản phác thêm một kiểu đúng nữa" (nối với bài Vẽ thế nào là sai, và sai so với điều gì?); các câu diễn giải từng chức năng bằng lời thường; bài tập ba phút cái ghế; sơ đồ sáu chức năng. Bản Boullée ở ảnh bìa là bản mình chọn vì nó là một mặt cắt; ví dụ Boullée mà sách dẫn (đài kim tự tháp phủ bóng giông bão) là bản khác.
 (5) Chỗ chưa chắc: việc gán tên người cho từng chức năng là sắp xếp của người ghi chú vault, không phải của Smith; mô tả ảnh bìa lấy từ chú thích của Gallica ("coupe, représentation de jour avec effet intérieur de nuit"), mình chưa đọc thêm về công trình; vault chưa ghi trang Smith cho bản phác của Ando; dụng cụ trong Holmes là của thị trường Bắc Mỹ.
 -->
 
 Nhiều người bảo "tôi không biết vẽ", vì nghĩ vẽ là làm ra một bức đẹp. Kiến trúc sư vẽ gần như cả ngày, và phần lớn bản vẽ của họ chẳng bao giờ được treo tường. Họ vẽ như ta viết nháp: để nghĩ, không để đưa ai xem.
 
-Ở bài [Vẽ sai so với cái gì?](/nghe-thuat/dung-sai-va-cai-dep/) mình đã tách ba kiểu "đúng": đúng với mắt, đúng với luật, đúng với ý. Bản phác thêm kiểu thứ tư: đúng với việc nó phải làm. Một bản vẽ xấu mà giúp người vẽ nhìn ra điều trước đó chưa thấy thì vẫn là một bản phác tốt.
+Ở bài [Vẽ thế nào là sai, và sai so với điều gì?](/nghe-thuat/dung-sai-va-cai-dep/) mình đã tách ba kiểu "đúng": đúng với mắt, đúng với luật, đúng với ý. Bản phác thêm kiểu thứ tư: đúng với việc nó phải làm. Một bản vẽ xấu mà giúp người vẽ nhìn ra điều trước đó chưa thấy thì vẫn là một bản phác tốt.
 
 ## Bản phác là gì
 
