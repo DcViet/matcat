@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 566" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="566" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Treo tranh theo tỉ lệ: đường tầm mắt cắt tranh ở một phần ba từ trên xuống</text>
+  <rect x="60" y="55.0" width="380" height="375.0" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="72" y="75.0" font-size="11.5" fill="#5f5b53">đoạn tường cao 2,5 m (ví dụ)</text>
+  <rect x="40" y="430" width="400" height="5" fill="#1c1b19"/>
+  <rect x="300" y="160.0" width="120.0" height="90.0" fill="#ffffff" stroke="#1c1b19" stroke-width="2.5"/>
+  <rect x="308" y="168.0" width="104.0" height="74.0" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <g stroke="#1c1b19" stroke-width="3" fill="none" stroke-linecap="round">
+    <circle cx="130" cy="191.0" r="16"/>
+    <line x1="130" y1="207.0" x2="130" y2="295.0"/>
+    <line x1="130" y1="295.0" x2="119" y2="430"/><line x1="130" y1="295.0" x2="141" y2="430"/>
+    <line x1="130" y1="212.5" x2="113" y2="302.5"/><line x1="130" y1="212.5" x2="147" y2="302.5"/>
+  </g>
+  <text x="130" y="153.0" text-anchor="middle" font-size="10.5" fill="#5f5b53">người cao</text>
+  <text x="130" y="165.0" text-anchor="middle" font-size="10.5" fill="#5f5b53">1,7 m</text>
+  <line x1="148" y1="190.0" x2="452" y2="190.0" stroke="#b4472e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="288" y1="212.5" x2="300" y2="212.5" stroke="#5f5b53" stroke-width="1.5"/>
+  <text x="282" y="210.5" text-anchor="end" font-size="11" fill="#5f5b53">quy ước phòng tranh:</text>
+  <text x="282" y="223.5" text-anchor="end" font-size="11" fill="#5f5b53">tâm tranh ở 1,45 m</text>
+  <g stroke="#5f5b53" stroke-width="1" fill="none">
+    <path d="M455 430V160.0"/>
+    <path d="M449 430H461"/>
+    <path d="M449 250.0H461"/>
+    <path d="M449 160.0H461"/>
+  </g>
+  <g font-size="11.5" fill="#5f5b53">
+    <text x="468" y="164.0">mép trên 1,80 m</text>
+    <text x="468" y="230.0">tranh cao 0,60 m (ví dụ)</text>
+    <text x="468" y="254.0">mép dưới 1,20 m</text>
+  </g>
+  <text x="468" y="194.0" font-size="11.5" font-weight="600" fill="#b4472e">tầm mắt 1,6 m</text>
+  <path d="M60 458H210M60 453V463M210 453V463" stroke="#5f5b53" stroke-width="1" fill="none"/>
+  <text x="220" y="462" font-size="11.5" fill="#5f5b53">1 m</text>
+  <text x="24" y="488" font-size="10.5" fill="#5f5b53">Vẽ theo tỉ lệ (1 m = 150 px), thanh 1 m ở góc dưới trái. Người cao 1,7 m.</text>
+  <text x="24" y="503" font-size="10.5" fill="#5f5b53">Tranh cao 0,60 m, rộng 0,80 m và đoạn tường cao 2,5 m chỉ là ví dụ.</text>
+  <text x="24" y="518" font-size="10.5" fill="#5f5b53">Tầm mắt 1,6 m và quy tắc "một phần ba từ trên xuống" theo Nutsch (2014).</text>
+  <text x="24" y="533" font-size="10.5" fill="#5f5b53">Mốc 1,45 m là quy ước thường dùng ở phòng tranh. Bỏ hết đồ đạc và cửa.</text>
+  <text x="24" y="548" font-size="10.5" fill="#5f5b53">Đây là sơ đồ của người viết, không phải bản vẽ của một công trình.</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="340" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Một bức tường bê tông trần được quyết định ở ba chỗ</text>
+  <text x="24" y="76" font-weight="600" fill="#1c1b19">1. Xi măng (màu nền)</text>
+  <line x1="24" y1="84" x2="240" y2="84" stroke="#1c1b19" stroke-width="1"/>
+  <text x="272" y="76" font-weight="600" fill="#b4472e">2. Ván khuôn (vân)</text>
+  <line x1="272" y1="84" x2="488" y2="84" stroke="#b4472e" stroke-width="1.5"/>
+  <text x="520" y="76" font-weight="600" fill="#b4472e">3. Sau khi tháo (độ sạch)</text>
+  <line x1="520" y1="84" x2="736" y2="84" stroke="#b4472e" stroke-width="1.5"/>
+  <line x1="236" y1="70" x2="258" y2="70" stroke="#a8a498" stroke-width="1.25"/>
+  <path d="M253 66 L258 70 L253 74" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="484" y1="70" x2="506" y2="70" stroke="#a8a498" stroke-width="1.25"/>
+  <path d="M501 66 L506 70 L501 74" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+  <rect x="24" y="98" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="36" y="120" font-size="12.5" font-weight="600" fill="#1c1b19">Xám</text>
+  <text x="36" y="138" font-size="11.5" fill="#5f5b53">có thể sẫm đi khi gặp mưa</text>
+  <rect x="24" y="160" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="36" y="182" font-size="12.5" font-weight="600" fill="#1c1b19">Trắng</text>
+  <text x="36" y="200" font-size="11.5" fill="#5f5b53">đắt hơn, màu ổn định hơn</text>
+  <rect x="272" y="98" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="284" y="120" font-size="12.5" font-weight="600" fill="#1c1b19">Ván xẻ thô</text>
+  <text x="284" y="138" font-size="11.5" fill="#5f5b53">để lại dấu ván</text>
+  <rect x="272" y="160" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="284" y="182" font-size="12.5" font-weight="600" fill="#1c1b19">Ván dán nhẵn</text>
+  <text x="284" y="200" font-size="11.5" fill="#5f5b53">mặt mịn hơn</text>
+  <rect x="272" y="222" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="284" y="244" font-size="12.5" font-weight="600" fill="#1c1b19">Lớp lót hoa văn</text>
+  <text x="284" y="262" font-size="11.5" fill="#5f5b53">in hoa văn lên tường</text>
+  <rect x="520" y="98" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="532" y="120" font-size="12.5" font-weight="600" fill="#1c1b19">Để nguyên</text>
+  <text x="532" y="138" font-size="11.5" fill="#5f5b53">giữ dấu khuôn và lỗ chốt</text>
+  <rect x="520" y="160" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="532" y="182" font-size="12.5" font-weight="600" fill="#1c1b19">Rửa</text>
+  <text x="532" y="200" font-size="11.5" fill="#5f5b53">lộ cốt liệu thô</text>
+  <rect x="520" y="222" width="216" height="52" rx="3" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="532" y="244" font-size="12.5" font-weight="600" fill="#1c1b19">Mài</text>
+  <text x="532" y="262" font-size="11.5" fill="#5f5b53">mờ hoặc bóng, ít giữ bụi</text>
+  <text x="24" y="306" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm của người viết, không theo tỉ lệ và không phải bản vẽ một công trình.</text>
+  <text x="24" y="322" font-size="11.5" fill="#5f5b53">Ba chỗ chọn theo cách chia của Watts; ví dụ trong mỗi cột chỉ để minh họa, chưa đủ hết.</text>
+</svg>
