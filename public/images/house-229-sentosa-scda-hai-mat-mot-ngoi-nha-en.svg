@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 384" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">
+<rect width="760" height="384" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">House 229: the two faces of one house</text>
+<rect x="140" y="46" width="290" height="40" fill="#1c1b19"/>
+<text x="285.0" y="71" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">STREET SIDE (northwest): CLOSED</text>
+<rect x="446" y="46" width="290" height="40" fill="#ffffff" stroke="#1c1b19" stroke-width="2"/>
+<text x="591.0" y="71" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">PRIVATE SIDE (southeast): OPEN</text>
+<text x="24" y="132" font-weight="600" fill="#5f5b53">Outer face</text>
+<text x="24" y="198" font-weight="600" fill="#5f5b53">Ground floor</text>
+<text x="24" y="264" font-weight="600" fill="#5f5b53">Upper floor</text>
+<text x="24" y="330" font-weight="600" fill="#5f5b53">Louvres</text>
+<rect x="140" y="98" width="290" height="56" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+<text x="285.0" y="122" text-anchor="middle" fill="#1c1b19">rough-textured masonry wall,</text>
+<text x="285.0" y="141" text-anchor="middle" fill="#1c1b19">vertical timber above</text>
+<rect x="446" y="98" width="290" height="56" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+<text x="591.0" y="122" text-anchor="middle" fill="#1c1b19">transparent glass, wide open</text>
+<text x="591.0" y="141" text-anchor="middle" fill="#1c1b19">to the pool court and shipping lanes</text>
+<rect x="140" y="164" width="290" height="56" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+<text x="285.0" y="188" text-anchor="middle" fill="#1c1b19">flat-roofed carport in front,</text>
+<text x="285.0" y="207" text-anchor="middle" fill="#1c1b19">only narrow glazing slots</text>
+<rect x="446" y="164" width="290" height="56" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+<text x="591.0" y="188" text-anchor="middle" fill="#1c1b19">one open space: living, dining, kitchen,</text>
+<text x="591.0" y="207" text-anchor="middle" fill="#1c1b19">facing the courtyard and sea</text>
+<rect x="140" y="230" width="596" height="56" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+<text x="438.0" y="263" text-anchor="middle" fill="#1c1b19">four bedrooms in a closed box, slit windows, cantilevering over the ground floor</text>
+<rect x="140" y="296" width="596" height="56" fill="none" stroke="#b4472e" stroke-width="2.5"/>
+<text x="438.0" y="320" text-anchor="middle" fill="#b4472e">vertical timber louvres wrap the upper floor and monopitched roof:</text>
+<text x="438.0" y="339" text-anchor="middle" fill="#b4472e">a dark shroud by day, a glowing lantern at night</text>
+</svg>

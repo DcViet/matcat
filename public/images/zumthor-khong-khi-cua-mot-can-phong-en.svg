@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="340" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Zumthor's nine points, each with a question for the homeowner</text>
+  <text x="136.0" y="68" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5b53">What we touch</text>
+  <rect x="24" y="84" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="136.0" y="108" text-anchor="middle" font-weight="600" fill="#1c1b19">The body</text>
+  <text x="136.0" y="128" text-anchor="middle" font-size="11.5" fill="#5f5b53">Is the wall a thing with weight,</text>
+  <text x="136.0" y="144" text-anchor="middle" font-size="11.5" fill="#5f5b53">or just a coat of paint?</text>
+  <rect x="24" y="166" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="136.0" y="190" text-anchor="middle" font-weight="600" fill="#1c1b19">Material compatibility</text>
+  <text x="136.0" y="210" text-anchor="middle" font-size="11.5" fill="#5f5b53">Do the samples sit well</text>
+  <text x="136.0" y="226" text-anchor="middle" font-size="11.5" fill="#5f5b53">side by side?</text>
+  <rect x="24" y="248" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="136.0" y="272" text-anchor="middle" font-weight="600" fill="#1c1b19">Light on things</text>
+  <text x="136.0" y="292" text-anchor="middle" font-size="11.5" fill="#5f5b53">Which material does light hit?</text>
+  <text x="136.0" y="308" text-anchor="middle" font-size="11.5" fill="#5f5b53">Where is darkness allowed?</text>
+  <text x="380.0" y="68" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5b53">What we feel without looking</text>
+  <rect x="268" y="84" width="224" height="72" rx="4" fill="#ffffff" stroke="#b4472e" stroke-width="1.5"/>
+  <text x="380.0" y="108" text-anchor="middle" font-weight="600" fill="#b4472e">Sound</text>
+  <text x="380.0" y="128" text-anchor="middle" font-size="11.5" fill="#5f5b53">Footsteps and kitchen noise:</text>
+  <text x="380.0" y="144" text-anchor="middle" font-size="11.5" fill="#5f5b53">echoing or soft?</text>
+  <rect x="268" y="166" width="224" height="72" rx="4" fill="#ffffff" stroke="#b4472e" stroke-width="1.5"/>
+  <text x="380.0" y="190" text-anchor="middle" font-weight="600" fill="#b4472e">Temperature</text>
+  <text x="380.0" y="210" text-anchor="middle" font-size="11.5" fill="#5f5b53">Where hands touch, feet stand:</text>
+  <text x="380.0" y="226" text-anchor="middle" font-size="11.5" fill="#5f5b53">warm or cool?</text>
+  <rect x="268" y="248" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="380.0" y="272" text-anchor="middle" font-weight="600" fill="#1c1b19">Levels of intimacy</text>
+  <text x="380.0" y="292" text-anchor="middle" font-size="11.5" fill="#5f5b53">How thick are doors, walls,</text>
+  <text x="380.0" y="308" text-anchor="middle" font-size="11.5" fill="#5f5b53">ceiling next to a body?</text>
+  <text x="624.0" y="68" text-anchor="middle" font-size="12" font-weight="600" fill="#5f5b53">How we enter and stay</text>
+  <rect x="512" y="84" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="624.0" y="108" text-anchor="middle" font-weight="600" fill="#1c1b19">Surrounding objects</text>
+  <text x="624.0" y="128" text-anchor="middle" font-size="11.5" fill="#5f5b53">The house is a shell for</text>
+  <text x="624.0" y="144" text-anchor="middle" font-size="11.5" fill="#5f5b53">belongings and daily life</text>
+  <rect x="512" y="166" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="624.0" y="190" text-anchor="middle" font-weight="600" fill="#1c1b19">Composure and seduction</text>
+  <text x="624.0" y="210" text-anchor="middle" font-size="11.5" fill="#5f5b53">From gate to room, where are</text>
+  <text x="624.0" y="226" text-anchor="middle" font-size="11.5" fill="#5f5b53">the pauses and the markers?</text>
+  <rect x="512" y="248" width="224" height="72" rx="4" fill="#ffffff" stroke="#a8a498" stroke-width="1"/>
+  <text x="624.0" y="272" text-anchor="middle" font-weight="600" fill="#1c1b19">Inside and outside</text>
+  <text x="624.0" y="292" text-anchor="middle" font-size="11.5" fill="#5f5b53">Is there a threshold between</text>
+  <text x="624.0" y="308" text-anchor="middle" font-size="11.5" fill="#5f5b53">outside and inside?</text>
+</svg>
