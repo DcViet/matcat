@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker></defs>
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Bốn chỗ nước tìm ra trước trên một mái phẳng</text>
+<line x1="110" y1="70" x2="102" y2="104" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<line x1="190" y1="70" x2="182" y2="104" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<line x1="290" y1="70" x2="282" y2="104" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#m)"/>
+<text x="60" y="92" font-size="11.5" fill="#5f5b53">mưa</text>
+<rect x="70" y="250" width="180" height="32" fill="#e9e6df" stroke="#5f5b53"/>
+<rect x="262" y="250" width="140" height="32" fill="#e9e6df" stroke="#5f5b53"/>
+<rect x="402" y="120" width="48" height="300" fill="#e9e6df" stroke="#5f5b53"/>
+<rect x="402" y="163" width="14" height="5" fill="#ffffff" stroke="#a8a498" stroke-width="0.6"/>
+<polygon points="392,114 458,106 458,112 392,120" fill="#d6d2c8" stroke="#5f5b53"/>
+<line x1="393" y1="120" x2="393" y2="127" stroke="#5f5b53" stroke-width="1.5"/>
+<path d="M70,250 L244,250 Q256,278 268,250 L402,250 L402,180" fill="none" stroke="#1c1b19" stroke-width="2.5"/>
+<path d="M244,250 Q256,278 268,250" fill="none" stroke="#b4472e" stroke-width="3.5"/>
+<path d="M416,166 L398,166 L398,206" fill="none" stroke="#b4472e" stroke-width="3"/>
+<rect x="154" y="238" width="24" height="12" fill="#d6d2c8" stroke="#5f5b53"/>
+<rect x="160" y="196" width="12" height="86" fill="#ffffff" stroke="#5f5b53"/>
+<text x="236" y="352" text-anchor="middle" font-size="12" fill="#a8a498">trong nhà</text>
+<circle cx="372" cy="200" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="372" y="204.5" text-anchor="middle" font-size="12" fill="#1c1b19">1</text>
+<circle cx="256" cy="308" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="256" y="312.5" text-anchor="middle" font-size="12" fill="#1c1b19">2</text>
+<circle cx="166" cy="176" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="166" y="180.5" text-anchor="middle" font-size="12" fill="#1c1b19">3</text>
+<circle cx="376" cy="100" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="376" y="104.5" text-anchor="middle" font-size="12" fill="#1c1b19">4</text>
+<circle cx="506" cy="84" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="506" y="88.5" text-anchor="middle" font-size="12" fill="#1c1b19">1</text>
+<text x="526" y="88" font-weight="600" fill="#1c1b19">Chân tường chạm mái</text>
+<text x="526" y="106" font-size="12.5" fill="#5f5b53">Màng lật lên tường, flashing</text>
+<text x="526" y="124" font-size="12.5" fill="#5f5b53">đè phủ mép trên của màng.</text>
+<circle cx="506" cy="168" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="506" y="172.5" text-anchor="middle" font-size="12" fill="#1c1b19">2</text>
+<text x="526" y="172" font-weight="600" fill="#1c1b19">Khe chuyển vị</text>
+<text x="526" y="190" font-size="12.5" fill="#5f5b53">Dải màng nhúng vào khe,</text>
+<text x="526" y="208" font-size="12.5" fill="#5f5b53">chất trám bám hai thành.</text>
+<circle cx="506" cy="252" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="506" y="256.5" text-anchor="middle" font-size="12" fill="#1c1b19">3</text>
+<text x="526" y="256" font-weight="600" fill="#1c1b19">Ống xuyên mái</text>
+<text x="526" y="274" font-size="12.5" fill="#5f5b53">Gờ nâng hoặc váy bao quanh</text>
+<text x="526" y="292" font-size="12.5" fill="#5f5b53">chân ống.</text>
+<circle cx="506" cy="336" r="10" fill="#ffffff" stroke="#5f5b53" stroke-width="1.2"/><text x="506" y="340.5" text-anchor="middle" font-size="12" fill="#1c1b19">4</text>
+<text x="526" y="340" font-weight="600" fill="#1c1b19">Đỉnh tường chắn</text>
+<text x="526" y="358" font-size="12.5" fill="#5f5b53">Nắp tường dốc vào trong,</text>
+<text x="526" y="376" font-size="12.5" fill="#5f5b53">có gờ nhỏ giọt.</text>
+<text x="24" y="462" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ. Chiều cao và độ dày vẽ phóng đại cho dễ nhìn;</text>
+<text x="24" y="480" font-size="11.5" fill="#5f5b53">đây là ý niệm của người viết, không phải bản vẽ của một công trình cụ thể.</text>
+</svg>
