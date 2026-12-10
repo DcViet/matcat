@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="270" fill="#ffffff"/>
+  <text x="380" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1b19">Three voices of the Japanese garden, late 16th century</text>
+  <rect x="24" y="56" width="224" height="192" rx="6" fill="#ffffff" stroke="#a8a498" stroke-width="1.5"/>
+  <text x="136" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1b19">Muromachi dry garden</text>
+  <text x="136" y="106" text-anchor="middle" font-size="11" fill="#5f5b53">example: Ryoan-ji</text>
+  <line x1="44" y1="120" x2="228" y2="120" stroke="#a8a498" stroke-width="1"/>
+  <text x="136" y="148" text-anchor="middle" font-size="12" fill="#1c1b19">you sit still on the veranda</text>
+  <text x="136" y="178" text-anchor="middle" font-size="12" fill="#1c1b19">raked gravel, 15 stones</text>
+  <text x="136" y="208" text-anchor="middle" font-size="12" fill="#1c1b19">small, quiet, inward-looking</text>
+  <rect x="268" y="56" width="224" height="192" rx="6" fill="#ffffff" stroke="#b4472e" stroke-width="2"/>
+  <text x="380" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1b19">Momoyama pond garden</text>
+  <text x="380" y="106" text-anchor="middle" font-size="11" fill="#5f5b53">example: Sambo-in</text>
+  <line x1="288" y1="120" x2="472" y2="120" stroke="#a8a498" stroke-width="1"/>
+  <text x="380" y="148" text-anchor="middle" font-size="12" fill="#1c1b19">viewed from a high veranda</text>
+  <text x="380" y="178" text-anchor="middle" font-size="12" fill="#1c1b19">bays, tall stones</text>
+  <text x="380" y="208" text-anchor="middle" font-size="12" fill="#1c1b19">stone bridge, Horai island</text>
+  <text x="380" y="238" text-anchor="middle" font-size="12" fill="#b4472e" font-weight="600">speaks of power</text>
+  <rect x="512" y="56" width="224" height="192" rx="6" fill="#ffffff" stroke="#a8a498" stroke-width="1.5"/>
+  <text x="624" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1b19">Roji tea garden</text>
+  <text x="624" y="106" text-anchor="middle" font-size="11" fill="#5f5b53">example: path to the tea house</text>
+  <line x1="532" y1="120" x2="716" y2="120" stroke="#a8a498" stroke-width="1"/>
+  <text x="624" y="148" text-anchor="middle" font-size="12" fill="#1c1b19">you walk it in stages</text>
+  <text x="624" y="178" text-anchor="middle" font-size="12" fill="#1c1b19">stepping stones, low basin</text>
+  <text x="624" y="208" text-anchor="middle" font-size="12" fill="#1c1b19">speaks of restraint</text>
+</svg>

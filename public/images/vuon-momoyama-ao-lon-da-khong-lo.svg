@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="270" fill="#ffffff"/>
+  <text x="380" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1b19">Ba tiếng nói của vườn Nhật cuối thế kỷ 16</text>
+  <rect x="24" y="56" width="224" height="192" rx="6" fill="#ffffff" stroke="#a8a498" stroke-width="1.5"/>
+  <text x="136" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1b19">Vườn khô Muromachi</text>
+  <text x="136" y="106" text-anchor="middle" font-size="11" fill="#5f5b53">ví dụ: Ryōan-ji</text>
+  <line x1="44" y1="120" x2="228" y2="120" stroke="#a8a498" stroke-width="1"/>
+  <text x="136" y="148" text-anchor="middle" font-size="12" fill="#1c1b19">ngồi yên ở hiên</text>
+  <text x="136" y="178" text-anchor="middle" font-size="12" fill="#1c1b19">sỏi cào, 15 tảng đá</text>
+  <text x="136" y="208" text-anchor="middle" font-size="12" fill="#1c1b19">nhỏ, lặng, hướng vào trong</text>
+  <rect x="268" y="56" width="224" height="192" rx="6" fill="#ffffff" stroke="#b4472e" stroke-width="2"/>
+  <text x="380" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1b19">Vườn ao Momoyama</text>
+  <text x="380" y="106" text-anchor="middle" font-size="11" fill="#5f5b53">ví dụ: Sambo-in</text>
+  <line x1="288" y1="120" x2="472" y2="120" stroke="#a8a498" stroke-width="1"/>
+  <text x="380" y="148" text-anchor="middle" font-size="12" fill="#1c1b19">nhìn từ thềm cao xuống</text>
+  <text x="380" y="178" text-anchor="middle" font-size="12" fill="#1c1b19">ao nhiều vịnh, đá dựng cao</text>
+  <text x="380" y="208" text-anchor="middle" font-size="12" fill="#1c1b19">cầu đá, đảo Horai, cây xén khối</text>
+  <text x="380" y="238" text-anchor="middle" font-size="12" fill="#b4472e" font-weight="600">nói về sức mạnh</text>
+  <rect x="512" y="56" width="224" height="192" rx="6" fill="#ffffff" stroke="#a8a498" stroke-width="1.5"/>
+  <text x="624" y="86" text-anchor="middle" font-size="14" font-weight="600" fill="#1c1b19">Vườn trà roji</text>
+  <text x="624" y="106" text-anchor="middle" font-size="11" fill="#5f5b53">ví dụ: lối đi đến nhà trà</text>
+  <line x1="532" y1="120" x2="716" y2="120" stroke="#a8a498" stroke-width="1"/>
+  <text x="624" y="148" text-anchor="middle" font-size="12" fill="#1c1b19">đi bộ từng chặng</text>
+  <text x="624" y="178" text-anchor="middle" font-size="12" fill="#1c1b19">đá bước, chậu nước thấp</text>
+  <text x="624" y="208" text-anchor="middle" font-size="12" fill="#1c1b19">nói về sự kiềm chế</text>
+</svg>
