@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="40.0" y="30" font-size="15" font-weight="600" fill="#1c1b19">Climbing one 3.3 m story: a stair and a ramp, drawn at the same scale</text>
+<path d="M40.0 150 V147.2 H44.6 V144.4 H49.2 V141.6 H53.8 V138.8 H58.4 V136.0 H63.0 V133.2 H67.5 V130.4 H72.1 V127.6 H76.7 V124.8 H81.3 V122.0 H85.9 V119.1 H90.5 V116.3 H95.1 V113.5 H99.7 V110.7 H104.3 V107.9 H108.9 V105.1 H113.4 V102.3 H118.0 V99.5 H122.6 V96.7 H127.2 V93.9 H131.8 V150 Z" fill="#a8a498" fill-opacity="0.35" stroke="#1c1b19" stroke-width="1.4"/>
+<g stroke="#1c1b19" stroke-width="1.6" fill="none"><circle cx="147.8" cy="123.7" r="2.6" fill="#1c1b19" stroke="none"/><path d="M147.8 126.3 V139.0 M147.8 139.0 L143.8 150 M147.8 139.0 L151.8 150 M142.8 135.0 L147.8 130.0 L152.8 135.0"/></g>
+<text x="190" y="120" font-weight="600" fill="#1c1b19">Stair: about 5.4 m of horizontal run</text><text x="190" y="138" fill="#5f5b53">20 steps, each 16.5 cm high with a 27 cm tread</text>
+<path d="M40.0 276 L713.2 219.9 V276 Z" fill="#b4472e" fill-opacity="0.14" stroke="#b4472e" stroke-width="2"/>
+<g stroke="#1c1b19" stroke-width="1.6" fill="none"><circle cx="729.2" cy="249.7" r="2.6" fill="#1c1b19" stroke="none"/><path d="M729.2 252.3 V265.0 M729.2 265.0 L725.2 276 M729.2 265.0 L733.2 276 M724.2 261.0 L729.2 256.0 L734.2 261.0"/></g>
+<text x="40.0" y="214" font-weight="600" fill="#b4472e">1:12 ramp: 39.6 m of horizontal run</text><text x="40.0" y="232" fill="#5f5b53">Every 12 m forward gains 1 m of height</text>
+<line x1="32.0" y1="150" x2="736" y2="150" stroke="#1c1b19" stroke-width="1"/>
+<line x1="32.0" y1="276" x2="736" y2="276" stroke="#1c1b19" stroke-width="1"/>
+<path d="M40.0 300 V310 M40.0 305 H125.0 M125.0 300 V310" stroke="#1c1b19" stroke-width="1.4" fill="none"/>
+<text x="135.0" y="309" fill="#1c1b19">5 m. The figure is 1.7 m tall.</text>
+<text x="40.0" y="332" font-size="12" fill="#5f5b53">Neither includes landings. A 1:12 slope is the steepest the 2010 ADA standard (US) allows for wheelchairs.</text><text x="40.0" y="349" font-size="12" fill="#5f5b53">These dimensions belong to the example. They are not measurements of the Villa Savoye.</text>
+</svg>

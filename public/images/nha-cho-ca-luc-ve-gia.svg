@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 547" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Mặt bằng ví dụ một góc tầng trệt: hành lang 900 mm, phòng tắm có chỗ tắm sen không bậc và vòng xoay xe lăn, phòng ngủ cạnh bên">
+<rect width="760" height="547" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Một góc tầng trệt để dành cho tuổi già (ví dụ), vẽ đúng tỉ lệ</text>
+<rect x="58.0" y="62.0" width="103.5" height="103.5" rx="0" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<rect x="161.5" y="62.0" width="126.5" height="103.5" rx="0" fill="none" stroke="#a8a498" stroke-width="1.25" stroke-dasharray="5 4"/>
+<circle cx="109.8" cy="133.3" r="5" fill="none" stroke="#b4472e" stroke-width="2"/>
+<text x="109.8" y="93.0" font-size="11.5" fill="#5f5b53" text-anchor="middle">sen</text>
+<text x="109.8" y="110.3" font-size="11.5" fill="#5f5b53" text-anchor="middle">900 × 900</text>
+<text x="224.8" y="108.0" font-size="11.5" fill="#5f5b53" text-anchor="middle">chỗ lau khô</text>
+<text x="224.8" y="125.2" font-size="11.5" fill="#5f5b53" text-anchor="middle">1100 × 900</text>
+<circle cx="190.2" cy="251.8" r="86.2" fill="none" stroke="#a8a498" stroke-width="1.25" stroke-dasharray="3 4"/>
+<text x="190.2" y="236.8" font-size="11.5" fill="#5f5b53" text-anchor="middle">chỗ xoay xe</text>
+<text x="190.2" y="255.2" font-size="11.5" fill="#5f5b53" text-anchor="middle">đường kính 1,5 m</text>
+<rect x="58.0" y="211.5" width="46.0" height="63.3" rx="6" fill="none" stroke="#5f5b53" stroke-width="1.25"/>
+<rect x="276.5" y="217.2" width="80.5" height="46.0" rx="14" fill="none" stroke="#5f5b53" stroke-width="1.25"/>
+<rect x="512.2" y="67.8" width="184.0" height="230.0" rx="4" fill="none" stroke="#5f5b53" stroke-width="1.25"/>
+<rect x="523.8" y="77.0" width="74.8" height="46.0" rx="6" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<rect x="610.0" y="77.0" width="74.8" height="46.0" rx="6" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="604.2" y="194.2" font-size="12" fill="#5f5b53" text-anchor="middle">giường</text>
+<text x="604.2" y="212.7" font-size="12" fill="#5f5b53" text-anchor="middle">1,6 × 2,0 m</text>
+<text x="434.1" y="142.5" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">chỗ ngủ</text>
+<text x="434.1" y="160.9" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">tầng trệt</text>
+<line x1="58.0" y1="62.0" x2="702.0" y2="62.0" stroke="#1c1b19" stroke-width="5"/>
+<line x1="702.0" y1="62.0" x2="702.0" y2="338.0" stroke="#1c1b19" stroke-width="5"/>
+<line x1="357.0" y1="62.0" x2="357.0" y2="338.0" stroke="#1c1b19" stroke-width="5"/>
+<line x1="58.0" y1="62.0" x2="58.0" y2="343.8" stroke="#1c1b19" stroke-width="5"/>
+<line x1="58.0" y1="338.0" x2="161.5" y2="338.0" stroke="#1c1b19" stroke-width="5"/>
+<line x1="247.8" y1="338.0" x2="380.0" y2="338.0" stroke="#1c1b19" stroke-width="5"/>
+<line x1="466.2" y1="338.0" x2="702.0" y2="338.0" stroke="#1c1b19" stroke-width="5"/>
+<line x1="58.0" y1="435.8" x2="58.0" y2="441.5" stroke="#1c1b19" stroke-width="5"/>
+<line x1="58.0" y1="441.5" x2="702.0" y2="441.5" stroke="#1c1b19" stroke-width="5"/>
+<line x1="63.8" y1="67.8" x2="63.8" y2="177.0" stroke="#b4472e" stroke-width="4"/>
+<line x1="63.8" y1="67.8" x2="155.8" y2="67.8" stroke="#b4472e" stroke-width="4"/>
+<line x1="350.1" y1="171.2" x2="350.1" y2="211.5" stroke="#b4472e" stroke-width="4"/>
+<line x1="350.1" y1="269.0" x2="350.1" y2="320.8" stroke="#b4472e" stroke-width="4"/>
+<line x1="161.5" y1="338.0" x2="161.5" y2="424.2" stroke="#1c1b19" stroke-width="2"/>
+<path d="M161.5 424.2 A86.2 86.2 0 0 0 247.8 338.0" fill="none" stroke="#a8a498" stroke-width="1"/>
+<line x1="380.0" y1="338.0" x2="380.0" y2="251.8" stroke="#1c1b19" stroke-width="2"/>
+<path d="M380.0 251.8 A86.2 86.2 0 0 1 466.2 338.0" fill="none" stroke="#a8a498" stroke-width="1"/>
+<line x1="58.0" y1="343.8" x2="150.0" y2="343.8" stroke="#1c1b19" stroke-width="2"/>
+<path d="M150.0 343.8 A92.0 92.0 0 0 1 58.0 435.8" fill="none" stroke="#a8a498" stroke-width="1"/>
+<text x="587.0" y="395.5" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">hành lang 900</text>
+<text x="24.0" y="463.5" font-size="11.5" fill="#5f5b53" text-anchor="start">cửa vào lọt 800</text>
+<text x="24.0" y="478.5" font-size="11.5" fill="#5f5b53" text-anchor="start">ngưỡng không quá 15</text>
+<text x="236.2" y="463.5" font-size="11.5" fill="#5f5b53" text-anchor="middle">cửa tắm lọt 750</text>
+<text x="236.2" y="478.5" font-size="11.5" fill="#5f5b53" text-anchor="middle">mở ra ngoài</text>
+<text x="422.6" y="463.5" font-size="11.5" fill="#5f5b53" text-anchor="middle">cửa phòng lọt 750</text>
+<path d="M569.8 464.5 V474.5 M569.8 469.5 H684.8 M684.8 464.5 V474.5" stroke="#1c1b19" stroke-width="1.5" fill="none"/>
+<text x="627.3" y="487.5" font-size="11.5" fill="#5f5b53" text-anchor="middle">1 m</text>
+<line x1="24" y1="507.5" x2="46" y2="507.5" stroke="#b4472e" stroke-width="4"/>
+<text x="54" y="511.5" font-size="12" fill="#1c1b19" text-anchor="start">Nét đỏ: làm ngay khi xây (tường chịu được tay vịn, ống thoát và sàn dốc về cống)</text>
+<text x="54" y="529.5" font-size="11.5" fill="#5f5b53" text-anchor="start">Kích thước ghi bằng mm, trừ chỗ ghi m.</text>
+</svg>
