@@ -1,5 +1,5 @@
 ---
-title: "Nhà Sumiyoshi: ngày mưa, từ giường vào phòng tắm phải đi ngang ngoài trời"
+title: "Nhà Sumiyoshi: ngày mưa, từ giường vào phòng tắm phải đi ngang khu vực không có mái che"
 description: "Trên một lô đất chưa tới 60 m² ở Osaka, Tadao Ando bịt kín mặt phố rồi bỏ một phần ba nhà làm sân không mái. Người ở mất gì, được gì, và chủ một ngôi nhà phố học được gì từ cuộc đổi chác ấy?"
 date: 2026-12-10
 draft: false
