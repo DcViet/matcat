@@ -7,9 +7,9 @@ draft: false
 architect: "Tadao Ando"
 location: "Sumiyoshi, Osaka, Japan"
 year: "1975–1976"
-cover: "/images/ando-nha-sumiyoshi-san-troi-giua-nha-neverbutterfly.jpg"
-coverAlt: "The front of the Sumiyoshi house: a flat two-story concrete wall with even rows of round holes, no windows, and a single narrow doorway lit warm yellow, wedged between two neighbors."
-coverCredit: "neverbutterfly, CC BY 2.0, via Wikimedia Commons"
+cover: "/images/ando-nha-sumiyoshi-san-troi-giua-nha-ghep.jpg"
+coverAlt: "Composite cover: on the left, the street front of the Sumiyoshi house, a windowless concrete wall; on the right, a 3D cutaway of the house showing the middle courtyard, the stair and the rooms at both ends."
+coverCredit: "Facade: neverbutterfly, CC BY 2.0; 3D cutaway: 3discreet, CC BY 3.0 (cropped and combined), via Wikimedia Commons"
 tags: ["Tadao Ando", "courtyard", "row house", "concrete", "housing"]
 ---
 

@@ -6,9 +6,9 @@ draft: false
 architect: "Tadao Ando"
 location: "Sumiyoshi, Osaka, Nhật Bản"
 year: "1975–1976"
-cover: "/images/ando-nha-sumiyoshi-san-troi-giua-nha-neverbutterfly.jpg"
-coverAlt: "Mặt tiền nhà Sumiyoshi: một mảng tường bê tông phẳng hai tầng có những hàng lỗ tròn đều đặn, không cửa sổ, chỉ có một ô cửa hẹp sáng đèn vàng, kẹp giữa hai nhà hàng xóm."
-coverCredit: "neverbutterfly, CC BY 2.0, qua Wikimedia Commons"
+cover: "/images/ando-nha-sumiyoshi-san-troi-giua-nha-ghep.jpg"
+coverAlt: "Bìa ghép: bên trái là mặt tiền nhà Sumiyoshi, một mảng tường bê tông không cửa sổ; bên phải là hình dựng 3D cắt dọc ngôi nhà, thấy sân giữa, cầu thang và các phòng ở hai đầu."
+coverCredit: "Mặt tiền: neverbutterfly, CC BY 2.0; hình cắt 3D: 3discreet, CC BY 3.0 (đã cắt và ghép), qua Wikimedia Commons"
 tags: ["Tadao Ando", "sân trời", "nhà phố", "bê tông", "nhà ở"]
 ---
 <!--
