@@ -1,5 +1,5 @@
 ---
-title: "Nhà Sumiyoshi: ngày mưa, từ giường vào phòng tắm phải đi ngang qua trời"
+title: "Nhà Sumiyoshi: ngày mưa, từ giường vào phòng tắm phải đi ngang ngoài trời"
 description: "Trên một lô đất chưa tới 60 m² ở Osaka, Tadao Ando bịt kín mặt phố rồi bỏ một phần ba nhà làm sân không mái. Người ở mất gì, được gì, và chủ một ngôi nhà phố học được gì từ cuộc đổi chác ấy?"
 date: 2026-12-10
 draft: false
@@ -21,7 +21,7 @@ tags: ["Tadao Ando", "sân trời", "nhà phố", "bê tông", "nhà ở"]
 
 Bạn thử hình dung một đêm mưa ở Osaka. Bạn đang ngủ trên lầu, ở căn phòng phía sau, và cần đi vệ sinh. Phòng tắm nằm ngay bên dưới, cách chỗ bạn nằm chỉ một tấm sàn. Vậy mà muốn xuống đó, bạn phải mở cửa bước ra ngoài trời, đi qua một cây cầu hẹp, xuống một cầu thang không mái, băng ngang sân, rồi mới vào lại trong nhà.
 
-Đó là đường đi thật trong nhà Sumiyoshi, còn gọi là nhà Azuma, do Tadao Ando làm xong năm 1976. Phòng ngủ phía trước cũng không khá hơn, vì cầu thang duy nhất xuống tầng trệt nằm ngoài sân. Chỉ ai đang ở trong bếp mới vào được phòng tắm mà không đội trời.
+Đó là đường đi thật trong nhà Sumiyoshi, còn gọi là nhà Azuma, do Tadao Ando làm xong năm 1976. Phòng ngủ phía trước cũng không khá hơn, vì cầu thang duy nhất xuống tầng trệt nằm ngoài sân. Chỉ ai đang ở trong bếp mới vào được phòng tắm mà không phải ra ngoài trời.
 
 ## Cái hộp bê tông giữa dãy nhà gỗ
 
@@ -37,7 +37,7 @@ Mặt bằng đơn giản đến mức bạn vẽ lại được bằng trí nh�
 
 ![Mặt bằng hai tầng và mặt cắt dọc nhà Sumiyoshi, đường đỏ chỉ đoạn đi ngoài trời từ phòng ngủ phía sau xuống phòng tắm](/images/ando-nha-sumiyoshi-san-troi-giua-nha.svg)
 
-Một phần ba ngôi nhà chật như thế được dành cho trời. Theo Tom Heneghan, trong lời mở đầu cuốn *Tadao Ando: The Colours of Light* (1996, tr. 12 và 13), chính Ando nhận rằng bao một khoảng ngoài trời vào giữa nhà là trái với lẽ thường, và bất tiện nếu đo bằng chuẩn của kiến trúc hiện đại. Ông vẫn cho là cần.
+Một phần ba ngôi nhà chật như thế được để ngoài trời. Theo Tom Heneghan, trong lời mở đầu cuốn *Tadao Ando: The Colours of Light* (1996, tr. 12 và 13), chính Ando nhận rằng bao một khoảng ngoài trời vào giữa nhà là trái với lẽ thường, và bất tiện nếu đo bằng chuẩn của kiến trúc hiện đại. Ông vẫn cho là cần.
 
 ## Vì sao ông vẫn làm
 
@@ -52,7 +52,7 @@ Heneghan cũng lưu ý rằng Ando không tìm sự hòa thuận êm ái với t
 | | Cái mất | Cái được |
 |---|---|---|
 | Mặt phố bịt kín | Không nhìn ra đường, khách qua không biết nhà sáng hay tối | Yên tĩnh, riêng tư ngay giữa khu đông đúc |
-| Sân không mái ở giữa | Một phần ba nền không đặt được giường tủ | Cả bốn phòng có trời để nhìn, có chỗ cho gió |
+| Sân không mái ở giữa | Một phần ba nền không đặt được giường tủ | Cả bốn phòng được nhìn ra ngoài trời, có chỗ cho gió |
 | Đi qua sân mới tới phòng khác | Ngày mưa phải che chắn, đêm đông lạnh buốt | Người ở biết hôm nay trời ra sao mà không cần mở điện thoại |
 | Bê tông để trần | Nóng lạnh truyền vào nhà dễ hơn tường có lớp cách nhiệt | Một nền phẳng lặng cho nắng và bóng đổ |
 
@@ -65,11 +65,11 @@ Còn người trong cuộc thì sao? Gần nửa thế kỷ sau, hồ sơ của 
 Đừng chép nguyên cái sân. Ở xứ mình, mưa có khi đổ như trút cả buổi chiều, sàn sân ướt thì trơn, nước tạt vào cửa, và bốn vách bê tông phơi nắng sẽ giữ nóng tới khuya. Thứ đáng mang về là cách đặt câu hỏi, nhất là trước khi chốt mặt bằng:
 
 1. **Đường đi nào bạn đi nhiều nhất, và đi lúc nào?** Từ giường tới nhà vệ sinh lúc hai giờ sáng nên nằm trọn dưới mái. Nếu trong nhà có người già hay trẻ nhỏ thì càng phải vậy, hoặc thêm một nhà vệ sinh ở phía phòng ngủ.
-2. **Đoạn nào bạn vui lòng đi dưới trời?** Từ bếp ra bàn trà, từ phòng làm việc xuống phòng khách chẳng hạn. Có những quãng đi qua sân làm người ta dễ chịu hẳn.
+2. **Đoạn nào bạn vui lòng đi ngoài trời?** Từ bếp ra bàn trà, từ phòng làm việc xuống phòng khách chẳng hạn. Có những quãng đi qua sân làm người ta dễ chịu hẳn.
 3. **Nước trong sân đi đâu?** Hỏi kiến trúc sư về độ dốc, phễu thu, bậc chênh giữa sân và phòng, chống thấm chân cửa. Mình đã gom mấy chỗ hay bị thấm trong bài [Nước vào nhà theo lối nào](/bai-viet/nuoc-vao-nha-bang-loi-nao/).
 4. **Ai sẽ chăm cái sân?** Lá rụng, rêu bám, kính lấm bụi mưa. Cái sân nào cũng cần một đôi tay.
 
-Bạn có thể ghi thẳng bốn câu trả lời vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/). Một dòng như "chấp nhận ra trời để xuống bếp, không chấp nhận ra trời để đi vệ sinh" giúp người vẽ hiểu bạn hơn cả chục tấm ảnh mẫu.
+Bạn có thể ghi thẳng bốn câu trả lời vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/). Một dòng như "chấp nhận ra ngoài trời để xuống bếp, không chấp nhận ra ngoài trời để đi vệ sinh" giúp người vẽ hiểu bạn hơn cả chục tấm ảnh mẫu.
 
 Tối nay bạn thử đi một vòng từ giường tới phòng tắm, rồi từ bếp tới chỗ hay ngồi nhất, và đếm xem trên đường có bao nhiêu chỗ nhìn thấy trời. Nếu câu trả lời là không chỗ nào, bạn sẵn lòng đổi bao nhiêu tiện nghi để có một chỗ?
 
