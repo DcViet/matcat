@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="'Segoe UI', sans-serif" text-anchor="middle">
+<rect width="760" height="460" fill="#ffffff"/>
+<text x="380" y="38" font-size="19" font-weight="600" fill="#1c1b19">Đi một vòng, gặp bốn cách gợi một nơi ở xa</text>
+<ellipse cx="380" cy="250" rx="245" ry="140" fill="none" stroke="#b4472e" stroke-width="2.5" stroke-dasharray="9 7"/>
+<ellipse cx="380" cy="250" rx="115" ry="64" fill="#efede8" stroke="#a8a498" stroke-width="1.5"/>
+<text x="380" y="256" font-size="17" fill="#5f5b53">Hồ</text>
+<path d="M-8,-8 L8,0 L-8,8 Z" fill="#b4472e" transform="translate(553.2,151.0) rotate(29.7)"/>
+<path d="M-8,-8 L8,0 L-8,8 Z" fill="#b4472e" transform="translate(553.2,349.0) rotate(150.3)"/>
+<path d="M-8,-8 L8,0 L-8,8 Z" fill="#b4472e" transform="translate(206.8,349.0) rotate(-150.3)"/>
+<path d="M-8,-8 L8,0 L-8,8 Z" fill="#b4472e" transform="translate(206.8,151.0) rotate(-29.7)"/>
+<text x="555" y="386" font-size="14" fill="#b4472e" text-anchor="start">lối dạo</text>
+<rect x="277" y="76" width="206" height="68" rx="6" fill="#ffffff" stroke="#1c1b19" stroke-width="1.3"/>
+<text x="380" y="105" font-size="17" font-weight="600" fill="#1c1b19">Mô phỏng</text>
+<text x="380" y="129" font-size="14" fill="#5f5b53">đồi dáng núi Phú Sĩ</text>
+<rect x="522" y="216" width="206" height="68" rx="6" fill="#ffffff" stroke="#1c1b19" stroke-width="1.3"/>
+<text x="625" y="245" font-size="17" font-weight="600" fill="#1c1b19">Chỉ dấu</text>
+<text x="625" y="269" font-size="14" fill="#5f5b53">con đê gợi Tây Hồ</text>
+<rect x="277" y="356" width="206" height="68" rx="6" fill="#ffffff" stroke="#1c1b19" stroke-width="1.3"/>
+<text x="380" y="385" font-size="17" font-weight="600" fill="#1c1b19">Biểu tượng</text>
+<text x="380" y="409" font-size="14" fill="#5f5b53">cặp đá âm dương</text>
+<rect x="32" y="216" width="206" height="68" rx="6" fill="#ffffff" stroke="#1c1b19" stroke-width="1.3"/>
+<text x="135" y="245" font-size="17" font-weight="600" fill="#1c1b19">Tưởng tượng</text>
+<text x="135" y="269" font-size="14" fill="#5f5b53">cảnh trong thơ, truyện</text>
+</svg>
