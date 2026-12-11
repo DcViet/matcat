@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 564" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="564" fill="#ffffff"/>
+<text x="380" y="28" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="600">Same room, same seats, only the doors have moved</text>
+<text x="194" y="56" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">Doors facing each other</text>
+<text x="194" y="72" text-anchor="middle" font-size="11.5" fill="#5f5b53">the path cuts between people who are seated</text>
+<text x="566" y="56" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">Doors on the same side</text>
+<text x="566" y="72" text-anchor="middle" font-size="11.5" fill="#5f5b53">the path hugs the wall, the seats are left alone</text>
+<rect x="50" y="192" width="288" height="72" fill="#b4472e" fill-opacity="0.13"/>
+<rect x="50" y="100" width="288" height="352" fill="none" stroke="#1c1b19" stroke-width="4"/>
+<line x1="50" y1="192" x2="50" y2="264" stroke="#ffffff" stroke-width="7"/><text x="41" y="228" text-anchor="middle" font-size="11.5" fill="#5f5b53" transform="rotate(-90 41 228)">door</text>
+<line x1="338" y1="192" x2="338" y2="264" stroke="#ffffff" stroke-width="7"/><text x="347" y="228" text-anchor="middle" font-size="11.5" fill="#5f5b53" transform="rotate(-90 347 228)">door</text>
+<rect x="114" y="103.2" width="160" height="68" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<ellipse cx="154" cy="130.4" rx="18" ry="8.8" fill="#a8a498"/><circle cx="154" cy="130.4" r="7.2" fill="#5f5b53"/>
+<ellipse cx="234" cy="130.4" rx="18" ry="8.8" fill="#a8a498"/><circle cx="234" cy="130.4" r="7.2" fill="#5f5b53"/>
+<text x="194" y="159.2" text-anchor="middle" font-size="11.5" fill="#5f5b53">sofa</text>
+<rect x="154" y="203.2" width="80" height="44" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="194" y="221.6" text-anchor="middle" font-size="11.5" fill="#5f5b53">coffee table</text>
+<rect x="110" y="292" width="60" height="60" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<ellipse cx="140" cy="325.6" rx="18" ry="8.8" fill="#a8a498"/><circle cx="140" cy="325.6" r="7.2" fill="#5f5b53"/>
+<text x="140" y="309.6" text-anchor="middle" font-size="11.5" fill="#5f5b53">chair</text>
+<rect x="218" y="292" width="60" height="60" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<ellipse cx="248" cy="325.6" rx="18" ry="8.8" fill="#a8a498"/><circle cx="248" cy="325.6" r="7.2" fill="#5f5b53"/>
+<text x="248" y="309.6" text-anchor="middle" font-size="11.5" fill="#5f5b53">chair</text>
+<rect x="130" y="416.8" width="128" height="32" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="194" y="436.8" text-anchor="middle" font-size="11.5" fill="#5f5b53">TV cabinet</text>
+<line x1="58" y1="238.4" x2="330" y2="238.4" stroke="#b4472e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M330 238.4 l-10 -5 v10 z" fill="#b4472e"/>
+<text x="91.6" y="279.2" text-anchor="middle" font-size="11" fill="#b4472e">90 cm path</text>
+<rect x="422" y="100" width="72" height="352" fill="#b4472e" fill-opacity="0.13"/>
+<rect x="422" y="100" width="288" height="352" fill="none" stroke="#1c1b19" stroke-width="4"/>
+<line x1="426.8" y1="100" x2="498.8" y2="100" stroke="#ffffff" stroke-width="7"/><text x="462.8" y="93" text-anchor="middle" font-size="11.5" fill="#5f5b53">door</text>
+<line x1="426.8" y1="452" x2="498.8" y2="452" stroke="#ffffff" stroke-width="7"/><text x="462.8" y="467" text-anchor="middle" font-size="11.5" fill="#5f5b53">door</text>
+<rect x="638.8" y="196" width="68" height="160" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<ellipse cx="679.6" cy="236" rx="8.8" ry="18" fill="#a8a498"/><circle cx="679.6" cy="236" r="7.2" fill="#5f5b53"/>
+<ellipse cx="679.6" cy="316" rx="8.8" ry="18" fill="#a8a498"/><circle cx="679.6" cy="316" r="7.2" fill="#5f5b53"/>
+<text x="652.4" y="276" text-anchor="middle" font-size="11.5" fill="#5f5b53" transform="rotate(-90 652.4 276)">sofa</text>
+<rect x="562.8" y="236" width="44" height="80" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="584.8" y="276" text-anchor="middle" font-size="11.5" fill="#5f5b53" transform="rotate(-90 584.8 276)">coffee table</text>
+<rect x="554" y="136" width="60" height="60" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<ellipse cx="584" cy="158.4" rx="18" ry="8.8" fill="#a8a498"/><circle cx="584" cy="158.4" r="7.2" fill="#5f5b53"/>
+<text x="584" y="187.2" text-anchor="middle" font-size="11.5" fill="#5f5b53">chair</text>
+<rect x="554" y="356" width="60" height="60" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/>
+<ellipse cx="584" cy="393.6" rx="18" ry="8.8" fill="#a8a498"/><circle cx="584" cy="393.6" r="7.2" fill="#5f5b53"/>
+<text x="584" y="373.6" text-anchor="middle" font-size="11.5" fill="#5f5b53">chair</text>
+<line x1="458" y1="444" x2="458" y2="108" stroke="#b4472e" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M458 108 l-5 10 h10 z" fill="#b4472e"/>
+<text x="478" y="276" text-anchor="middle" font-size="11" fill="#b4472e" transform="rotate(-90 478 276)">90 cm path</text>
+<path d="M340 484 v8 M340 488 h80 M420 484 v8" stroke="#1c1b19" stroke-width="1.5" fill="none"/>
+<text x="380" y="505" text-anchor="middle" font-size="11.5" fill="#5f5b53">1 m</text>
+<text x="380" y="532" text-anchor="middle" font-size="11.5" fill="#5f5b53">Example room 3.6 x 4.4 m; sofa 2.0 x 0.85 m; coffee table 1.0 x 0.55 m, 40 cm from the sofa.</text>
+<text x="380" y="549" text-anchor="middle" font-size="11.5" fill="#5f5b53">People seen from above, shoulders 45 cm wide. People on different pieces sit about 1.3 to 3 m apart.</text>
+</svg>
