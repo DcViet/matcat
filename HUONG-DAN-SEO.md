@@ -41,4 +41,4 @@ Email ở chân trang, trang Giới thiệu và About lấy từ `email` trong c
 
 ## 6. Nhịp đăng
 
-Mỗi ngày một bài lúc 8 giờ 30. Lịch 20 giờ 30 đã tắt. Lịch 3 giờ 30 viết 2 bài mỗi đêm vào hàng đợi (tối đa 30 bài). Chi tiết nằm trong tài liệu của lịch tự động trên máy của chủ trang.
+Giữ nhịp cũ cho tới khi đạt mục tiêu số bài: 2 bài lúc 8 giờ 30, 3 bài lúc 20 giờ 30, và lịch 3 giờ 30 viết 6 bài mỗi đêm vào hàng đợi (tối đa 30 bài). Khi đạt mục tiêu sẽ cân nhắc giảm còn một bài mỗi ngày vào giờ cố định.
