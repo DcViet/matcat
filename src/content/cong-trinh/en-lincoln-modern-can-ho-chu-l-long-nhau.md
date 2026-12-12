@@ -1,6 +1,7 @@
 ---
 title: "Lincoln Modern: Interlocking Two-Story L-Shaped Homes in a 30-Story Tower"
 description: "At Lincoln Modern in Singapore, Soo Chan turned Le Corbusier's two-story section by 90 degrees, so the interlocking L-shaped apartments show behind the glass of the facade. What does a double-height apartment cost, and what can an apartment buyer in Vietnam ask because of it?"
+metaDescription: "At Lincoln Modern, Soo Chan turned Le Corbusier's two-story section by 90 degrees: what does a double-height apartment cost the buyer?"
 date: 2026-12-14
 draft: false
 lang: "en"

@@ -1,6 +1,7 @@
 ---
 title: "Sandalwood: Sixteen Old Shophouses and a New Apartment Block Around One Courtyard"
 description: "In Singapore, SCDA Architects' Sandalwood (2002) sets 16 conserved early-20th-century shophouses beside a five-story apartment block, around a shared courtyard. How do old and new live side by side, and what should someone with land in an old neighborhood ask?"
+metaDescription: "At Sandalwood in Singapore, 16 conserved shophouses sit beside a new apartment block around a shared courtyard: how do old and new live together?"
 date: 2026-12-11
 draft: false
 lang: "en"

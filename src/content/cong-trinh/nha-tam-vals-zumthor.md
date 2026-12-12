@@ -1,6 +1,7 @@
 ---
 title: "Nhà tắm Vals: khối đá dệt từ những tấm mỏng"
 description: "Đọc công trình nổi tiếng nhất của Peter Zumthor qua cuốn Thinking Architecture: ông bắt đầu từ ký ức, từ mỏ đá và từ câu hỏi, chứ không từ hình ảnh một nhà tắm."
+metaDescription: "Đọc nhà tắm Vals của Peter Zumthor qua Thinking Architecture: ông bắt đầu từ ký ức, mỏ đá và câu hỏi, chứ không từ hình ảnh một nhà tắm."
 date: 2026-11-10
 architect: "Peter Zumthor"
 location: "Vals, bang Graubünden, Thụy Sĩ"

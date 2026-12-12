@@ -1,6 +1,7 @@
 ---
 title: "What Is Architecture, and Can You Build a House Without an Architect?"
 description: "What architecture is, why buildings need designing, how the architect's trade took shape through history, and when you can build your own house without hiring one."
+metaDescription: "What architecture is, how the architect's trade took shape, and when you can build your own house without hiring one."
 date: 2026-12-03
 draft: false
 lang: "en"

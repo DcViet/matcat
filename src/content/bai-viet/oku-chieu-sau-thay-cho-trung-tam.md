@@ -1,6 +1,7 @@
 ---
 title: "Vào sâu chứ không vào giữa: chữ oku và hai phòng tranh của SCDA"
 description: "Chữ oku nghĩa là chiều sâu. Qua Tolman Gallery và Cairnhill Gallery của Soo Chan ở Singapore, mình xem một căn nhà phố hẹp có thể dẫn người vào sâu thay vì dồn về một tâm, rồi mang ý ấy về căn nhà ống Việt Nam."
+metaDescription: "Chữ oku nghĩa là chiều sâu: một căn nhà phố hẹp có thể dẫn người vào sâu thay vì dồn về một tâm, và nhà ống Việt Nam mượn được gì từ đó."
 date: 2026-12-07
 draft: false
 cover: "/images/oku-chieu-sau-thay-cho-trung-tam-terenceong.jpg"

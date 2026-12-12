@@ -1,6 +1,7 @@
 ---
 title: "Soo Chan and SCDA: Light Wells, Louvred Screens and the Route Through a Tropical Shophouse"
 description: "From a 5-meter-wide shophouse on Koon Seng Road, the architect Soo Chan built a toolkit for hot, humid houses: light wells of different depths, louvred screens set off the facade, and a route that moves from dark to bright. What can a tube-house owner in Vietnam take from it without copying the look?"
+metaDescription: "From a 5-meter-wide shophouse, Soo Chan built a toolkit for hot, humid houses that a tube-house owner can use without copying the look."
 date: 2026-12-02
 draft: false
 lang: "en"

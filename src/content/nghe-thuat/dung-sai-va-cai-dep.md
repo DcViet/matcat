@@ -1,6 +1,7 @@
 ---
 title: "Vẽ thế nào là sai, và sai so với điều gì?"
 description: "Bàn về đúng, sai và cái đẹp trong nghệ thuật: ba kiểu \"đúng\" khác nhau, bốn nơi người ta từng đặt cái đẹp, và vì sao câu \"đẹp hay xấu là tùy mỗi người\" chỉ đúng một nửa."
+metaDescription: "Bàn về đúng, sai và cái đẹp trong nghệ thuật, và vì sao câu \"đẹp hay xấu là tùy mỗi người\" chỉ đúng một nửa."
 date: 2026-11-10
 cover: "/images/monet-impression-soleil-levant.jpg"
 coverAlt: "Tranh sơn dầu cảng Le Havre lúc bình minh: mặt trời đỏ cam nhỏ in bóng xuống mặt nước xanh xám, vài chiếc thuyền chỉ là những vệt tối trong sương."

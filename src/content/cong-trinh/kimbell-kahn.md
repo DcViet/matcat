@@ -1,6 +1,7 @@
 ---
 title: "Kimbell: để nắng đi vòng trước khi chạm tranh"
 description: "Bảo tàng Kimbell của Louis Kahn lấy ánh sáng ngày vào phòng tranh mà không cho nắng chạm vào tranh: một khe sáng ở đỉnh vòm, một tấm phản xạ, và một thứ kết cấu sinh ra ánh sáng."
+metaDescription: "Bảo tàng Kimbell của Louis Kahn lấy ánh sáng ngày vào phòng tranh mà không cho nắng chạm vào tranh."
 date: 2026-11-16
 draft: false
 architect: "Louis Kahn (kết cấu: August Komendant)"

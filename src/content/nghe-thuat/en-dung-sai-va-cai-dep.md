@@ -1,6 +1,7 @@
 ---
 title: "Wrong Compared to What?"
 description: "On right, wrong and beauty in art: three different kinds of \"right\", four places where people have put beauty, and why \"beauty is in the eye of the beholder\" is only half true."
+metaDescription: "On right, wrong and beauty in art, and why \"beauty is in the eye of the beholder\" is only half true."
 date: 2026-11-10
 lang: "en"
 cover: "/images/monet-impression-soleil-levant.jpg"

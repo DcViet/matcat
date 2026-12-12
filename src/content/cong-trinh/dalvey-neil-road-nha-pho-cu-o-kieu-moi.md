@@ -1,6 +1,7 @@
 ---
 title: "Giữ gì, thêm gì, bỏ gì khi cải tạo nhà cũ: hai căn nhà của SCDA ở Singapore"
 description: "Dalvey Estate House và 153 Neil Road (Singapore, 2002) là hai cách sửa nhà cũ để ở thời nay: giữ kết cấu và cả độ dốc lệch của sàn, bỏ vách ngăn thêm về sau, thêm tầng hầm và khối mở rộng. Rút ra vài câu hỏi cho chủ nhà trước khi đập hay giữ."
+metaDescription: "Hai ngôi nhà phố cũ ở Singapore được sửa để ở thời nay: giữ kết cấu, bỏ vách thêm về sau, và vài câu hỏi cho chủ nhà trước khi đập hay giữ."
 date: 2026-12-15
 draft: false
 cover: "/images/dalvey-neil-road-nha-pho-cu-o-kieu-moi-lannuzel.jpg"

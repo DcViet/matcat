@@ -1,6 +1,7 @@
 ---
 title: "The Vals Baths: A Block of Stone Woven from Thin Slabs"
 description: "A reading of Peter Zumthor's best-known building through Thinking Architecture: he began from memory, from a quarry and from questions, not from a picture of a bathhouse."
+metaDescription: "Through Thinking Architecture, a reading of Zumthor's best-known building, which began from memory and a quarry, not a picture of a bathhouse."
 date: 2026-11-10
 draft: false
 lang: "en"

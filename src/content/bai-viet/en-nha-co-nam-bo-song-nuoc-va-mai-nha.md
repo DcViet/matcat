@@ -1,6 +1,7 @@
 ---
 title: "Old Houses of the Mekong Delta: Living Beside Water, Living Under the Roof"
 description: "Late-19th-century timber houses in Cai Be, Can Tho and Sa Dec show how people in the Mekong Delta built around water, sun and garden, and why the idea of mountain and water in a conference slide deck sounds familiar to them."
+metaDescription: "Late-19th-century timber houses in the Mekong Delta show how people built around water, sun and garden."
 date: 2026-11-26
 draft: false
 lang: "en"

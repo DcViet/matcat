@@ -1,12 +1,15 @@
 ---
 import '../styles/global.css';
-import { GOC, KHU, duong, duongNgon } from '../lib/khu';
+import { GOC, KHU, duong, duongNgon, moTaMeta } from '../lib/khu';
+import SITE from '../cauhinh-site.json';
 import { CHU, type Lang } from '../lib/i18n';
 import { CO_PORTFOLIO, HIEN_TREN_MENU } from '../lib/portfolio';
 
 interface Props {
   title?: string;
   description?: string;
+  // Câu trọn vẹn dành cho thẻ meta description (tối đa ~155 ký tự). Bỏ trống: lấy các câu đầu của description.
+  metaRieng?: string;
   lang?: Lang;
   // Đường dẫn (không gồm /matcat) của trang tương ứng ở ngôn ngữ kia.
   // Bỏ trống: tự suy ra từ đường dẫn hiện tại. `null`: không có bản dịch, nút chuyển về trang chủ.
@@ -26,7 +29,7 @@ interface Props {
 }
 
 const TEN_TRANG = 'Mặt Cắt';
-const { title, lang = 'vi', kia, image, imageAlt, ngayDang, mucBai, tuKhoa = [], schema = [], noindex = false, fontThem = false } = Astro.props;
+const { title, lang = 'vi', metaRieng, kia, image, imageAlt, ngayDang, mucBai, tuKhoa = [], schema = [], noindex = false, fontThem = false } = Astro.props;
 const chu = CHU[lang];
 const description = Astro.props.description ?? chu.moTaMacDinh;
 
@@ -38,8 +41,8 @@ const rutGon = (s: string, n: number) => {
   const i = c.lastIndexOf(' ');
   return (i > n * 0.6 ? c.slice(0, i) : c).replace(/[\s,;:.\-–]+$/, '') + '…';
 };
-const moTaMeta = rutGon(description, 158);
-const moTaXaHoi = rutGon(description, 200);
+const moTaTrang = moTaMeta(description, metaRieng);
+const moTaXaHoi = moTaTrang;
 const tieuDeDay = title ? `${title} · ${TEN_TRANG}` : chu.tenDayDu;
 const tieuDe = title && tieuDeDay.length > 62 ? title : tieuDeDay;
 const tieuDeXaHoi = title ?? chu.tenDayDu;
@@ -78,7 +81,9 @@ const coBanKia = kia !== null;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tieuDe}</title>
-    <meta name="description" content={moTaMeta} />
+    <meta name="description" content={moTaTrang} />
+    {SITE.xacMinh.google && <meta name="google-site-verification" content={SITE.xacMinh.google} />}
+    {SITE.xacMinh.bing && <meta name="msvalidate.01" content={SITE.xacMinh.bing} />}
     <meta
       name="robots"
       content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}
@@ -168,6 +173,9 @@ const coBanKia = kia !== null;
           >
             {chu.gioiThieu}
           </a>
+          <a class="nut-tim" href={duongNgon(lang, lang === 'en' ? '/search/' : '/tim-kiem/')} aria-label={chu.timKiem} title={chu.timKiem} aria-current={phan.startsWith('/tim-kiem') || phan.startsWith('/search') ? 'page' : undefined}>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2" fill="none" stroke="currentColor" stroke-width="2" /><path d="M15.2 15.2 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
+          </a>
           <span class="chon-ngon-ngu" role="group" aria-label={`${CHU.vi.nhanNgonNgu} / ${CHU.en.nhanNgonNgu}`}>
             <a
               href={duong(lang === 'vi' ? (phan.startsWith('/404') ? '/' : phan) : duongKia)}
@@ -196,7 +204,16 @@ const coBanKia = kia !== null;
 
     <footer class="chan-trang">
       <div class="khung">
-        <p>{chu.chanTrang}</p>
+        <div class="chan-chu">
+          <p>{chu.chanTrang}</p>
+          <p class="chan-lien-he">
+            <a href={duongNgon(lang, '/rss.xml')} rel="alternate" type="application/rss+xml">RSS</a>
+            <span aria-hidden="true">·</span>
+            <a href={duongNgon(lang, lang === 'en' ? '/topics/' : '/chu-de/')}>{chu.chuDe}</a>
+            <span aria-hidden="true">·</span>
+            <a href={`mailto:${SITE.email}`}>{chu.lienHe}: {SITE.email}</a>
+          </p>
+        </div>
         {
           /* Lối vào kín đáo của Portfolio: ký hiệu mặt cắt nhỏ, ai để ý mới bấm. */
           CO_PORTFOLIO && (

@@ -1,6 +1,7 @@
 ---
 title: "Không có ai là người trung bình cả"
 description: "Vì sao cái kệ đóng theo \"người bình thường\" lại hay hụt tay người dùng thật: bách phân vị là gì, lúc nào tính theo người thấp, lúc nào tính theo người cao, và vì sao bảng số vẫn cần một mẫu thử to bằng thật."
+metaDescription: "Vì sao cái kệ đóng theo \"người bình thường\" hay hụt tay người dùng thật, và vì sao bảng số vẫn cần một mẫu thử to bằng thật."
 date: 2026-11-20
 draft: false
 cover: "/images/khong-co-nguoi-trung-binh-leonardo.jpg"

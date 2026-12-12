@@ -1,6 +1,7 @@
 ---
 title: "Houses on a Slope: One Hugs Its Courtyard, the Other Reaches Out Over the Forest"
 description: "Victoria Park in Singapore and Janda Baik in Malaysia are two ways SCDA treats a hillside: gather the slope into a courtyard with a pool, or stack two staggered boxes and send a 25-meter pool out on piles. What each one gains and loses, and what to ask an architect if you own sloping land."
+metaDescription: "Two ways SCDA treats a hillside, in Singapore and Malaysia: what each gains and loses, and what to ask an architect if you own sloping land."
 date: 2026-12-08
 draft: false
 lang: "en"

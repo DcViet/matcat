@@ -2,6 +2,7 @@
 lang: "en"
 title: "For a Quiet House, Find the Gaps Before You Think About the Walls"
 description: "Noise gets in through the weakest spot. Before you build, find out where it comes from, what a gap costs you, whether a thicker wall helps, which windows to choose and where the bedroom should go."
+metaDescription: "Noise gets in through the weakest spot, so find where it comes from before you build: gaps, walls, windows and where the bedroom goes."
 date: 2026-12-11
 draft: false
 cover: "/images/nha-yen-tinh-khe-ho-tuong-va-cua-so-hammershoi.jpg"

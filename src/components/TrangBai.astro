@@ -5,7 +5,8 @@ import { join } from 'node:path';
 import Base from '../layouts/Base.astro';
 import DanhSachBai from './DanhSachBai.astro';
 import BanLuan from './BanLuan.astro';
-import { baiLienQuan, coBanDich, duong, duongNgon, ngayThang, tatCaBai, timKhu } from '../lib/khu';
+import DangKyTin from './DangKyTin.astro';
+import { baiLienQuan, cacThe, coBanDich, duong, duongNgon, ngayThang, slugThe, tatCaBai, timKhu } from '../lib/khu';
 import { CHU, type Lang } from '../lib/i18n';
 
 interface Props {
@@ -21,6 +22,10 @@ const { Content } = await render(bai);
 
 // Ba bài liên quan nhất (theo chủ đề, người thực hiện), cùng ngôn ngữ; liên kết nội bộ cho cả người đọc lẫn công cụ tìm kiếm.
 const docThem = await baiLienQuan(bai, lang, 3);
+
+// Thẻ nào có trang chủ đề riêng thì hiện thành liên kết.
+const theCoTrang = new Set((await cacThe(lang)).map((t) => t.slug));
+const duongChuDe = (t: string) => duongNgon(lang, `/${lang === 'en' ? 'topics' : 'chu-de'}/${slugThe(t)}/`);
 
 // Trang tương ứng ở ngôn ngữ kia, nếu có.
 const langKia: Lang = lang === 'vi' ? 'en' : 'vi';
@@ -57,7 +62,13 @@ const schema = [
     articleSection: khu.ten[lang],
     keywords: d.tags.join(', '),
     ...(d.cover ? { image: [goc + duong(d.cover)] } : {}),
-    author: { '@type': 'Person', name: 'The Fool', url: goc + duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/') },
+    author: {
+      '@type': 'Person',
+      name: 'The Fool',
+      jobTitle: lang === 'en' ? 'Architect' : 'Kiến trúc sư',
+      description: chu.tacGiaDong,
+      url: goc + duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/'),
+    },
     publisher: { '@type': 'Organization', name: 'Mặt Cắt', url: goc + duongNgon(lang, '/') },
     mainEntityOfPage: { '@type': 'WebPage', '@id': diaChiBai },
   },
@@ -86,6 +97,7 @@ const thongSo = [
   lang={lang}
   title={d.title}
   description={d.description}
+  metaRieng={d.metaDescription}
   kia={kia}
   image={d.cover}
   imageAlt={d.coverAlt}
@@ -102,7 +114,7 @@ const thongSo = [
             <img class="nen-mo" src={d.cover.startsWith('/') ? duong(d.cover) : d.cover} alt="" aria-hidden="true" loading="lazy" decoding="async" />
             <img
               src={d.cover.startsWith('/') ? duong(d.cover) : d.cover}
-              alt={d.coverAlt ?? ''}
+              alt={d.coverAlt || d.title}
               width={kichThuoc.width}
               height={kichThuoc.height}
               fetchpriority="high"
@@ -127,6 +139,8 @@ const thongSo = [
 
     <aside class="bai-phu" aria-label={chu.thongTin}>
       <dl class="thong-so">
+        <dt>{chu.nguoiViet}</dt>
+        <dd><a rel="author" href={duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/')}>{chu.tacGiaDong}</a></dd>
         <dt>{chu.ngayDang}</dt>
         <dd><time datetime={d.date.toISOString()}>{ngayThang(d.date, lang)}</time></dd>
         {
@@ -142,7 +156,7 @@ const thongSo = [
         d.tags.length > 0 && (
           <ul class="tu-khoa" aria-label={chu.tuKhoa}>
             {d.tags.map((t: string) => (
-              <li>{t}</li>
+              <li>{theCoTrang.has(slugThe(t)) ? <a href={duongChuDe(t)}>{t}</a> : t}</li>
             ))}
           </ul>
         )
@@ -155,6 +169,8 @@ const thongSo = [
   </article>
 
   <BanLuan lang={lang} tieuDe={d.title} diaChi={diaChiBai} />
+
+  <DangKyTin lang={lang} />
 
   {
     docThem.length > 0 && (

@@ -159,3 +159,57 @@ export async function baiLienQuan(bai: BaiTrongKho, lang: Lang = 'vi', n = 3) {
     .slice(0, n)
     .map((x) => x.b);
 }
+
+// ---------------------------------------------------------------------------
+// Mô tả cho thẻ meta: một hoặc vài câu trọn vẹn, tối đa ~155 ký tự, không cắt bằng "…".
+// Bài có `metaDescription` trong phần đầu tệp thì dùng đúng câu đó; không có thì lấy các câu đầu của
+// `description` cho tới khi sắp vượt giới hạn.
+// ---------------------------------------------------------------------------
+export const GIOI_HAN_MO_TA = 155;
+const gon = (s: string) => s.replace(/\s+/g, ' ').trim();
+export function moTaMeta(mo: string, rieng?: string, gioiHan = GIOI_HAN_MO_TA): string {
+  if (rieng) return gon(rieng);
+  const d = gon(mo);
+  if (d.length <= gioiHan) return d;
+  const cau = d.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ỵ"“(])/);
+  let kq = cau[0];
+  if (kq.length > gioiHan) {
+    const c = kq.slice(0, gioiHan);
+    const i = Math.max(c.lastIndexOf(', '), c.lastIndexOf(': '), c.lastIndexOf('; '));
+    kq = (i > 40 ? c.slice(0, i) : c.slice(0, c.lastIndexOf(' '))).replace(/[\s,;:.\-–]+$/, '') + '.';
+  }
+  for (let i = 1; i < cau.length; i++) {
+    if ((kq + ' ' + cau[i]).length <= gioiHan) kq += ' ' + cau[i];
+    else break;
+  }
+  return kq;
+}
+
+// ---------------------------------------------------------------------------
+// Thẻ chủ đề: mỗi thẻ có từ 3 bài trở lên (cùng ngôn ngữ) có một trang riêng.
+// ---------------------------------------------------------------------------
+export const slugThe = (t: string) =>
+  t
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+export async function cacThe(lang: Lang = 'vi', toiThieu = 3) {
+  const bai = await tatCaBai(lang);
+  const nhom = new Map<string, { slug: string; ten: string; bai: typeof bai }>();
+  for (const b of bai) {
+    for (const t of (b.data as { tags: string[] }).tags) {
+      const s = slugThe(t);
+      if (!s) continue;
+      const m = nhom.get(s) ?? { slug: s, ten: t, bai: [] as typeof bai };
+      if (!m.bai.includes(b)) m.bai.push(b);
+      nhom.set(s, m);
+    }
+  }
+  return [...nhom.values()]
+    .filter((m) => m.bai.length >= toiThieu)
+    .sort((a, b) => b.bai.length - a.bai.length || a.ten.localeCompare(b.ten, lang));
+}

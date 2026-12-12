@@ -1,6 +1,7 @@
 ---
 title: "The Hue Garden House: The Garden Is Part of the Home"
 description: "Walk from the plant fence through the gate and screen wall to the timber main house to see how a Hue garden house is arranged, and why people treated the garden as a place to live, not just to look at."
+metaDescription: "How a Hue garden house is arranged, from plant fence and gate to timber main house, and why the garden was a place to live in, not only to look at."
 date: 2026-11-23
 draft: false
 lang: "en"

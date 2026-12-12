@@ -1,6 +1,7 @@
 ---
 title: "There Is No Average Person"
 description: "Why a shelf built for \"a normal person\" so often sits out of reach of the real one: what a percentile is, when to size for short people and when for tall ones, and why a table of numbers still needs a full-size mockup."
+metaDescription: "Why a shelf built for \"a normal person\" so often sits out of reach of the real one, and why a table of numbers needs a full-size mockup."
 date: 2026-11-20
 draft: false
 lang: "en"

@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { duongNgon } from '../lib/khu';
+import SITE from '../cauhinh-site.json';
+import DangKyTin from './DangKyTin.astro';
 import type { Lang } from '../lib/i18n';
 
 interface Props {
@@ -48,14 +50,16 @@ const { lang } = Astro.props;
 
           <h2>Người viết</h2>
           <p>
-            Mình ký tên The Fool. Trong bộ bài tarot, The Fool là lá số 0: người mới lên đường, hành lý nhẹ và không
+            Mình ký tên The Fool, một kiến trúc sư làm việc tử tế. Trong bộ bài tarot, The Fool là lá số 0: người mới lên đường, hành lý nhẹ và không
             ngại hỏi những câu nghe có vẻ ngây ngô. Kiểu câu hỏi như "em bé này cần gì?" thường là chỗ bắt đầu của một
             bài trên trang này.
           </p>
+          <h2 id="lien-he">Liên hệ</h2>
           <p>
-            Liên hệ và góp ý: <a href="https://github.com/DcViet">github.com/DcViet</a>.
+            Góp ý, sửa lỗi, hay chuyện bạn muốn mình viết: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
           </p>
         </div>
+        <DangKyTin lang="vi" />
       </article>
     </Base>
   ) : (
@@ -96,18 +100,20 @@ const { lang } = Astro.props;
 
           <h2>The writer</h2>
           <p>
-            I sign as The Fool. In the tarot deck, The Fool is card zero: someone just setting out, traveling light, not
+            I sign as The Fool, an architect who does honest work. In the tarot deck, The Fool is card zero: someone just setting out, traveling light, not
             afraid to ask questions that sound naive. A question like "what does this kid need?" is often where a piece
             on this site begins.
           </p>
+          <h2 id="contact">Contact</h2>
           <p>
-            Contact and feedback: <a href="https://github.com/DcViet">github.com/DcViet</a>.
+            Corrections, feedback, or something you would like me to write about: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
           </p>
           <p>
             The English versions are translations of the Vietnamese originals; where they differ, the Vietnamese is the
             reference.
           </p>
         </div>
+        <DangKyTin lang="en" />
       </article>
     </Base>
   )

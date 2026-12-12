@@ -1,6 +1,7 @@
 ---
 title: "Bản yêu cầu gửi kiến trúc sư: viết gì trước khi vẽ"
 description: "Trước khi kiến trúc sư đặt bút, chủ nhà nên có một bản yêu cầu viết ra giấy: nhu cầu sinh hoạt, ngân sách, đất và hướng, cách sống trong nhà, và những điều không muốn. Viết ra giấy giúp cả hai bên hiểu cùng một việc."
+metaDescription: "Trước khi kiến trúc sư đặt bút, chủ nhà nên có một bản yêu cầu viết ra giấy để hai bên hiểu cùng một việc."
 date: 2026-11-27
 draft: false
 cover: "/images/ban-yeu-cau-gui-kien-truc-su-khuyet-danh.jpg"

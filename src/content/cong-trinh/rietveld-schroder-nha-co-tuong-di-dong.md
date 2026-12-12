@@ -1,6 +1,7 @@
 ---
 title: "Nhà Schröder của Rietveld: ngôi nhà có tường biết trượt"
 description: "Ngôi nhà nhỏ ở Utrecht do Gerrit Rietveld làm cho bà Truus Schröder năm 1924: tầng trên chia bằng vách trượt, mặt nhà chỉ có mặt phẳng, đường thẳng và vài mảng màu cơ bản của De Stijl."
+metaDescription: "Nhà Rietveld làm cho bà Schröder ở Utrecht năm 1924: tầng trên chia bằng vách trượt, mặt nhà chỉ có mặt phẳng, đường thẳng và vài màu cơ bản."
 date: 2026-11-23
 draft: false
 architect: "Gerrit Rietveld"

@@ -1,6 +1,7 @@
 ---
 title: "A Brief for the Architect: What to Write Before Drawing"
 description: "Before an architect picks up a pencil, a homeowner should have a brief written on paper: daily needs, budget, the site and its orientation, how people live in the house, and what they do not want. Writing it down helps both sides see the same project."
+metaDescription: "Before an architect picks up a pencil, a homeowner should have a written brief, so both sides see the same project."
 date: 2026-11-27
 draft: false
 lang: "en"

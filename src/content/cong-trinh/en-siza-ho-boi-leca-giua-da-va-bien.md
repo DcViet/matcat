@@ -1,6 +1,7 @@
 ---
 title: "Siza at Leça: A Swimming Pool That Sits Still Between Rock and Sea"
 description: "Siza's tidal pools at Leça da Palmeira are almost hidden from the coastal road: concrete walls hug the rocky outcrops and the path steps down toward the water. A look at the building through how it follows the land."
+metaDescription: "Siza's tidal pools at Leça da Palmeira nearly vanish from the coastal road: concrete walls hug the rocks and the path steps toward the water."
 date: 2026-11-24
 draft: false
 lang: "en"

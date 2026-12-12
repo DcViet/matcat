@@ -1,6 +1,7 @@
 ---
 title: "Muốn nhà yên tĩnh, hãy tìm khe hở trước rồi mới tính tới tường"
 description: "Tiếng ồn vào nhà qua chỗ yếu nhất. Trước khi xây, bạn nên biết ồn từ đâu tới, khe cửa lấy mất bao nhiêu, tường dày có giúp được không, chọn cửa sổ ra sao và đặt phòng ngủ ở đâu."
+metaDescription: "Tiếng ồn vào nhà qua chỗ yếu nhất, nên trước khi xây bạn cần biết ồn từ đâu tới, khe cửa lấy mất bao nhiêu và đặt phòng ngủ ở đâu."
 date: 2026-12-11
 draft: false
 cover: "/images/nha-yen-tinh-khe-ho-tuong-va-cua-so-hammershoi.jpg"

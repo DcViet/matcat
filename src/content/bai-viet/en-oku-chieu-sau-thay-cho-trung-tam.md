@@ -1,6 +1,7 @@
 ---
 title: "Going Deep, Not to the Middle: The Word Oku and Two SCDA Galleries"
 description: "Oku means depth. Through Soo Chan's Tolman Gallery and Cairnhill Gallery in Singapore, I look at how a narrow shophouse can lead you inward instead of pulling you toward a single center, then carry the idea home to the Vietnamese tube house."
+metaDescription: "Oku means depth: how a narrow shophouse can lead you inward instead of toward a single center, and what a Vietnamese tube house can borrow."
 date: 2026-12-07
 draft: false
 cover: "/images/oku-chieu-sau-thay-cho-trung-tam-terenceong.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "The Ladyhill in Singapore: A Light Well That Reaches the Lowest Floor Without Anyone Looking Down at You"
 description: "The Ladyhill condominium (Singapore, 1999) by Soo Chan and SCDA carves six nested courtyards out of one shared void, so daylight reaches the ground floor without the units above looking into the units below. What can apartment owners and terrace-house owners learn about light and privacy?"
+metaDescription: "Ladyhill in Singapore carves six nested courtyards out of one shared void, so light reaches the ground floor without units looking into each other."
 date: 2026-12-09
 draft: false
 lang: "en"

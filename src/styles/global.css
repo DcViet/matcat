@@ -1244,3 +1244,235 @@ html {
   outline: 2px solid var(--do-gach);
   outline-offset: 3px;
 }
+
+/* ---------- Chỉ dành cho trình đọc màn hình ---------- */
+
+.chi-doc {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- Nút tìm trên menu ---------- */
+
+.dau-trang nav .nut-tim {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  color: var(--muc-nhat);
+  border-bottom: 0;
+}
+
+.dau-trang nav .nut-tim:hover,
+.dau-trang nav .nut-tim[aria-current='page'] {
+  color: var(--do-gach);
+}
+
+/* ---------- Thẻ chủ đề ---------- */
+
+.the-chu-de {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 40px;
+  padding: 0;
+  list-style: none;
+  font-family: var(--chu-de);
+  font-size: 14px;
+}
+
+.the-chu-de a {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--net);
+  border-radius: 999px;
+  color: var(--muc);
+  text-decoration: none;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.the-chu-de a:hover,
+.the-chu-de a:focus-visible {
+  border-color: var(--do-gach);
+  color: var(--do-gach);
+}
+
+.the-chu-de a span {
+  color: var(--muc-nhat);
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.the-chu-de .tat-ca a {
+  border-style: dashed;
+  color: var(--do-gach);
+}
+
+.the-chu-de-lon {
+  font-size: 16px;
+}
+
+.tu-khoa a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tu-khoa li:has(a):hover {
+  border-color: var(--do-gach);
+}
+
+.tu-khoa a:hover {
+  color: var(--do-gach);
+}
+
+/* ---------- Xem thêm ---------- */
+
+.xem-them {
+  text-align: center;
+  margin: 28px 0 8px;
+}
+
+.xem-them button {
+  font-family: var(--chu-de);
+  font-size: 15px;
+  padding: 10px 26px;
+  background: transparent;
+  color: var(--muc);
+  border: 1px solid var(--muc);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.xem-them button:hover,
+.xem-them button:focus-visible {
+  background: var(--muc);
+  color: var(--giay);
+}
+
+.the-bai[hidden] {
+  display: none;
+}
+
+/* ---------- Ô tìm kiếm ---------- */
+
+.o-tim input {
+  width: 100%;
+  font-family: var(--chu-de);
+  font-size: 18px;
+  padding: 14px 16px;
+  color: var(--muc);
+  background: #fff;
+  border: 1px solid var(--net);
+  border-radius: 8px;
+}
+
+.o-tim input:focus {
+  outline: 2px solid var(--do-gach);
+  outline-offset: 1px;
+}
+
+.tim-tom-tat {
+  font-family: var(--chu-de);
+  font-size: 14px;
+  color: var(--muc-nhat);
+  margin: 14px 0 6px;
+}
+
+.ds-tim li:first-child {
+  border-top: 1px solid var(--net);
+}
+
+/* ---------- Ô đăng ký nhận tin ---------- */
+
+.dang-ky {
+  margin: 64px 0 0;
+  padding: 28px 30px;
+  background: var(--giay-dam);
+  border: 1px solid var(--net);
+  border-radius: 10px;
+  max-width: var(--rong-doc);
+}
+
+.dang-ky h2 {
+  margin: 0 0 6px;
+  font-size: 21px;
+}
+
+.dang-ky p {
+  margin: 0 0 14px;
+  color: var(--muc-nhat);
+  font-size: 16.5px;
+}
+
+.dang-ky form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dang-ky input {
+  flex: 1 1 220px;
+  font-family: var(--chu-de);
+  font-size: 16px;
+  padding: 11px 14px;
+  background: #fff;
+  border: 1px solid var(--net);
+  border-radius: 8px;
+}
+
+.dang-ky button {
+  font-family: var(--chu-de);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 11px 22px;
+  color: #fff;
+  background: var(--do-gach);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dang-ky button:hover,
+.dang-ky button:focus-visible {
+  background: #983a25;
+}
+
+.dang-ky .dang-ky-rss {
+  margin: 14px 0 0;
+  font-family: var(--chu-de);
+  font-size: 14px;
+}
+
+.dang-ky .dang-ky-rss a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---------- Chân trang: RSS và liên hệ ---------- */
+
+.chan-chu {
+  display: grid;
+  gap: 6px;
+}
+
+.chan-lien-he {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-size: 13.5px;
+}
+
+.chan-lien-he a {
+  color: var(--muc-nhat);
+}
+
+.chan-lien-he a:hover {
+  color: var(--do-gach);
+}
+.mo-dau .nhan + h1::first-letter { text-transform: uppercase; }

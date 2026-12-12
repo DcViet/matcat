@@ -1,6 +1,7 @@
 ---
 title: "Hanging Pictures to Suit the Eye: Height, Grouping, and Wall Color"
 description: "Where the center of a picture should sit, how to hang several small pictures as one mass, what wall color makes a picture glow, and why works on paper need shade. The methods of a furniture-design handbook and of exhibition designers, brought home."
+metaDescription: "Where a picture's center should sit, how to hang several small pictures as one mass, and what wall color makes a picture glow."
 date: 2026-12-08
 draft: false
 lang: "en"

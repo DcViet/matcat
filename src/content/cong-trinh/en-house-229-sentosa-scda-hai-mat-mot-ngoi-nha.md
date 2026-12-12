@@ -1,6 +1,7 @@
 ---
 title: "House 229: One Face Closed, One Face Open to the Sea"
 description: "Chan Soo Khian's weekend house at Sentosa Cove turns its street side into rough masonry and narrow glazing slots, and opens its private side fully to a pool court and the shipping lanes. What can an owner who wants both openness and safety take from that split?"
+metaDescription: "Chan Soo Khian's Sentosa weekend house is rough and closed on the street side and fully open to a pool court on the private side."
 date: 2026-12-09
 draft: false
 lang: "en"

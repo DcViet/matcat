@@ -1,6 +1,7 @@
 ---
 title: "An Easy Kitchen Starts at the Cook's Elbow"
 description: "Counter height, where the sink goes, the aisle between two runs of cabinets and the top shelf should all be measured from the main cook, not copied from a catalog. A table of dimensions with ways to measure them at home, plus what a homeowner should know about water, power and ventilation before the cabinets go in."
+metaDescription: "Counter height, sink position and aisle width should be measured from the main cook, not copied from a catalog."
 date: 2026-12-02
 draft: false
 lang: "en"

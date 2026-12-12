@@ -5,6 +5,8 @@ import { glob } from 'astro/loaders';
 const chung = z.object({
   title: z.string(),
   description: z.string(),
+  // Câu trọn vẹn (tối đa ~155 ký tự) dành cho thẻ meta description; bỏ trống thì lấy các câu đầu của description.
+  metaDescription: z.string().optional(),
   date: z.coerce.date(),
   draft: z.boolean().default(false),
   // Bản tiếng Anh nằm cạnh bản tiếng Việt, tên tệp có tiền tố `en-` (en-kimbell-kahn.md).

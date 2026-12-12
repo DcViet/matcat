@@ -1,0 +1,6 @@
+{
+  "_ghiChu": "Thông tin chung của trang. Email hiện công khai ở trang Giới thiệu, chân trang và ô đăng ký nhận tin. Muốn ô đăng ký nhận tin gửi thẳng vào một dịch vụ (Buttondown, Substack, MailerLite...), điền địa chỉ nhận form vào dangKyTin.action (ví dụ https://buttondown.com/api/emails/embed-subscribe/ten-ban); để trống thì form mở thư gửi tới email liên hệ. Mã xác minh Google/Bing lấy ở trang quản trị của họ, điền vào xacMinh để thẻ meta tự được thêm vào mọi trang.",
+  "email": "duyenho.architect@gmail.com",
+  "dangKyTin": { "action": "" },
+  "xacMinh": { "google": "", "bing": "" }
+}

@@ -1,6 +1,7 @@
 ---
 title: "Verbs Open Up Possibilities"
 description: "Why saying \"needs to reach\" suggests more solutions than \"needs a ladder\": the origins, the psychology, and the limits of a rule of thumb in design thinking."
+metaDescription: "Why \"needs to reach\" suggests more solutions than \"needs a ladder\", and where that design-thinking rule of thumb stops working."
 date: 2026-11-10
 cover: "/images/thang-thu-vien-quine.jpg"
 coverAlt: "A wooden library ladder with handrails leaning against tall white shelves full of leather-bound books; at the right, a small decorative pedestal with a lamp on top."

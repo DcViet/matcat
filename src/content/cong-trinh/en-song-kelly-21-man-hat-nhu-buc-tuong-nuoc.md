@@ -1,6 +1,7 @@
 ---
 title: "Song & Kelly 21: A Bead Curtain That Replaces a Wall and Still Leads the Way"
 description: "At Song & Kelly 21 on Orchard Road, Singapore, Soo Chan (SCDA) used rows of silver bead curtains instead of solid walls to divide the store and steer shoppers through it. What can your living room, small shop or cafe take from that?"
+metaDescription: "At Song & Kelly 21 in Singapore, bead curtains replace solid walls to divide the store and steer shoppers through it."
 date: 2026-12-13
 draft: false
 lang: "en"

@@ -1,6 +1,7 @@
 ---
 title: "Vườn Ý và vườn Pháp: cả khu vườn xếp theo một đường trục"
 description: "Vườn Ý leo dốc bằng những bậc thềm, vườn Pháp trải phẳng tới tận chân trời, nhưng cả hai cùng xếp mọi thứ theo một đường trục: nhà ở đầu, bồn hoa văn hai bên, khối cây xén kín, mặt nước soi bóng. Đọc cách họ bày vườn, rồi xem sân nhà mình nên mượn gì."
+metaDescription: "Vườn Ý leo dốc bằng bậc thềm, vườn Pháp trải phẳng, nhưng cả hai cùng xếp mọi thứ theo một đường trục: sân nhà mình nên mượn gì?"
 date: 2026-12-02
 draft: false
 medium: "Vườn cân xứng (đất bậc thềm, nước, cây xén, bồn hoa)"

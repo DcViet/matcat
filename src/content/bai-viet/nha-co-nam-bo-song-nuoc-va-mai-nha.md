@@ -1,6 +1,7 @@
 ---
 title: "Nhà cổ Nam Bộ: ở cạnh nước, sống với mái"
 description: "Những ngôi nhà gỗ cuối thế kỷ 19 ở Cái Bè, Cần Thơ, Sa Đéc cho thấy người miền Tây dựng nhà theo nước, nắng và vườn như thế nào, và vì sao ý sơn thủy của một bộ slide hội thảo nghe quen với họ."
+metaDescription: "Những ngôi nhà gỗ cuối thế kỷ 19 ở miền Tây cho thấy người ta dựng nhà theo nước, nắng và vườn như thế nào."
 date: 2026-11-26
 draft: false
 cover: "/images/nha-co-nam-bo-song-nuoc-va-mai-nha-daae.jpg"

@@ -1,6 +1,7 @@
 ---
 title: "The Chinese Garden: Mountains, Lakes, and a Winding Corridor"
 description: "Chinese garden makers packed rockeries, water, small pavilions, and a zigzag corridor into a modest plot, then let the visitor watch the scene change at every turn. This piece reads how they did it, using the Humble Administrator's Garden in Suzhou as the example."
+metaDescription: "Chinese garden makers packed rockeries, water and a zigzag corridor into a modest plot so the scene changes at every turn."
 date: 2026-12-01
 draft: false
 lang: "en"

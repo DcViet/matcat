@@ -111,7 +111,7 @@ export default defineConfig({
     },
     sitemap({
       i18n: { defaultLocale: 'vi', locales: { vi: 'vi-VN', en: 'en-US' } },
-      filter: (trang) => !trang.includes('/404') && (CHE_DO_PORTFOLIO === 'hien' || !trang.includes('/portfolio')),
+      filter: (trang) => !trang.includes('/404') && !/\/(tim-kiem|search)\/?$/.test(trang) && (CHE_DO_PORTFOLIO === 'hien' || !trang.includes('/portfolio')),
       serialize(muc) {
         // Bài: ngày đăng của bài. Trang chủ và trang khu: ngày của bài mới nhất.
         const ngay = NGAY_BAI.get(muc.url) ?? NGAY_MOI_NHAT;

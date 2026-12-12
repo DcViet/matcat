@@ -1,0 +1,132 @@
+---
+// Tìm bài: chạy ngay trên trình duyệt, đọc một tệp JSON chứa tiêu đề, mô tả, thẻ của mọi bài cùng ngôn ngữ.
+import Base from '../layouts/Base.astro';
+import { cacThe, duongNgon, duong } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const chu = CHU[lang];
+const goc = lang === 'en' ? 'topics' : 'chu-de';
+const chuDe = (await cacThe(lang)).slice(0, 18);
+const duongJson = duong(lang === 'en' ? '/en/search.json' : '/tim-kiem.json');
+---
+
+<Base lang={lang} title={chu.timKiem} description={chu.timTrong} kia={null} noindex>
+  <section class="mo-dau">
+    <h1>{chu.timKiem}</h1>
+  </section>
+  <form class="o-tim" role="search" data-json={duongJson} data-trong={chu.timTrong} data-khong={chu.timKhongThay} data-lang={lang}>
+    <label class="chi-doc" for="o-tim-q">{chu.timKiem}</label>
+    <input id="o-tim-q" type="search" name="q" placeholder={chu.timGoiY} autocomplete="off" autofocus />
+  </form>
+  <p class="tim-tom-tat" id="tim-tom-tat" aria-live="polite">{chu.timTrong}</p>
+  <ul class="ds-bai ds-tim" id="ds-tim"></ul>
+  <div class="de-muc-khu">
+    <h2>{chu.chuDe}</h2>
+  </div>
+  <ul class="the-chu-de">
+    {
+      chuDe.map((t) => (
+        <li>
+          <a href={duongNgon(lang, `/${goc}/${t.slug}/`)}>
+            {t.ten} <span>{t.bai.length}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Base>
+
+<script>
+  const bo = (s: string) =>
+    s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
+  const form = document.querySelector<HTMLFormElement>('.o-tim');
+  const o = document.getElementById('o-tim-q') as HTMLInputElement | null;
+  const ds = document.getElementById('ds-tim');
+  const tomTat = document.getElementById('tim-tom-tat');
+  type Muc = { u: string; t: string; d: string; k: string; g: string[]; n: string; a?: string; al?: string };
+  if (form && o && ds && tomTat) {
+    const lang = form.dataset.lang;
+    let kho: (Muc & { chuoi: string })[] | null = null;
+    const nap = async () => {
+      if (kho) return kho;
+      const r = await fetch(form.dataset.json!);
+      const j = (await r.json()) as Muc[];
+      kho = j.map((m) => ({ ...m, chuoi: bo([m.t, m.d, m.g.join(' '), m.k].join(' ')) }));
+      return kho;
+    };
+    const ngay = (n: string) =>
+      new Date(n).toLocaleDateString(lang === 'en' ? 'en-US' : 'vi-VN', { day: 'numeric', month: 'long', year: 'numeric' });
+    const ve = async () => {
+      const q = o.value.trim();
+      const url = new URL(location.href);
+      if (q) url.searchParams.set('q', q);
+      else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+      if (!q) {
+        ds.innerHTML = '';
+        tomTat.textContent = form.dataset.trong ?? '';
+        return;
+      }
+      const tu = bo(q).split(/\s+/).filter(Boolean);
+      const du = await nap();
+      const kq = du
+        .map((m) => {
+          let diem = 0;
+          for (const t of tu) {
+            if (!m.chuoi.includes(t)) return null;
+            if (bo(m.t).includes(t)) diem += 3;
+            if (bo(m.g.join(' ')).includes(t)) diem += 2;
+            diem += 1;
+          }
+          return { m, diem };
+        })
+        .filter((x): x is { m: Muc & { chuoi: string }; diem: number } => x !== null)
+        .sort((a, b) => b.diem - a.diem || b.m.n.localeCompare(a.m.n));
+      ds.innerHTML = '';
+      for (const { m } of kq.slice(0, 40)) {
+        const li = document.createElement('li');
+        li.className = 'the-bai';
+        li.innerHTML = '<div class="anh-bai"></div><div><p class="phu"><span class="nhan"></span><time></time></p><h3><a class="phu-kin"></a></h3><p></p></div>';
+        if (m.a) {
+          const img = document.createElement('img');
+          img.src = m.a;
+          img.alt = m.al || m.t;
+          img.width = 400;
+          img.height = 300;
+          img.loading = 'lazy';
+          li.querySelector('.anh-bai')!.appendChild(img);
+        } else {
+          li.querySelector('.anh-bai')!.remove();
+          li.style.gridTemplateColumns = '1fr';
+        }
+        li.querySelector('.nhan')!.textContent = m.k;
+        li.querySelector('time')!.textContent = ngay(m.n);
+        const a = li.querySelector('a')!;
+        a.href = m.u;
+        a.textContent = m.t;
+        li.querySelectorAll('p')[1].textContent = m.d;
+        ds.appendChild(li);
+      }
+      tomTat.textContent = kq.length
+        ? lang === 'en'
+          ? `${kq.length} matching ${kq.length === 1 ? 'piece' : 'pieces'}`
+          : `${kq.length} bài phù hợp`
+        : (form.dataset.khong ?? '');
+    };
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      ve();
+    });
+    o.addEventListener('input', ve);
+    const q0 = new URL(location.href).searchParams.get('q');
+    if (q0) {
+      o.value = q0;
+      ve();
+    }
+  }
+</script>

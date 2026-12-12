@@ -1,6 +1,7 @@
 ---
 title: "St. Peter's: Many Hands for One Building"
 description: "St. Peter's in the Vatican took more than a hundred and twenty years to build, through the hands of Bramante, Michelangelo, Maderno, Bernini and many others. How does a building outlive the people who drew it and still read as one thing?"
+metaDescription: "St. Peter's in the Vatican took over 120 years and many hands to build: how does a building outlive its designers and still read as one?"
 date: 2026-11-25
 draft: false
 lang: "en"

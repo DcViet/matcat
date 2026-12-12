@@ -1,6 +1,7 @@
 ---
 title: "Rietveld's Schröder House: A House with Walls That Slide"
 description: "The small house Gerrit Rietveld built in Utrecht for Truus Schröder in 1924: an upper floor divided by sliding partitions, and a facade made only of planes, straight lines and a few primary colors from De Stijl."
+metaDescription: "Rietveld's 1924 house in Utrecht for Truus Schröder has an upper floor divided by sliding partitions and a facade of planes and primary colors."
 date: 2026-11-23
 draft: false
 lang: "en"

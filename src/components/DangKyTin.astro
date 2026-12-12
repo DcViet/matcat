@@ -1,0 +1,37 @@
+---
+// Ô đăng ký nhận bài mới. Điền `dangKyTin.action` trong src/cauhinh-site.json để gửi thẳng vào dịch vụ gửi thư;
+// để trống thì form mở thư gửi tới email liên hệ (không cần JavaScript, không cần tài khoản dịch vụ nào).
+import SITE from '../cauhinh-site.json';
+import { duongNgon } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const chu = CHU[lang];
+const action = SITE.dangKyTin.action || `mailto:${SITE.email}?subject=${encodeURIComponent(chu.dkThu)}`;
+const coDichVu = Boolean(SITE.dangKyTin.action);
+---
+
+<aside class="dang-ky" aria-labelledby="dang-ky-tieu-de">
+  <h2 id="dang-ky-tieu-de">{chu.dkTieuDe}</h2>
+  <p>{chu.dkMoTa}</p>
+  <form
+    action={action}
+    method="post"
+    enctype={coDichVu ? undefined : 'text/plain'}
+    target={coDichVu ? '_blank' : undefined}
+  >
+    <label class="chi-doc" for={`dk-email-${lang}`}>{chu.dkEmail}</label>
+    <input id={`dk-email-${lang}`} type="email" name="email" required autocomplete="email" placeholder={chu.dkEmail} />
+    <button type="submit">{chu.dkNut}</button>
+  </form>
+  <p class="dang-ky-rss">
+    <a href={duongNgon(lang, '/rss.xml')} rel="alternate" type="application/rss+xml">
+      <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><circle cx="5" cy="19" r="2.2" fill="currentColor" /><path d="M3 10.5a10.5 10.5 0 0 1 10.5 10.5M3 4a17 17 0 0 1 17 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+      {chu.dkCuocThu}
+    </a>
+  </p>
+</aside>

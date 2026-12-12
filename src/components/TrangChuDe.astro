@@ -1,0 +1,52 @@
+---
+// Trang chủ đề: không có `the` thì liệt kê mọi chủ đề; có `the` thì liệt kê các bài thuộc chủ đề đó.
+import Base from '../layouts/Base.astro';
+import DanhSachBai from './DanhSachBai.astro';
+import { cacThe, duongNgon } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  the?: string;
+}
+
+const { lang, the } = Astro.props;
+const chu = CHU[lang];
+const goc = lang === 'en' ? 'topics' : 'chu-de';
+const tatCa = await cacThe(lang);
+const chon = the ? tatCa.find((t) => t.slug === the) : undefined;
+---
+
+{
+  chon ? (
+    <Base
+      lang={lang}
+      title={`${chu.chuDe}: ${chon.ten}`}
+      description={lang === 'en' ? `${chon.bai.length} pieces on Mặt Cắt about ${chon.ten}: close readings of the buildings, works and ideas involved.` : `${chon.bai.length} bài trên Mặt Cắt về ${chon.ten}: đọc kỹ công trình, tác phẩm và ý tưởng liên quan.`}
+      kia={null}
+    >
+      <section class="mo-dau">
+        <p class="nhan"><a href={duongNgon(lang, `/${goc}/`)}>{chu.chuDe}</a></p>
+        <h1>{chon.ten}</h1>
+        <p>{chu.chuDeSoBai(chon.bai.length)}</p>
+      </section>
+      <DanhSachBai bai={chon.bai} hienKhu lang={lang} banDau={12} moiLan={12} />
+    </Base>
+  ) : (
+    <Base lang={lang} title={chu.chuDe} description={chu.chuDeMoTa} kia={null}>
+      <section class="mo-dau">
+        <h1>{chu.chuDe}</h1>
+        <p>{chu.chuDeMoTa}</p>
+      </section>
+      <ul class="the-chu-de the-chu-de-lon">
+        {tatCa.map((t) => (
+          <li>
+            <a href={duongNgon(lang, `/${goc}/${t.slug}/`)}>
+              {t.ten} <span>{t.bai.length}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Base>
+  )
+}

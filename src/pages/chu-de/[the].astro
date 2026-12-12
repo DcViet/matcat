@@ -1,0 +1,12 @@
+---
+import TrangChuDe from '../../components/TrangChuDe.astro';
+import { cacThe } from '../../lib/khu';
+
+export async function getStaticPaths() {
+  return (await cacThe('vi')).map((t) => ({ params: { the: t.slug } }));
+}
+
+const { the } = Astro.params;
+---
+
+<TrangChuDe lang="vi" the={the} />

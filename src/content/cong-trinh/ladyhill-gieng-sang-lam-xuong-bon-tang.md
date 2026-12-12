@@ -1,6 +1,7 @@
 ---
 title: "Ladyhill ở Singapore: giếng sáng xuống tới tầng thấp nhất mà không ai nhìn xuống nhà bạn"
 description: "Chung cư Ladyhill (Singapore, 1999) của Soo Chan và SCDA khoét sáu sân trong lồng nhau từ một khoảng rỗng chung, để ánh sáng xuống tới tầng một mà căn dưới không bị căn trên nhìn vào. Chủ căn hộ và nhà liên kế học được gì về ánh sáng và sự riêng tư?"
+metaDescription: "Chung cư Ladyhill ở Singapore khoét sáu sân trong lồng nhau để ánh sáng xuống tới tầng một mà căn dưới không bị căn trên nhìn vào."
 date: 2026-12-09
 draft: false
 architect: "Soo Chan, SCDA Architects"

@@ -7,33 +7,72 @@ interface Props {
   bai: Awaited<ReturnType<typeof import('../lib/khu').tatCaBai>>;
   hienKhu?: boolean;
   lang?: Lang;
+  // Hiện sẵn bao nhiêu bài; các bài còn lại nằm trong trang nhưng ẩn, bấm "Xem thêm" thì hiện thêm từng đợt.
+  // Không có JavaScript thì hiện hết (xem style trong noscript).
+  moiLan?: number;
+  // Số bài hiện sẵn lúc đầu (mặc định bằng moiLan).
+  banDau?: number;
 }
 
-const { bai, hienKhu = false, lang = 'vi' } = Astro.props;
+const { bai, hienKhu = false, lang = 'vi', moiLan = 0, banDau } = Astro.props;
+const chu = CHU[lang];
+const gioiHan = moiLan > 0 ? (banDau ?? moiLan) : bai.length;
+const conAn = Math.max(0, bai.length - gioiHan);
 ---
 
 {
   bai.length === 0 ? (
-    <p class="trong">{CHU[lang].chuaCoBai}</p>
+    <p class="trong">{chu.chuaCoBai}</p>
   ) : (
-    <ul class="ds-bai">
-      {bai.map((b) => (
-        <li class="the-bai">
-          <AnhBai bai={b} lang={lang} />
-          <div>
-            <p class="phu">
-              {hienKhu && <span class="nhan">{timKhu(b.khu).ten[lang]}</span>}
-              <time datetime={b.data.date.toISOString()}>{ngayThang(b.data.date, lang)}</time>
-            </p>
-            <h3>
-              <a class="phu-kin" href={duongNgon(lang, `/${b.khu}/${b.slug}/`)}>
-                {b.data.title}
-              </a>
-            </h3>
-            <p>{b.data.description}</p>
-          </div>
-        </li>
-      ))}
-    </ul>
+    <div class="ds-bai-khung" data-moi-lan={moiLan || undefined}>
+      <ul class="ds-bai">
+        {bai.map((b, i) => (
+          <li class="the-bai" hidden={i >= gioiHan ? true : undefined} data-an={i >= gioiHan ? '' : undefined}>
+            <AnhBai bai={{ khu: b.khu, data: { ...b.data } }} lang={lang} />
+            <div>
+              <p class="phu">
+                {hienKhu && <span class="nhan">{timKhu(b.khu).ten[lang]}</span>}
+                <time datetime={b.data.date.toISOString()}>{ngayThang(b.data.date, lang)}</time>
+              </p>
+              <h3>
+                <a class="phu-kin" href={duongNgon(lang, `/${b.khu}/${b.slug}/`)}>
+                  {b.data.title}
+                </a>
+              </h3>
+              <p>{b.data.description}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      {
+        conAn > 0 && (
+          <p class="xem-them">
+            <button type="button" data-xem-them>
+              {chu.xemThem} <span class="xem-them-so">({conAn})</span>
+            </button>
+          </p>
+        )
+      }
+      {conAn > 0 && <noscript><style>{'.the-bai[hidden]{display:grid !important} .xem-them{display:none}'}</style></noscript>}
+    </div>
   )
 }
+
+<script>
+  // Nút "Xem thêm": hiện thêm một đợt bài ẩn, hết bài thì bỏ nút.
+  document.querySelectorAll<HTMLElement>('.ds-bai-khung[data-moi-lan]').forEach((khung) => {
+    const nut = khung.querySelector<HTMLButtonElement>('[data-xem-them]');
+    if (!nut) return;
+    const moi = Number(khung.dataset.moiLan) || 12;
+    nut.addEventListener('click', () => {
+      const an = khung.querySelectorAll<HTMLElement>('.the-bai[data-an][hidden]');
+      an.forEach((li, i) => {
+        if (i < moi) li.hidden = false;
+      });
+      const con = khung.querySelectorAll('.the-bai[data-an][hidden]').length;
+      const so = nut.querySelector('.xem-them-so');
+      if (so) so.textContent = `(${con})`;
+      if (con === 0) nut.parentElement?.remove();
+    });
+  });
+</script>

@@ -1,6 +1,7 @@
 ---
 title: "Vườn Trung Hoa: núi, hồ và hành lang đi quanh co"
 description: "Người làm vườn Trung Hoa dồn núi giả, mặt hồ, chòi nhỏ và hành lang gấp khúc vào một khoảng đất không lớn, rồi để người đi dạo thấy cảnh đổi sau mỗi chỗ rẽ. Bài này đọc cách họ làm ra điều đó, lấy Chuyết Chính Viên ở Tô Châu làm ví dụ."
+metaDescription: "Người làm vườn Trung Hoa dồn núi giả, mặt hồ và hành lang gấp khúc vào một khoảng đất nhỏ để cảnh đổi sau mỗi chỗ rẽ."
 date: 2026-12-01
 draft: false
 artist: "Vương Hiến Thần (người dựng Chuyết Chính Viên)"

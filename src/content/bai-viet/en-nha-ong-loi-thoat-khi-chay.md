@@ -1,6 +1,7 @@
 ---
 title: "When a Tube House Catches Fire, Which Way Out? Think About the Exit Before the Living Room"
 description: "When people look at the drawings for a narrow townhouse, everyone asks how big the living room is, and almost no one asks how the family gets out once there is smoke. I borrow the egress principles from British and American handbooks and translate them into the language of the Vietnamese tube house: a second way out, the open stair, the roller shutter, and the motorbikes by the door."
+metaDescription: "Everyone asks how big a tube house's living room is, and almost no one asks how the family gets out once there is smoke."
 date: 2026-12-12
 draft: false
 lang: "en"

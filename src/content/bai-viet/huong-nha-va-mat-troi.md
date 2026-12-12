@@ -1,6 +1,7 @@
 ---
 title: "Hướng nhà và đường đi của mặt trời: nắng rọi vào mặt nào, lúc mấy giờ"
 description: "Chọn hướng nhà, tháng và giờ trên mô hình ba chiều đặt ở vĩ độ Hà Nội và TP.HCM để thấy mặt trời ở đâu, nắng rọi vào mặt nhà nào, và mái hiên che được bao nhiêu. Bài giải thích vì sao mặt đông và mặt tây là hai mặt khó tính nhất."
+metaDescription: "Mô hình ba chiều ở vĩ độ Hà Nội và TP.HCM cho thấy nắng rọi vào đâu, và vì sao mặt đông và mặt tây là hai mặt khó tính nhất."
 date: 2026-12-05
 draft: false
 cover: "/images/huong-nha-stilfehler.png"

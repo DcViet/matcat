@@ -1,6 +1,7 @@
 ---
 title: "Gaudí và sợi dây xích: treo ngược để tìm hình vòm"
 description: "Gaudí không vẽ vòm rồi mới tính lực. Ông treo dây có quả cân, chụp ảnh, lật ngược lại rồi vẽ lên. Bài này kể cách làm ấy qua một bản phác nhà thờ Colonia Güell, và vì sao nó hợp với một người dựng đá mà muốn đá trông nhẹ."
+metaDescription: "Gaudí không vẽ vòm rồi mới tính lực: ông treo dây có quả cân, chụp ảnh rồi lật ngược lại để vẽ."
 date: 2026-11-19
 draft: false
 architect: "Antoni Gaudí"

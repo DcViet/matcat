@@ -1,6 +1,7 @@
 ---
 title: "Water Finds the Gaps First: Roof Edges, Wall Bases and Joints"
 description: "Water usually gets into a house where materials meet, not across the big flat surface: where roof meets wall, around roof penetrations, at movement joints and in sealant lines. A few principles from books by Francis Ching and Andrew Watts, plus six questions to ask your architect and builders."
+metaDescription: "Water usually gets in where materials meet, not across the big flat surface: six questions to ask your architect and builders."
 date: 2026-12-09
 draft: false
 lang: "en"

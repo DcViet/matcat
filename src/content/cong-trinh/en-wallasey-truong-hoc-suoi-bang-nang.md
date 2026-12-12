@@ -2,6 +2,7 @@
 lang: "en"
 title: "St George's School, Wallasey: Warmed by Sun, Lamps and Pupils"
 description: "In 1961, in a seaside town in England, Emslie Morgan built a classroom block that kept warm with heavy construction, a well-wrapped roof and a glass wall facing the sun. What can someone planning a house in a hot climate learn from it?"
+metaDescription: "A 1961 school in an English seaside town kept warm with heavy construction, a well-wrapped roof and a sun-facing glass wall."
 date: 2026-12-12
 draft: false
 architect: "Emslie Morgan"

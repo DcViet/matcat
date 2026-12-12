@@ -1,24 +1,27 @@
 ---
 // Ảnh đại diện của một bài. Bài chưa có ảnh bìa thì hiện ô gạch chéo,
 // giống ký hiệu vật liệu bị cắt qua trên bản vẽ.
+// Ảnh có mô tả (coverAlt) để người đọc bằng trình đọc màn hình và công cụ tìm kiếm hiểu ảnh; thiếu thì lấy tên bài.
 import { duong, timKhu } from '../lib/khu';
 import type { Lang } from '../lib/i18n';
 
 interface Props {
-  bai: { khu: string; data: { cover?: string } };
+  bai: { khu: string; data: { cover?: string; coverAlt?: string; title?: string } };
   lang?: Lang;
+  nap?: 'lazy' | 'eager';
 }
 
-const { bai, lang = 'vi' } = Astro.props;
+const { bai, lang = 'vi', nap = 'lazy' } = Astro.props;
 const anh = bai.data.cover;
+const moTa = bai.data.coverAlt || bai.data.title || '';
 ---
 
-<div class="anh-bai" aria-hidden="true">
+<div class="anh-bai">
   {
     anh ? (
-      <img src={anh.startsWith('/') ? duong(anh) : anh} alt="" width="400" height="300" loading="lazy" decoding="async" />
+      <img src={anh.startsWith('/') ? duong(anh) : anh} alt={moTa} width="400" height="300" loading={nap} decoding="async" />
     ) : (
-      <span class="o-gach">{timKhu(bai.khu).ten[lang]}</span>
+      <span class="o-gach" aria-hidden="true">{timKhu(bai.khu).ten[lang]}</span>
     )
   }
 </div>

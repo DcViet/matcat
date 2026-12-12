@@ -1,6 +1,7 @@
 ---
 title: "Good Light Is Not Plenty of Light"
 description: "Rasmussen and Gordon show that the direction of light and contrast matter more than the amount; Kahn shows that where the sun is harsh, glare control comes first."
+metaDescription: "Direction and contrast matter more than the amount of light, and where the sun is harsh, glare control comes first."
 date: 2026-11-11
 cover: "/images/anh-sang-tot-khong-phai-anh-sang-nhieu-emdot.jpg"
 coverAlt: "The corner of a room in afternoon sun: the window is printed as a patch of light on the white wall, with the shadow of a chair and a table falling across it; at right, the edge of a wooden desk and the back of a chair."

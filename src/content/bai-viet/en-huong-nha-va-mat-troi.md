@@ -1,6 +1,7 @@
 ---
 title: "House Orientation and the Path of the Sun: Which Wall Gets Sun, and When"
 description: "Choose the house orientation, month, and hour on a 3D model placed at the latitude of Hanoi and Ho Chi Minh City to see where the sun is, which walls it hits, and how much an overhang shades. The article explains why east and west walls are the hard ones."
+metaDescription: "A 3D model at the latitude of Hanoi and Ho Chi Minh City shows where the sun falls, and why east and west walls are the hard ones."
 date: 2026-12-05
 draft: false
 lang: "en"

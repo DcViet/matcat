@@ -1,6 +1,7 @@
 ---
 title: "Nhà thảo nguyên của Wright: căn phòng khách tự lo lấy khí hậu"
 description: "Mái đua, dải kính cao, cửa sổ lồi có ghế, ống nước nóng giấu dưới chân tường: Reyner Banham đọc phòng khách nhà Baker của Frank Lloyd Wright như một cỗ máy giữ nhiệt và gió, và đó là chỗ nhiều người bỏ sót ở các ngôi nhà thảo nguyên."
+metaDescription: "Reyner Banham đọc phòng khách nhà Baker của Wright như một cỗ máy giữ nhiệt và gió, chỗ nhiều người bỏ sót ở các nhà thảo nguyên."
 date: 2026-11-24
 draft: false
 cover: "/images/wright-nha-lien-voi-dat-stilfehler.jpg"

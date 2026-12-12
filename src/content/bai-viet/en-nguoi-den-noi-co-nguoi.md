@@ -1,6 +1,7 @@
 ---
 title: "People Go Where People Are"
 description: "Why every café turns its chairs toward the street: Jan Gehl and the small measurements of where people stop, where they sit, and how far apart they can still hear each other."
+metaDescription: "Why every café turns its chairs toward the street: Jan Gehl's small measurements of where people stop, sit and still hear each other."
 date: 2026-11-17
 draft: false
 lang: "en"

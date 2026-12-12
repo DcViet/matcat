@@ -1,6 +1,7 @@
 ---
 title: "A Living Room Made for Talking: Where the Sofa Goes, How Far the Coffee Table"
 description: "Before you fix the size of the room or shop for a sofa, look at the doors, the way people walk through, and the distance at which conversation comes easily. A few sourced figures, two layouts of one room, and a test with your dining chairs."
+metaDescription: "Before you fix the room size or shop for a sofa, look at the doors, the way people walk through and the distance at which talk comes easily."
 date: 2026-12-11
 draft: false
 lang: "en"

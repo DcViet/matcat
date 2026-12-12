@@ -1,6 +1,7 @@
 ---
 title: "Wright's Prairie Houses: A Living Room That Manages Its Own Climate"
 description: "Deep eaves, a high band of glass, a bay window with a seat, hot-water pipes hidden behind the baseboard: Reyner Banham reads Frank Lloyd Wright's Baker House living room as a machine for managing heat and air, which is the part most tellings of the Prairie houses skip."
+metaDescription: "Reyner Banham reads the living room of Wright's Baker House as a machine for managing heat and air, a part most tellings skip."
 date: 2026-11-24
 cover: "/images/wright-nha-lien-voi-dat-stilfehler.jpg"
 coverAlt: "A corner of the Robie House in Chicago: long, low red brick walls, gray stone slabs running horizontally, planters set on the wall tops, and an upper story under a gently sloped roof that reaches out very far."

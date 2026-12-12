@@ -1,6 +1,7 @@
 ---
 title: "The Momoyama Garden: When Stones and Ponds Had to Be Big"
 description: "In the late 16th century, Japanese warlords made gardens as a stamp of power: ponds with many bays, tall stones, single-slab bridges, shrubs clipped into mountains. Set beside the quiet dry garden and the tea garden, it teaches you to read a garden's scale and intent."
+metaDescription: "Late-16th-century Japanese warlords made gardens as a stamp of power; set beside the dry and tea gardens, they teach you to read a garden's scale."
 date: 2026-12-10
 draft: false
 lang: "en"

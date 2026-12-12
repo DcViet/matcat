@@ -1,6 +1,7 @@
 ---
 title: "Kimbell: Making the Sun Take a Detour Before It Touches the Paintings"
 description: "Louis Kahn's Kimbell Art Museum brings daylight into the galleries without letting direct sun touch the paintings: a slit at the top of each vault, a reflector, and a structure that produces light."
+metaDescription: "Kahn's Kimbell Art Museum brings daylight into the galleries without letting direct sun touch the paintings."
 date: 2026-11-16
 draft: false
 lang: "en"

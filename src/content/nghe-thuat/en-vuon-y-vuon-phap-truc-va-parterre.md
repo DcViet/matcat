@@ -1,6 +1,7 @@
 ---
 title: "Italian and French Gardens: A Whole Garden Lined Up on One Axis"
 description: "The Italian garden climbs a slope in terraces, the French garden spreads flat to the horizon, yet both arrange everything along one axis: the house at the head, patterned beds on either side, blocks of clipped trees, water that mirrors the house. How they laid out a garden, and what your own yard can borrow."
+metaDescription: "The Italian garden climbs in terraces and the French spreads flat, yet both arrange everything along one axis: what your own yard can borrow."
 date: 2026-12-02
 draft: false
 lang: "en"

@@ -1,6 +1,7 @@
 ---
 title: "Kiến trúc là gì, và làm nhà không có kiến trúc sư được không?"
 description: "Kiến trúc là gì, vì sao nhà cửa cần được thiết kế, nghề kiến trúc sư hình thành thế nào qua lịch sử, và khi nào bạn có thể tự làm nhà mà không thuê kiến trúc sư."
+metaDescription: "Kiến trúc là gì, nghề kiến trúc sư hình thành thế nào, và khi nào bạn có thể tự làm nhà mà không thuê kiến trúc sư."
 date: 2026-12-03
 draft: false
 cover: "/images/kien-truc-la-gi-leonardo.jpg"

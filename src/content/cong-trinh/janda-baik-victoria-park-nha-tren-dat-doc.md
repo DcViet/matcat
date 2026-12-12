@@ -1,6 +1,7 @@
 ---
 title: "Nhà trên đất dốc: một căn ôm trọn khoảng sân, một căn vươn mình ra khỏi rừng"
 description: "Victoria Park ở Singapore và Janda Baik ở Malaysia là hai cách SCDA đối xử với một sườn dốc: gom dốc về một sân có hồ bơi, hoặc xếp hai hộp so le rồi cho hồ bơi dài 25 mét vươn ra trên cọc. Mỗi cách được gì, mất gì, và người có đất dốc nên hỏi kiến trúc sư những câu nào."
+metaDescription: "Hai cách SCDA đối xử với một sườn dốc ở Singapore và Malaysia: mỗi cách được gì, mất gì, và người có đất dốc nên hỏi kiến trúc sư những gì."
 date: 2026-12-08
 draft: false
 architect: "Soo Chan, SCDA Architects"

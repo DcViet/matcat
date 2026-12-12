@@ -1,6 +1,7 @@
 ---
 title: "What to Keep, Add and Remove When You Renovate an Old House: Two SCDA Houses in Singapore"
 description: "Dalvey Estate House and 153 Neil Road (Singapore, 2002) are two ways of reworking an old house for modern life: keep the structure and even the tilted floor, remove partitions added later, add a basement and a new wing. Plus a few questions to ask before you demolish or keep."
+metaDescription: "Two old Singapore houses reworked for modern life: keep the structure, remove later partitions, and questions to ask before you demolish or keep."
 date: 2026-12-15
 draft: false
 cover: "/images/dalvey-neil-road-nha-pho-cu-o-kieu-moi-lannuzel.jpg"

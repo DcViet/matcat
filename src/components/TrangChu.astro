@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import AnhBai from './AnhBai.astro';
 import DanhSachBai from './DanhSachBai.astro';
 import HinhMatCat from './HinhMatCat.astro';
-import { KHU, baiCuaKhu, duong as duongAnh, duongNgon, ngayThang, tatCaBai, timKhu } from '../lib/khu';
+import DangKyTin from './DangKyTin.astro';
+import { KHU, baiCuaKhu, cacThe, duong as duongAnh, duongNgon, ngayThang, tatCaBai, timKhu } from '../lib/khu';
 import { CHU, type Lang } from '../lib/i18n';
 
 interface Props {
@@ -14,9 +15,15 @@ const { lang } = Astro.props;
 const chu = CHU[lang];
 
 // Bài nổi bật là bài mới nhất có ảnh bìa; chưa bài nào có ảnh thì lấy bài mới nhất.
-const moiNhat = (await tatCaBai(lang)).slice(0, 6);
-const noiBat = moiNhat.find((b) => b.data.cover) ?? moiNhat[0];
-const conLai = moiNhat.filter((b) => b !== noiBat);
+const tatCa = await tatCaBai(lang);
+const noiBat = tatCa.slice(0, 6).find((b) => b.data.cover) ?? tatCa[0];
+// Bài mới nhất hiện sẵn, các bài trước nằm trong trang và hiện thêm khi bấm "Xem thêm".
+const conLai = tatCa.filter((b) => b !== noiBat);
+const chuDe = (await cacThe(lang)).slice(0, 14);
+const moTaTrangChu =
+  lang === 'vi'
+    ? 'Mặt Cắt viết về kiến trúc, nghệ thuật và thiết kế: đọc kỹ từng công trình, tác phẩm và ý tưởng, có sơ đồ và dẫn nguồn, cho người sắp xây nhà.'
+    : 'Mặt Cắt writes about architecture, art and design: close readings of buildings, artworks and ideas, with diagrams and sources.';
 const goc = Astro.site!.href.replace(/\/$/, '');
 const schema = [
   {
@@ -34,7 +41,7 @@ const soBai = Object.fromEntries(
 );
 ---
 
-<Base lang={lang} schema={schema}>
+<Base lang={lang} schema={schema} description={moTaTrangChu}>
   <section class="mo-dau mo-dau-chu">
     <div>
       <h1>{chu.heroTruoc}<em>{chu.heroNhan}</em>{chu.heroSau}</h1>
@@ -55,7 +62,7 @@ const soBai = Object.fromEntries(
               <>
                 <div class="khung-anh">
                   <img class="nen-mo" src={noiBat.data.cover.startsWith('/') ? duongAnh(noiBat.data.cover) : noiBat.data.cover} alt="" aria-hidden="true" decoding="async" />
-                  <img src={noiBat.data.cover.startsWith('/') ? duongAnh(noiBat.data.cover) : noiBat.data.cover} alt="" loading="eager" decoding="async" />
+                  <img src={noiBat.data.cover.startsWith('/') ? duongAnh(noiBat.data.cover) : noiBat.data.cover} alt={noiBat.data.coverAlt || noiBat.data.title} loading="eager" decoding="async" />
                 </div>
                 <div class="noi-bat-chu">
                   <p class="phu">
@@ -91,7 +98,29 @@ const soBai = Object.fromEntries(
             )
           }
         </article>
-        {conLai.length > 0 && <DanhSachBai bai={conLai} hienKhu lang={lang} />}
+        {conLai.length > 0 && <DanhSachBai bai={conLai} hienKhu lang={lang} banDau={5} moiLan={10} />}
+      </>
+    )
+  }
+
+  {
+    chuDe.length > 0 && (
+      <>
+        <div class="de-muc-khu">
+          <h2>{chu.chuDe}</h2>
+        </div>
+        <ul class="the-chu-de" aria-label={chu.chuDe}>
+          {chuDe.map((t) => (
+            <li>
+              <a href={duongNgon(lang, `/${lang === 'en' ? 'topics' : 'chu-de'}/${t.slug}/`)}>
+                {t.ten} <span>{t.bai.length}</span>
+              </a>
+            </li>
+          ))}
+          <li class="tat-ca">
+            <a href={duongNgon(lang, lang === 'en' ? '/topics/' : '/chu-de/')}>{chu.chuDeTatCa} →</a>
+          </li>
+        </ul>
       </>
     )
   }
@@ -111,4 +140,5 @@ const soBai = Object.fromEntries(
       ))
     }
   </div>
+  <DangKyTin lang={lang} />
 </Base>

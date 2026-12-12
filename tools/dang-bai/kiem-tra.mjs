@@ -106,6 +106,11 @@ for (const b of bai) {
     if (xa > 60) ghiLoi(p, 'date hẹn giờ xa quá 60 ngày, có thể gõ nhầm năm');
     else ghiCanhBao(p, `bài hẹn giờ, sẽ hiện từ ${d.date}`);
   }
+  // Mô tả cho Google: câu trọn vẹn, tối đa ~155 ký tự. Dài hơn thì phải có thêm metaDescription ngắn.
+  if (d.description && d.description.replace(/\\"/g, '"').length > 155 && !d.metaDescription) {
+    ghiCanhBao(p, 'description dài quá 155 ký tự: trang sẽ tự lấy các câu đầu cho thẻ meta; nên rút gọn hoặc thêm metaDescription');
+  }
+  if (d.metaDescription && d.metaDescription.length > 155) ghiLoi(p, 'metaDescription dài quá 155 ký tự');
   if (d.draft === 'true') ghiLoi(p, 'draft: true');
   if (en && d.lang !== 'en') ghiLoi(p, 'bản tiếng Anh phải có lang: "en"');
   if (!en && d.lang && d.lang !== 'vi') ghiLoi(p, 'bản tiếng Việt không được có lang khác vi');

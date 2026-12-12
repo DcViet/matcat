@@ -1,6 +1,7 @@
 ---
 title: "Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới"
 description: "Từ căn nhà phố rộng 5 mét ở Koon Seng Road, kiến trúc sư Soo Chan dựng nên một bộ cách làm cho nhà nóng ẩm: giếng sáng nhiều độ sâu, màn lam đứng tách khỏi mặt nhà, lối đi có nhịp tối sáng. Chủ nhà ống ở Việt Nam học được gì mà không cần sao chép vẻ ngoài?"
+metaDescription: "Từ căn nhà phố rộng 5 mét, Soo Chan dựng một bộ cách làm cho nhà nóng ẩm mà chủ nhà ống Việt Nam dùng được mà không cần sao chép vẻ ngoài."
 date: 2026-12-02
 draft: false
 architect: "Soo Chan (Chan Soo Khian), sau này lập SCDA Architects"
