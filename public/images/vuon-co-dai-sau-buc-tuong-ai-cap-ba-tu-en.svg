@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Segoe UI', sans-serif" role="img" aria-label="Four layers of an enclosed garden, from outside in: wall, trees, a shady seat, water">
+<rect width="760" height="520" fill="#ffffff"/>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="600" fill="#1c1b19">An enclosed garden, read from the outside in</text>
+<rect x="50" y="60" width="660" height="430" fill="none" stroke="#1c1b19" stroke-width="8"/>
+<rect x="90" y="112" width="580" height="338" fill="none" stroke="#a8a498" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+<rect x="135" y="164" width="490" height="246" fill="#f4f2ec" stroke="#a8a498" stroke-width="1.5"/>
+<rect x="215" y="222" width="330" height="146" fill="#ffffff" stroke="#b4472e" stroke-width="2.5"/>
+<text x="380" y="92" text-anchor="middle" font-size="16" fill="#5f5b53"><tspan font-weight="600" fill="#1c1b19">The wall:</tspan> keeps street, dust and glances outside</text>
+<text x="380" y="144" text-anchor="middle" font-size="16" fill="#5f5b53"><tspan font-weight="600" fill="#1c1b19">The trees:</tspan> give shade and soften harsh wind</text>
+<text x="380" y="198" text-anchor="middle" font-size="16" fill="#5f5b53"><tspan font-weight="600" fill="#1c1b19">The shady seat:</tspan> where people stay and look</text>
+<text x="380" y="284" text-anchor="middle" font-size="22" font-weight="600" fill="#b4472e">Water</text>
+<text x="380" y="318" text-anchor="middle" font-size="16" fill="#5f5b53">mirrors the sky, cools the air</text>
+</svg>
