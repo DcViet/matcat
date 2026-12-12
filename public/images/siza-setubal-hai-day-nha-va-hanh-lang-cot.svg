@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 418" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="418" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Trường Setúbal: ô giữa hai cột là một hình vuông cao bằng hai tầng cộng lại</text>
+  <!-- Mặt đứng: mái, ba cột -->
+  <rect x="70" y="112" width="305" height="5" fill="#1c1b19"/>
+  <rect x="70" y="117" width="5" height="145" fill="#1c1b19"/>
+  <rect x="220" y="117" width="5" height="145" fill="#1c1b19"/>
+  <rect x="370" y="117" width="5" height="145" fill="#1c1b19"/>
+  <rect x="40" y="262" width="365" height="5" fill="#1c1b19"/>
+  <rect x="75" y="117" width="145" height="145" fill="#b4472e" opacity="0.1"/>
+  <rect x="75" y="117" width="145" height="145" fill="none" stroke="#b4472e" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="147.5" y="193.5" text-anchor="middle" font-size="11.5" fill="#b4472e">7,25 × 7,25 m</text>
+  <g stroke="#1c1b19" stroke-width="1.6" fill="#1c1b19">
+    <circle cx="297.5" cy="230.5" r="2.5" stroke="none"/>
+    <line x1="297.5" y1="233" x2="297.5" y2="250"/>
+    <line x1="297.5" y1="250" x2="293.5" y2="262"/>
+    <line x1="297.5" y1="250" x2="301.5" y2="262"/>
+  </g>
+  <text x="297.5" y="220" text-anchor="middle" font-size="10.5" fill="#5f5b53">1,7 m</text>
+  <g stroke="#5f5b53" stroke-width="1" fill="none">
+    <path d="M72.5 278H372.5M72.5 273V283M222.5 273V283M372.5 273V283"/>
+    <path d="M50 117V262M45 117H55M45 262H55"/>
+  </g>
+  <g font-size="11.5" fill="#5f5b53">
+    <text x="147.5" y="294" text-anchor="middle">bước cột 7,50 m</text>
+    <text x="297.5" y="294" text-anchor="middle">7,50 m</text>
+    <text x="44" y="186.5" text-anchor="end" font-size="11">cột cao</text>
+    <text x="44" y="200.5" text-anchor="end" font-size="11">7,25 m</text>
+    <text x="222.5" y="314" text-anchor="middle" fill="#1c1b19">Mặt đứng hành lang cột, hai bước cột</text>
+  </g>
+  <!-- Mặt cắt: mái, cột, tường, sàn, ban công -->
+  <rect x="450" y="112" width="220" height="5" fill="#1c1b19"/>
+  <rect x="450" y="117" width="5" height="145" fill="#1c1b19"/>
+  <rect x="575" y="117" width="5" height="145" fill="#1c1b19"/>
+  <rect x="515" y="197" width="155" height="5" fill="#1c1b19"/>
+  <rect x="420" y="262" width="250" height="5" fill="#1c1b19"/>
+  <line x1="516" y1="197" x2="516" y2="177" stroke="#5f5b53" stroke-width="1.25"/>
+  <rect x="665" y="108" width="12" height="163" fill="#ffffff"/>
+  <path d="M666 108 L674 116 L666 124 L674 132 L666 140 L674 148 L666 156 L674 164 L666 172 L674 180 L666 188 L674 196 L666 204 L674 212 L666 220 L674 228 L666 236 L674 244 L666 252 L674 260" fill="none" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="515" y="202" width="60" height="60" fill="#b4472e" opacity="0.1"/>
+  <rect x="515" y="202" width="60" height="60" fill="none" stroke="#b4472e" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="545" y="236" text-anchor="middle" font-size="11.5" fill="#b4472e">3 × 3 m</text>
+  <g fill="none" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 3">
+    <rect x="455" y="202" width="60" height="60"/>
+    <rect x="455" y="117" width="60" height="80"/>
+    <rect x="515" y="117" width="60" height="80"/>
+  </g>
+  <g font-size="11" fill="#5f5b53" text-anchor="middle">
+    <text x="485" y="236">3 × 3</text>
+    <text x="485" y="161">4 × 3</text>
+    <text x="545" y="161">4 × 3</text>
+  </g>
+  <g stroke="#5f5b53" stroke-width="1" fill="none">
+    <path d="M692 117V262M687 117H697M687 197H697M687 202H697M687 262H697"/>
+    <path d="M455 278H575M455 273V283M575 273V283"/>
+  </g>
+  <g font-size="11" fill="#5f5b53">
+    <text x="701" y="154">tầng trên</text>
+    <text x="701" y="168">4 m</text>
+    <text x="701" y="201">sàn 0,25</text>
+    <text x="701" y="229">tầng dưới</text>
+    <text x="701" y="243">3 m</text>
+    <text x="515" y="294" text-anchor="middle" font-size="11.5">hành lang sâu 6 m</text>
+    <text x="625" y="294" text-anchor="middle">dãy lớp học</text>
+    <text x="560" y="314" text-anchor="middle" font-size="11.5" fill="#1c1b19">Mặt cắt qua hành lang cột và dãy lớp học</text>
+  </g>
+  <g stroke="#5f5b53" stroke-width="1" fill="none"><path d="M70 340H170M70 335V345M170 335V345"/></g>
+  <text x="120" y="334" text-anchor="middle" font-size="11" fill="#5f5b53">5 m</text>
+  <rect x="220" y="333" width="22" height="12" fill="#b4472e" opacity="0.1" stroke="#b4472e" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <text x="250" y="343" font-size="11" fill="#5f5b53">hình vuông được đánh dấu</text>
+  <g font-size="10.5" fill="#5f5b53">
+    <text x="24" y="360">Vẽ theo tỉ lệ (1 m = 20 px) từ các số đo Mauro Moriconi suy ra trên bản vẽ (S come Siza, 1999):</text>
+    <text x="24" y="374">tầng dưới 3 m, tầng trên 4 m, sàn 0,25 m, cột 0,25 m, bước cột 7,50 m, hành lang sâu 6 m, ban công cao 3 m sâu 3 m.</text>
+    <text x="24" y="388">Bề sâu dãy lớp học, độ dày tường và lan can không có số đo nên chỉ vẽ tượng trưng.</text>
+    <text x="24" y="402">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+  </g>
+</svg>
