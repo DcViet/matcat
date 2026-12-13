@@ -1,0 +1,25 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', sans-serif">
+  <rect width="760" height="360" fill="#ffffff"/>
+  <text x="30" y="36" font-size="16" font-weight="600" fill="#1c1b19">Ba cách thiên nhiên đi vào nhà</text>
+
+  <rect x="30" y="60" width="220" height="120" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+  <text x="46" y="90" font-size="14" font-weight="600" fill="#1c1b19">Trực tiếp</text>
+  <text x="46" y="116" font-size="13" fill="#5f5b53">ánh sáng, gió, nước</text>
+  <text x="46" y="138" font-size="13" fill="#5f5b53">cây đang sống ngoài cửa</text>
+
+  <rect x="270" y="60" width="220" height="120" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+  <text x="286" y="90" font-size="14" font-weight="600" fill="#1c1b19">Gián tiếp</text>
+  <text x="286" y="116" font-size="13" fill="#5f5b53">gỗ, đá, màu đất</text>
+  <text x="286" y="138" font-size="13" fill="#5f5b53">hình ảnh thiên nhiên</text>
+
+  <rect x="510" y="60" width="220" height="120" fill="none" stroke="#b4472e" stroke-width="2"/>
+  <text x="526" y="90" font-size="14" font-weight="600" fill="#1c1b19">Không gian và nơi chốn</text>
+  <text x="526" y="116" font-size="13" font-weight="600" fill="#b4472e">nhìn xa và có chỗ trú</text>
+  <text x="526" y="138" font-size="13" fill="#5f5b53">chỗ ngồi, có góc che</text>
+
+  <rect x="30" y="212" width="700" height="86" fill="none" stroke="#a8a498" stroke-width="1.2"/>
+  <text x="46" y="242" font-size="14" font-weight="600" fill="#1c1b19">Cửa sổ nằm giữa nhóm đầu và nhóm cuối.</text>
+  <text x="46" y="268" font-size="13" fill="#5f5b53">Cây thật, gió và nắng vào qua đó; khung cửa quyết định người ngồi thấy gì.</text>
+
+  <text x="30" y="330" font-size="12" fill="#5f5b53">Sơ đồ ý niệm của người viết, không theo tỉ lệ, không phải bản vẽ của công trình nào.</text>
+</svg>
