@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5f5b53"/></marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4472e"/></marker>
+  </defs>
+  <rect width="760" height="440" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Wind House: ba lớp nhà, một hồ nước và một lõi thang hút gió</text>
+  <line x1="440" y1="56" x2="440" y2="372" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Hình 1: mặt bằng khái niệm -->
+  <text x="24" y="76" font-weight="600" fill="#1c1b19">1. Nhìn từ trên xuống</text>
+
+  <!-- la bàn -->
+  <circle cx="400" cy="104" r="15" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="400" y1="116" x2="400" y2="94" stroke="#1c1b19" stroke-width="1.5" marker-end="url(#a1)"/>
+  <text x="400" y="84" text-anchor="middle" font-size="11.5" fill="#5f5b53">bắc</text>
+
+  <!-- thanh nối phía bắc và ba lớp nhà -->
+  <rect x="96" y="126" width="252" height="26" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="96" y="152" width="46" height="176" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="199" y="152" width="46" height="176" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="302" y="152" width="46" height="176" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <text x="119" y="318" text-anchor="middle" font-size="11.5" fill="#5f5b53">lớp 1</text>
+  <text x="222" y="318" text-anchor="middle" font-size="11.5" fill="#5f5b53">lớp 2</text>
+  <text x="325" y="318" text-anchor="middle" font-size="11.5" fill="#5f5b53">lớp 3</text>
+
+  <!-- lõi thang ở sườn tây -->
+  <rect x="104" y="162" width="30" height="30" fill="#b4472e" opacity="0.15" stroke="#b4472e" stroke-width="1.25"/>
+  <text x="119" y="181" text-anchor="middle" font-size="10" fill="#b4472e">lõi</text>
+
+  <!-- hồ bơi lát đen trong lòng chữ U -->
+  <rect x="251" y="166" width="45" height="150" fill="#1c1b19" opacity="0.82"/>
+  <text transform="translate(278 241) rotate(-90)" text-anchor="middle" font-size="11" fill="#ffffff">hồ bơi lát đen</text>
+
+  <!-- dãy cửa thẳng hàng: các khe trắng trên tường, đường gió ngang -->
+  <rect x="94" y="252" width="6" height="22" fill="#ffffff"/>
+  <rect x="140" y="252" width="6" height="22" fill="#ffffff"/>
+  <rect x="197" y="252" width="6" height="22" fill="#ffffff"/>
+  <rect x="243" y="252" width="6" height="22" fill="#ffffff"/>
+  <rect x="300" y="252" width="6" height="22" fill="#ffffff"/>
+  <rect x="346" y="252" width="6" height="22" fill="#ffffff"/>
+  <line x1="50" y1="263" x2="392" y2="263" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a1)"/>
+  <text x="222" y="346" text-anchor="middle" font-size="11.5" fill="#5f5b53">dãy cửa thẳng hàng, mở hết thành đường gió</text>
+
+  <!-- gió mùa tây nam và đông bắc -->
+  <line x1="40" y1="372" x2="180" y2="232" stroke="#a8a498" stroke-width="2" marker-end="url(#a1)"/>
+  <text x="36" y="390" font-size="11.5" fill="#5f5b53">gió tây nam</text>
+  <line x1="420" y1="150" x2="328" y2="242" stroke="#a8a498" stroke-width="2" marker-end="url(#a1)"/>
+  <text x="430" y="134" text-anchor="end" font-size="11.5" fill="#5f5b53">gió đông bắc</text>
+
+  <!-- Hình 2: mặt cắt lõi thang -->
+  <text x="456" y="76" font-weight="600" fill="#1c1b19">2. Cắt qua lõi thang</text>
+  <line x1="470" y1="332" x2="740" y2="332" stroke="#1c1b19" stroke-width="3"/>
+  <rect x="574" y="118" width="56" height="214" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <path d="M574 190H630M574 262H630" stroke="#a8a498" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <!-- cửa chớp điện trên đỉnh -->
+  <rect x="574" y="104" width="56" height="14" fill="#ffffff" stroke="#b4472e" stroke-width="1.5"/>
+  <path d="M578 108H626M578 114H626" stroke="#b4472e" stroke-width="1"/>
+  <!-- khí nóng đi lên -->
+  <line x1="602" y1="316" x2="602" y2="90" stroke="#b4472e" stroke-width="2.5" marker-end="url(#a2)"/>
+  <!-- cửa sổ tầng ba -->
+  <rect x="627" y="134" width="6" height="26" fill="#ffffff"/>
+  <!-- gió vào ở dưới -->
+  <line x1="500" y1="306" x2="572" y2="306" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#a1)"/>
+
+  <g font-size="11.5" fill="#5f5b53">
+    <text x="566" y="104" text-anchor="end" fill="#b4472e">cửa chớp điện</text>
+    <text x="566" y="119" text-anchor="end" fill="#b4472e">mở trên đỉnh</text>
+    <text x="640" y="152">cửa sổ tầng ba</text>
+    <text x="640" y="167">tạo vùng áp thấp</text>
+    <text x="500" y="296">gió vào</text>
+    <text x="602" y="352" text-anchor="middle">lõi thang và thang máy, cao ba tầng</text>
+  </g>
+  <text x="640" y="236" font-size="11.5" fill="#b4472e">khí nóng</text>
+  <text x="640" y="251" font-size="11.5" fill="#b4472e">đi lên</text>
+
+  <text x="24" y="412" font-size="11.5" fill="#5f5b53">Cách ba lớp nhà ghép thành chữ U đã rút gọn; vị trí lõi thang, hồ bơi và cửa chỉ để minh họa.</text>
+  <text x="24" y="428" font-size="11.5" fill="#5f5b53">Sơ đồ khái niệm, không theo tỉ lệ.</text>
+</svg>

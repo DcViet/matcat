@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="372" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Long section of a temple approach: water first, courtyards stepping up, the shrine last</text>
+
+  <!-- Axis -->
+  <line x1="40" y1="92" x2="690" y2="92" stroke="#a8a498" stroke-width="1" stroke-dasharray="5 4"/>
+  <path d="M690 92l-8 -4v8z" fill="#a8a498"/>
+  <text x="365" y="84" text-anchor="middle" font-size="11.5" fill="#5f5b53">the entry axis, a straight line of sight to the shrine</text>
+
+  <!-- Ground rising in steps -->
+  <path d="M40 272 H130 V272 H290 V272 H410 V252 H530 V232 H610 V212 H720" fill="none" stroke="#1c1b19" stroke-width="2.5"/>
+  <path d="M40 272 H130 V272 H290 V272 H410 V252 H530 V232 H610 V212 H720 V300 H40 Z" fill="#a8a498" opacity="0.18"/>
+
+  <!-- Pond, lower than the ground -->
+  <rect x="134" y="274" width="152" height="22" fill="#b4472e" opacity="0.85"/>
+  <path d="M150 283 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.7"/>
+
+  <!-- Gate -->
+  <rect x="56" y="222" width="8" height="50" fill="#1c1b19"/>
+  <rect x="100" y="222" width="8" height="50" fill="#1c1b19"/>
+  <path d="M48 224 L82 206 L116 224 Z" fill="none" stroke="#1c1b19" stroke-width="2"/>
+
+  <!-- Figure for scale -->
+  <g fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-linecap="round">
+    <circle cx="330" cy="246" r="4"/>
+    <path d="M330 250v12M330 262l-5 10M330 262l5 10M330 254l-6 6M330 254l6 6"/>
+  </g>
+
+  <!-- Shrine -->
+  <rect x="624" y="150" width="88" height="62" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <path d="M612 152 L668 118 L724 152 Z" fill="none" stroke="#1c1b19" stroke-width="2"/>
+  <rect x="660" y="180" width="16" height="32" fill="#1c1b19"/>
+
+  <!-- Steps -->
+  <g font-size="11" fill="#5f5b53">
+    <text x="410" y="246" text-anchor="middle">step</text>
+    <text x="530" y="226" text-anchor="middle">step</text>
+    <text x="610" y="206" text-anchor="middle">step</text>
+  </g>
+
+  <!-- Layer labels -->
+  <g font-size="12" fill="#1c1b19" text-anchor="middle">
+    <text x="82" y="322">gate</text>
+    <text x="210" y="322">pond</text>
+    <text x="350" y="322">outer court</text>
+    <text x="470" y="322">middle court</text>
+    <text x="570" y="322">inner court</text>
+    <text x="668" y="322" font-weight="600">shrine</text>
+  </g>
+
+  <text x="24" y="356" font-size="11.5" fill="#5f5b53">Each layer is a pause: through the gate, around the pond, across the court, up a step, and only then the shrine.</text>
+</svg>
