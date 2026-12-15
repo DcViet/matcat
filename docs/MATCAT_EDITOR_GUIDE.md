@@ -61,7 +61,7 @@ Chỉ thêm mô hình đã chạy được. Bài nằm trong `articles` sẽ có
 ## Ảnh
 
 - Ảnh bìa và ảnh trong bài để ở `public/images/`. Ảnh thu nhỏ WebP tự tạo mỗi lần dựng trang (`public/anh-nho/`), không cần làm tay.
-- Bài không có ảnh bìa sẽ nhận một hình minh họa trong `public/du-phong/`, chọn theo thẻ và tiêu đề. Đó là hình minh họa chung, không phải bản vẽ của công trình nào.
+- Bài không có ảnh bìa thì đầu bài không có hình; ở danh sách bài hiện sơ đồ đầu tiên trong bài. Hình trong `public/du-phong/` chỉ dùng làm bìa cẩm nang.
 - Luôn ghi `coverAlt` và `coverCredit`.
 
 ## Khối biên tập (dán thẳng vào bài Markdown)

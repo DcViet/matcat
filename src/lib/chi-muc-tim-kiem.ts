@@ -1,5 +1,5 @@
 import { duong, duongNgon, tatCaBai, timKhu, phutDoc, slugThe } from './khu';
-import { anhBia, duPhong } from './anh';
+import { anhBia, soDoTrongBai } from './anh';
 import MO_HINH from '../data/mo-hinh.json';
 import type { Lang } from './i18n';
 
@@ -33,7 +33,7 @@ export async function chiMucTimKiem(lang: Lang) {
     p: phutDoc(b),
     h: MO_HINH.some((m) => m.articles.includes(`${b.khu}/${b.slug}`)) || /<iframe[^>]+-3d\.html/.test(b.body ?? '') ? 1 : 0,
     c: tuTrongBai(b.body),
-    a: b.data.cover ? anhBia(b.data.cover).src : duong(duPhong(b.data, b.khu)),
+    a: b.data.cover ? anhBia(b.data.cover).src : duong(soDoTrongBai(b.body) ?? '/og.png'),
     al: b.data.cover ? b.data.coverAlt || b.data.title : '',
   }));
 }

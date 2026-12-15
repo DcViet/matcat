@@ -7,7 +7,7 @@ import DanhSachBai from './DanhSachBai.astro';
 import BanLuan from './BanLuan.astro';
 import DangKyTin from './DangKyTin.astro';
 import { baiLienQuan, cacThe, coBanDich, duong, duongNgon, ngayThang, phutDoc, slugThe, tatCaBai, timKhu } from '../lib/khu';
-import { anhBia, duPhong } from '../lib/anh';
+import { anhBia } from '../lib/anh';
 import { cacCamNang } from '../lib/cam-nang';
 import MO_HINH from '../data/mo-hinh.json';
 import { CHU, type Lang } from '../lib/i18n';
@@ -148,16 +148,14 @@ const thongTinBai = JSON.stringify({ u: duongMinh, t: d.title, k: khu.ten[lang] 
       </p>
     </header>
 
-    <figure class="bai2-bia">
-      {
-        bia ? (
+    {
+      bia && (
+        <figure class="bai2-bia">
           <img class="phong-duoc" src={bia.src} srcset={bia.srcset} sizes={bia.srcset ? '(max-width: 1040px) 100vw, 1000px' : undefined} data-goc={duong(d.cover)} alt={d.coverAlt || d.title} width={kichThuoc.width} height={kichThuoc.height} fetchpriority="high" decoding="async" />
-        ) : (
-          <img class="du-phong" src={duong(duPhong(d, bai.khu))} alt="" width="400" height="300" decoding="async" />
-        )
-      }
-      <figcaption>{d.cover ? d.coverCredit && `${chu.anh} ${d.coverCredit}` : chu.hinhMinhHoa}</figcaption>
-    </figure>
+          {d.coverCredit && <figcaption>{chu.anh} {d.coverCredit}</figcaption>}
+        </figure>
+      )
+    }
 
     <aside class="bai2-phu" aria-label={chu.thongTin}>
       {

@@ -19,7 +19,6 @@
 }
 
 :root[data-dem] .hinh-mat-cat .cat-qua { fill: var(--muc); }
-:root[data-dem] img.du-phong,
 :root[data-dem] .nguoi-viet img,
 :root[data-dem] .gt-dau img,
 :root[data-dem] .loi-vao img,
@@ -317,7 +316,7 @@ section[id] { scroll-margin-top: 16px; }
   max-height: 52vh;
   margin: 0 auto;
 }
-.bai2-bia img.du-phong { width: min(100%, 440px); border: 1px solid var(--net); }
+.anh-bai img.so-do { object-fit: contain; background: #fff; }
 .bai2-bia figcaption { font-family: var(--chu-de); font-size: 12.5px; line-height: 1.4; color: var(--muc-nhat); margin-top: 8px; text-align: center; }
 
 .bai2-phu { grid-area: phu; font-family: var(--chu-de); margin-bottom: 28px; min-width: 0; }

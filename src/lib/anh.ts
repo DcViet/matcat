@@ -17,22 +17,7 @@ export function anhBia(cover: string): { src: string; srcset?: string } {
   return { src: duong(tenNho(cover, ds[ds.length - 1])), srcset: ds.map((r) => `${duong(tenNho(cover, r))} ${r}w`).join(', ') };
 }
 
-// Hình vẽ dự phòng: chọn theo thẻ và tên bài. Đây là hình minh họa ý, không phải bản vẽ của công trình nào.
-const LUAT: [RegExp, string][] = [
-  [/đất dốc|đồi/i, 'dat-doc'],
-  [/bảo tàng|museum/i, 'mat-cat-bao-tang'],
-  [/cầu thang|bậc|stair/i, 'cau-thang'],
-  [/giếng|lấy sáng|light well/i, 'gieng-troi'],
-  [/sân trong|sân trời|courtyard|sky terrace/i, 'san-trong'],
-  [/cửa sổ|window/i, 'cua-so'],
-  [/mái|roof/i, 'mai-nha'],
-  [/nội thất|căn hộ|phòng|interior|apartment/i, 'noi-that'],
-  [/tranh|hội họa|vẽ|nghệ thuật|paint|art/i, 'bo-cuc'],
-];
-export const TEN_DU_PHONG = ['mat-cat-nha', 'mat-cat-bao-tang', 'dat-doc', 'cua-so', 'cau-thang', 'gieng-troi', 'mai-nha', 'san-trong', 'noi-that', 'bo-cuc', 'phac-thao'];
-
-export function duPhong(data: { title?: string; tags?: string[] }, khu?: string): string {
-  const chuoi = [...(data.tags ?? []), data.title ?? ''].join(' | ');
-  const m = LUAT.find(([r]) => r.test(chuoi));
-  return `/du-phong/${m ? m[1] : khu === 'nghe-thuat' ? 'bo-cuc' : 'mat-cat-nha'}.svg`;
+// Bài chưa có ảnh bìa thì danh sách dùng sơ đồ đầu tiên trong chính bài đó (không gắn hình chung).
+export function soDoTrongBai(body = ''): string | undefined {
+  return body.match(/!\[[^\]]*\]\((\/images\/[^)\s]+)/)?.[1];
 }

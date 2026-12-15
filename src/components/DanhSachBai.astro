@@ -28,7 +28,7 @@ const conAn = Math.max(0, bai.length - gioiHan);
       <ul class="ds-bai">
         {bai.map((b, i) => (
           <li class="the-bai" hidden={i >= gioiHan ? true : undefined} data-an={i >= gioiHan ? '' : undefined}>
-            <AnhBai bai={{ khu: b.khu, data: { ...b.data } }} />
+            <AnhBai bai={{ khu: b.khu, body: b.body, data: { ...b.data } }} />
             <div>
               <p class="phu">
                 {hienKhu && <span class="nhan">{timKhu(b.khu).ten[lang]}</span>}

@@ -8,7 +8,7 @@
 - Trang đọc bài: thanh tiến độ, mục lục, lưu bài, đọc tiếp, cỡ chữ, chế độ đêm, phóng to hình, khối biên tập.
 - Tìm kiếm có bộ lọc và sắp xếp.
 - Trang Giới thiệu viết lại theo từng mục.
-- Ảnh thu nhỏ WebP, hình dự phòng cho bài không có ảnh bìa.
+- Ảnh thu nhỏ WebP, bài không có ảnh bìa dùng sơ đồ của chính bài ở danh sách.
 - Công cụ `tools/kiem-trang.mjs`, `tools/kiem-mo-hinh.mjs`.
 
 **Đổi**
