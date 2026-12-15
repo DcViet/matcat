@@ -1,0 +1,21 @@
+---
+import { duongNgon, duong } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+import type MO_HINH from '../data/mo-hinh.json';
+
+interface Props {
+  moHinh: (typeof MO_HINH)[number];
+  lang: Lang;
+}
+
+const { moHinh: m, lang } = Astro.props;
+const chu = CHU[lang];
+// Mô hình có trang riêng thì dẫn tới trang đó; còn lại mở tệp mô hình có sẵn.
+const toi = 'page' in m && m.page ? duong(m.page[lang]) : duongNgon('vi', (m as { file: string }).file) + (lang === 'en' ? '?lang=en' : '');
+---
+
+<li class="the-bai the-mo-hinh">
+  <h3><a class="phu-kin" href={toi}>{m.title[lang]}</a></h3>
+  <p>{m.description[lang]}</p>
+  <span class="dem" aria-hidden="true">{chu.moMoHinh} →</span>
+</li>

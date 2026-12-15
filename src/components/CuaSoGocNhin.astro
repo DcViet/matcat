@@ -1,0 +1,205 @@
+---
+// Mô hình "Cửa sổ và góc nhìn": mặt cắt 2D vẽ đúng tỉ lệ bằng SVG, tính bằng tam giác đồng dạng.
+// Giả thiết: sàn trong nhà ngang mặt đất ngoài vườn; bỏ qua bề dày tường; nhìn thẳng theo mặt cắt.
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const T = {
+  vi: {
+    nguoi: 'Chiều cao người',
+    tuThe: 'Tư thế',
+    dung: 'Đứng',
+    ngoi: 'Ngồi',
+    d: 'Người cách cửa sổ',
+    bau: 'Cao độ bậu cửa',
+    cua: 'Chiều cao ô cửa',
+    xa: 'Cửa cách cây',
+    cay: 'Chiều cao cây',
+    lai: 'Đặt lại',
+    thay: 'Phần cây nhìn thấy',
+    khoang: 'Thấy từ cao độ',
+    den: 'đến',
+    goc: 'Góc nhìn đứng',
+    mat: 'Mắt',
+    khong: 'Không thấy cây',
+    hinh: 'Mặt cắt: người trong nhà nhìn qua cửa sổ ra một cái cây. Phần cây nằm trong trường nhìn được tô đỏ.',
+    nguyenLy: 'Vì sao lại vậy?',
+    giai: 'Mắt là một điểm. Kẻ một đường từ mắt qua mép bậu cửa và một đường qua mép trên ô cửa, kéo dài tới chỗ cái cây: đoạn nằm giữa hai đường là phần bạn thấy. Đứng càng gần cửa, hai đường càng xòe rộng nên thấy nhiều hơn. Lùi vào trong, khung nhìn khép lại. Hạ bậu cửa thì thấy thêm gốc và mặt đất, nâng mép trên thì thấy thêm ngọn và trời.',
+    gia: 'Mô hình coi sàn nhà ngang mặt đất ngoài vườn, bỏ qua bề dày tường, rèm và song cửa. Chiều cao mắt ước theo chiều cao người, nên số chỉ để hình dung, không dùng để thi công.',
+    can: 'Mô hình này cần JavaScript.',
+  },
+  en: {
+    nguoi: 'Body height',
+    tuThe: 'Posture',
+    dung: 'Standing',
+    ngoi: 'Sitting',
+    d: 'Distance to window',
+    bau: 'Sill height',
+    cua: 'Window opening height',
+    xa: 'Window to tree',
+    cay: 'Tree height',
+    lai: 'Reset',
+    thay: 'Share of the tree visible',
+    khoang: 'Visible from height',
+    den: 'to',
+    goc: 'Vertical view angle',
+    mat: 'Eye',
+    khong: 'The tree is out of view',
+    hinh: 'Section: a person indoors looks through a window at a tree. The part of the tree inside the field of view is drawn in red.',
+    nguyenLy: 'Why does this happen?',
+    giai: 'Your eye is a point. Draw one line from it past the sill and another past the head of the window and extend both to the tree: what lies between them is what you see. Stand close to the window and the two lines open wide, so you see more. Step back and the frame closes in. A lower sill reveals the trunk and the ground; a higher head reveals the crown and the sky.',
+    gia: 'The model assumes the indoor floor is level with the garden and ignores wall thickness, curtains and bars. Eye height is estimated from body height, so treat the numbers as a picture, not as construction data.',
+    can: 'This model needs JavaScript.',
+  },
+}[lang];
+const thanh = [
+  ['nguoi', T.nguoi, 1.0, 1.95, 0.01, 1.65],
+  ['d', T.d, 0.3, 6, 0.1, 2],
+  ['bau', T.bau, 0, 1.6, 0.05, 0.8],
+  ['cua', T.cua, 0.3, 2.8, 0.05, 1.4],
+  ['xa', T.xa, 0.5, 15, 0.1, 5],
+  ['cay', T.cay, 1, 10, 0.1, 4.5],
+] as const;
+---
+
+<div class="mh-cua-so" data-lang={lang} data-mat={T.mat} data-khong={T.khong} data-den={T.den}>
+  <noscript><p class="trong">{T.can}</p></noscript>
+  <svg viewBox="0 0 760 420" role="img" aria-label={T.hinh} data-ve></svg>
+  <dl class="mh-so" aria-live="polite">
+    <div><dt>{T.thay}</dt><dd data-ra="pt">-</dd></div>
+    <div><dt>{T.khoang}</dt><dd data-ra="khoang">-</dd></div>
+    <div><dt>{T.goc}</dt><dd data-ra="goc">-</dd></div>
+  </dl>
+  <form class="mh-thanh">
+    <fieldset>
+      <legend>{T.tuThe}</legend>
+      <label><input type="radio" name="tuThe" value="dung" checked /> {T.dung}</label>
+      <label><input type="radio" name="tuThe" value="ngoi" /> {T.ngoi}</label>
+    </fieldset>
+    {
+      thanh.map(([ten, nhan, min, max, step, val]) => (
+        <label class="truot">
+          <span>{nhan}</span>
+          <output data-so={ten} />
+          <input type="range" name={ten} min={min} max={max} step={step} value={val} />
+        </label>
+      ))
+    }
+    <button type="reset" class="nut-vien">{T.lai}</button>
+  </form>
+  <h2>{T.nguyenLy}</h2>
+  <p>{T.giai}</p>
+  <p class="mh-gia">{T.gia}</p>
+</div>
+
+<script>
+  import { ghiSuKien } from '../scripts/do-luong';
+  import { tinhGocNhin } from '../scripts/goc-nhin';
+
+  document.querySelectorAll<HTMLElement>('.mh-cua-so').forEach((khung) => {
+    const svg = khung.querySelector<SVGSVGElement>('[data-ve]')!;
+    const form = khung.querySelector('form')!;
+    const vi = khung.dataset.lang !== 'en';
+    const so = (n: number, le = 2) => {
+      const s = n.toFixed(le);
+      return vi ? s.replace('.', ',') : s;
+    };
+    const gia = (ten: string) => Number((form.elements.namedItem(ten) as HTMLInputElement).value);
+
+    const ve = () => {
+      const H = gia('nguoi');
+      const ngoi = new FormData(form).get('tuThe') === 'ngoi';
+      const d = gia('d');
+      const bau = gia('bau');
+      const cua = gia('cua');
+      const xa = gia('xa');
+      const cay = gia('cay');
+      const kq = tinhGocNhin({ nguoi: H, ngoi, d, bau, cua, xa, cay });
+      const { mat: e, duoi, tren } = kq;
+      const dau = bau + cua;
+
+      form.querySelectorAll<HTMLOutputElement>('[data-so]').forEach((o) => (o.textContent = `${so(gia(o.dataset.so!))} m`));
+      khung.querySelector('[data-ra="pt"]')!.textContent = `${Math.round(kq.phan * 100)}%`;
+      khung.querySelector('[data-ra="khoang"]')!.textContent = kq.phan > 0 ? `${so(kq.tu)} ${khung.dataset.den} ${so(kq.toi)} m` : khung.dataset.khong!;
+      khung.querySelector('[data-ra="goc"]')!.textContent = `${Math.round(kq.goc)}°`;
+
+      // Khung nhìn theo mét, một tỉ lệ cho cả hai chiều.
+      const L = 108;
+      const T = 24;
+      const rongM = d + xa + 1.8;
+      const caoM = Math.max(cay + 0.6, dau + 0.8, H + 0.4);
+      const k = Math.min((760 - L - 20) / rongM, (420 - T - 52) / caoM);
+      const san = 420 - 48;
+      const X = (m: number) => +(L + m * k).toFixed(1); // 0 = chỗ người đứng
+      const Y = (m: number) => +(san - m * k).toFixed(1);
+      const xCua = X(d);
+      const xCay = X(d + xa);
+      const cat = (y: number) => Math.max(8, Math.min(416, y));
+
+      // Tia nhìn dừng ở mặt đất nếu chạm đất trước khi tới cây.
+      const ketDuoi = duoi < 0 ? { x: X((d + xa) * (e / (e - duoi))), y: Y(0) } : { x: xCay, y: Y(duoi) };
+      const ketTren = { x: xCay, y: Y(tren) };
+
+      const nguoiSvg = (() => {
+        const x = X(0) - 6;
+        const r = 0.11 * k * (H / 1.7);
+        const yMat = Y(e);
+        const vai = Y(e - 0.16 * H);
+        const hong = ngoi ? Y(0.5) : Y(0.48 * H);
+        const chan = ngoi
+          ? `M${x} ${hong}h${0.24 * H * k}V${Y(0)}M${x - 4} ${Y(0.45)}h${0.3 * H * k}M${x - 4} ${Y(0.45)}V${Y(0)}M${x - 4} ${Y(0.45)}V${Y(0.95)}`
+          : `M${x} ${hong}L${x - 0.08 * H * k} ${Y(0)}M${x} ${hong}L${x + 0.08 * H * k} ${Y(0)}`;
+        return `<g class="mh-nguoi"><circle cx="${x}" cy="${yMat}" r="${r.toFixed(1)}"/><path d="M${x} ${yMat + r}V${hong}${chan}M${x} ${vai}l${0.13 * H * k} ${0.09 * H * k}"/></g>`;
+      })();
+
+      const tanR = Math.min(cay * 0.32, 1.6);
+      const tanY = cay - tanR;
+      const cayNet = `M${xCay} ${Y(0)}V${Y(tanY)}`;
+      const thay = kq.phan > 0 ? `<g clip-path="url(#mh-thay)"><path class="mh-cay-do" d="${cayNet}"/><circle class="mh-tan-do" cx="${xCay}" cy="${Y(tanY)}" r="${(tanR * k).toFixed(1)}"/></g>` : '';
+      const kichThuoc = (x1: number, x2: number, y: number, chu: string) =>
+        `<path class="mh-kt" d="M${x1} ${y}H${x2}M${x1} ${y - 5}v10M${x2} ${y - 5}v10"/><text class="mh-chu" x="${(x1 + x2) / 2}" y="${y - 6}" text-anchor="middle">${chu}</text>`;
+      const coc = (x: number, y: number, chu: string, neo = 'end') =>
+        `<path class="mh-kt" d="M${x - 4} ${y - 7}h8l-4 7z"/><text class="mh-chu" x="${neo === 'end' ? x - 7 : x + 7}" y="${y - 3}" text-anchor="${neo}">${chu}</text>`;
+
+      svg.innerHTML = `
+        <defs><clipPath id="mh-thay"><rect x="0" y="${cat(Y(kq.toi))}" width="760" height="${Math.max(0, cat(Y(kq.tu)) - cat(Y(kq.toi)))}"/></clipPath></defs>
+        <path class="mh-truong" d="M${X(0)} ${Y(e)}L${ketTren.x} ${ketTren.y}L${xCay} ${ketDuoi.y > Y(0) ? Y(0) : ketDuoi.y}L${ketDuoi.x} ${ketDuoi.y}Z"/>
+        <path class="mh-dat" d="M16 ${Y(0)}H744"/>
+        <path class="mh-cay" d="${cayNet}"/><circle class="mh-tan" cx="${xCay}" cy="${Y(tanY)}" r="${(tanR * k).toFixed(1)}"/>
+        ${thay}
+        <rect class="mh-tuong" x="${xCua - 4}" y="${Y(bau)}" width="8" height="${Math.max(0, Y(0) - Y(bau))}"/>
+        <rect class="mh-tuong" x="${xCua - 4}" y="${Y(caoM - 0.2)}" width="8" height="${Math.max(0, Y(dau) - Y(caoM - 0.2))}"/>
+        <path class="mh-kinh" d="M${xCua} ${Y(dau)}V${Y(bau)}"/>
+        <path class="mh-tia" d="M${X(0)} ${Y(e)}L${ketTren.x} ${ketTren.y}M${X(0)} ${Y(e)}L${ketDuoi.x} ${ketDuoi.y}"/>
+        ${nguoiSvg}
+        ${coc(X(0) - 30, Y(e), `+${so(e)}`)}<text class="mh-chu" x="${X(0) - 37}" y="${Y(e) - 24}" text-anchor="end">${khung.dataset.mat}</text>
+        ${coc(xCua + 30, Y(bau), `+${so(bau)}`, 'start')}
+        ${coc(xCua + 30, Y(dau), `+${so(dau)}`, 'start')}
+        ${coc(xCay + 26, Y(cay), `+${so(cay)}`, 'start')}
+        ${kichThuoc(X(0), xCua, Y(0) + 30, `${so(d)} m`)}
+        ${kichThuoc(xCua, xCay, Y(0) + 30, `${so(xa)} m`)}
+      `;
+    };
+
+    let batDau = false;
+    let doi = 0;
+    let xong = false;
+    form.addEventListener('input', () => {
+      if (!batDau) {
+        batDau = true;
+        ghiSuKien('interactive_model_start', { mo_hinh: 'cua-so-goc-nhin' });
+      }
+      if (++doi >= 8 && !xong) {
+        xong = true; // đã thử nhiều thay đổi: coi là đã dùng mô hình
+        ghiSuKien('interactive_model_complete', { mo_hinh: 'cua-so-goc-nhin' });
+      }
+      ve();
+    });
+    form.addEventListener('reset', () => requestAnimationFrame(ve));
+    ve();
+  });
+</script>

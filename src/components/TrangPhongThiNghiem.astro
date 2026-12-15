@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import TheMoHinh from './TheMoHinh.astro';
+import MO_HINH from '../data/mo-hinh.json';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const chu = CHU[lang];
+---
+
+<Base lang={lang} title={chu.phongThiNghiem} description={chu.labLoi}>
+  <section class="mo-dau">
+    <p class="nhan">Section Lab</p>
+    <h1>{chu.labTen}</h1>
+    <p>{chu.labLoi}</p>
+  </section>
+  <ul class="ds-mo-hinh">
+    {MO_HINH.map((m) => <TheMoHinh moHinh={m} lang={lang} />)}
+  </ul>
+</Base>

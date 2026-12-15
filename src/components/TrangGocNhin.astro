@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import CuaSoGocNhin from './CuaSoGocNhin.astro';
+import DanhSachBai from './DanhSachBai.astro';
+import MO_HINH from '../data/mo-hinh.json';
+import { duongNgon, tatCaBai } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const chu = CHU[lang];
+const m = MO_HINH.find((x) => x.id === 'cua-so-goc-nhin')!;
+const bai = (await tatCaBai(lang)).filter((b) => m.articles.includes(`${b.khu}/${b.slug}`));
+---
+
+<Base lang={lang} title={m.title[lang]} description={m.description[lang]}>
+  <section class="mo-dau">
+    <p class="nhan"><a href={duongNgon(lang, lang === 'en' ? '/lab/' : '/phong-thi-nghiem/')}>{chu.phongThiNghiem}</a></p>
+    <h1>{m.title[lang]}</h1>
+    <p>{m.description[lang]}</p>
+  </section>
+  <CuaSoGocNhin lang={lang} />
+  {
+    bai.length > 0 && (
+      <>
+        <div class="de-muc-khu">
+          <h2>{chu.baiGiaiThich}</h2>
+        </div>
+        <DanhSachBai bai={bai} hienKhu lang={lang} />
+      </>
+    )
+  }
+</Base>

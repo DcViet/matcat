@@ -213,3 +213,15 @@ export async function cacThe(lang: Lang = 'vi', toiThieu = 3) {
     .filter((m) => m.bai.length >= toiThieu)
     .sort((a, b) => b.bai.length - a.bai.length || a.ten.localeCompare(b.ten, lang));
 }
+
+// ---------------------------------------------------------------------------
+// Thời gian đọc ước tính (phút). Tiếng Việt đếm theo tiếng (âm tiết) nên tốc độ tính cao hơn tiếng Anh.
+// ---------------------------------------------------------------------------
+export function phutDoc(b: { body?: string; data: { lang?: string } }) {
+  const chu = (b.body ?? '')
+    .replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1');
+  const so = chu.split(/\s+/).filter((x) => /[\p{L}\p{N}]/u.test(x)).length;
+  return Math.max(1, Math.round(so / (b.data.lang === 'en' ? 220 : 280)));
+}

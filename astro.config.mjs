@@ -4,6 +4,7 @@ import sharp from 'sharp';
 import { readdirSync, readFileSync, rmSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
+import { taoAnhNho } from './tools/anh-nho.mjs';
 
 // Chế độ mục Portfolio (tat / an / hien), đọc từ src/cauhinh-portfolio.json. Chỉ 'hien' mới vào sitemap.
 const CHE_DO_PORTFOLIO = JSON.parse(readFileSync(join('src', 'cauhinh-portfolio.json'), 'utf8')).cheDo;
@@ -73,6 +74,21 @@ function anhKichThuoc() {
   };
 }
 
+// Chú thích chân trang của Markdown: đề mục và nhãn quay lại theo ngôn ngữ của bài (tệp en-... là tiếng Anh).
+function chuThichChanTrang() {
+  return (cay, tep) => {
+    const en = /[\\/]en-[^\\/]*$/.test(tep?.path ?? '');
+    const di = (nut) => {
+      if (nut.type === 'element') {
+        if (nut.properties?.id === 'footnote-label') nut.children = [{ type: 'text', value: en ? 'Footnotes' : 'Chú thích' }];
+        if (nut.properties?.dataFootnoteBackref !== undefined) nut.properties.ariaLabel = en ? 'Back to text' : 'Về chỗ đang đọc';
+      }
+      nut.children?.forEach(di);
+    };
+    di(cay);
+  };
+}
+
 // Ngày đăng của từng bài (lấy từ phần đầu tệp) để ghi vào sitemap.
 function ngayCacBai() {
   const ban = new Map();
@@ -101,6 +117,16 @@ export default defineConfig({
   base: BASE || undefined,
   integrations: [
     {
+      // Ảnh thu nhỏ WebP cho danh sách bài và đầu bài (public/anh-nho/, không đưa vào git).
+      name: 'anh-nho',
+      hooks: {
+        'astro:config:setup': async ({ logger }) => {
+          const n = await taoAnhNho();
+          if (n) logger.info(`tạo ${n} ảnh thu nhỏ`);
+        },
+      },
+    },
+    {
       // Chế độ 'tat': ảnh portfolio không được đưa lên trang (public/portfolio vẫn nằm trong kho).
       name: 'bo-anh-portfolio-khi-tat',
       hooks: {
@@ -111,7 +137,7 @@ export default defineConfig({
     },
     sitemap({
       i18n: { defaultLocale: 'vi', locales: { vi: 'vi-VN', en: 'en-US' } },
-      filter: (trang) => !trang.includes('/404') && !/\/(tim-kiem|search)\/?$/.test(trang) && (CHE_DO_PORTFOLIO === 'hien' || !trang.includes('/portfolio')),
+      filter: (trang) => !trang.includes('/404') && !/\/(tim-kiem|search|thu-vien|library)\/?$/.test(trang) && (CHE_DO_PORTFOLIO === 'hien' || !trang.includes('/portfolio')),
       serialize(muc) {
         // Bài: ngày đăng của bài. Trang chủ và trang khu: ngày của bài mới nhất.
         const ngay = NGAY_BAI.get(muc.url) ?? NGAY_MOI_NHAT;
@@ -121,6 +147,6 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    rehypePlugins: [boChuThichAn, anhKichThuoc, ...(BASE ? [themBase] : [])],
+    rehypePlugins: [boChuThichAn, chuThichChanTrang, anhKichThuoc, ...(BASE ? [themBase] : [])],
   },
 });

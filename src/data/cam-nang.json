@@ -1,0 +1,517 @@
+[
+  {
+    "id": "xay-nha-lan-dau",
+    "hienO": [
+      "cam-nang",
+      "bat-dau"
+    ],
+    "cover": "mat-cat-nha",
+    "title": {
+      "vi": "Xây nhà lần đầu",
+      "en": "Building your first home"
+    },
+    "description": {
+      "vi": "Những câu nên hỏi trước khi đặt viên gạch đầu tiên, xếp theo đúng thứ tự bạn sẽ gặp chúng.",
+      "en": "The questions worth asking before the first brick, in the order you are likely to meet them."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Trước khi bắt đầu",
+          "en": "Before you begin"
+        },
+        "articles": [
+          "bai-viet/kien-truc-la-gi-va-khi-nao-can-kien-truc-su",
+          "bai-viet/doc-manh-dat-truoc-khi-mua",
+          "bai-viet/mat-do-xay-dung-va-dien-tich-san",
+          "bai-viet/mong-nha-hoi-dat-truoc-khi-chon-mong"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Làm việc với kiến trúc sư",
+          "en": "Working with an architect"
+        },
+        "articles": [
+          "bai-viet/lam-nha-cung-kien-truc-su-tam-chang",
+          "bai-viet/ban-yeu-cau-gui-kien-truc-su",
+          "bai-viet/nha-cho-ca-luc-ve-gia"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Đọc và kiểm tra bản vẽ",
+          "en": "Reading and checking drawings"
+        },
+        "articles": [
+          "bai-viet/ba-ban-ve-ba-cach-nhin-mot-ngoi-nha",
+          "bai-viet/luc-di-tu-mai-xuong-dat",
+          "bai-viet/luoi-cot-va-mo-dun",
+          "bai-viet/dong-di-chuyen-trong-nha"
+        ]
+      }
+    ],
+    "loiVao": {
+      "thuTu": 1,
+      "vi": "Tôi đang chuẩn bị xây nhà.",
+      "en": "I am getting ready to build."
+    }
+  },
+  {
+    "id": "nha-nhiet-doi",
+    "hienO": [
+      "cam-nang"
+    ],
+    "cover": "mai-nha",
+    "title": {
+      "vi": "Thiết kế nhà nhiệt đới",
+      "en": "Designing for the tropics"
+    },
+    "description": {
+      "vi": "Mái, hiên, sân trong và gió: cách nhiều kiến trúc sư giữ nhà mát ở xứ nắng lắm mưa nhiều.",
+      "en": "Roofs, verandas, courtyards and wind: how architects keep houses cool where sun and rain are generous."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Khí hậu và vỏ nhà",
+          "en": "Climate and the envelope"
+        },
+        "articles": [
+          "bai-viet/huong-nha-va-mat-troi",
+          "bai-viet/chong-nong-bang-vo-nha",
+          "bai-viet/nha-mat-khong-chi-nho-may-lanh",
+          "bai-viet/chong-tham-nhung-cho-nuoc-tim-ra-truoc"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Bài học từ nhà cũ",
+          "en": "Lessons from older houses"
+        },
+        "articles": [
+          "bai-viet/nha-co-nam-bo-song-nuoc-va-mai-nha",
+          "bai-viet/wright-nha-lien-voi-dat",
+          "cong-trinh/wallasey-truong-hoc-suoi-bang-nang"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Công trình đáng đọc",
+          "en": "Buildings worth reading"
+        },
+        "articles": [
+          "cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua",
+          "cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi",
+          "cong-trinh/wind-house-woha-ngoi-nha-bat-gio-mua",
+          "cong-trinh/nikken-da-lat-resort-sinh-thai",
+          "cong-trinh/song-kelly-21-man-hat-nhu-buc-tuong-nuoc"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nha-pho-nha-ong",
+    "hienO": [
+      "cam-nang"
+    ],
+    "cover": "cau-thang",
+    "title": {
+      "vi": "Thiết kế nhà phố và nhà ống",
+      "en": "Townhouses and tube houses"
+    },
+    "description": {
+      "vi": "Hẹp ngang, sâu hun hút: lấy sáng, đón gió, đi lại và thoát hiểm trong một lô đất dài.",
+      "en": "Narrow and very deep: daylight, breeze, circulation and escape on a long lot."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Hiểu cái lô đất hẹp",
+          "en": "Understanding the narrow lot"
+        },
+        "articles": [
+          "bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau",
+          "bai-viet/mat-do-xay-dung-va-dien-tich-san",
+          "bai-viet/khong-gian-dem-va-lop-rieng-tu"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Ánh sáng, gió và an toàn",
+          "en": "Light, air and safety"
+        },
+        "articles": [
+          "bai-viet/dac-va-rong-san-troi-gieng-troi",
+          "bai-viet/gio-trong-nha-ong-hep-gieng-gio-hay-cua-doi-dien",
+          "bai-viet/nha-ong-loi-thoat-khi-chay",
+          "bai-viet/cau-thang-trong-nha-bac-cao-bac-rong-tay-vin"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Nhà phố đã xây",
+          "en": "Townhouses as built"
+        },
+        "articles": [
+          "bai-viet/lat-nguoc-nha-lien-ke-jalan-elok",
+          "cong-trinh/ando-nha-sumiyoshi-san-troi-giua-nha",
+          "cong-trinh/dalvey-neil-road-nha-pho-cu-o-kieu-moi",
+          "cong-trinh/heeren-street-malacca-bon-khoi-dac",
+          "cong-trinh/sandalwood-nha-pho-cu-canh-chung-cu-moi",
+          "cong-trinh/liba-my-home-go-vap"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anh-sang-thong-gio",
+    "hienO": [
+      "cam-nang"
+    ],
+    "cover": "gieng-troi",
+    "title": {
+      "vi": "Ánh sáng và thông gió",
+      "en": "Light and ventilation"
+    },
+    "description": {
+      "vi": "Nắng đi đâu, gió vào lối nào, và vì sao sáng nhiều chưa chắc đã dễ chịu.",
+      "en": "Where the sun goes, how air gets in, and why more light is not always better light."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Nguyên lý",
+          "en": "Principles"
+        },
+        "articles": [
+          "bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu",
+          "bai-viet/huong-nha-va-mat-troi",
+          "bai-viet/den-trong-nha-ba-lop-anh-sang",
+          "bai-viet/gio-trong-nha-ong-hep-gieng-gio-hay-cua-doi-dien",
+          "bai-viet/chon-khung-cua-so-nhom-nhua-go-thep",
+          "bai-viet/nam-moc-tren-tuong-chuyen-diem-suong"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Công trình dạy gì về ánh sáng",
+          "en": "What buildings teach about light"
+        },
+        "articles": [
+          "cong-trinh/pantheon-anh-sang-tu-tren",
+          "cong-trinh/kimbell-kahn",
+          "cong-trinh/nha-tho-anh-sang-ando",
+          "cong-trinh/ladyhill-gieng-sang-lam-xuong-bon-tang",
+          "cong-trinh/barragan-mau-va-anh-sang",
+          "nghe-thuat/vermeer-cua-chop-va-anh-sang"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vat-lieu-noi-that",
+    "hienO": [
+      "cam-nang"
+    ],
+    "cover": "noi-that",
+    "title": {
+      "vi": "Vật liệu và nội thất",
+      "en": "Materials and interiors"
+    },
+    "description": {
+      "vi": "Chọn bề mặt, màu, gỗ, đèn và kích thước đồ đạc theo người sẽ dùng chúng.",
+      "en": "Choosing surfaces, color, wood, lamps and furniture sizes around the people who use them."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Vật liệu",
+          "en": "Materials"
+        },
+        "articles": [
+          "bai-viet/be-tong-tho-hay-be-tong-bong",
+          "bai-viet/go-trong-nha-chon-go-va-moi-noi",
+          "bai-viet/chon-mau-cho-nha-hoi-anh-sang-truoc",
+          "cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe",
+          "cong-trinh/souto-de-moura-buc-tuong-da"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Kích thước trong nhà",
+          "en": "Sizes at home"
+        },
+        "articles": [
+          "bai-viet/khong-co-nguoi-trung-binh",
+          "bai-viet/ti-le-co-the-nguoi-trong-nha",
+          "bai-viet/bep-de-nau-bat-dau-tu-cui-cho",
+          "bai-viet/phong-khach-sofa-ban-tra-cho-ngoi-noi-chuyen",
+          "bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong",
+          "bai-viet/phong-an-ban-rong-bao-nhieu-ghe-lui-bao-xa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doc-ban-ve",
+    "hienO": [
+      "cam-nang",
+      "bat-dau"
+    ],
+    "cover": "mat-cat-bao-tang",
+    "title": {
+      "vi": "Đọc bản vẽ kiến trúc",
+      "en": "Reading architectural drawings"
+    },
+    "description": {
+      "vi": "Từ ba bản vẽ cơ bản đến những công trình nên đọc bằng mặt cắt.",
+      "en": "From the three basic drawings to buildings that are best read in section."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Ba bản vẽ và cái lưới",
+          "en": "Three drawings and the grid"
+        },
+        "articles": [
+          "bai-viet/ba-ban-ve-ba-cach-nhin-mot-ngoi-nha",
+          "bai-viet/luoi-cot-va-mo-dun",
+          "bai-viet/nhip-va-ti-le-mat-dung",
+          "bai-viet/luc-di-tu-mai-xuong-dat"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Tập đọc trên công trình thật",
+          "en": "Practice on real buildings"
+        },
+        "articles": [
+          "cong-trinh/kimbell-kahn",
+          "cong-trinh/villa-savoye-con-doc-di-len-mai",
+          "cong-trinh/rietveld-schroder-nha-co-tuong-di-dong",
+          "cong-trinh/mies-barcelona-tuong-tach-roi",
+          "cong-trinh/janda-baik-victoria-park-nha-tren-dat-doc",
+          "cong-trinh/siza-setubal-hai-day-nha-va-hanh-lang-cot"
+        ]
+      }
+    ],
+    "loiVao": {
+      "thuTu": 4,
+      "vi": "Tôi muốn đọc hiểu một công trình.",
+      "en": "I want to read a building."
+    }
+  },
+  {
+    "id": "nhin-tac-pham",
+    "hienO": [
+      "cam-nang",
+      "bat-dau"
+    ],
+    "cover": "bo-cuc",
+    "title": {
+      "vi": "Học cách nhìn một tác phẩm nghệ thuật",
+      "en": "Learning to look at art"
+    },
+    "description": {
+      "vi": "Nhìn chậm hơn: phần nền, ánh sáng, khoảng sân và cách một người xem đi qua tác phẩm.",
+      "en": "Looking more slowly: ground and figure, light, courtyards and the way a viewer moves through a work."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Tập nhìn",
+          "en": "Training the eye"
+        },
+        "articles": [
+          "nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong",
+          "nghe-thuat/dung-sai-va-cai-dep",
+          "nghe-thuat/treo-tranh-do-cao-nhom-tranh-mau-nen",
+          "nghe-thuat/vermeer-cua-chop-va-anh-sang",
+          "nghe-thuat/mau-tuong-tu-venice-den-pessac"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Khu vườn cũng là tác phẩm",
+          "en": "Gardens as works of art"
+        },
+        "articles": [
+          "nghe-thuat/ryoan-ji-ba-cach-doc",
+          "nghe-thuat/shakkei-muon-canh",
+          "nghe-thuat/central-park-buc-tranh-de-di-vao",
+          "nghe-thuat/vuon-phong-canh-anh",
+          "nghe-thuat/nuoc-va-im-lang-san-vuon-andalus"
+        ]
+      }
+    ],
+    "loiVao": {
+      "thuTu": 5,
+      "vi": "Tôi muốn tìm hiểu nghệ thuật.",
+      "en": "I want to understand art."
+    }
+  },
+  {
+    "id": "nha-dang-o",
+    "hienO": [
+      "bat-dau"
+    ],
+    "cover": "noi-that",
+    "title": {
+      "vi": "Cải thiện căn nhà đang ở",
+      "en": "Improving the home you live in"
+    },
+    "description": {
+      "vi": "Những việc làm được mà chưa cần đập tường: mát hơn, yên hơn, sáng đúng chỗ, hết ẩm mốc.",
+      "en": "Things you can do without knocking down walls: cooler, quieter, better lit, less damp."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Mát, khô và yên",
+          "en": "Cool, dry and quiet"
+        },
+        "articles": [
+          "bai-viet/nha-mat-khong-chi-nho-may-lanh",
+          "bai-viet/chong-nong-bang-vo-nha",
+          "bai-viet/nam-moc-tren-tuong-chuyen-diem-suong",
+          "bai-viet/nuoc-vao-nha-bang-loi-nao",
+          "bai-viet/nha-yen-tinh-khe-ho-tuong-va-cua-so"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Sáng, màu và cây",
+          "en": "Light, color and plants"
+        },
+        "articles": [
+          "bai-viet/den-trong-nha-ba-lop-anh-sang",
+          "bai-viet/chon-mau-cho-nha-hoi-anh-sang-truoc",
+          "bai-viet/cua-so-nhin-ra-cay-thien-nhien-trong-nha",
+          "bai-viet/chau-cay-truoc-hien",
+          "nghe-thuat/treo-tranh-do-cao-nhom-tranh-mau-nen"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Đồ đạc và cách ở",
+          "en": "Furniture and ways of living"
+        },
+        "articles": [
+          "bai-viet/phong-khach-sofa-ban-tra-cho-ngoi-noi-chuyen",
+          "bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong",
+          "bai-viet/bep-de-nau-bat-dau-tu-cui-cho",
+          "bai-viet/phong-doi-vai-nha-linh-hoat"
+        ]
+      }
+    ],
+    "loiVao": {
+      "thuTu": 2,
+      "vi": "Tôi muốn cải thiện căn nhà đang ở.",
+      "en": "I want to improve the home I live in."
+    }
+  },
+  {
+    "id": "hoc-kien-truc",
+    "hienO": [
+      "bat-dau"
+    ],
+    "cover": "cua-so",
+    "title": {
+      "vi": "Học kiến trúc",
+      "en": "Studying architecture"
+    },
+    "description": {
+      "vi": "Những ý tưởng và công trình mà người học kiến trúc sẽ gặp đi gặp lại.",
+      "en": "Ideas and buildings a student of architecture keeps running into."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Ý tưởng",
+          "en": "Ideas"
+        },
+        "articles": [
+          "bai-viet/venturi-ca-hai-va",
+          "bai-viet/con-vit-va-nha-che-co-bien-hieu",
+          "bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi",
+          "bai-viet/loos-ngoi-nha-khong-trang-tri",
+          "bai-viet/bauhaus-khong-co-phong-cach-bauhaus",
+          "bai-viet/koolhaas-do-lon",
+          "bai-viet/zumthor-khong-khi-cua-mot-can-phong",
+          "bai-viet/oku-chieu-sau-thay-cho-trung-tam"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Công trình",
+          "en": "Buildings"
+        },
+        "articles": [
+          "cong-trinh/pantheon-anh-sang-tu-tren",
+          "cong-trinh/brunelleschi-mai-vom-khong-can-gian-giao",
+          "cong-trinh/gaudi-mo-hinh-day-xich",
+          "cong-trinh/paxton-cung-thuy-tinh-ban-phac-giay-tham",
+          "cong-trinh/salk-kahn-san-huong-len-troi",
+          "cong-trinh/neue-nationalgalerie-mies",
+          "cong-trinh/scarpa-castelvecchio-cai-moi-canh-cai-cu",
+          "cong-trinh/mahaweli-nguyen-tac-va-bai-hoc-su-dung"
+        ]
+      }
+    ],
+    "loiVao": {
+      "thuTu": 3,
+      "vi": "Tôi muốn học kiến trúc.",
+      "en": "I want to study architecture."
+    }
+  },
+  {
+    "id": "quan-sat-va-ve",
+    "hienO": [
+      "bat-dau"
+    ],
+    "cover": "phac-thao",
+    "title": {
+      "vi": "Học cách quan sát và vẽ",
+      "en": "Learning to observe and draw"
+    },
+    "description": {
+      "vi": "Cầm bút lên để nhìn kỹ hơn, rồi thử đi từ một tấm lưới tới một khu vườn.",
+      "en": "Pick up a pencil to see more closely, then go from a grid to a garden."
+    },
+    "sections": [
+      {
+        "title": {
+          "vi": "Vẽ để thấy",
+          "en": "Draw to see"
+        },
+        "articles": [
+          "nghe-thuat/ve-de-thay",
+          "nghe-thuat/disegno-khi-to-giay-thanh-cho-de-nghi",
+          "nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong",
+          "nghe-thuat/dung-sai-va-cai-dep",
+          "nghe-thuat/ve-san-vuon-tu-mot-tam-luoi",
+          "nghe-thuat/ban-ve-trang-tri-the-ky-18"
+        ]
+      },
+      {
+        "title": {
+          "vi": "Tò mò và sáng tạo",
+          "en": "Curiosity and creativity"
+        },
+        "articles": [
+          "bai-viet/dong-tu-mo-ra-kha-nang",
+          "bai-viet/tre-sang-tao-bat-dau-tu-manh-roi",
+          "bai-viet/truong-mam-non-san-hien-vong-chay",
+          "bai-viet/dung-leu-hay-dot-lua",
+          "bai-viet/nguoi-den-noi-co-nguoi"
+        ]
+      }
+    ],
+    "loiVao": {
+      "thuTu": 6,
+      "vi": "Tôi muốn học cách quan sát và vẽ.",
+      "en": "I want to learn to observe and draw."
+    }
+  }
+]

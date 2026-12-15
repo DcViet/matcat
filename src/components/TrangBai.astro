@@ -6,7 +6,10 @@ import Base from '../layouts/Base.astro';
 import DanhSachBai from './DanhSachBai.astro';
 import BanLuan from './BanLuan.astro';
 import DangKyTin from './DangKyTin.astro';
-import { baiLienQuan, cacThe, coBanDich, duong, duongNgon, ngayThang, slugThe, tatCaBai, timKhu } from '../lib/khu';
+import { baiLienQuan, cacThe, coBanDich, duong, duongNgon, ngayThang, phutDoc, slugThe, tatCaBai, timKhu } from '../lib/khu';
+import { anhBia, duPhong } from '../lib/anh';
+import { cacCamNang } from '../lib/cam-nang';
+import MO_HINH from '../data/mo-hinh.json';
 import { CHU, type Lang } from '../lib/i18n';
 
 interface Props {
@@ -18,10 +21,28 @@ const { bai, lang } = Astro.props;
 const chu = CHU[lang];
 const khu = timKhu(bai.khu);
 const d = bai.data as Record<string, any>;
-const { Content } = await render(bai);
+const { Content, headings } = await render(bai);
+const ma = `${bai.khu}/${bai.slug}`;
+const duongMinh = duongNgon(lang, `/${ma}/`);
+const phut = phutDoc(bai);
 
-// Ba bài liên quan nhất (theo chủ đề, người thực hiện), cùng ngôn ngữ; liên kết nội bộ cho cả người đọc lẫn công cụ tìm kiếm.
-const docThem = await baiLienQuan(bai, lang, 3);
+// Mục lục: chỉ cho bài đủ dài (từ 3 đề mục lớn).
+const mucLuc = headings.filter((h) => (h.depth === 2 || h.depth === 3) && h.slug !== 'footnote-label');
+const coMucLuc = mucLuc.filter((h) => h.depth === 2).length >= 3;
+
+// Cẩm nang chứa bài này và bài kế tiếp trong đó.
+const trongCamNang = (await cacCamNang(lang))
+  .map((c) => {
+    const i = c.cacDuong.indexOf(duongMinh);
+    return i < 0 ? undefined : { c, tiep: c.bai[i + 1] };
+  })
+  .filter((x) => x !== undefined);
+const tiep = trongCamNang.find((x) => x.tiep)?.tiep;
+
+// Ba bài liên quan nhất, bỏ bài đã gợi ý là "bài tiếp theo".
+const docThem = (await baiLienQuan(bai, lang, 4)).filter((b) => !(tiep && b.khu === tiep.khu && b.slug === tiep.slug)).slice(0, 3);
+
+const moHinh = MO_HINH.filter((m) => m.articles.includes(ma));
 
 // Thẻ nào có trang chủ đề riêng thì hiện thành liên kết.
 const theCoTrang = new Set((await cacThe(lang)).map((t) => t.slug));
@@ -29,13 +50,9 @@ const duongChuDe = (t: string) => duongNgon(lang, `/${lang === 'en' ? 'topics' :
 
 // Trang tương ứng ở ngôn ngữ kia, nếu có.
 const langKia: Lang = lang === 'vi' ? 'en' : 'vi';
-const kia = (await coBanDich(bai.khu, bai.slug, langKia))
-  ? lang === 'vi'
-    ? `/en/${bai.khu}/${bai.slug}/`
-    : `/${bai.khu}/${bai.slug}/`
-  : null;
+const kia = (await coBanDich(bai.khu, bai.slug, langKia)) ? (lang === 'vi' ? `/en/${ma}/` : `/${ma}/`) : null;
 
-// Kích thước ảnh bìa, để trình duyệt giữ chỗ trước khi ảnh tải xong (giảm xô lệch bố cục).
+// Kích thước ảnh bìa: giữ chỗ trước khi tải và chọn bố cục ngang hay đứng.
 let kichThuoc: { width?: number; height?: number } = {};
 if (typeof d.cover === 'string' && d.cover.startsWith('/')) {
   try {
@@ -45,11 +62,14 @@ if (typeof d.cover === 'string' && d.cover.startsWith('/')) {
     // không đọc được thì bỏ qua, ảnh vẫn hiện bình thường
   }
 }
+const dung = Boolean(kichThuoc.width && kichThuoc.height && kichThuoc.height > kichThuoc.width * 1.05);
+const bia = d.cover ? anhBia(d.cover) : undefined;
 
-// Dữ liệu có cấu trúc cho công cụ tìm kiếm: bài viết và đường dẫn điều hướng.
 const goc = Astro.site!.href.replace(/\/$/, '');
 const diaChiBai = new URL(Astro.url.pathname, Astro.site).href;
 const ngayDang = d.date.toISOString().slice(0, 10);
+const ngaySua = d.updated ? d.updated.toISOString().slice(0, 10) : ngayDang;
+const trangTacGia = duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/');
 const schema = [
   {
     '@context': 'https://schema.org',
@@ -57,7 +77,7 @@ const schema = [
     headline: d.title,
     description: d.description,
     datePublished: ngayDang,
-    dateModified: ngayDang,
+    dateModified: ngaySua,
     inLanguage: lang,
     articleSection: khu.ten[lang],
     keywords: d.tags.join(', '),
@@ -67,7 +87,7 @@ const schema = [
       name: 'The Fool',
       jobTitle: lang === 'en' ? 'Architect' : 'Kiến trúc sư',
       description: chu.tacGiaDong,
-      url: goc + duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/'),
+      url: goc + trangTacGia,
     },
     publisher: { '@type': 'Organization', name: 'Mặt Cắt', url: goc + duongNgon(lang, '/') },
     mainEntityOfPage: { '@type': 'WebPage', '@id': diaChiBai },
@@ -91,6 +111,7 @@ const thongSo = [
   [chu.chatLieu, d.medium],
   [chu.nam, d.year],
 ].filter(([, giaTri]) => giaTri);
+const thongTinBai = JSON.stringify({ u: duongMinh, t: d.title, k: khu.ten[lang] });
 ---
 
 <Base
@@ -102,56 +123,77 @@ const thongSo = [
   image={d.cover}
   imageAlt={d.coverAlt}
   ngayDang={ngayDang}
+  ngaySua={ngaySua}
   mucBai={khu.ten[lang]}
   tuKhoa={d.tags}
   schema={schema}
 >
-  <article class={d.cover ? 'bai co-hero' : 'bai'}>
-    {
-      d.cover ? (
-        <header class="bai-hero">
-          <div class="khung-anh">
-            <img class="nen-mo" src={d.cover.startsWith('/') ? duong(d.cover) : d.cover} alt="" aria-hidden="true" loading="lazy" decoding="async" />
-            <img
-              src={d.cover.startsWith('/') ? duong(d.cover) : d.cover}
-              alt={d.coverAlt || d.title}
-              width={kichThuoc.width}
-              height={kichThuoc.height}
-              fetchpriority="high"
-              decoding="async"
-            />
-          </div>
-          <div class="bai-hero-chu">
-            <a class="nhan" href={duongNgon(lang, `/${khu.slug}/`)}>{khu.ten[lang]}</a>
-            <h1>{d.title}</h1>
-            <p class="dan">{d.description}</p>
-          </div>
-          {d.coverCredit && <p class="bai-hero-anh">{chu.anh} {d.coverCredit}</p>}
-        </header>
-      ) : (
-        <header class="bai-dau">
-          <a class="nhan" href={duongNgon(lang, `/${khu.slug}/`)}>{khu.ten[lang]}</a>
-          <h1>{d.title}</h1>
-          <p class="dan">{d.description}</p>
-        </header>
-      )
-    }
+  <div class="tien-do-doc" aria-hidden="true"><span></span></div>
 
-    <aside class="bai-phu" aria-label={chu.thongTin}>
-      <dl class="thong-so">
-        <dt>{chu.nguoiViet}</dt>
-        <dd><a rel="author" href={duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/')}>{chu.tacGiaDong}</a></dd>
-        <dt>{chu.ngayDang}</dt>
-        <dd><time datetime={d.date.toISOString()}>{ngayThang(d.date, lang)}</time></dd>
-        {
-          thongSo.map(([ten, giaTri]) => (
-            <>
-              <dt>{ten}</dt>
-              <dd>{giaTri}</dd>
-            </>
-          ))
-        }
-      </dl>
+  <article class:list={['bai2', { 'bia-dung': dung }]} data-bai={thongTinBai} data-nhan={JSON.stringify({ daLuu: chu.daLuu, luu: chu.luu, doc: chu.docTiepCho(-1), phongTo: chu.phongTo })}>
+    <header class="bai2-dau">
+      <nav class="vun" aria-label={chu.duongDan}>
+        <ol>
+          <li><a href={duongNgon(lang, '/')}>Mặt Cắt</a></li>
+          <li><a href={duongNgon(lang, `/${khu.slug}/`)}>{khu.ten[lang]}</a></li>
+        </ol>
+      </nav>
+      <h1>{d.title}</h1>
+      <p class="dan">{d.description}</p>
+      <p class="phu dong-tac-gia">
+        <a rel="author" href={trangTacGia}>{chu.tacGiaDong}</a>
+        <time datetime={ngayDang}>{ngayThang(d.date, lang)}</time>
+        {ngaySua !== ngayDang && <span>{chu.capNhat} <time datetime={ngaySua}>{ngayThang(d.updated, lang)}</time></span>}
+        <span>{chu.phut(phut)}</span>
+      </p>
+    </header>
+
+    <figure class="bai2-bia">
+      {
+        bia ? (
+          <img class="phong-duoc" src={bia.src} srcset={bia.srcset} sizes={bia.srcset ? '(max-width: 1040px) 100vw, 1000px' : undefined} data-goc={duong(d.cover)} alt={d.coverAlt || d.title} width={kichThuoc.width} height={kichThuoc.height} fetchpriority="high" decoding="async" />
+        ) : (
+          <img class="du-phong" src={duong(duPhong(d, bai.khu))} alt="" width="400" height="300" decoding="async" />
+        )
+      }
+      <figcaption>{d.cover ? d.coverCredit && `${chu.anh} ${d.coverCredit}` : chu.hinhMinhHoa}</figcaption>
+    </figure>
+
+    <aside class="bai2-phu" aria-label={chu.thongTin}>
+      {
+        thongSo.length > 0 && (
+          <dl class="thong-so">
+            {thongSo.map(([ten, giaTri]) => (
+              <>
+                <dt>{ten}</dt>
+                <dd>{giaTri}</dd>
+              </>
+            ))}
+          </dl>
+        )
+      }
+      {
+        coMucLuc && (
+          <details class="muc-luc" open>
+            <summary>{chu.mucLuc}</summary>
+            <ol>
+              {mucLuc.map((h) => (
+                <li class={`cap-${h.depth}`}>
+                  <a href={`#${h.slug}`}>{h.text}</a>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )
+      }
+      <div class="cong-cu-doc" role="group" aria-label={chu.congCuDoc} hidden>
+        <button type="button" data-luu aria-pressed="false">{chu.luu}</button>
+        <span class="co-chu" role="group" aria-label={chu.coChu}>
+          <button type="button" data-co="-1" aria-label={chu.chuNho} title={chu.chuNho}>A−</button>
+          <button type="button" data-co="1" aria-label={chu.chuTo} title={chu.chuTo}>A+</button>
+        </span>
+        <button type="button" data-dem aria-pressed="false">{chu.banDem}</button>
+      </div>
       {
         d.tags.length > 0 && (
           <ul class="tu-khoa" aria-label={chu.tuKhoa}>
@@ -164,13 +206,49 @@ const thongSo = [
     </aside>
 
     <div class="than-bai">
+      <p class="doc-tiep-cho" hidden>
+        <span></span>
+        <button type="button" data-doc-tiep>{chu.docTiepNut}</button>
+        <button type="button" data-bo-qua>{chu.boQuaNut}</button>
+      </p>
       <Content />
+      {
+        moHinh.map((m) => (
+          <p class="moi-thu">
+            <span class="nhan">{chu.thuMoHinh}</span>
+            <a href={m.page ? duong(m.page[lang]) : duong(m.file!) + (lang === 'en' ? '?lang=en' : '')}>{m.title[lang]} →</a>
+            <span>{m.description[lang]}</span>
+          </p>
+        ))
+      }
     </div>
   </article>
 
-  <BanLuan lang={lang} tieuDe={d.title} diaChi={diaChiBai} />
+  <div class="cuoi-bai">
+    <BanLuan lang={lang} tieuDe={d.title} diaChi={diaChiBai} phan="chia-se" />
 
-  <DangKyTin lang={lang} />
+    {
+      trongCamNang.length > 0 && (
+        <aside class="tiep-cam-nang">
+          {tiep && (
+            <p class="tiep">
+              <span class="nhan">{chu.tiepTrongCamNang}</span>
+              <a href={duongNgon(lang, `/${tiep.khu}/${tiep.slug}/`)}>{tiep.data.title} →</a>
+            </p>
+          )}
+          <p class="thuoc">
+            {chu.trongCamNang}:{' '}
+            {trongCamNang.map((x, i) => (
+              <>
+                {i > 0 && ', '}
+                <a href={x.c.duong}>{x.c.ten}</a>
+              </>
+            ))}
+          </p>
+        </aside>
+      )
+    }
+  </div>
 
   {
     docThem.length > 0 && (
@@ -182,29 +260,17 @@ const thongSo = [
       </aside>
     )
   }
+
+  <BanLuan lang={lang} tieuDe={d.title} diaChi={diaChiBai} phan="ban-luan" />
+
+  <DangKyTin lang={lang} />
+
+  <dialog class="xem-hinh" aria-label={chu.phongTo}>
+    <form method="dialog"><button type="submit">{chu.dong}</button></form>
+    <img alt="" />
+  </dialog>
 </Base>
 
 <script>
-  // Sơ đồ trong bài hiện dần từ trái sang phải khi cuộn tới, như nét bút kéo qua mặt cắt.
-  // Không có JavaScript, hoặc người đọc chọn giảm chuyển động: sơ đồ hiện nguyên.
-  const giam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const hinh = document.querySelectorAll<HTMLImageElement>('.than-bai img[src$=".svg"]');
-  if (!giam && 'IntersectionObserver' in window && hinh.length > 0) {
-    const theoDoi = new IntersectionObserver(
-      (cacMuc) => {
-        for (const m of cacMuc) {
-          if (m.isIntersecting) {
-            (m.target as HTMLElement).querySelector('img')?.classList.add('da-hien');
-            theoDoi.unobserve(m.target);
-          }
-        }
-      },
-      { threshold: 0.35 },
-    );
-    hinh.forEach((h) => {
-      h.classList.add('ve-net');
-      // Quan sát khung chứa, vì chính ảnh đang bị cắt về 0 nên trình duyệt coi là chưa vào màn hình.
-      theoDoi.observe(h.parentElement ?? h);
-    });
-  }
+  import '../scripts/doc-bai';
 </script>

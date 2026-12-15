@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const chu = CHU[lang];
+const muc = [
+  ['luu', chu.tvDaLuu],
+  ['do', chu.tvDangDo],
+  ['gan', chu.tvGanDay],
+  ['theo', chu.tvTheoDoi],
+];
+---
+
+<Base lang={lang} title={chu.thuVien} description={chu.tvMoTa} noindex>
+  <section class="mo-dau">
+    <h1>{chu.thuVien}</h1>
+    <p>{chu.tvMoTa}</p>
+  </section>
+  <p class="ghi-may">{chu.tvLuuY}</p>
+  <noscript><p class="trong">{chu.canJs}</p></noscript>
+  <div class="tv" data-trong={chu.tvTrong} data-hoi={chu.tvXoaHoi} data-da-xoa={chu.tvDaXoa}>
+    {
+      muc.map(([ma, ten]) => (
+        <section>
+          <div class="de-muc-khu">
+            <h2>{ten}</h2>
+          </div>
+          <ul class="tv-ds" data-muc={ma} />
+        </section>
+      ))
+    }
+    <p><button class="nut-vien" type="button" data-xoa>{chu.tvXoa}</button> <span role="status" data-bao /></p>
+  </div>
+</Base>
+
+<script>
+  import { docKho, xoaKho, XONG } from '../scripts/ca-nhan';
+
+  const tv = document.querySelector<HTMLElement>('.tv')!;
+  const ve = () => {
+    const k = docKho();
+    const moi = <T extends { luc: number }>(o: Record<string, T>) => Object.values(o).sort((a, b) => b.luc - a.luc);
+    const doc = moi(k.doc);
+    const ds: Record<string, { t: string; u: string; phu: string }[]> = {
+      luu: moi(k.luu).map((m) => ({ t: m.t, u: m.u, phu: m.k })),
+      do: doc.filter((m) => (m.pt ?? 0) > 5 && (m.pt ?? 0) < XONG).map((m) => ({ t: m.t, u: m.u, phu: `${m.k} · ${m.pt}%` })),
+      gan: doc.slice(0, 12).map((m) => ({ t: m.t, u: m.u, phu: m.k })),
+      theo: moi(k.theo).map((c) => ({ t: c.ten, u: c.u, phu: `${c.bai.filter((u) => (k.doc[u]?.pt ?? 0) >= XONG).length}/${c.bai.length}` })),
+    };
+    tv.querySelectorAll<HTMLElement>('[data-muc]').forEach((ul) => {
+      ul.replaceChildren();
+      const muc = ds[ul.dataset.muc!] ?? [];
+      // Dữ liệu từ bộ nhớ trình duyệt: chỉ đưa vào trang dưới dạng chữ, liên kết chỉ nhận đường dẫn trong trang.
+      for (const m of muc) {
+        if (!m.u?.startsWith('/') || m.u.startsWith('//')) continue;
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = m.u;
+        a.textContent = m.t;
+        const s = document.createElement('span');
+        s.textContent = m.phu;
+        li.append(a, s);
+        ul.append(li);
+      }
+      if (!ul.children.length) {
+        const li = document.createElement('li');
+        li.className = 'trong';
+        li.textContent = tv.dataset.trong!;
+        ul.append(li);
+      }
+    });
+  };
+  ve();
+  tv.querySelector('[data-xoa]')!.addEventListener('click', () => {
+    if (!window.confirm(tv.dataset.hoi)) return;
+    xoaKho();
+    ve();
+    tv.querySelector('[data-bao]')!.textContent = tv.dataset.daXoa!;
+  });
+</script>

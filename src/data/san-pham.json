@@ -1,0 +1,4 @@
+{
+  "_ghiChu": "Sản phẩm số (ebook, checklist, mẫu...). Chỉ hiện khi tinhNang.sanPham = true trong src/cauhinh-site.json VÀ status = 'published'. Không điền giá hay đánh giá giả.",
+  "products": []
+}

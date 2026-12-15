@@ -8,6 +8,7 @@
 // Suy ra từ hình học cycloid: độ vồng = bề rộng / π = 2,23 m, chân vòm ở cao độ 3,86 m.
 // Vẽ theo dáng, chưa có số đo: tấm phản xạ, bề dày máng, tường ngăn, sàn, hộp kỹ thuật, đường đi của tia sáng.
 import type { Lang } from '../lib/i18n';
+import { duongNgon } from '../lib/khu';
 
 interface Props {
   lang?: Lang;
@@ -92,9 +93,41 @@ const tiaTrai = net([GIUA - 0.05, CAO + 1.05], cham(-1), tren(GIUA - 2.1), [0.12
 const tiaPhai = net([GIUA + 0.3, CAO + 1.05], cham(1), tren(GIUA + 2.1), [RONG - 1.5, 0]);
 
 const nguoi = RONG * 0.3; // người cao 1,7 m
+
+// Điểm chú thích: chạm, rê chuột hoặc chuyển bằng phím Tab để đọc giải thích ngắn.
+const giaiThich = {
+  vi: {
+    loi: 'Chạm vào các số trên hình để xem nắng đi thế nào.',
+    xem: 'Đọc bài phân tích Kimbell →',
+    diem: [
+      ['Khe sáng', 'Một khe hẹp chạy ở đỉnh vòm. Nắng chỉ vào qua đây.'],
+      ['Tấm phản xạ', 'Treo ngay dưới khe, chặn nắng gắt không rọi thẳng xuống tranh và hắt ánh sáng ngược lên.'],
+      ['Mặt trong của vòm', 'Đường cong đón ánh sáng hắt lên rồi tỏa xuống phòng cho đều và dịu.'],
+      ['Người xem', 'Người cao 1,7 m đứng ngắm tranh, để bạn ước được căn phòng cao rộng cỡ nào.'],
+    ],
+  },
+  en: {
+    loi: 'Touch the numbers on the drawing to follow the daylight.',
+    xem: 'Read the Kimbell piece →',
+    diem: [
+      ['Skylight slit', 'A narrow opening along the top of the vault. Daylight enters only here.'],
+      ['Reflector', 'Hung just under the slit, it keeps harsh sun off the paintings and sends the light back up.'],
+      ['Underside of the vault', 'The curve catches the bounced light and spreads it softly and evenly into the room.'],
+      ['Visitor', 'A 1.7 m person looking at a painting, so you can judge the size of the room.'],
+    ],
+  },
+}[lang];
+const viTri: [number, number, string][] = [
+  [GIUA + 0.75, CAO + 0.55, 'khe'],
+  [GIUA + 1.25, CAO - 1.0, 'tam'],
+  [1.05, hT(tTai(1.05)) - 0.34, 'vom'],
+  [nguoi + 0.6, 1.0, 'nguoi'],
+];
+const baiKimbell = duongNgon(lang, '/cong-trinh/kimbell-kahn/');
 ---
 
-<svg class="hinh-mat-cat" viewBox="0 0 420 310" role="img" aria-label={nhan.aria}>
+<figure class="khung-mat-cat">
+<svg class="hinh-mat-cat" viewBox="0 0 420 310" role="group" aria-label={nhan.aria}>
   <!-- Phần bị cắt qua: hai nửa vỏ vòm, gờ khe sáng, máng bằng hai bên, tường ngăn, sàn -->
   <g class="cat-qua">
     <path d={voTrai} />
@@ -159,4 +192,44 @@ const nguoi = RONG * 0.3; // người cao 1,7 m
     <line x1="12" y1="298" x2="176" y2="298" />
     <text x="12" y="292">{nhan.ten}</text>
   </g>
+
+  <g class="diem-chu-thich">
+    {
+      viTri.map(([u, h, ma], i) => (
+        <g class="diem" role="button" tabindex="0" aria-label={giaiThich.diem[i][0]} data-ten={giaiThich.diem[i][0]} data-loi={giaiThich.diem[i][1]} data-ma={ma}>
+          <circle class="vung" cx={X(u)} cy={Y(h)} r="15" />
+          <circle class="nut" cx={X(u)} cy={Y(h)} r="7.5" />
+          <text x={X(u)} y={Y(h) + 3} text-anchor="middle">{i + 1}</text>
+        </g>
+      ))
+    }
+  </g>
 </svg>
+<figcaption aria-live="polite">
+  <span data-chu-thich>{giaiThich.loi}</span>
+  <a href={baiKimbell}>{giaiThich.xem}</a>
+</figcaption>
+</figure>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.khung-mat-cat').forEach((khung) => {
+    const chu = khung.querySelector<HTMLElement>('[data-chu-thich]')!;
+    const svg = khung.querySelector('svg')!;
+    const chon = (d: SVGGElement) => {
+      chu.innerHTML = '';
+      const b = document.createElement('strong');
+      b.textContent = d.dataset.ten ?? '';
+      chu.append(b, ' ', d.dataset.loi ?? '');
+      svg.dataset.dang = d.dataset.ma;
+    };
+    khung.querySelectorAll<SVGGElement>('.diem').forEach((d) => {
+      for (const sk of ['pointerenter', 'focus', 'click']) d.addEventListener(sk, () => chon(d));
+      d.addEventListener('keydown', (e) => {
+        if ((e as KeyboardEvent).key === 'Enter' || (e as KeyboardEvent).key === ' ') {
+          e.preventDefault();
+          chon(d);
+        }
+      });
+    });
+  });
+</script>

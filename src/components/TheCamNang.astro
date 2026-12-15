@@ -1,0 +1,39 @@
+---
+import { duong } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+import type { cacCamNang } from '../lib/cam-nang';
+
+interface Props {
+  camNang: Awaited<ReturnType<typeof cacCamNang>>[number];
+  lang: Lang;
+}
+
+const { camNang: c, lang } = Astro.props;
+const chu = CHU[lang];
+---
+
+<li class="the-bai the-cam-nang" data-cac-bai={JSON.stringify(c.cacDuong)} data-mau={chu.camNangTienDo(-1, c.bai.length)}>
+  <img src={duong(c.hinh)} alt="" width="400" height="300" loading="lazy" decoding="async" />
+  <h3><a class="phu-kin" href={c.duong}>{c.ten}</a></h3>
+  <p>{c.moTa}</p>
+  <p class="phu">
+    <span>{chu.soBaiChon(c.bai.length)}</span>
+    <span>{chu.tongPhut(c.phut)}</span>
+  </p>
+  <p class="tien-do" hidden><span class="thanh"><span></span></span><span class="so-da-doc"></span></p>
+</li>
+
+<script>
+  import { docKho, XONG } from '../scripts/ca-nhan';
+  // Tiến độ đọc lấy từ dữ liệu trên máy người đọc; chưa đọc bài nào thì không hiện.
+  const doc = docKho().doc;
+  document.querySelectorAll<HTMLElement>('.the-cam-nang').forEach((li) => {
+    const ds: string[] = JSON.parse(li.dataset.cacBai || '[]');
+    const x = ds.filter((u) => (doc[u]?.pt ?? 0) >= XONG).length;
+    if (!x) return;
+    const p = li.querySelector<HTMLElement>('.tien-do')!;
+    p.hidden = false;
+    p.querySelector<HTMLElement>('.thanh span')!.style.width = `${Math.round((x / ds.length) * 100)}%`;
+    p.querySelector('.so-da-doc')!.textContent = (li.dataset.mau ?? '').replace('-1', String(x));
+  });
+</script>

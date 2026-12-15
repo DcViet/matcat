@@ -8,6 +8,8 @@ const chung = z.object({
   // Câu trọn vẹn (tối đa ~155 ký tự) dành cho thẻ meta description; bỏ trống thì lấy các câu đầu của description.
   metaDescription: z.string().optional(),
   date: z.coerce.date(),
+  // Ngày sửa nội dung đáng kể (tùy chọn): hiện ở đầu bài và ghi vào dữ liệu có cấu trúc.
+  updated: z.coerce.date().optional(),
   draft: z.boolean().default(false),
   // Bản tiếng Anh nằm cạnh bản tiếng Việt, tên tệp có tiền tố `en-` (en-kimbell-kahn.md).
   lang: z.enum(['vi', 'en']).default('vi'),

@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import '../styles/v2.css';
 import { GOC, KHU, duong, duongNgon, moTaMeta } from '../lib/khu';
 import SITE from '../cauhinh-site.json';
 import { CHU, type Lang } from '../lib/i18n';
@@ -19,6 +20,7 @@ interface Props {
   imageAlt?: string;
   // Bài viết: ngày đăng (YYYY-MM-DD), mục và từ khóa, dùng cho thẻ article.
   ngayDang?: string;
+  ngaySua?: string;
   mucBai?: string;
   tuKhoa?: string[];
   // Dữ liệu có cấu trúc (JSON-LD) của riêng trang.
@@ -29,7 +31,7 @@ interface Props {
 }
 
 const TEN_TRANG = 'Mặt Cắt';
-const { title, lang = 'vi', metaRieng, kia, image, imageAlt, ngayDang, mucBai, tuKhoa = [], schema = [], noindex = false, fontThem = false } = Astro.props;
+const { title, lang = 'vi', metaRieng, kia, image, imageAlt, ngayDang, ngaySua, mucBai, tuKhoa = [], schema = [], noindex = false, fontThem = false } = Astro.props;
 const chu = CHU[lang];
 const description = Astro.props.description ?? chu.moTaMacDinh;
 
@@ -58,16 +60,30 @@ const diaChi = new URL(Astro.url.pathname, Astro.site).href;
 
 // Trang tương ứng ở ngôn ngữ kia.
 const langKia: Lang = lang === 'vi' ? 'en' : 'vi';
+const khamPha: [string, string][] = [
+  [chu.batDau, '/#bat-dau'],
+  [chu.camNang, lang === 'en' ? '/guides/' : '/cam-nang/'],
+  [chu.phongThiNghiem, lang === 'en' ? '/lab/' : '/phong-thi-nghiem/'],
+  [chu.chuDeTatCa, lang === 'en' ? '/topics/' : '/chu-de/'],
+  [chu.tuyenChon, '/#tuyen-chon'],
+  [chu.thuVien, lang === 'en' ? '/library/' : '/thu-vien/'],
+];
 const cap = [
   ['/gioi-thieu/', '/about/'],
+  ['/cam-nang/', '/guides/'],
+  ['/phong-thi-nghiem/cua-so-goc-nhin/', '/lab/window-view/'],
+  ['/phong-thi-nghiem/', '/lab/'],
+  ['/thu-vien/', '/library/'],
+  ['/tim-kiem/', '/search/'],
+  ['/chu-de/', '/topics/'],
 ] as const;
 function suyRa(): string {
   if (lang === 'vi') {
     const m = cap.find(([vi]) => phan.startsWith(vi));
-    return m ? `/en${m[1]}` : `/en${phan}`;
+    return m ? `/en${phan.replace(m[0], m[1])}` : `/en${phan}`;
   }
   const m = cap.find(([, en]) => phan.startsWith(en));
-  return m ? m[0] : phan;
+  return m ? phan.replace(m[1], m[0]) : phan;
 }
 const duongKia = kia === null ? (langKia === 'en' ? '/en/' : '/') : kia ?? suyRa();
 const diaChiKia = new URL(duong(duongKia), Astro.site).href;
@@ -80,6 +96,14 @@ const coBanKia = kia !== null;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      // Áp chế độ đọc ban đêm và cỡ chữ đã chọn trước khi trang vẽ, để không bị nháy.
+      try {
+        var t = JSON.parse(localStorage.getItem('matcat:tuy') || '{}');
+        if (t.dem) document.documentElement.dataset.dem = '1';
+        if (t.co) document.documentElement.style.setProperty('--co-doc', t.co);
+      } catch (e) {}
+    </script>
     <title>{tieuDe}</title>
     <meta name="description" content={moTaTrang} />
     {SITE.xacMinh.google && <meta name="google-site-verification" content={SITE.xacMinh.google} />}
@@ -102,7 +126,7 @@ const coBanKia = kia !== null;
       laTrangBai && (
         <>
           <meta property="article:published_time" content={ngayDang} />
-          <meta property="article:modified_time" content={ngayDang} />
+          <meta property="article:modified_time" content={ngaySua ?? ngayDang} />
           {mucBai && <meta property="article:section" content={mucBai} />}
           {tuKhoa.map((t) => (
             <meta property="article:tag" content={t} />
@@ -115,7 +139,7 @@ const coBanKia = kia !== null;
     <meta name="twitter:description" content={moTaXaHoi} />
     <meta name="twitter:image" content={anhXaHoi} />
     <meta name="twitter:image:alt" content={moTaAnh} />
-    <link rel="canonical" href={diaChi} />
+    {!phan.startsWith('/404') && <link rel="canonical" href={diaChi} />}
     <link rel="alternate" type="application/rss+xml" title={`${TEN_TRANG} (${lang.toUpperCase()})`} href={duongNgon(lang, '/rss.xml')} />
     {
       coBanKia && (
@@ -145,6 +169,7 @@ const coBanKia = kia !== null;
     }
   </head>
   <body>
+    <a class="bo-qua" href="#noi-dung">{chu.boQua}</a>
     <header class="dau-trang">
       <div class="khung">
         <a class="ten-trang" href={duongNgon(lang, '/')}>
@@ -167,6 +192,18 @@ const coBanKia = kia !== null;
               </a>
             )
           }
+          <details class="kham-pha">
+            <summary>{chu.khamPha}</summary>
+            <ul>
+              {khamPha.map(([ten, duongDi]) => (
+                <li>
+                  <a href={duongNgon(lang, duongDi)} aria-current={phan === duongDi ? 'page' : undefined}>
+                    {ten}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
           <a
             href={duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/')}
             aria-current={phan.startsWith('/gioi-thieu') || phan.startsWith('/about') ? 'page' : undefined}
@@ -198,7 +235,7 @@ const coBanKia = kia !== null;
       </div>
     </header>
 
-    <main class="khung">
+    <main class="khung" id="noi-dung">
       <slot />
     </main>
 
@@ -210,6 +247,8 @@ const coBanKia = kia !== null;
             <a href={duongNgon(lang, '/rss.xml')} rel="alternate" type="application/rss+xml">RSS</a>
             <span aria-hidden="true">·</span>
             <a href={duongNgon(lang, lang === 'en' ? '/topics/' : '/chu-de/')}>{chu.chuDe}</a>
+            <span aria-hidden="true">·</span>
+            <a href={duongNgon(lang, lang === 'en' ? '/library/' : '/thu-vien/')}>{chu.thuVien}</a>
             <span aria-hidden="true">·</span>
             <a href={`mailto:${SITE.email}`}>{chu.lienHe}: {SITE.email}</a>
           </p>
@@ -228,5 +267,8 @@ const coBanKia = kia !== null;
         }
       </div>
     </footer>
+    <script>
+      import '../scripts/chung';
+    </script>
   </body>
 </html>

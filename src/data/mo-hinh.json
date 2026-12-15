@@ -1,0 +1,198 @@
+[
+  {
+    "id": "cua-so-goc-nhin",
+    "page": {
+      "vi": "/phong-thi-nghiem/cua-so-goc-nhin/",
+      "en": "/en/lab/window-view/"
+    },
+    "title": {
+      "vi": "Cửa sổ và góc nhìn",
+      "en": "Window and view"
+    },
+    "description": {
+      "vi": "Đứng gần hay lùi xa cửa, hạ bậu hay nâng cửa: cái cây ngoài kia hiện ra bao nhiêu?",
+      "en": "Step closer or back, lower the sill or raise the head: how much of that tree do you actually see?"
+    },
+    "articles": [
+      "bai-viet/cua-so-nhin-ra-cay-thien-nhien-trong-nha",
+      "bai-viet/chon-khung-cua-so-nhom-nhua-go-thep",
+      "bai-viet/ti-le-co-the-nguoi-trong-nha"
+    ]
+  },
+  {
+    "id": "huong-nha",
+    "file": "/hinh/huong-nha-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Hướng nhà và đường nắng",
+      "en": "Orientation and the sun path"
+    },
+    "description": {
+      "vi": "Đổi giờ và tháng để xem nắng rọi vào mặt nào.",
+      "en": "Change hour and month to see which face the sun reaches."
+    },
+    "articles": [
+      "bai-viet/huong-nha-va-mat-troi"
+    ]
+  },
+  {
+    "id": "dac-rong",
+    "file": "/hinh/dac-rong-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Đặc và rỗng",
+      "en": "Solid and void"
+    },
+    "description": {
+      "vi": "Khoét sân trời hay giếng trời vào nhà ống, xem được gì và mất gì.",
+      "en": "Cut a courtyard or light well into a tube house and see what you gain and lose."
+    },
+    "articles": [
+      "bai-viet/dac-va-rong-san-troi-gieng-troi"
+    ]
+  },
+  {
+    "id": "dong-di-chuyen",
+    "file": "/hinh/dong-di-chuyen-3d.html",
+    "height": 720,
+    "title": {
+      "vi": "Dòng di chuyển",
+      "en": "Circulation"
+    },
+    "description": {
+      "vi": "Hai cách bố trí một mặt bằng, đo bằng mét đường đi.",
+      "en": "Two layouts of one plan, measured in meters walked."
+    },
+    "articles": [
+      "bai-viet/dong-di-chuyen-trong-nha"
+    ]
+  },
+  {
+    "id": "ba-ban-ve",
+    "file": "/hinh/ba-ban-ve-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Mặt bằng, mặt đứng, mặt cắt",
+      "en": "Plan, elevation, section"
+    },
+    "description": {
+      "vi": "Kéo mặt phẳng cắt qua một ngôi nhà hai tầng.",
+      "en": "Drag the cutting plane through a two-story house."
+    },
+    "articles": [
+      "bai-viet/ba-ban-ve-ba-cach-nhin-mot-ngoi-nha"
+    ]
+  },
+  {
+    "id": "khong-gian-dem",
+    "file": "/hinh/khong-gian-dem-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Lớp đệm riêng tư",
+      "en": "Buffer spaces"
+    },
+    "description": {
+      "vi": "Từ lề đường vào phòng ngủ đi qua mấy lớp.",
+      "en": "The layers between the sidewalk and the bedroom."
+    },
+    "articles": [
+      "bai-viet/khong-gian-dem-va-lop-rieng-tu"
+    ]
+  },
+  {
+    "id": "luc-di",
+    "file": "/hinh/luc-di-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Lực đi từ mái xuống đất",
+      "en": "How loads travel"
+    },
+    "description": {
+      "vi": "Theo tải trọng qua dầm, cột, tường.",
+      "en": "Follow the load through beams, columns and walls."
+    },
+    "articles": [
+      "bai-viet/luc-di-tu-mai-xuong-dat"
+    ]
+  },
+  {
+    "id": "luoi-mo-dun",
+    "file": "/hinh/luoi-mo-dun-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Lưới cột và mô-đun",
+      "en": "Grid and module"
+    },
+    "description": {
+      "vi": "Đổi bước lưới, xem phòng co giãn theo.",
+      "en": "Change the grid and watch the rooms follow."
+    },
+    "articles": [
+      "bai-viet/luoi-cot-va-mo-dun"
+    ]
+  },
+  {
+    "id": "mat-do",
+    "file": "/hinh/mat-do-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Mật độ và diện tích sàn",
+      "en": "Coverage and floor area"
+    },
+    "description": {
+      "vi": "Một lô đất xây được bao nhiêu sàn.",
+      "en": "How much floor a lot can carry."
+    },
+    "articles": [
+      "bai-viet/mat-do-xay-dung-va-dien-tich-san"
+    ]
+  },
+  {
+    "id": "nhip-mat-dung",
+    "file": "/hinh/nhip-mat-dung-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Nhịp và tỉ lệ mặt đứng",
+      "en": "Rhythm and proportion"
+    },
+    "description": {
+      "vi": "Đổi số nhịp và chiều cao ô cửa.",
+      "en": "Change the bays and window heights."
+    },
+    "articles": [
+      "bai-viet/nhip-va-ti-le-mat-dung"
+    ]
+  },
+  {
+    "id": "ti-le-nguoi",
+    "file": "/hinh/ti-le-nguoi-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Căn nhà vừa với ai",
+      "en": "Who does the house fit"
+    },
+    "description": {
+      "vi": "Đổi chiều cao người, xem cửa, bếp, thang còn vừa không.",
+      "en": "Change the body height and check doors, counters and stairs."
+    },
+    "articles": [
+      "bai-viet/ti-le-co-the-nguoi-trong-nha"
+    ]
+  },
+  {
+    "id": "pantheon",
+    "file": "/hinh/pantheon-3d.html",
+    "height": 700,
+    "title": {
+      "vi": "Mắt trời của Pantheon",
+      "en": "The oculus of the Pantheon"
+    },
+    "description": {
+      "vi": "Vệt nắng dời đi theo giờ trong ngày.",
+      "en": "The patch of sun moving through the day."
+    },
+    "articles": [
+      "cong-trinh/pantheon-anh-sang-tu-tren"
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+---
+// Không có `id`: danh sách cẩm nang. Có `id`: mục lục một cẩm nang, trình bày như mục lục sách.
+import Base from '../layouts/Base.astro';
+import TheCamNang from './TheCamNang.astro';
+import DangKyTin from './DangKyTin.astro';
+import { cacCamNang } from '../lib/cam-nang';
+import { duong, duongNgon, phutDoc, timKhu } from '../lib/khu';
+import { CHU, type Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+  id?: string;
+}
+
+const { lang, id } = Astro.props;
+const chu = CHU[lang];
+const goc = lang === 'en' ? 'guides' : 'cam-nang';
+const tatCa = await cacCamNang(lang);
+const c = id ? tatCa.find((x) => x.id === id) : undefined;
+let so = 0;
+---
+
+{
+  c ? (
+    <Base lang={lang} title={`${c.ten}: ${chu.camNang.toLowerCase()}`} description={c.moTa}>
+      <article class="cn" data-id={c.id} data-ten={c.ten} data-u={c.duong} data-bai={JSON.stringify(c.cacDuong)} data-mau={chu.camNangTienDo(-1, c.bai.length)} data-theo={chu.theoDoi} data-dang={chu.dangTheoDoi} data-tiep={chu.baiKeTiep} data-da={chu.daDoc}>
+        <header class="cn-dau">
+          <div>
+            <p class="nhan"><a href={duongNgon(lang, `/${goc}/`)}>{chu.camNang}</a></p>
+            <h1>{c.ten}</h1>
+            <p class="dan">{c.moTa}</p>
+            <p class="phu">
+              <span>{chu.soBaiChon(c.bai.length)}</span>
+              <span>{chu.tongPhut(c.phut)}</span>
+              <span class="cn-tien-do" />
+            </p>
+            <p class="cn-nut">
+              <a class="nut-dac" data-tiep-bai href={c.cacDuong[0]}>{chu.batDauDoc}</a>
+              <button class="nut-vien" type="button" data-theo-doi aria-pressed="false" hidden>{chu.theoDoi}</button>
+            </p>
+          </div>
+          <img src={duong(c.hinh)} alt="" width="400" height="300" decoding="async" />
+        </header>
+        <h2 class="cn-muc-luc">{chu.mucLucSach}</h2>
+        {c.sections.map((s) => (
+          <section>
+            <h3>{s.ten}</h3>
+            <ol>
+              {s.bai.map((b) => {
+                const u = duongNgon(lang, `/${b.khu}/${b.slug}/`);
+                so += 1;
+                return (
+                  <li data-u={u}>
+                    <span class="so" aria-hidden="true">{String(so).padStart(2, '0')}</span>
+                    <a href={u}>{b.data.title}</a>
+                    <span class="cham" aria-hidden="true" />
+                    <span class="phu">{timKhu(b.khu).ten[lang]} · {chu.phut(phutDoc(b))}</span>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        ))}
+      </article>
+      <DangKyTin lang={lang} />
+    </Base>
+  ) : (
+    <Base lang={lang} title={chu.camNang} description={chu.camNangMoTa}>
+      <section class="mo-dau">
+        <h1>{chu.camNang}</h1>
+        <p>{chu.camNangMoTa}</p>
+      </section>
+      <ul class="ds-cam-nang">
+        {tatCa.map((x) => <TheCamNang camNang={x} lang={lang} />)}
+      </ul>
+    </Base>
+  )
+}
+
+<script>
+  import { docKho, ghiKho, XONG } from '../scripts/ca-nhan';
+  import { ghiSuKien } from '../scripts/do-luong';
+
+  const cn = document.querySelector<HTMLElement>('.cn');
+  if (cn) {
+    const d = cn.dataset;
+    const ds: string[] = JSON.parse(d.bai || '[]');
+    const doc = docKho().doc;
+    const xong = (u: string) => (doc[u]?.pt ?? 0) >= XONG;
+    const x = ds.filter(xong).length;
+    if (x) cn.querySelector('.cn-tien-do')!.textContent = d.mau!.replace('-1', String(x));
+    cn.querySelectorAll<HTMLElement>('li[data-u]').forEach((li) => {
+      if (xong(li.dataset.u!)) {
+        li.classList.add('da-doc');
+        const s = document.createElement('span');
+        s.className = 'chi-doc';
+        s.textContent = d.da!;
+        li.append(s);
+      }
+    });
+    const tiep = ds.find((u) => !xong(u));
+    const nutTiep = cn.querySelector<HTMLAnchorElement>('[data-tiep-bai]')!;
+    if (tiep && x) {
+      nutTiep.href = tiep;
+      nutTiep.textContent = d.tiep!;
+    }
+    nutTiep.addEventListener('click', () => ghiSuKien('collection_start', { cam_nang: d.id! }));
+
+    const nut = cn.querySelector<HTMLButtonElement>('[data-theo-doi]')!;
+    const ve = () => {
+      const co = Boolean(docKho().theo[d.id!]);
+      nut.textContent = co ? d.dang! : d.theo!;
+      nut.setAttribute('aria-pressed', String(co));
+    };
+    nut.hidden = false;
+    nut.addEventListener('click', () => {
+      const co = Boolean(docKho().theo[d.id!]);
+      ghiKho((k) => {
+        if (co) delete k.theo[d.id!];
+        else k.theo[d.id!] = { ten: d.ten!, u: d.u!, luc: Date.now(), bai: ds };
+      });
+      if (!co) ghiSuKien('collection_start', { cam_nang: d.id! });
+      ve();
+    });
+    ve();
+  }
+</script>

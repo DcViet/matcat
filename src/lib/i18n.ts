@@ -2,6 +2,8 @@
 // tiếng Anh nằm dưới /en/ (/matcat/en/). Nội dung bài nằm trong src/content,
 // bản tiếng Anh của bài có tên tệp bắt đầu bằng `en-`.
 
+import { V2 } from './i18n-v2';
+
 export type Lang = 'vi' | 'en';
 export const NGON_NGU: Lang[] = ['vi', 'en'];
 
@@ -85,6 +87,7 @@ export const CHU = {
     bai: 'bài',
     cacBaiTruoc: 'Các bài trước',
     khongThay: 'Không tìm thấy trang',
+    ...V2.vi,
   },
   en: {
     htmlLang: 'en',
@@ -165,5 +168,6 @@ export const CHU = {
     bai: 'pieces',
     cacBaiTruoc: 'Earlier pieces',
     khongThay: 'Page not found',
+    ...V2.en,
   },
 } as const;

@@ -1,0 +1,9 @@
+{
+  "_ghiChu": "Bài nổi bật ở trang chủ, viết dạng khu/slug. 'chinh' là bài ảnh lớn, 'phu' là 2 hoặc 3 bài phụ. Để trống thì trang tự chọn bài mới nhất có ảnh bìa.",
+  "chinh": "cong-trinh/kimbell-kahn",
+  "phu": [
+    "bai-viet/nha-mat-khong-chi-nho-may-lanh",
+    "cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua",
+    "nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong"
+  ]
+}

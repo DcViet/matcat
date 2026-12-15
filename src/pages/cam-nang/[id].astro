@@ -1,0 +1,10 @@
+---
+import TrangCamNang from '../../components/TrangCamNang.astro';
+import { cacCamNang } from '../../lib/cam-nang';
+
+export async function getStaticPaths() {
+  return (await cacCamNang('vi')).map((c) => ({ params: { id: c.id } }));
+}
+---
+
+<TrangCamNang lang="vi" id={Astro.params.id} />

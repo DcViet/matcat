@@ -1,10 +1,17 @@
 ---
+// Trang chủ. Thứ tự: mở đầu, Bắt đầu từ đây, bài tuyển chọn, mới nhất, cẩm nang, phòng thí nghiệm,
+// từ thư viện, người viết, thư. Bài tuyển chọn chỉnh ở src/data/noi-bat.json.
 import Base from '../layouts/Base.astro';
 import AnhBai from './AnhBai.astro';
 import DanhSachBai from './DanhSachBai.astro';
 import HinhMatCat from './HinhMatCat.astro';
 import DangKyTin from './DangKyTin.astro';
-import { KHU, baiCuaKhu, cacThe, duong as duongAnh, duongNgon, ngayThang, tatCaBai, timKhu } from '../lib/khu';
+import TheCamNang from './TheCamNang.astro';
+import TheMoHinh from './TheMoHinh.astro';
+import NOI_BAT from '../data/noi-bat.json';
+import MO_HINH from '../data/mo-hinh.json';
+import { duong, duongNgon, ngayThang, tatCaBai, timKhu, phutDoc } from '../lib/khu';
+import { cacCamNang } from '../lib/cam-nang';
 import { CHU, type Lang } from '../lib/i18n';
 
 interface Props {
@@ -13,13 +20,27 @@ interface Props {
 
 const { lang } = Astro.props;
 const chu = CHU[lang];
-
-// Bài nổi bật là bài mới nhất có ảnh bìa; chưa bài nào có ảnh thì lấy bài mới nhất.
 const tatCa = await tatCaBai(lang);
-const noiBat = tatCa.slice(0, 6).find((b) => b.data.cover) ?? tatCa[0];
-// Bài mới nhất hiện sẵn, các bài trước nằm trong trang và hiện thêm khi bấm "Xem thêm".
-const conLai = tatCa.filter((b) => b !== noiBat);
-const chuDe = (await cacThe(lang)).slice(0, 14);
+const theoMa = new Map(tatCa.map((b) => [`${b.khu}/${b.slug}`, b]));
+const duongBai = (b: (typeof tatCa)[number]) => duongNgon(lang, `/${b.khu}/${b.slug}/`);
+
+// Bài tuyển chọn theo noi-bat.json; thiếu thì lấy bài mới có ảnh bìa.
+const coAnh = tatCa.filter((b) => b.data.cover);
+const chinh = theoMa.get(NOI_BAT.chinh) ?? coAnh[0] ?? tatCa[0];
+const chon = NOI_BAT.phu.map((m) => theoMa.get(m)).filter((b) => b && b !== chinh) as typeof tatCa;
+const phu = [...chon, ...coAnh.filter((b) => b !== chinh && !chon.includes(b))].slice(0, 3);
+const daHien = new Set([chinh, ...phu]);
+const moiNhat = tatCa.filter((b) => !daHien.has(b));
+
+const camNang = await cacCamNang(lang);
+const loiVao = camNang.filter((c) => c.loiVao).sort((a, b) => a.loiVao!.thuTu - b.loiVao!.thuTu);
+const huongDan = camNang.filter((c) => c.hienO.includes('cam-nang'));
+
+// Từ thư viện: ba bài cũ hơn 12 bài mới nhất, đổi theo ngày dựng trang, không trùng các khu phía trên.
+const cu = moiNhat.slice(12);
+const nhip = Math.floor(Date.now() / 86400000);
+const tuThuVien = cu.length <= 3 ? cu : [0, 1, 2].map((i) => cu[(nhip + i * Math.floor(cu.length / 3)) % cu.length]);
+
 const moTaTrangChu =
   lang === 'vi'
     ? 'Mặt Cắt viết về kiến trúc, nghệ thuật và thiết kế: đọc kỹ từng công trình, tác phẩm và ý tưởng, có sơ đồ và dẫn nguồn, cho người sắp xây nhà.'
@@ -34,11 +55,14 @@ const schema = [
     url: goc + duongNgon(lang, '/'),
     inLanguage: chu.htmlLang,
     description: chu.moTaMacDinh,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: goc + duongNgon(lang, lang === 'en' ? '/search/' : '/tim-kiem/') + '?q={search_term_string}',
+      'query-input': 'required name=search_term_string',
+    },
   },
 ];
-const soBai = Object.fromEntries(
-  await Promise.all(KHU.map(async (k) => [k.slug, (await baiCuaKhu(k.slug, lang)).length] as const)),
-);
+const json = duong(lang === 'en' ? '/en/search.json' : '/tim-kiem.json');
 ---
 
 <Base lang={lang} schema={schema} description={moTaTrangChu}>
@@ -50,95 +74,133 @@ const soBai = Object.fromEntries(
     <HinhMatCat lang={lang} />
   </section>
 
+  <section id="bat-dau" aria-labelledby="bat-dau-td">
+    <div class="de-muc-khu"><h2 id="bat-dau-td">{chu.banMuonGi}</h2></div>
+    <ol class="loi-vao">
+      {
+        loiVao.map((c) => (
+          <li class="the-bai">
+            <span class="so" aria-hidden="true">{String(c.loiVao!.thuTu).padStart(2, '0')}</span>
+            <img src={duong(c.hinh)} alt="" width="400" height="300" loading="lazy" decoding="async" />
+            <div>
+              <h3><a class="phu-kin" href={c.duong}>{c.loiVao!.ten}</a></h3>
+              <p>{c.moTa}</p>
+              <span class="dem">{chu.soBaiChon(c.bai.length)}</span>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
   {
-    noiBat && (
-      <>
-        <div class="de-muc-khu">
-          <h2>{chu.moiNhat}</h2>
-        </div>
-        <article class={noiBat.data.cover ? 'noi-bat-lon the-bai' : 'noi-bat the-bai'}>
-          {
-            noiBat.data.cover ? (
-              <>
-                <div class="khung-anh">
-                  <img class="nen-mo" src={noiBat.data.cover.startsWith('/') ? duongAnh(noiBat.data.cover) : noiBat.data.cover} alt="" aria-hidden="true" decoding="async" />
-                  <img src={noiBat.data.cover.startsWith('/') ? duongAnh(noiBat.data.cover) : noiBat.data.cover} alt={noiBat.data.coverAlt || noiBat.data.title} loading="eager" decoding="async" />
-                </div>
-                <div class="noi-bat-chu">
-                  <p class="phu">
-                    <span class="nhan">{timKhu(noiBat.khu).ten[lang]}</span>
-                    <time datetime={noiBat.data.date.toISOString()}>{ngayThang(noiBat.data.date, lang)}</time>
-                  </p>
-                  <h3>
-                    <a class="phu-kin" href={duongNgon(lang, `/${noiBat.khu}/${noiBat.slug}/`)}>
-                      {noiBat.data.title}
-                    </a>
-                  </h3>
-                  <p>{noiBat.data.description}</p>
-                  <span class="doc-tiep" aria-hidden="true">{chu.docBai}</span>
-                </div>
-              </>
-            ) : (
-              <>
-                <AnhBai bai={noiBat} lang={lang} />
+    chinh && (
+      <section id="tuyen-chon" aria-labelledby="tuyen-chon-td">
+        <div class="de-muc-khu"><h2 id="tuyen-chon-td">{chu.tuyenChon}</h2></div>
+        <div class="tuyen-chon">
+          <article class="tc-chinh the-bai">
+            <AnhBai bai={chinh} sizes="(max-width: 860px) 100vw, 620px" />
+            <p class="phu">
+              <span class="nhan">{timKhu(chinh.khu).ten[lang]}</span>
+              <span>{chu.phut(phutDoc(chinh))}</span>
+            </p>
+            <h3><a class="phu-kin" href={duongBai(chinh)}>{chinh.data.title}</a></h3>
+            <p>{chinh.data.description}</p>
+          </article>
+          <div class="tc-phu">
+            {phu.map((b) => (
+              <article class="the-bai">
+                <AnhBai bai={b} sizes="160px" />
                 <div>
                   <p class="phu">
-                    <span class="nhan">{timKhu(noiBat.khu).ten[lang]}</span>
-                    <time datetime={noiBat.data.date.toISOString()}>{ngayThang(noiBat.data.date, lang)}</time>
+                    <span class="nhan">{timKhu(b.khu).ten[lang]}</span>
+                    <span>{chu.phut(phutDoc(b))}</span>
                   </p>
-                  <h3>
-                    <a class="phu-kin" href={duongNgon(lang, `/${noiBat.khu}/${noiBat.slug}/`)}>
-                      {noiBat.data.title}
-                    </a>
-                  </h3>
-                  <p>{noiBat.data.description}</p>
-                  <span class="doc-tiep" aria-hidden="true">{chu.docBai}</span>
+                  <h3><a class="phu-kin" href={duongBai(b)}>{b.data.title}</a></h3>
+                  <p>{b.data.description}</p>
                 </div>
-              </>
-            )
-          }
-        </article>
-        {conLai.length > 0 && <DanhSachBai bai={conLai} hienKhu lang={lang} banDau={5} moiLan={10} />}
-      </>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
     )
   }
+
+  <section id="moi-nhat" aria-labelledby="moi-nhat-td">
+    <div class="de-muc-khu">
+      <h2 id="moi-nhat-td">{chu.moiNhat}</h2>
+      <a class="de-muc-them" href={duongNgon(lang, lang === 'en' ? '/topics/' : '/chu-de/')}>{chu.chuDeTatCa} →</a>
+    </div>
+    <DanhSachBai bai={moiNhat} hienKhu lang={lang} banDau={5} moiLan={10} />
+  </section>
+
+  <section id="cam-nang" aria-labelledby="cam-nang-td">
+    <div class="de-muc-khu">
+      <h2 id="cam-nang-td">{chu.camNang}</h2>
+      <a class="de-muc-them" href={duongNgon(lang, lang === 'en' ? '/guides/' : '/cam-nang/')}>{chu.tatCaMuc} →</a>
+    </div>
+    <ul class="ds-cam-nang">
+      {huongDan.map((c) => <TheCamNang camNang={c} lang={lang} />)}
+    </ul>
+  </section>
+
+  <section class="khu-lab" aria-labelledby="lab-td">
+    <div class="de-muc-khu">
+      <h2 id="lab-td">{chu.labTen}</h2>
+      <a class="de-muc-them" href={duongNgon(lang, lang === 'en' ? '/lab/' : '/phong-thi-nghiem/')}>{chu.labTatCa} →</a>
+    </div>
+    <p class="loi-dan">{chu.labLoi}</p>
+    <ul class="ds-mo-hinh">
+      {MO_HINH.slice(0, 4).map((m) => <TheMoHinh moHinh={m} lang={lang} />)}
+    </ul>
+  </section>
 
   {
-    chuDe.length > 0 && (
-      <>
-        <div class="de-muc-khu">
-          <h2>{chu.chuDe}</h2>
-        </div>
-        <ul class="the-chu-de" aria-label={chu.chuDe}>
-          {chuDe.map((t) => (
-            <li>
-              <a href={duongNgon(lang, `/${lang === 'en' ? 'topics' : 'chu-de'}/${t.slug}/`)}>
-                {t.ten} <span>{t.bai.length}</span>
-              </a>
+    tuThuVien.length > 0 && (
+      <section aria-labelledby="thu-vien-td">
+        <div class="de-muc-khu"><h2 id="thu-vien-td">{chu.tuThuVien}</h2></div>
+        <p class="loi-dan">{chu.tuThuVienMoTa}</p>
+        <ul class="ds-thu-vien">
+          {tuThuVien.map((b) => (
+            <li class="the-bai">
+              <p class="phu">
+                <span class="nhan">{timKhu(b.khu).ten[lang]}</span>
+                <time datetime={b.data.date.toISOString()}>{ngayThang(b.data.date, lang)}</time>
+              </p>
+              <h3><a class="phu-kin" href={duongBai(b)}>{b.data.title}</a></h3>
             </li>
           ))}
-          <li class="tat-ca">
-            <a href={duongNgon(lang, lang === 'en' ? '/topics/' : '/chu-de/')}>{chu.chuDeTatCa} →</a>
-          </li>
         </ul>
-      </>
+        <p><button class="nut-vien" type="button" data-bat-ky={json} hidden>{chu.docBatKy}</button></p>
+      </section>
     )
   }
 
-  <div class="de-muc-khu">
-    <h2>{chu.baKhu}</h2>
-  </div>
-  <div class="o-khu">
-    {
-      KHU.map((k, i) => (
-        <a href={duongNgon(lang, `/${k.slug}/`)}>
-          <span class="so-khu" aria-hidden="true">0{i + 1}</span>
-          <strong>{k.ten[lang]}</strong>
-          <span>{k.moTa[lang]}</span>
-          <span class="dem-bai">{soBai[k.slug] > 0 ? chu.soBai(soBai[k.slug]) : chu.sapCo}</span>
-        </a>
-      ))
-    }
-  </div>
+  <section class="nguoi-viet" aria-labelledby="nguoi-viet-td">
+    <img src={duong('/the-fool.webp')} alt={chu.altTheFool} width="190" height="260" loading="lazy" decoding="async" />
+    <div>
+      <p class="nhan" id="nguoi-viet-td">{chu.theFoolTen}</p>
+      <p>{chu.theFoolLoi}</p>
+      <p><a href={duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/')}>{chu.theFoolThem} →</a></p>
+    </div>
+  </section>
+
   <DangKyTin lang={lang} />
 </Base>
+
+<script>
+  // Đọc một bài bất kỳ: chọn ngẫu nhiên trong chỉ mục tìm kiếm.
+  const nut = document.querySelector<HTMLButtonElement>('[data-bat-ky]');
+  if (nut) {
+    nut.hidden = false;
+    nut.addEventListener('click', async () => {
+      try {
+        const ds = (await (await fetch(nut.dataset.batKy!)).json()) as { u: string }[];
+        location.href = ds[Math.floor(Math.random() * ds.length)].u;
+      } catch {
+        // mất mạng thì đứng yên
+      }
+    });
+  }
+</script>
