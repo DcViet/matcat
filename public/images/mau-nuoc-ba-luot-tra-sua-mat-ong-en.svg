@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Three passes of watercolor, from thin to thick</text>
+  <rect x="24" y="56" width="220" height="64" fill="#a8a498" fill-opacity="0.25"/>
+  <rect x="24" y="56" width="220" height="196" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="134.0" y="146" text-anchor="middle" font-weight="600" fill="#1c1b19">Pass 1 · Tea</text>
+  <text x="134.0" y="166" text-anchor="middle" font-size="11.5" fill="#5f5b53">thin and clear like tea</text>
+  <text x="134.0" y="194" text-anchor="middle" font-size="11.5" fill="#1c1b19">covers the three big shapes:</text>
+  <text x="134.0" y="211" text-anchor="middle" font-size="11.5" fill="#1c1b19">sky, ground, buildings</text>
+  <path d="M248 154 L266 154 M260 149 L266 154 L260 159" fill="none" stroke="#a8a498" stroke-width="1.5"/>
+  <rect x="270" y="56" width="220" height="64" fill="#5f5b53" fill-opacity="0.55"/>
+  <rect x="270" y="56" width="220" height="196" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="380.0" y="146" text-anchor="middle" font-weight="600" fill="#1c1b19">Pass 2 · Milk</text>
+  <text x="380.0" y="166" text-anchor="middle" font-size="11.5" fill="#5f5b53">more opaque, darker</text>
+  <text x="380.0" y="194" text-anchor="middle" font-size="11.5" fill="#1c1b19">touches only the shadows</text>
+  <text x="380.0" y="211" text-anchor="middle" font-size="11.5" fill="#1c1b19">and the middle tones</text>
+  <path d="M494 154 L512 154 M506 149 L512 154 L506 159" fill="none" stroke="#a8a498" stroke-width="1.5"/>
+  <rect x="516" y="56" width="220" height="64" fill="#b4472e" fill-opacity="0.9"/>
+  <rect x="516" y="56" width="220" height="196" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="626.0" y="146" text-anchor="middle" font-weight="600" fill="#b4472e">Pass 3 · Honey</text>
+  <text x="626.0" y="166" text-anchor="middle" font-size="11.5" fill="#5f5b53">thick, nearly opaque</text>
+  <text x="626.0" y="194" text-anchor="middle" font-size="11.5" fill="#1c1b19">about 2 to 3% of the picture:</text>
+  <text x="626.0" y="211" text-anchor="middle" font-size="11.5" fill="#1c1b19">the deepest shadows</text>
+  <text x="24" y="282" font-size="12" font-weight="600" fill="#5f5b53">Like the three-pass ink sketch:</text>
+  <text x="134.0" y="304" text-anchor="middle" font-size="11.5" fill="#5f5b53">loose pencil to measure</text>
+  <text x="380.0" y="304" text-anchor="middle" font-size="11.5" fill="#5f5b53">confident ink line</text>
+  <text x="626.0" y="304" text-anchor="middle" font-size="11.5" fill="#5f5b53">spot blacks in the darkest places</text>
+  <line x1="24" y1="322" x2="736" y2="322" stroke="#a8a498" stroke-width="0.75"/>
+  <text x="24" y="344" font-size="11.5" fill="#5f5b53">Let the paper dry between passes. Each pass covers less area than the one before.</text>
+  <text x="24" y="361" font-size="11.5" fill="#5f5b53">After Marc Taro Holmes, The Urban Sketcher (2014), pp. 102 to 119.</text>
+</svg>

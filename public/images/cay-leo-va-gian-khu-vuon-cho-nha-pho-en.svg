@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="520" fill="#ffffff"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Section through a rooftop pergola, drawn to scale</text>
+  <!-- Dai bong va dai nang tren san -->
+  <rect x="33.0" y="373.0" width="252.0" height="7" fill="#b4472e" opacity="0.55"/>
+  <rect x="34.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="58.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="82.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="106.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="130.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="154.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="178.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="202.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="226.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="250.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <rect x="274.6" y="373.0" width="8.8" height="7" fill="#5f5b53"/>
+  <!-- Tia nang qua khe -->
+  <line x1="216.2" y1="96.0" x2="101.5" y2="372.0" stroke="#b4472e" stroke-width="1.25" stroke-dasharray="5 4" opacity="0.8"/>
+  <line x1="264.2" y1="96.0" x2="149.5" y2="372.0" stroke="#b4472e" stroke-width="1.25" stroke-dasharray="5 4" opacity="0.8"/>
+  <line x1="384.2" y1="96.0" x2="269.5" y2="372.0" stroke="#b4472e" stroke-width="1.25" stroke-dasharray="5 4" opacity="0.8"/>
+  <text x="390.2" y="100.0" font-size="11.5" fill="#b4472e">sun</text>
+  <!-- San -->
+  <rect x="54.0" y="380.0" width="552.0" height="8" fill="#1c1b19"/>
+  <text x="606.0" y="404.0" text-anchor="end" font-size="11.5" fill="#5f5b53">roof terrace floor</text>
+  <rect x="363.6" y="344.0" width="40.0" height="36.0" fill="none" stroke="#5f5b53" stroke-width="1.25"/>
+  <!-- Cot va dam (nhin dung, mau xam) -->
+  <rect x="150.0" y="172.0" width="12.0" height="208.0" fill="#a8a498"/>
+  <rect x="350.0" y="172.0" width="12.0" height="208.0" fill="#a8a498"/>
+  <rect x="126.0" y="156.0" width="260.0" height="16.0" fill="#a8a498"/>
+  <rect x="130.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="154.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="178.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="202.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="226.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="250.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="274.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="298.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="322.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="346.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <rect x="370.0" y="144.0" width="4.0" height="12.0" fill="#1c1b19"/>
+  <polyline points="356.0 344.0 366.0 336.8 361.4 329.5 348.8 322.3 346.8 315.1 358.2 307.8 366.4 300.6 359.3 293.4 347.4 286.2 348.1 278.9 360.4 271.7 366.3 264.5 357.1 257.2 346.3 250.0 349.7 242.8 362.3 235.5 365.7 228.3 354.9 221.1 345.7 213.8 351.6 206.6 363.9 199.4 364.6 192.2 352.7 184.9 345.6 177.7 353.8 170.5 365.2 163.2 363.1 156.0" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <ellipse cx="355.4" cy="329.5" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(-30 355.4 329.5)"/>
+  <ellipse cx="364.2" cy="307.8" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(30 364.2 307.8)"/>
+  <ellipse cx="341.4" cy="286.2" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(-30 341.4 286.2)"/>
+  <ellipse cx="372.3" cy="264.5" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(30 372.3 264.5)"/>
+  <ellipse cx="343.7" cy="242.8" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(-30 343.7 242.8)"/>
+  <ellipse cx="360.9" cy="221.1" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(30 360.9 221.1)"/>
+  <ellipse cx="357.9" cy="199.4" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(-30 357.9 199.4)"/>
+  <ellipse cx="351.6" cy="177.7" rx="6" ry="3.2" fill="#5f5b53" opacity="0.55" transform="rotate(30 351.6 177.7)"/>
+  <ellipse cx="358.0" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <ellipse cx="340.4" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <ellipse cx="322.8" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <ellipse cx="305.2" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <ellipse cx="287.6" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <ellipse cx="270.0" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <ellipse cx="252.4" cy="140.0" rx="7" ry="3.5" fill="#5f5b53" opacity="0.5"/>
+  <!-- Nguoi 1,7 m -->
+  <g stroke="#1c1b19" stroke-width="1.6" fill="none">
+    <circle cx="234.0" cy="253.6" r="9.6"/>
+    <line x1="234.0" y1="263.2" x2="234.0" y2="312.0"/>
+    <line x1="234.0" y1="312.0" x2="222.0" y2="380.0"/>
+    <line x1="234.0" y1="312.0" x2="246.0" y2="380.0"/>
+    <line x1="234.0" y1="272.0" x2="216.4" y2="308.0"/>
+    <line x1="234.0" y1="272.0" x2="251.6" y2="308.0"/>
+  </g>
+  <!-- Kich thuoc -->
+  <g stroke="#5f5b53" stroke-width="1">
+    <line x1="90.0" y1="380.0" x2="90.0" y2="144.0"/>
+    <line x1="85.0" y1="380.0" x2="95.0" y2="380.0"/>
+    <line x1="85.0" y1="144.0" x2="95.0" y2="144.0"/>
+    <line x1="90.0" y1="144.0" x2="124.0" y2="144.0" stroke-dasharray="2 3"/>
+  </g>
+  <text x="82.0" y="266.0" text-anchor="end" font-size="11.5" fill="#1c1b19">2.5 – 3 m high</text>
+  <g stroke="#5f5b53" stroke-width="1">
+    <line x1="156.0" y1="424.0" x2="356.0" y2="424.0"/>
+    <line x1="156.0" y1="419.0" x2="156.0" y2="429.0"/>
+    <line x1="356.0" y1="419.0" x2="356.0" y2="429.0"/>
+  </g>
+  <text x="256.0" y="442.0" text-anchor="middle" font-size="11.5" fill="#1c1b19">2 – 3 m wide (drawn at 2.5 m)</text>
+  <!-- Nhan -->
+  <line x1="376.0" y1="150.0" x2="420.0" y2="150.0" stroke="#a8a498" stroke-width="1"/>
+  <text x="426.0" y="154.0" font-size="11.5" fill="#5f5b53">slats (cut)</text>
+  <line x1="388.0" y1="182.0" x2="420.0" y2="182.0" stroke="#a8a498" stroke-width="1"/>
+  <text x="426.0" y="186.0" font-size="11.5" fill="#5f5b53">beam on the posts</text>
+  <line x1="384.0" y1="244.0" x2="420.0" y2="244.0" stroke="#a8a498" stroke-width="1"/>
+  <text x="426.0" y="248.0" font-size="11.5" fill="#5f5b53">climber on the post</text>
+  <line x1="364.0" y1="288.0" x2="420.0" y2="288.0" stroke="#a8a498" stroke-width="1"/>
+  <text x="426.0" y="292.0" font-size="11.5" fill="#5f5b53">post: wood, stone, steel</text>
+  <text x="426.0" y="307.0" font-size="11.5" fill="#5f5b53">or reinforced concrete</text>
+  <line x1="405.6" y1="362.0" x2="420.0" y2="362.0" stroke="#a8a498" stroke-width="1"/>
+  <text x="426.0" y="366.0" font-size="11.5" fill="#5f5b53">planter</text>
+  <text x="54.0" y="404.0" font-size="11.5" fill="#b4472e">bands of light and shade</text>
+  <text x="248.0" y="256.0" font-size="10.5" fill="#5f5b53">person</text>
+  <text x="248.0" y="269.0" font-size="10.5" fill="#5f5b53">1.7 m</text>
+  <!-- Thanh ti le -->
+  <rect x="24.0" y="462" width="80.0" height="6" fill="#1c1b19" stroke="#1c1b19" stroke-width="1"/>
+  <rect x="104.0" y="462" width="80.0" height="6" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+  <text x="24.0" y="457" text-anchor="middle" font-size="10.5" fill="#5f5b53">0 m</text>
+  <text x="104.0" y="457" text-anchor="middle" font-size="10.5" fill="#5f5b53">1 m</text>
+  <text x="184.0" y="457" text-anchor="middle" font-size="10.5" fill="#5f5b53">2 m</text>
+  <text x="24" y="492" font-size="10.5" fill="#5f5b53">Drawn to scale (1 m = 80 px). Height and width follow the ranges suggested by Han Tat Ngan,</text>
+  <text x="24" y="507" font-size="10.5" fill="#5f5b53">Landscape Architecture (1999), chapter 3. Slat size, spacing, sun angle, planter and climber are illustrative.</text>
+</svg>

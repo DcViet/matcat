@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Three zones from the street to the bedroom: loud, buffer, quiet</text>
+
+  <!-- Three main zones and the buffer; only the buffer is emphasised -->
+  <rect x="16" y="96" width="164" height="104" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="98" y="122" text-anchor="middle" font-weight="600" fill="#1c1b19">Street and front yard</text>
+  <text x="98" y="146" text-anchor="middle" font-size="11.5" fill="#5f5b53">people and cars pass by</text>
+  <text x="98" y="164" text-anchor="middle" font-size="11.5" fill="#5f5b53">loudest, little control</text>
+
+  <rect x="204" y="96" width="164" height="104" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="286" y="122" text-anchor="middle" font-weight="600" fill="#1c1b19">Shared zone</text>
+  <text x="286" y="146" text-anchor="middle" font-size="11.5" fill="#5f5b53">living, kitchen, dining</text>
+  <text x="286" y="164" text-anchor="middle" font-size="11.5" fill="#5f5b53">moderate noise, by day</text>
+
+  <rect x="392" y="96" width="164" height="104" fill="#ffffff" stroke="#b4472e" stroke-width="2.5"/>
+  <text x="474" y="122" text-anchor="middle" font-weight="600" fill="#1c1b19">Buffer zone</text>
+  <text x="474" y="146" text-anchor="middle" font-size="11.5" fill="#5f5b53">entry, hall, storage</text>
+  <text x="474" y="164" text-anchor="middle" font-size="11.5" fill="#5f5b53">buffers the noise</text>
+
+  <rect x="580" y="96" width="164" height="104" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="662" y="122" text-anchor="middle" font-weight="600" fill="#1c1b19">Quiet zone</text>
+  <text x="662" y="146" text-anchor="middle" font-size="11.5" fill="#5f5b53">bedrooms, study</text>
+  <text x="662" y="164" text-anchor="middle" font-size="11.5" fill="#5f5b53">enclosed, away from road</text>
+
+  <!-- Arrows from outside to inside -->
+  <line x1="182" y1="148" x2="198" y2="148" stroke="#5f5b53" stroke-width="1.25"/>
+  <polygon points="197,144 203,148 197,152" fill="#5f5b53"/>
+  <line x1="370" y1="148" x2="386" y2="148" stroke="#5f5b53" stroke-width="1.25"/>
+  <polygon points="385,144 391,148 385,152" fill="#5f5b53"/>
+  <line x1="558" y1="148" x2="574" y2="148" stroke="#5f5b53" stroke-width="1.25"/>
+  <polygon points="573,144 579,148 573,152" fill="#5f5b53"/>
+
+  <!-- Axis from loud to quiet -->
+  <line x1="16" y1="236" x2="744" y2="236" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="16" y="258" font-size="11.5" fill="#5f5b53">more noise, more traffic</text>
+  <text x="744" y="258" text-anchor="end" font-size="11.5" fill="#5f5b53">quieter, more private</text>
+
+  <text x="16" y="286" font-size="11.5" fill="#5f5b53">Concept diagram, not to scale. The outside-to-inside order is one way to divide a house; any home can differ.</text>
+</svg>

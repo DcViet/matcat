@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Ba lượt màu nước, đi từ loãng tới đặc</text>
+  <rect x="24" y="56" width="220" height="64" fill="#a8a498" fill-opacity="0.25"/>
+  <rect x="24" y="56" width="220" height="196" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="134.0" y="146" text-anchor="middle" font-weight="600" fill="#1c1b19">Lượt 1 · Trà</text>
+  <text x="134.0" y="166" text-anchor="middle" font-size="11.5" fill="#5f5b53">loãng, trong như nước trà</text>
+  <text x="134.0" y="194" text-anchor="middle" font-size="11.5" fill="#1c1b19">phủ ba mảng lớn:</text>
+  <text x="134.0" y="211" text-anchor="middle" font-size="11.5" fill="#1c1b19">trời, đất, khối nhà</text>
+  <path d="M248 154 L266 154 M260 149 L266 154 L260 159" fill="none" stroke="#a8a498" stroke-width="1.5"/>
+  <rect x="270" y="56" width="220" height="64" fill="#5f5b53" fill-opacity="0.55"/>
+  <rect x="270" y="56" width="220" height="196" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="380.0" y="146" text-anchor="middle" font-weight="600" fill="#1c1b19">Lượt 2 · Sữa</text>
+  <text x="380.0" y="166" text-anchor="middle" font-size="11.5" fill="#5f5b53">đục hơn, đậm hơn</text>
+  <text x="380.0" y="194" text-anchor="middle" font-size="11.5" fill="#1c1b19">chỉ chạm vào mảng bóng</text>
+  <text x="380.0" y="211" text-anchor="middle" font-size="11.5" fill="#1c1b19">và tông giữa</text>
+  <path d="M494 154 L512 154 M506 149 L512 154 L506 159" fill="none" stroke="#a8a498" stroke-width="1.5"/>
+  <rect x="516" y="56" width="220" height="64" fill="#b4472e" fill-opacity="0.9"/>
+  <rect x="516" y="56" width="220" height="196" fill="none" stroke="#a8a498" stroke-width="1"/>
+  <text x="626.0" y="146" text-anchor="middle" font-weight="600" fill="#b4472e">Lượt 3 · Mật ong</text>
+  <text x="626.0" y="166" text-anchor="middle" font-size="11.5" fill="#5f5b53">đặc, gần như phủ kín</text>
+  <text x="626.0" y="194" text-anchor="middle" font-size="11.5" fill="#1c1b19">chừng 2 đến 3% bức tranh:</text>
+  <text x="626.0" y="211" text-anchor="middle" font-size="11.5" fill="#1c1b19">những bóng sâu nhất</text>
+  <text x="24" y="282" font-size="12" font-weight="600" fill="#5f5b53">Giống bản mực ba lượt:</text>
+  <text x="134.0" y="304" text-anchor="middle" font-size="11.5" fill="#5f5b53">nét chì phác để đo</text>
+  <text x="380.0" y="304" text-anchor="middle" font-size="11.5" fill="#5f5b53">nét mực tự tin</text>
+  <text x="626.0" y="304" text-anchor="middle" font-size="11.5" fill="#5f5b53">chấm đen chỗ tối nhất</text>
+  <line x1="24" y1="322" x2="736" y2="322" stroke="#a8a498" stroke-width="0.75"/>
+  <text x="24" y="344" font-size="11.5" fill="#5f5b53">Chờ giấy khô giữa các lượt. Mỗi lượt sau phủ ít diện tích hơn lượt trước.</text>
+  <text x="24" y="361" font-size="11.5" fill="#5f5b53">Theo Marc Taro Holmes, The Urban Sketcher (2014), tr. 102 đến 119.</text>
+</svg>

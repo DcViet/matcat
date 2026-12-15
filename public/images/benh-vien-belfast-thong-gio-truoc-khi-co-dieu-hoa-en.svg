@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker></defs>
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">How air moved through the Royal Victoria Hospital, Belfast (1903)</text>
+<rect x="24" y="70" width="176" height="46" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+<text x="112.0" y="98" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">Air intake</text>
+<line x1="112.0" y1="118" x2="112.0" y2="146" stroke="#b4472e" stroke-width="2" marker-end="url(#m)"/>
+<rect x="24" y="150" width="176" height="46" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+<text x="112.0" y="170" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">Wet coir-fibre screens</text>
+<text x="112.0" y="186" text-anchor="middle" font-size="11" fill="#5f5b53">catch soot, add moisture</text>
+<line x1="112.0" y1="198" x2="112.0" y2="226" stroke="#b4472e" stroke-width="2" marker-end="url(#m)"/>
+<rect x="24" y="230" width="176" height="46" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+<text x="112.0" y="250" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">Two fans, heating coils</text>
+<text x="112.0" y="266" text-anchor="middle" font-size="11" fill="#5f5b53">push the air, warm it in winter</text>
+<line x1="214" y1="262" x2="740" y2="262" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="736" y="256" text-anchor="end" font-size="10.5" fill="#5f5b53">ground</text>
+<rect x="214" y="282" width="526" height="52" fill="#f3f1ec" stroke="#1c1b19" stroke-width="1.25"/>
+<text x="477.0" y="304" text-anchor="middle" font-size="11.5" fill="#1c1b19">Main brick duct under the main corridor: more than 500 ft long (over 150 m),</text>
+<text x="477.0" y="321" text-anchor="middle" font-size="11.5" fill="#1c1b19">9 ft wide (2.7 m) at the intake, narrowing toward the far end</text>
+<path d="M112.0 278 L112.0 308.0 L210 308.0" fill="none" stroke="#b4472e" stroke-width="2" marker-end="url(#m)"/>
+<rect x="250" y="120" width="366" height="142" fill="none" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="433.0" y1="120" x2="433.0" y2="262" stroke="#1c1b19" stroke-width="3"/>
+<text x="433.0" y="86" text-anchor="middle" font-size="10.5" fill="#5f5b53">shared wall</text>
+<line x1="301.5" y1="120" x2="381.5" y2="120" stroke="#ffffff" stroke-width="3"/>
+<line x1="301.5" y1="120" x2="381.5" y2="120" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="341.5" y="138" text-anchor="middle" font-size="10.5" fill="#5f5b53">light from the roof</text>
+<text x="341.5" y="154" text-anchor="middle" font-size="10.5" fill="#5f5b53">single-storey ward</text>
+<line x1="264" y1="280" x2="264" y2="172" stroke="#b4472e" stroke-width="2"/>
+<path d="M264 172 L294 172" fill="none" stroke="#b4472e" stroke-width="2" marker-end="url(#m)"/>
+<path d="M304 180 C 321.5 200, 361.5 202, 393.0 250" fill="none" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="403.0" y1="254" x2="403.0" y2="94" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<rect x="394.0" y="96" width="18" height="16" fill="#ffffff" stroke="#1c1b19" stroke-width="1.25"/>
+<text x="270" y="234" font-size="10.5" fill="#b4472e">fresh air in</text>
+<text x="270" y="248" font-size="10.5" fill="#b4472e">above head height</text>
+<line x1="484.5" y1="120" x2="564.5" y2="120" stroke="#ffffff" stroke-width="3"/>
+<line x1="484.5" y1="120" x2="564.5" y2="120" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="524.5" y="138" text-anchor="middle" font-size="10.5" fill="#5f5b53">light from the roof</text>
+<text x="524.5" y="154" text-anchor="middle" font-size="10.5" fill="#5f5b53">single-storey ward</text>
+<line x1="447.0" y1="280" x2="447.0" y2="172" stroke="#b4472e" stroke-width="2"/>
+<path d="M447.0 172 L477.0 172" fill="none" stroke="#b4472e" stroke-width="2" marker-end="url(#m)"/>
+<path d="M487.0 180 C 504.5 200, 544.5 202, 576 250" fill="none" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="586" y1="254" x2="586" y2="94" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<rect x="577" y="96" width="18" height="16" fill="#ffffff" stroke="#1c1b19" stroke-width="1.25"/>
+<text x="626" y="216" font-size="10.5" fill="#5f5b53">stale air out at</text>
+<text x="626" y="230" font-size="10.5" fill="#5f5b53">skirting slots</text>
+<text x="602" y="108" font-size="10.5" fill="#5f5b53">ventilating lantern</text>
+<text x="24" y="396" font-size="11" fill="#5f5b53">Conceptual diagram, not to scale. Illustrative drawing, not an actual drawing of the building.</text>
+<text x="24" y="414" font-size="11" fill="#5f5b53">Duct dimensions from Reyner Banham, The Architecture of the Well-Tempered Environment (1969), chapter 5.</text>
+</svg>
