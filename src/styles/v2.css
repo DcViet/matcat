@@ -194,6 +194,10 @@ section[id] { scroll-margin-top: 16px; }
   gap: 0 28px;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
 }
+/* Cẩm nang luôn xếp ba cột để chín ô kín lưới; điện thoại thì một cột. */
+.ds-cam-nang { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 680px) { .ds-cam-nang { grid-template-columns: 1fr; } }
+
 .the-cam-nang,
 .the-mo-hinh,
 .ds-thu-vien li { padding: 18px 0 22px; border-bottom: 1px solid var(--net); }

@@ -354,9 +354,10 @@
   {
     "id": "nha-dang-o",
     "hienO": [
+      "cam-nang",
       "bat-dau"
     ],
-    "cover": "noi-that",
+    "cover": "san-trong",
     "title": {
       "vi": "Cải thiện căn nhà đang ở",
       "en": "Improving the home you live in"
@@ -468,6 +469,7 @@
   {
     "id": "quan-sat-va-ve",
     "hienO": [
+      "cam-nang",
       "bat-dau"
     ],
     "cover": "phac-thao",
