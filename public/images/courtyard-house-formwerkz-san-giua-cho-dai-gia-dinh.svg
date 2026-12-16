@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="420" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Một khoảng sân, các tầng riêng dần lên cao</text>
+  <rect x="24" y="60" width="190" height="196" fill="#ffffff" stroke="#b4472e" stroke-width="2.5"/>
+  <text x="119" y="136" text-anchor="middle" font-size="15" font-weight="600" fill="#b4472e">Sân và hồ nước</text>
+  <text x="119" y="158" text-anchor="middle" font-size="12" fill="#5f5b53">mở lên trời</text>
+  <text x="119" y="180" text-anchor="middle" font-size="12" fill="#5f5b53">các tầng đều</text>
+  <text x="119" y="202" text-anchor="middle" font-size="12" fill="#5f5b53">quay mặt vào đây</text>
+  <rect x="276" y="60" width="392" height="60" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="472" y="85" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Tầng trên cùng</text>
+  <text x="472" y="105" text-anchor="middle" font-size="12" fill="#5f5b53">phòng tắm rộng, thư viện, chỗ ngồi ngoài trời</text>
+  <line x1="214" y1="90" x2="276" y2="90" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="276" y="128" width="392" height="60" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="472" y="153" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Tầng ngủ</text>
+  <text x="472" y="173" text-anchor="middle" font-size="12" fill="#5f5b53">phòng ngủ, phòng học, ban công chạy vòng quanh sân</text>
+  <line x1="214" y1="158" x2="276" y2="158" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="276" y="196" width="392" height="60" fill="#ffffff" stroke="#a8a498" stroke-width="1.25"/>
+  <text x="472" y="221" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Tầng trệt, chung cho cả nhà</text>
+  <text x="472" y="241" text-anchor="middle" font-size="12" fill="#5f5b53">phòng khách, hồ nước, phòng ăn và bếp; sàn không bậc</text>
+  <line x1="214" y1="226" x2="276" y2="226" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="276" y="264" width="392" height="60" fill="#ffffff" stroke="#a8a498" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <text x="472" y="289" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Tầng hầm</text>
+  <text x="472" y="309" text-anchor="middle" font-size="12" fill="#5f5b53">gara và chỗ ở của người giúp việc</text>
+  <line x1="710" y1="256" x2="710" y2="76" stroke="#1c1b19" stroke-width="1.25"/>
+  <path d="M704 86 L710 72 L716 86 Z" fill="#1c1b19"/>
+  <text x="710" y="58" text-anchor="middle" font-size="12" fill="#5f5b53">riêng hơn</text>
+  <text x="380" y="362" text-anchor="middle" font-size="12" fill="#5f5b53">Đường nối liền: tầng có liên hệ trực tiếp với khoảng sân.</text>
+  <text x="380" y="388" text-anchor="middle" font-size="12" fill="#5f5b53">Khung nét đứt: phần phục vụ, nằm dưới sân hiên.</text>
+</svg>

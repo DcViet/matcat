@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+  <rect width="760" height="470" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Cùng đi ngang một quãng, mái phải nâng lên bao nhiêu</text>
+  <line x1="50" y1="400" x2="480" y2="400" stroke="#a8a498" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="400" x2="480" y2="98.9" stroke="#a8a498" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="265.0" y="422" text-anchor="middle" fill="#5f5b53">đi ngang</text>
+  <line x1="50" y1="400" x2="480" y2="98.9" stroke="#1c1b19" stroke-width="2"/>
+  <circle cx="480" cy="98.9" r="3.5" fill="#1c1b19"/>
+  <text x="496" y="95.9" font-size="13" font-weight="600" fill="#1c1b19">Ngói phẳng: từ 35 độ</text>
+  <text x="496" y="113.9" fill="#5f5b53">đi ngang 1 m, cao thêm 70 cm</text>
+  <line x1="50" y1="400" x2="480" y2="221.9" stroke="#1c1b19" stroke-width="2"/>
+  <circle cx="480" cy="221.9" r="3.5" fill="#1c1b19"/>
+  <text x="496" y="218.9" font-size="13" font-weight="600" fill="#1c1b19">Ngói có rãnh gài: từ 22,5 độ</text>
+  <text x="496" y="236.9" fill="#5f5b53">đi ngang 1 m, cao thêm 41 cm</text>
+  <line x1="50" y1="400" x2="480" y2="292.5" stroke="#1c1b19" stroke-width="2"/>
+  <circle cx="480" cy="292.5" r="3.5" fill="#1c1b19"/>
+  <text x="496" y="289.5" font-size="13" font-weight="600" fill="#1c1b19">Tôn sóng: từ 3:12, chừng 14 độ</text>
+  <text x="496" y="307.5" fill="#5f5b53">đi ngang 1 m, cao thêm 25 cm</text>
+  <line x1="50" y1="400" x2="480" y2="391.4" stroke="#b4472e" stroke-width="3"/>
+  <circle cx="480" cy="391.4" r="3.5" fill="#b4472e"/>
+  <text x="496" y="388.4" font-size="13" font-weight="600" fill="#b4472e">Mái phẳng phủ màng: 1:50</text>
+  <text x="496" y="406.4" fill="#5f5b53">đi ngang 1 m, chỉ cao thêm 2 cm</text>
+  <text x="24" y="452" font-size="11" fill="#5f5b53">Góc vẽ đúng độ dốc. Mức tối thiểu của ngói theo Watts (2014), của tôn và mái phẳng theo Ching (2008).</text>
+</svg>
