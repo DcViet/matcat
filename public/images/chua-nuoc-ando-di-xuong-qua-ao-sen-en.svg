@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 625" width="760" height="625" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Concept diagram of the Water Temple: the path from a straight wall past a curved wall to an oval pond, then a stair cutting through the pond down to a round hall">
+<rect width="760" height="625" fill="#fff"/>
+<text x="40" y="30" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Plan: the path from the entrance to the pond</text>
+<ellipse cx="590" cy="150" rx="135" ry="82" fill="#eeece5" stroke="#1c1b19" stroke-width="2.5"/>
+<text x="510" y="154" font-size="13" fill="#5f5b53" text-anchor="middle">lotus pond</text>
+<rect x="578" y="92" width="24" height="170" fill="#fff" stroke="#b4472e" stroke-width="2"/>
+<line x1="578" y1="100" x2="602" y2="100" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="109" x2="602" y2="109" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="118" x2="602" y2="118" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="127" x2="602" y2="127" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="136" x2="602" y2="136" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="145" x2="602" y2="145" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="154" x2="602" y2="154" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="163" x2="602" y2="163" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="172" x2="602" y2="172" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="181" x2="602" y2="181" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="190" x2="602" y2="190" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="199" x2="602" y2="199" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="208" x2="602" y2="208" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="217" x2="602" y2="217" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="226" x2="602" y2="226" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="235" x2="602" y2="235" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="244" x2="602" y2="244" stroke="#b4472e" stroke-width="1"/>
+<line x1="578" y1="253" x2="602" y2="253" stroke="#b4472e" stroke-width="1"/>
+<line x1="50" y1="226" x2="215" y2="226" stroke="#1c1b19" stroke-width="7"/>
+<text x="132" y="214" font-size="12" fill="#5f5b53" text-anchor="middle">straight wall</text>
+<path d="M 215 262 Q 330 262 392 150" fill="none" stroke="#1c1b19" stroke-width="7"/>
+<text x="352" y="236" font-size="12" fill="#5f5b53" text-anchor="start">curved wall</text>
+<path d="M 50 260 L 205 260 Q 300 262 350 200 Q 392 150 470 150" fill="none" stroke="#a8a498" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="70" cy="244" r="11" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="70" y="248.5" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">1</text>
+<circle cx="255" cy="282" r="11" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="255" y="286.5" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">2</text>
+<circle cx="430" cy="128" r="11" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="430" y="132.5" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">3</text>
+<circle cx="540" cy="236" r="11" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="540" y="240.5" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="600">4</text>
+<circle cx="49" cy="308" r="9" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="49" y="312" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">1</text>
+<text x="66" y="312" font-size="12.5" fill="#5f5b53" text-anchor="start">Straight wall, one opening</text>
+<circle cx="409" cy="308" r="9" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="409" y="312" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">2</text>
+<text x="426" y="312" font-size="12.5" fill="#5f5b53" text-anchor="start">Narrow lane between two walls, white gravel</text>
+<circle cx="49" cy="332" r="9" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="49" y="336" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">3</text>
+<text x="66" y="336" font-size="12.5" fill="#5f5b53" text-anchor="start">Turn the corner, the pond appears</text>
+<circle cx="409" cy="332" r="9" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="409" y="336" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">4</text>
+<text x="426" y="336" font-size="12.5" fill="#5f5b53" text-anchor="start">A stair cuts the pond in two</text>
+<line x1="40" y1="352" x2="720" y2="352" stroke="#a8a498" stroke-width="1"/>
+<text x="40" y="380" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Section: the stair going down below the water</text>
+<line x1="40" y1="420" x2="720" y2="420" stroke="#1c1b19" stroke-width="2"/>
+<text x="40" y="412" font-size="11.5" fill="#5f5b53" text-anchor="start">ground</text>
+<rect x="470" y="420" width="230" height="14" fill="#cfe0e3" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="585" y="412" font-size="12" fill="#5f5b53" text-anchor="middle">lotus pond</text>
+<circle cx="570" cy="500" r="56" fill="#eeece5" stroke="#1c1b19" stroke-width="2.5"/>
+<text x="570" y="504" font-size="13" fill="#1c1b19" text-anchor="middle">round hall</text>
+<path d="M 400 420 L 521 476" fill="none" stroke="#b4472e" stroke-width="3" stroke-linejoin="round"/>
+<text x="392" y="448" font-size="12" fill="#5f5b53" text-anchor="end">stair</text>
+<path d="M 722 540 L 634 506" fill="none" stroke="#b4472e" stroke-width="2.5"/><polygon points="630,505 640,502 637,512" fill="#b4472e"/>
+<text x="722" y="574" font-size="12" fill="#5f5b53" text-anchor="end">evening sun behind the statue</text>
+<text x="40" y="612" font-size="12" fill="#5f5b53" text-anchor="start">Concept diagram, not to scale.</text>
+</svg>
