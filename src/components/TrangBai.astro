@@ -141,7 +141,6 @@ const thongTinBai = JSON.stringify({ u: duongMinh, t: d.title, k: khu.ten[lang] 
       <h1>{d.title}</h1>
       <p class="dan">{d.description}</p>
       <p class="phu dong-tac-gia">
-        <a rel="author" href={trangTacGia}>{chu.tacGiaDong}</a>
         <time datetime={ngayDang}>{ngayThang(d.date, lang)}</time>
         {ngaySua !== ngayDang && <span>{chu.capNhat} <time datetime={ngaySua}>{ngayThang(d.updated, lang)}</time></span>}
         <span>{chu.phut(phut)}</span>
@@ -219,6 +218,7 @@ const thongTinBai = JSON.stringify({ u: duongMinh, t: d.title, k: khu.ten[lang] 
           </p>
         ))
       }
+      <p class="tac-gia-cuoi">{chu.nguoiViet}: <a rel="author" href={trangTacGia}>{chu.tacGiaDong}</a></p>
     </div>
   </article>
 

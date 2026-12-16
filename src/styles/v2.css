@@ -306,6 +306,8 @@ section[id] { scroll-margin-top: 16px; }
 .bai2-dau h1 { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.16; letter-spacing: -0.012em; margin: 0 0 14px; max-width: 26ch; }
 .bai2-dau .dan { font-size: 20px; line-height: 1.55; color: var(--muc-nhat); margin: 0 0 14px; max-width: 60ch; }
 .dong-tac-gia { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0; padding: 10px 0; border-top: 1px solid var(--net); }
+.tac-gia-cuoi { margin: 40px 0 0; padding-top: 12px; border-top: 1px solid var(--net); font-family: var(--chu-de); font-size: 13px; color: var(--muc-nhat); }
+.tac-gia-cuoi a { color: inherit; }
 
 .bai2-bia { grid-area: bia; margin: 8px 0 32px; min-width: 0; }
 .bai2-bia img {
