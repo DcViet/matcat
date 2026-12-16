@@ -1,8 +1,8 @@
 # Nhật ký thay đổi SEO
 
-## 2026-12-16 · nhánh `feature/matcat-search-20261216` (chưa đưa lên production)
+## 2026-12-16 · nhánh `feature/matcat-search-20261216` (đã đưa lên production)
 
-**Ngày triển khai thực tế:** _chưa có_. Điền ngày khi nhánh được gộp vào `main` và trang dựng lại xong. Hai giai đoạn so sánh bên dưới đếm từ ngày này.
+**Ngày triển khai thực tế:** 2026-12-16 (đẩy lên `main` bằng commit `684e0f4`, GitHub Pages dựng xong cùng ngày). Giai đoạn sau: 2026-12-17 đến 2027-01-13. Giai đoạn trước để so: 28 ngày kết thúc 2026-12-15.
 
 ### Mốc trước khi sửa (Google Search Console, tìm kiếm Web, 16/11–14/12/2026)
 
@@ -46,7 +46,7 @@ Chưa xác minh được (không có quyền Search Console): canonical do Googl
 
 ### Cách hoàn tác
 
-Mọi thay đổi chưa commit, nằm trên nhánh `feature/matcat-search-20261216`. Bỏ toàn bộ: `git restore .` và xóa `SEO_*`, `tools/seo/`. Bỏ riêng từng bài: xóa dòng `seoTitle`/`metaDescription` trong phần đầu tệp, trang trở về title và mô tả cũ.
+Mọi thay đổi nằm trong commit `08fcdb0` (nhánh `feature/matcat-search-20261216`), đã gộp vào `main` ở `684e0f4`. Bỏ toàn bộ: `git revert -m 1 684e0f4` hoặc revert `08fcdb0`, rồi đẩy lên `main`. Bỏ riêng từng bài: xóa dòng `seoTitle`/`metaDescription` trong phần đầu tệp, trang trở về title và mô tả cũ.
 
 ### Đề xuất đo sau triển khai
 
