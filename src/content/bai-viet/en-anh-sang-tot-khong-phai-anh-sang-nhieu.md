@@ -34,7 +34,7 @@ Gordon also analyzes a restaurant: the table that is the focus is bright, the ot
 
 Rasmussen observes that merely moving a window from the middle of a wall to the corner changes the character of a room completely. A window beside a side wall lets light run along the wall, and if the reveal is cut at an angle, it becomes a reflector. He also points out a familiar mistake in classrooms: a row of main windows facing a row of high windows, so the seats along the wall end up dark.
 
-A 17th-century Dutch house was narrow and deep because land was hard to come by, and received light only from the front and the back, so the window was divided into separate parts: a fixed pane of glass above, a shutter below. In good weather you open the lower shutter for the view. In bad weather the upper pane still gives enough light. In Vermeer's paintings, a long window runs along the left wall with a white wall behind it, and we sense the whole room through light reflected onto objects.
+A 17th-century Dutch house was narrow and deep because land was hard to come by, and received light only from the front and the back, so the window was divided into separate parts: a fixed pane of glass above, a shutter below. In good weather you open the lower shutter for the view. In bad weather the upper pane still gives enough light. In [Vermeer](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/)'s paintings, a long window runs along the left wall with a white wall behind it, and we sense the whole room through light reflected onto objects.
 
 I think our narrow, deep Vietnamese townhouses face exactly the same problem as the Dutch house. Pulling the lower half of the curtain and leaving the upper half open for light works the same way.
 

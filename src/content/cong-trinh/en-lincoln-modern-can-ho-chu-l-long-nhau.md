@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture buying an apartment on the eighteenth floor. The ceiling is 2.8 meters high, the front door opens onto a corridor, and glass faces only one way. The living room is bright enough, but air comes in from a single side, and the bedroom looks out on the same view. It is such a familiar kind of apartment that few people think it could be otherwise.
 
-In the late 1990s the Singapore architect Soo Chan tried something different. He wanted an apartment in a tall tower to have a double-height living room like a private house, the way Le Corbusier had tried it in Marseille, where one apartment runs from one face of the building to the other. To get there he had to rearrange the whole section of the building, since redrawing the apartment alone was not enough.
+In the late 1990s the Singapore architect [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/) tried something different. He wanted an apartment in a tall tower to have a double-height living room like a private house, the way Le Corbusier had tried it in Marseille, where one apartment runs from one face of the building to the other. To get there he had to rearrange the whole section of the building, since redrawing the apartment alone was not enough.
 
 ## A 30-Story Tower, Four Upright Blocks
 

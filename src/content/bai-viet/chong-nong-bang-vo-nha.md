@@ -60,7 +60,7 @@ Hơi ẩm là chuyện khác. Ching viết rằng lớp chắn hơi thường đ
 
 ## Khoảng đệm: hiên là một phòng thật
 
-Bay và các cộng sự khảo sát Bedok Court, khu nhà ở cao tầng ở Singapore do Cheng Jian Fenn thiết kế, xây từ 1982 đến 1985. Mỗi căn có một hiên trước bán mở, nối với hành lang, giống hiên nhà kampong. Khoảng 86% cư dân chọn hiên làm chỗ ưa thích, và phần lớn dùng hiên hơn một lần mỗi tuần.
+Bay và các cộng sự khảo sát [Bedok Court](/cong-trinh/bedok-court-lang-keo-len-cao/), khu nhà ở cao tầng ở Singapore do Cheng Jian Fenn thiết kế, xây từ 1982 đến 1985. Mỗi căn có một hiên trước bán mở, nối với hành lang, giống hiên nhà kampong. Khoảng 86% cư dân chọn hiên làm chỗ ưa thích, và phần lớn dùng hiên hơn một lần mỗi tuần.
 
 Hiên phải đủ sâu. Các tác giả thấy hiên sâu khoảng 2 m, cộng thêm 1,4 m hành lang, mới đủ chỗ ngồi, đọc sách, trẻ con chơi, và đủ bóng cho khoảng 57% diện tích. Hiên có cây thì mát hơn hiên không cây khoảng 0,4 đến 2,5 độ. Khu này có cổng kiểm soát ra vào, nên số liệu chỉ đúng với nơi ấy.
 

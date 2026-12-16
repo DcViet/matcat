@@ -72,7 +72,7 @@ Còn điện thì Ching ghi ít nhất hai mạch riêng cho các thiết bị n
 
 ## Thử trước khi đóng tủ
 
-Ảnh bìa là bức *Cô hầu rót sữa* của Vermeer. Bạn để ý xem: chiếc bàn chỉ cao tới hông cô, hai cùi chỏ cô ở ngay trên miệng bát, và việc rót sữa trông nhẹ nhàng như không. Đó là một mặt bàn vừa với người đang làm việc trên nó.
+Ảnh bìa là bức *Cô hầu rót sữa* của [Vermeer](/nghe-thuat/vermeer-cua-chop-va-anh-sang/). Bạn để ý xem: chiếc bàn chỉ cao tới hông cô, hai cùi chỏ cô ở ngay trên miệng bát, và việc rót sữa trông nhẹ nhàng như không. Đó là một mặt bàn vừa với người đang làm việc trên nó.
 
 Panero và Zelnik dặn đừng áp con số nào khi chưa hiểu nó sinh ra để làm gì, và với đồ cần thoải mái thì nên làm mẫu to bằng thật. Trước khi gọi thợ đóng tủ, bạn thử một buổi tối thế này: lấy thước dây đo cùi chỏ của người nấu chính, chồng sách lên bàn ăn cho tới đúng chiều cao vừa tính, rồi thái một rổ rau trên đó. Nếu vai bạn thấy nhẹ, con số ấy là của bạn.
 

@@ -61,7 +61,7 @@ Moisture is a separate matter. Ching writes that the vapour barrier usually sits
 
 ## Buffer space: a veranda is a real room
 
-Bay and colleagues studied Bedok Court, a high-rise housing estate in Singapore designed by Cheng Jian Fenn and built between 1982 and 1985. Each flat has a semi-open forecourt, linked to the corridor and like the veranda of a kampong house. About 86 percent of residents chose the forecourt as their favourite space, and most used it more than once a week.
+Bay and colleagues studied [Bedok Court](/en/cong-trinh/bedok-court-lang-keo-len-cao/), a high-rise housing estate in Singapore designed by Cheng Jian Fenn and built between 1982 and 1985. Each flat has a semi-open forecourt, linked to the corridor and like the veranda of a kampong house. About 86 percent of residents chose the forecourt as their favourite space, and most used it more than once a week.
 
 The forecourt has to be deep enough. The authors found that a depth of about 2 m, plus a 1.4 m corridor, gives room to sit, read and let children play, and shades about 57 percent of the area. A forecourt with plants was about 0.4 to 2.5 degrees cooler than one without. The estate had a gatehouse that controlled entry, so the figures apply to that place alone.
 

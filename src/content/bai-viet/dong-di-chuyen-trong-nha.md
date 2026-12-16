@@ -50,7 +50,7 @@ Phòng thông nhau không mất diện tích cho lối đi riêng, vì lối đi
 
 ## Khi nhà không muốn có hành lang
 
-Có kiến trúc sư bỏ hẳn hành lang như một lựa chọn có chủ ý. Theo Louis Kahn: Essential Texts (Twombly, 2003), ký túc xá của Học viện Quản lý Ấn Độ ở Ahmedabad (IIM) không có hành lang: người ở đi vào một phòng trà chung rồi mới vào phòng riêng. Lối đi thành một chỗ để ngồi, uống trà, và gặp nhau.
+Có kiến trúc sư bỏ hẳn hành lang như một lựa chọn có chủ ý. Theo Louis Kahn: Essential Texts (Twombly, 2003), ký túc xá của Học viện Quản lý Ấn Độ ở [Ahmedabad](/cong-trinh/kahn-iim-ahmedabad-hoi-gach-muon-gi/) (IIM) không có hành lang: người ở đi vào một phòng trà chung rồi mới vào phòng riêng. Lối đi thành một chỗ để ngồi, uống trà, và gặp nhau.
 
 Nhà ống phố cổ Hà Nội, bài [Nhà ống phố cổ Hà Nội: hẹp ngang mà sâu hun hút](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) đã kể, cũng sống bằng một dòng di chuyển dài: từ cửa hàng ngoài phố, qua sân, qua gian giữa, tới bếp cuối nhà. Ảnh bìa là một lối đi như thế ở số 87 phố Mã Mây. Ở đó lối đi nối các sân và gian nhà theo thứ tự, vừa là đường vừa là nhịp điệu của căn nhà.
 

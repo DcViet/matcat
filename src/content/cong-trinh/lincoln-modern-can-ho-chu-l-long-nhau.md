@@ -18,7 +18,7 @@ tags: ["Soo Chan", "SCDA", "Le Corbusier", "chung cư cao tầng", "mặt cắt"
 
 Hình dung bạn mua một căn hộ ở tầng 18. Trần cao 2,8 mét, cửa ra vào mở ra hành lang, còn cửa kính chỉ có ở một phía. Phòng khách thoáng đấy, nhưng gió chỉ vào một ngả, và nhìn từ phòng ngủ cũng chỉ thấy đúng cảnh ấy. Nó là kiểu căn hộ quen mắt đến mức ít ai nghĩ có thể khác.
 
-Cuối thập niên 1990, kiến trúc sư Soo Chan ở Singapore thử làm khác. Ông muốn căn hộ trong tháp cao có phòng khách cao hai tầng như nhà riêng, theo cách Le Corbusier từng thử ở Marseille, nơi một căn hộ thông từ mặt này sang mặt kia của tòa nhà. Muốn thế, ông phải xếp lại cả mặt cắt của tòa nhà, chứ vẽ lại căn hộ thôi thì chưa đủ.
+Cuối thập niên 1990, kiến trúc sư [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/) ở Singapore thử làm khác. Ông muốn căn hộ trong tháp cao có phòng khách cao hai tầng như nhà riêng, theo cách Le Corbusier từng thử ở Marseille, nơi một căn hộ thông từ mặt này sang mặt kia của tòa nhà. Muốn thế, ông phải xếp lại cả mặt cắt của tòa nhà, chứ vẽ lại căn hộ thôi thì chưa đủ.
 
 ## Tháp 30 tầng, bốn khối đứng
 

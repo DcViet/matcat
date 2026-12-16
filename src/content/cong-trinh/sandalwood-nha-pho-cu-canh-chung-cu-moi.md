@@ -27,7 +27,7 @@ Câu hỏi này được trả lời khá thẳng ở Sandalwood, một dự án
 
 Theo sách, Sandalwood nằm cạnh đường Tembeling, trong khu từng là vùng Peranakan lịch sử ở phía đông đảo Singapore. Khu đất có hình chữ L. Trên đó có 16 nhà phố từ đầu thế kỷ 20, được gìn giữ, và một khối chung cư năm tầng với 23 căn hai phòng ngủ. Hai loại nhà cùng bao quanh một sân chung.
 
-Nói trước một điều: Soo Chan, người đứng đầu SCDA, cũng tham gia làm cuốn sách này, nên giọng sách thiên về khen. Sách cũng không đưa số đo nào về nắng, gió hay độ mát của dự án. Bạn đọc nên coi đây là cách một kiến trúc sư tự kể về cách làm của mình, hơn là một bản đánh giá từ bên ngoài. Nếu bạn muốn biết ông nghĩ gì về giếng sáng và màn lam, mình đã viết ở bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
+Nói trước một điều: [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/), người đứng đầu SCDA, cũng tham gia làm cuốn sách này, nên giọng sách thiên về khen. Sách cũng không đưa số đo nào về nắng, gió hay độ mát của dự án. Bạn đọc nên coi đây là cách một kiến trúc sư tự kể về cách làm của mình, hơn là một bản đánh giá từ bên ngoài. Nếu bạn muốn biết ông nghĩ gì về giếng sáng và màn lam, mình đã viết ở bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
 
 ![Sơ đồ mặt bằng khu đất chữ L: dãy 16 nhà phố, khối chung cư năm tầng 23 căn và sân chung có vườn, hồ bơi 25 mét ở giữa](/images/sandalwood-nha-pho-cu-canh-chung-cu-moi.svg)
 

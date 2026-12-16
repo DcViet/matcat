@@ -45,7 +45,7 @@ The best known is Tadao Ando's Sumiyoshi Nagaya (1976). He took the nagaya, the 
 
 ## Experiment Three: The Floor Is Furniture, the Step Is Rank
 
-The traditional Japanese house is a modular timber frame, with sliding fusuma doors, tatami mats (about 80 x 182 cm, varying by region), and paper shoji screens. Bedding is rolled up and put away during the day, so there is no need for a bed, chairs, or a high table. The floor does all those jobs itself. Its height and material also tell you which room is formal and which is casual (pp. 15, 79, 127), and the place to take off shoes, the genkan, is still there today.
+The traditional Japanese house is a modular timber frame, with sliding fusuma doors, tatami mats (about 80 x 182 cm, varying by region), and paper [shoji](/en/nghe-thuat/shoji-tam-giay-bien-nang-thanh-anh-sang-diu/) screens. Bedding is rolled up and put away during the day, so there is no need for a bed, chairs, or a high table. The floor does all those jobs itself. Its height and material also tell you which room is formal and which is casual (pp. 15, 79, 127), and the place to take off shoes, the genkan, is still there today.
 
 Seen this way, Fujimoto's 35 cm step is not a trick that fell from the sky. He took an old idea, "the floor is furniture," and tipped it into the vertical.
 

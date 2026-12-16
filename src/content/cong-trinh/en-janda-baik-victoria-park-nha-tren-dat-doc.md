@@ -21,7 +21,7 @@ English edition of the Vietnamese article of the same slug.
 
 Imagine you have just bought a plot halfway up a hill. Standing on the road and looking up, the appeal is immediate: open, a view, a breeze. Then the builder who comes to see the land asks three questions in a row. How will cars get up? How high above the road will the floor sit? When it rains hard, where will the water coming down the hill go? You have no answer to any of them, and most of the money for the whole house is already sitting inside those three questions.
 
-I thought of this scene while reading *SCDA Architects* by Robert Powell (foreword by Aaron Betsky), because the book holds two houses by Soo Chan that answer the same question in almost opposite ways. One house hugs the slope and gathers it into a courtyard. The other sets itself on the slope and reaches out beyond it.
+I thought of this scene while reading *SCDA Architects* by Robert Powell (foreword by Aaron Betsky), because the book holds two houses by [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/) that answer the same question in almost opposite ways. One house hugs the slope and gathers it into a courtyard. The other sets itself on the slope and reaches out beyond it.
 
 ## Victoria Park: a 5-Meter Slope Gathered into a Courtyard
 

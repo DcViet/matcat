@@ -54,7 +54,7 @@ Not erasing is a way of forcing yourself to keep going. The slowly filling sheet
 
 ## A Promise, Not Proof
 
-For Zumthor, a project drawing is a "preliminary promise" about a building that does not yet exist. He advises leaving a few gaps for the imagination, and stopping when the atmosphere you are looking for has appeared. I went into this in more detail in [The Vals Baths](/en/cong-trinh/nha-tam-vals-zumthor/). The point worth repeating here is the stopping place: a sketch does not need to be complete, only complete enough for the viewer to step in.
+For [Zumthor](/en/bai-viet/zumthor-khong-khi-cua-mot-can-phong/), a project drawing is a "preliminary promise" about a building that does not yet exist. He advises leaving a few gaps for the imagination, and stopping when the atmosphere you are looking for has appeared. I went into this in more detail in [The Vals Baths](/en/cong-trinh/nha-tam-vals-zumthor/). The point worth repeating here is the stopping place: a sketch does not need to be complete, only complete enough for the viewer to step in.
 
 ## Drawings Also Persuade, and Also Hide
 

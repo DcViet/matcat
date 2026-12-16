@@ -35,7 +35,7 @@ Vu Ngoc Cuong's textbook (2005) is shorter: architecture has three elements, fun
 | Commodity (*utilitas*) | Function | Is it easy to use every day? |
 | Delight (*venustas*) | Artistic form | Is it pleasant to be inside? |
 
-When Renzo Piano received the Pritzker Prize in 1998, he said architecture is both an art and a service. I like that wording because it keeps both halves: people need to be served, and people need to feel glad when they walk in.
+When [Renzo Piano](/en/cong-trinh/renzo-piano-cach-cong-trinh-duoc-lam/) received the Pritzker Prize in 1998, he said architecture is both an art and a service. I like that wording because it keeps both halves: people need to be served, and people need to feel glad when they walk in.
 
 ## Why We Need Architecture
 

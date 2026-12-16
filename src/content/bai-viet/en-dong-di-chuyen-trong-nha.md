@@ -52,7 +52,7 @@ Connected rooms lose no area to a separate passage, because the passage is insid
 
 ## When a House Chooses No Corridor
 
-Some architects drop the corridor on purpose. According to Louis Kahn: Essential Texts (Twombly, 2003), the dormitories of the Indian Institute of Management in Ahmedabad have no corridors: residents enter a shared tea room before their own room. The passage becomes a place to sit, drink tea, and meet.
+Some architects drop the corridor on purpose. According to Louis Kahn: Essential Texts (Twombly, 2003), the dormitories of the Indian Institute of Management in [Ahmedabad](/en/cong-trinh/kahn-iim-ahmedabad-hoi-gach-muon-gi/) have no corridors: residents enter a shared tea room before their own room. The passage becomes a place to sit, drink tea, and meet.
 
 The tube houses of Hanoi's Old Quarter, which [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) described, also live by one long path: from the shop at the street, through a courtyard, through the middle hall, to the kitchen at the back. The cover photo shows such a passage at 87 Ma May Street. There the path links courtyards and halls in sequence, both a road and the rhythm of the house.
 
