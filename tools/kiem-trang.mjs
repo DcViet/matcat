@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const DIST = 'dist';
+const DIST = process.env.MATCAT_DIST ?? 'dist';
 const SITE = 'https://matcat.blog';
 const tep = [];
 const di = (d) => {
@@ -23,6 +23,8 @@ const co = (u) => {
 const loi = {};
 const ghi = (loai, tin) => (loi[loai] ??= []).push(tin);
 const tieuDe = new Map();
+const banHreflang = new Map(); // địa chỉ đầy đủ của trang -> { vi, en } khai trong trang đó
+const trangHtml = new Map(); // đường dẫn -> { refresh, noindex }
 let soLienKet = 0;
 
 for (const t of tep) {
@@ -54,6 +56,23 @@ for (const t of tep) {
   if (h1 !== 1 && trang !== '/404.html') ghi('so-h1', `${trang}: ${h1}`);
   if (/<img(?![^>]*\salt[=\s>])[^>]*>/.test(than.replace(/<dialog[\s\S]*?<\/dialog>/g, ''))) ghi('anh-thieu-alt', trang);
   if (!/<link rel="canonical"/.test(html)) { if (trang !== '/404.html') ghi('thieu-canonical', trang); }
+  else {
+    // Canonical phải là địa chỉ của chính trang này (tự canonical), đúng ngôn ngữ, không rơi vào bản tiếng kia.
+    const diaChiTrang = SITE + trang.replace(/index\.html$/, '');
+    const canon = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    if (canon !== diaChiTrang) ghi('canonical-sai', `${trang}: canonical ${canon} (mong đợi ${diaChiTrang})`);
+  }
+  trangHtml.set(SITE + trang.replace(/index\.html$/, ''), { refresh: /http-equiv="refresh"/i.test(html), noindex: /<meta name="robots" content="[^"]*noindex/.test(html) });
+  {
+    const hl = Object.fromEntries([...html.matchAll(/<link rel="alternate" hreflang="(vi|en)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]));
+    if (hl.vi || hl.en) {
+      const diaChiTrang = SITE + trang.replace(/index\.html$/, '');
+      banHreflang.set(diaChiTrang, hl);
+      const ngonNgu = html.match(/<html lang="([^"]+)"/)?.[1];
+      if (hl.vi !== diaChiTrang && hl.en !== diaChiTrang) ghi('hreflang-thieu-chinh-no', trang);
+      else if ((hl.vi === diaChiTrang ? 'vi' : 'en') !== ngonNgu) ghi('lang-khong-khop-hreflang', `${trang}: <html lang="${ngonNgu}">`);
+    }
+  }
   for (const m of html.matchAll(/hreflang="(vi|en)" href="([^"]+)"/g)) {
     if (!co(m[2].replace(SITE, '') || '/')) ghi('hreflang-hong', `${trang} -> ${m[2]}`);
   }
@@ -65,10 +84,27 @@ for (const t of tep) {
     }
   }
 }
+// hreflang phải đối ứng: trang kia tồn tại và khai đúng cặp vi/en như trang này.
+for (const [dc, hl] of banHreflang) {
+  const kia = dc === hl.vi ? hl.en : hl.vi;
+  const hk = banHreflang.get(kia);
+  if (!hk) ghi('hreflang-khong-doi-ung', `${dc} -> ${kia} không khai hreflang`);
+  else if (hk.vi !== hl.vi || hk.en !== hl.en) ghi('hreflang-khong-doi-ung', `${dc} khai (${hl.vi}, ${hl.en}) nhưng ${kia} khai (${hk.vi}, ${hk.en})`);
+}
 for (const [t, ds] of tieuDe) if (ds.length > 1) ghi('title-trung', `${t}: ${ds.join(', ')}`);
 for (const f of ['sitemap-index.xml', 'rss.xml', 'en/rss.xml', 'robots.txt', '404.html', 'tim-kiem.json', 'en/search.json'])
   if (!existsSync(join(DIST, f))) ghi('thieu-tep', f);
 const sm = readFileSync(join(DIST, 'sitemap-0.xml'), 'utf8');
+// Sitemap chỉ chứa trang thật: có tệp, không chuyển hướng, không noindex.
+for (const m of sm.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+  const p = trangHtml.get(m[1]);
+  if (!p) ghi('sitemap-url-khong-co-trang', m[1]);
+  else if (p.refresh) ghi('sitemap-chua-url-chuyen-huong', m[1]);
+  else if (p.noindex) ghi('sitemap-chua-url-noindex', m[1]);
+}
+// Không có chỗ nào trong bản dựng trỏ tới /sitemap.xml (nguồn chính là /sitemap-index.xml).
+for (const t of tep) if (/\/sitemap\.xml(?![\w-])/.test(readFileSync(t, 'utf8').replace(/<script\b[\s\S]*?<\/script>/g, ''))) ghi('tham-chieu-sitemap-xml', t);
+if (!/sitemap-index\.xml/.test(readFileSync(join(DIST, 'robots.txt'), 'utf8'))) ghi('robots', 'robots.txt không khai sitemap-index.xml');
 if (/portfolio|tim-kiem|thu-vien|library|\/search/.test(sm)) ghi('sitemap', 'có trang không nên có');
 
 console.log(`${tep.length} trang, ${soLienKet} liên kết và ảnh nội bộ, ${(sm.match(/<loc>/g) ?? []).length} địa chỉ trong sitemap`);

@@ -27,6 +27,11 @@ export const KHU = [
       vi: 'Tác phẩm, họa sĩ và những bài học vẽ.',
       en: 'Works, artists and lessons in drawing.',
     },
+    // Câu dành riêng cho thẻ meta description của trang khu (câu hiển thị trên trang vẫn là moTa).
+    moTaMeta: {
+      vi: 'Tranh, vườn và những bài học vẽ, đọc từ góc nhìn người làm nhà: Ryōan-ji, Vermeer, vườn Nhật, vườn Ý, cách treo tranh và tập nhìn khoảng trống.',
+      en: 'Paintings, gardens and drawing lessons seen by someone who builds houses: Ryōan-ji, Vermeer, Japanese and Italian gardens, hanging art, empty space.',
+    },
   },
 ] as const;
 

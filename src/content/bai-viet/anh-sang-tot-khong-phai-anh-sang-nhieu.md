@@ -48,7 +48,7 @@ Từ đó Kahn đặt một bức tường cách cửa sổ vài bước và đ�
 
 ## Một ô tròn trên đỉnh
 
-Pantheon ở Rome là một căn phòng tròn khép kín, chỉ mở một ô trên đỉnh. Ánh sáng đến từ một nguồn duy nhất và có hướng, nên bóng đổ rõ ràng. Nắng xiên rơi xuống thành một chùm hình trụ, còn sàn lát đá phản chiếu ánh sáng vào các góc nên không góc nào đen kịt (Rasmussen, ch. VIII).
+Pantheon ở Rome là một căn phòng tròn khép kín, chỉ mở một ô trên đỉnh. Ánh sáng đến từ một nguồn duy nhất và có hướng, nên bóng đổ rõ ràng. Nắng xiên rơi xuống thành một chùm hình trụ, còn sàn lát đá phản chiếu ánh sáng vào các góc nên không góc nào đen kịt (Rasmussen, ch. VIII). Nếu Pantheon đón ánh sáng từ đỉnh vòm, ở [Nhà thờ Ánh Sáng](/cong-trinh/nha-tho-anh-sang-ando/), Tadao Ando lại mở một khe chữ thập ngay trên tường.
 
 Còn căn phòng bạn đang ngồi: ánh sáng vào từ hướng nào, và góc phòng nào đang mất đường nét?
 

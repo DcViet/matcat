@@ -1,6 +1,8 @@
 ---
 title: "Mặt bằng, mặt đứng, mặt cắt: ba cách nhìn cùng một ngôi nhà"
 description: "Mặt bằng, mặt đứng và mặt cắt là ba bản vẽ cơ bản của mọi ngôi nhà. Xoay mô hình ba chiều, cắt ngang và cắt dọc để thấy mỗi bản vẽ giữ lại gì, bỏ đi gì, và chủ nhà nên đọc chúng thế nào."
+seoTitle: "Mặt bằng, mặt đứng, mặt cắt khác nhau thế nào?"
+metaDescription: "Cắt ngang ở 1,2 m, cắt dọc bằng thanh trượt trên mô hình ngôi nhà 8 × 10 m để thấy mặt bằng, mặt đứng và mặt cắt mỗi bản giữ lại gì, bỏ đi gì."
 date: 2026-12-05
 draft: false
 cover: "/images/ba-ban-ve-palladio.jpg"

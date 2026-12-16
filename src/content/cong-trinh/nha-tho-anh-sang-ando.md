@@ -1,6 +1,8 @@
 ---
 title: "Nhà thờ Ánh sáng: căn phòng tối chỉ chừa một khe sáng"
 description: "Nhà thờ nhỏ ở Ibaraki của Tadao Ando gần như chỉ có bê tông, bóng tối và một khe sáng hình chữ thập. Vì sao bớt cửa đi, ánh sáng lại thành điều đáng nhớ nhất?"
+seoTitle: "Nhà thờ Ánh Sáng của Tadao Ando ở Ibaraki | Mặt Cắt"
+metaDescription: "Vì sao Nhà thờ Ánh Sáng ở Ibaraki phải tối? Cùng đọc cách Tadao Ando dùng tường chéo, bê tông và khe chữ thập để dẫn lối và đón sáng."
 date: 2026-11-17
 draft: false
 architect: "Tadao Ando"

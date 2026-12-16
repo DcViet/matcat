@@ -7,6 +7,8 @@ const chung = z.object({
   description: z.string(),
   // Câu trọn vẹn (tối đa ~155 ký tự) dành cho thẻ meta description; bỏ trống thì lấy các câu đầu của description.
   metaDescription: z.string().optional(),
+  // Tiêu đề riêng cho kết quả tìm kiếm (thẻ <title>), dùng nguyên văn: tự ghi tên trang nếu muốn. Bỏ trống: lấy title + " · Mặt Cắt".
+  seoTitle: z.string().optional(),
   date: z.coerce.date(),
   // Ngày sửa nội dung đáng kể (tùy chọn): hiện ở đầu bài và ghi vào dữ liệu có cấu trúc.
   updated: z.coerce.date().optional(),

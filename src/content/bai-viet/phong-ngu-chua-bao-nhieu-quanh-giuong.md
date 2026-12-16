@@ -1,6 +1,8 @@
 ---
 title: "Phòng ngủ cần chừa bao nhiêu quanh cái giường"
 description: "Giường 1,6 x 2 m nằm vừa trên bản vẽ chưa có nghĩa là phòng ngủ dùng được. Số đo nệm, lối đi hai bên và cuối giường, chỗ mở cánh tủ, người lớn tuổi và trẻ nhỏ, cùng một cách thử bằng băng keo dán sàn trước khi chốt mặt bằng."
+seoTitle: "Khoảng cách giữa giường và tủ quần áo bao nhiêu là đủ? | Mặt Cắt"
+metaDescription: "So sánh hai mặt bằng phòng ngủ với giường 1,6 × 2 m, tính lối đi còn lại khi mở tủ và thử bố trí bằng băng keo trên sàn."
 date: 2026-12-08
 draft: false
 cover: "/images/phong-ngu-chua-bao-nhieu-quanh-giuong-van-gogh.jpg"

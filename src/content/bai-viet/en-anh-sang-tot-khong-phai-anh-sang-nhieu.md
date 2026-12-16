@@ -50,7 +50,7 @@ From this, Kahn placed a wall a few steps in front of the window and cut large o
 
 ## A round opening at the top
 
-The Pantheon in Rome is a closed circular room with a single opening at the top. The light comes from one source and has direction, so the shadows are real. The slanting sun falls as a cylindrical shaft, and the stone floor reflects light into the corners so that no corner goes black (Rasmussen, ch. VIII).
+The Pantheon in Rome is a closed circular room with a single opening at the top. The light comes from one source and has direction, so the shadows are real. The slanting sun falls as a cylindrical shaft, and the stone floor reflects light into the corners so that no corner goes black (Rasmussen, ch. VIII). If the Pantheon takes in light from the top of its dome, at the [Church of the Light](/en/cong-trinh/nha-tho-anh-sang-ando/) Tadao Ando opens a cross-shaped slit right in the wall.
 
 And the room you are sitting in: where does the light come from, and which corner is losing its edges?
 

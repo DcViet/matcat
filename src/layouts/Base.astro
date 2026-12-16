@@ -11,6 +11,8 @@ interface Props {
   description?: string;
   // Câu trọn vẹn dành cho thẻ meta description (tối đa ~155 ký tự). Bỏ trống: lấy các câu đầu của description.
   metaRieng?: string;
+  // Tiêu đề riêng cho thẻ <title>, dùng nguyên văn (không thêm tên trang). Bỏ trống: title + tên trang.
+  tieuDeRieng?: string;
   lang?: Lang;
   // Đường dẫn (không gồm /matcat) của trang tương ứng ở ngôn ngữ kia.
   // Bỏ trống: tự suy ra từ đường dẫn hiện tại. `null`: không có bản dịch, nút chuyển về trang chủ.
@@ -31,7 +33,7 @@ interface Props {
 }
 
 const TEN_TRANG = 'Mặt Cắt';
-const { title, lang = 'vi', metaRieng, kia, image, imageAlt, ngayDang, ngaySua, mucBai, tuKhoa = [], schema = [], noindex = false, fontThem = false } = Astro.props;
+const { title, lang = 'vi', metaRieng, tieuDeRieng, kia, image, imageAlt, ngayDang, ngaySua, mucBai, tuKhoa = [], schema = [], noindex = false, fontThem = false } = Astro.props;
 const chu = CHU[lang];
 const description = Astro.props.description ?? chu.moTaMacDinh;
 
@@ -46,7 +48,7 @@ const rutGon = (s: string, n: number) => {
 const moTaTrang = moTaMeta(description, metaRieng);
 const moTaXaHoi = moTaTrang;
 const tieuDeDay = title ? `${title} · ${TEN_TRANG}` : chu.tenDayDu;
-const tieuDe = title && tieuDeDay.length > 62 ? title : tieuDeDay;
+const tieuDe = tieuDeRieng ? tieuDeRieng.replace(/\s+/g, ' ').trim() : title && tieuDeDay.length > 62 ? title : tieuDeDay;
 const tieuDeXaHoi = title ?? chu.tenDayDu;
 
 const anhXaHoi = /^https?:/.test(image ?? '') ? image! : new URL(duong(image ?? '/images/og-mat-cat.png'), Astro.site).href;

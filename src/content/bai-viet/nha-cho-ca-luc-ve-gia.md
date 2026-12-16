@@ -38,7 +38,7 @@ Cuốn sổ tay còn lưu ý một điều dễ quên: hành lang càng hẹp th
 
 ## Một chỗ ngủ và phòng tắm ở tầng trệt
 
-Chown đề nghị tầng vào nhà phải có phòng khách, nhà vệ sinh, và một chỗ có thể dùng làm phòng ngủ. Lúc còn trẻ, đó là phòng làm việc, phòng khách ngủ lại, góc chơi của cháu. Tới khi cần thì kê giường vào, khỏi đập gì cả. Bạn nên ghi điều này vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/) ngay từ buổi đầu.
+Chown đề nghị tầng vào nhà phải có phòng khách, nhà vệ sinh, và một chỗ có thể dùng làm phòng ngủ. Lúc còn trẻ, đó là phòng làm việc, phòng khách ngủ lại, góc chơi của cháu. Tới khi cần thì kê giường vào, khỏi đập gì cả. Bạn nên ghi điều này vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/) ngay từ buổi đầu. Còn khi kê giường vào, chỗ đứng quanh giường và chỗ mở tủ còn lại bao nhiêu thì bạn xem ở bài [Phòng ngủ cần chừa bao nhiêu quanh cái giường](/bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong/).
 
 ![Mặt bằng ví dụ một góc tầng trệt: hành lang 900 mm, phòng tắm có chỗ tắm sen không bậc và chỗ xoay xe lăn, phòng ngủ cạnh bên](/images/nha-cho-ca-luc-ve-gia.svg)
 

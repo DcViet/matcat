@@ -1,6 +1,8 @@
 ---
 title: "Geoffrey Bawa: ngôi nhà nhiệt đới là nơi để đi qua và ở lại"
 description: "Nhà của Geoffrey Bawa ở Sri Lanka nhiều khi chỉ có mái và cột. Thứ ông chăm chút là chỗ người ta ngồi, đi qua và nhìn ra: cái ghế hiên, chiếc chum dưới gốc cây, ngọn tháp trên đồi xa. Kèm mười tiêu chí nhà nhiệt đới Robert Powell ghi lại từ ông."
+seoTitle: "Geoffrey Bawa và cách tổ chức hiên, sân trong nhà nhiệt đới"
+metaDescription: "Từ hiên Lunuganga đến sân trong nhà De Silva ở Colombo (1962): cách Geoffrey Bawa sắp hiên, sân và lối đi cho nhà nhiệt đới, kèm mười điều Powell ghi lại."
 date: 2026-11-17
 draft: false
 architect: "Geoffrey Bawa"

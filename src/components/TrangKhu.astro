@@ -14,7 +14,7 @@ const khu = timKhu(slug);
 const bai = await baiCuaKhu(slug, lang);
 ---
 
-<Base lang={lang} title={khu.ten[lang]} description={khu.moTa[lang]}>
+<Base lang={lang} title={khu.ten[lang]} description={khu.moTa[lang]} metaRieng={'moTaMeta' in khu ? khu.moTaMeta[lang] : undefined}>
   <section class="mo-dau">
     <h1>{khu.ten[lang]}</h1>
     <p>{khu.moTa[lang]}</p>

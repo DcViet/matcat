@@ -32,7 +32,7 @@ The handbook also points out something easy to forget: the narrower the hallway,
 
 ## A place to sleep and bathe on the ground floor
 
-Chown recommends that the entrance floor have a living room, a toilet, and a space that can serve as a bedroom. While you are young it is a study, a guest room, a play corner for the grandchildren. When the time comes you move a bed in, with nothing to demolish. Put it in your [brief for the architect](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/) from the very first meeting.
+Chown recommends that the entrance floor have a living room, a toilet, and a space that can serve as a bedroom. While you are young it is a study, a guest room, a play corner for the grandchildren. When the time comes you move a bed in, with nothing to demolish. Put it in your [brief for the architect](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/) from the very first meeting. And once the bed goes in, how much standing room is left around it and beside the wardrobe doors is the subject of [How Much Room a Bedroom Needs Around the Bed](/en/bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong/).
 
 ![Example plan of a ground-floor corner: a 900 mm hallway, a bathroom with a step-free shower and wheelchair turning space, and a bedroom beside it](/images/nha-cho-ca-luc-ve-gia-en.svg)
 

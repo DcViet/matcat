@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tỉ lệ cơ thể người 3D</title>
+<title>Tỉ lệ cơ thể người 3D: cửa, bếp, thang, trần theo từng người · Mặt Cắt</title>
+<meta name="description" content="Mô hình ba chiều một căn phòng đúng tỉ lệ: đổi người từ bé năm tuổi đến người cao 1,9 m hoặc ngồi xe lăn để xem cửa, mặt bếp, cầu thang và trần chỗ nào vừa, chỗ nào chật.">
+<link rel="canonical" href="https://matcat.blog/hinh/ti-le-nguoi-3d.html">
 <link rel="stylesheet" href="lib/mc3d.css">
 </head>
 <body>
@@ -14,6 +16,13 @@
   <div class="row" id="sliders"></div>
   <div class="read" id="read" aria-live="polite"></div>
 </div>
+<nav class="ve-bai" id="ve-bai" aria-label="Bài giải thích"><a id="ve-bai-a" href="/bai-viet/ti-le-co-the-nguoi-trong-nha/">Đọc bài giải thích: Căn nhà vừa với ai?</a> <span aria-hidden="true">·</span> <a id="ve-bai-g" href="/">Mặt Cắt</a></nav>
+<script>
+// Nhúng trong bài (iframe) thì ẩn lối về để không che mô hình; mở riêng thì hiện. Bản tiếng Anh: ?lang=en.
+(function(){var n=document.getElementById("ve-bai");if(window.top!==window.self){n.hidden=true;return}
+if(new URLSearchParams(location.search).get("lang")==="en"){document.getElementById("ve-bai-a").href="/en/bai-viet/ti-le-co-the-nguoi-trong-nha/";document.getElementById("ve-bai-a").textContent="Read the article: Who Does the House Fit?";document.getElementById("ve-bai-g").href="/en/";}
+if(new URLSearchParams(location.search).get("lang")==="en")document.title="Human scale in 3D: doors, kitchens, stairs and ceilings · Mặt Cắt";})();
+</script>
 <script src="lib/mc3d.js"></script>
 <script>
 (()=>{
