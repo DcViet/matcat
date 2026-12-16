@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="'Segoe UI', sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<text x="380" y="34" font-size="17" font-weight="600" fill="#1c1b19" text-anchor="middle">Cùng một chiếc bàn, ba cách đặt trong phòng 3 × 3 m</text>
+<text x="135.0" y="76" font-size="14.5" font-weight="600" fill="#1c1b19" text-anchor="middle">Mặt nhìn ra cửa sổ</text>
+<rect x="22.5" y="96" width="225.0" height="225.0" fill="none" stroke="#1c1b19" stroke-width="3"/>
+<line x1="75.0" y1="96" x2="195.0" y2="96" stroke="#ffffff" stroke-width="5"/>
+<line x1="75.0" y1="96" x2="195.0" y2="96" stroke="#a8a498" stroke-width="1.5"/>
+<line x1="82.5" y1="102.0" x2="82.5" y2="171.0" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon fill="#a8a498" points="82.5,171.0 86.4,162.9 78.6,162.9"/>
+<line x1="187.5" y1="102.0" x2="187.5" y2="171.0" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon fill="#a8a498" points="187.5,171.0 191.4,162.9 183.6,162.9"/>
+<text x="135.0" y="91" font-size="12" fill="#5f5b53" text-anchor="middle">cửa sổ</text>
+<rect x="90.0" y="97.5" width="90.0" height="45.0" fill="#f4f3ef" stroke="#1c1b19" stroke-width="1.8"/>
+<rect x="114.0" y="105.0" width="42.0" height="3.75" fill="#1c1b19"/>
+<rect x="116.25" y="151.5" width="37.5" height="37.5" rx="6" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<ellipse cx="135.0" cy="160.5" rx="16.5" ry="9.0" fill="#a8a498"/>
+<circle cx="135.0" cy="158.25" r="7.12" fill="#5f5b53"/>
+<text x="135.0" y="345.0" font-size="13" fill="#5f5b53" text-anchor="middle">Trời sáng nằm ngay sau</text>
+<text x="135.0" y="363.0" font-size="13" fill="#5f5b53" text-anchor="middle">màn hình, mắt dễ chói</text>
+<text x="380.0" y="76" font-size="14.5" font-weight="600" fill="#1c1b19" text-anchor="middle">Lưng quay ra cửa sổ</text>
+<rect x="267.5" y="96" width="225.0" height="225.0" fill="none" stroke="#1c1b19" stroke-width="3"/>
+<line x1="320.0" y1="321.0" x2="440.0" y2="321.0" stroke="#ffffff" stroke-width="5"/>
+<line x1="320.0" y1="321.0" x2="440.0" y2="321.0" stroke="#a8a498" stroke-width="1.5"/>
+<line x1="335.0" y1="315.0" x2="335.0" y2="238.5" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon fill="#a8a498" points="335.0,238.5 331.1,246.6 338.9,246.6"/>
+<line x1="425.0" y1="315.0" x2="425.0" y2="238.5" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon fill="#a8a498" points="425.0,238.5 421.1,246.6 428.9,246.6"/>
+<text x="380.0" y="313.0" font-size="12" fill="#5f5b53" text-anchor="middle">cửa sổ</text>
+<rect x="335.0" y="97.5" width="90.0" height="45.0" fill="#f4f3ef" stroke="#1c1b19" stroke-width="1.8"/>
+<rect x="359.0" y="105.0" width="42.0" height="3.75" fill="#1c1b19"/>
+<rect x="361.25" y="151.5" width="37.5" height="37.5" rx="6" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<ellipse cx="380.0" cy="160.5" rx="16.5" ry="9.0" fill="#a8a498"/>
+<circle cx="380.0" cy="158.25" r="7.12" fill="#5f5b53"/>
+<text x="380.0" y="345.0" font-size="13" fill="#5f5b53" text-anchor="middle">Cửa sổ in lên màn hình,</text>
+<text x="380.0" y="363.0" font-size="13" fill="#5f5b53" text-anchor="middle">thân người che mặt bàn</text>
+<text x="625.0" y="76" font-size="14.5" font-weight="600" fill="#b4472e" text-anchor="middle">Cửa sổ ở một bên</text>
+<rect x="512.5" y="96" width="225.0" height="225.0" fill="none" stroke="#1c1b19" stroke-width="3"/>
+<line x1="512.5" y1="118.5" x2="512.5" y2="238.5" stroke="#ffffff" stroke-width="5"/>
+<line x1="512.5" y1="118.5" x2="512.5" y2="238.5" stroke="#a8a498" stroke-width="1.5"/>
+<line x1="518.5" y1="137.25" x2="571.0" y2="137.25" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon fill="#a8a498" points="571.0,137.2 562.9,133.3 562.9,141.2"/>
+<line x1="518.5" y1="212.25" x2="571.0" y2="212.25" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon fill="#a8a498" points="571.0,212.2 562.9,208.3 562.9,216.2"/>
+<text x="520.5" y="257.25" font-size="12" fill="#5f5b53" text-anchor="start">cửa sổ</text>
+<rect x="580.0" y="97.5" width="90.0" height="45.0" fill="#f4f3ef" stroke="#b4472e" stroke-width="1.8"/>
+<rect x="604.0" y="105.0" width="42.0" height="3.75" fill="#1c1b19"/>
+<rect x="606.25" y="151.5" width="37.5" height="37.5" rx="6" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<ellipse cx="625.0" cy="160.5" rx="16.5" ry="9.0" fill="#a8a498"/>
+<circle cx="625.0" cy="158.25" r="7.12" fill="#5f5b53"/>
+<text x="625.0" y="345.0" font-size="13" fill="#b4472e" text-anchor="middle">Mắt và màn hình đều tránh</text>
+<text x="625.0" y="363.0" font-size="13" fill="#b4472e" text-anchor="middle">được khoảng trời sáng</text>
+<path d="M22.5 391V401M22.5 396H97.5M97.5 391V401" stroke="#1c1b19" stroke-width="1.5" fill="none"/>
+<text x="105.5" y="400" font-size="12" fill="#5f5b53">1 m</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" font-family="'Segoe UI', sans-serif">
+<rect width="760" height="450" fill="#ffffff"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" fill="#1c1b19">Sunlight meets the roof, the veranda and the paper</text>
+<line x1="30" y1="390" x2="730" y2="390" stroke="#1c1b19" stroke-width="2"/>
+<path d="M230 170 L495 100 L730 160" fill="none" stroke="#1c1b19" stroke-width="7" stroke-linejoin="round"/>
+<rect x="260" y="345" width="470" height="12" fill="#a8a498"/>
+<line x1="275" y1="357" x2="275" y2="390" stroke="#5f5b53" stroke-width="5"/>
+<line x1="470" y1="357" x2="470" y2="390" stroke="#5f5b53" stroke-width="5"/>
+<line x1="715" y1="357" x2="715" y2="390" stroke="#5f5b53" stroke-width="5"/>
+<line x1="470" y1="168" x2="470" y2="345" stroke="#b4472e" stroke-width="6"/>
+<line x1="470" y1="112" x2="470" y2="168" stroke="#5f5b53" stroke-width="3"/>
+<g stroke="#5f5b53" stroke-width="2" fill="none">
+<path d="M255 55 L330 140"/><path d="M330 140 L316 134 M330 140 L326 126"/>
+<path d="M165 388 L462 312" stroke-dasharray="3 5"/><path d="M462 312 L448 310 M462 312 L451 321"/>
+</g>
+<g stroke="#b4472e" stroke-width="2.5" fill="none">
+<path d="M60 195 L464 262"/><path d="M464 262 L450 254 M464 262 L448 266"/>
+<g stroke-dasharray="7 5">
+<path d="M476 262 L580 205"/><path d="M476 262 L610 245"/><path d="M476 262 L615 290"/><path d="M476 262 L575 330"/>
+</g>
+</g>
+<g font-size="14" fill="#1c1b19">
+<text x="40" y="70">High noon sun:</text>
+<text x="40" y="89">the deep eave stops it</text>
+<text x="40" y="178">Low sun slips under</text>
+<text x="40" y="420">The yard bounces light up</text>
+<text x="365" y="420" text-anchor="middle">Wooden engawa</text>
+<text x="600" y="420" text-anchor="middle">Inside the room</text>
+<text x="490" y="368" font-size="13" fill="#b4472e">Shoji: paper on a wooden frame</text>
+<text x="622" y="262">Light spreads</text>
+<text x="622" y="281">soft and even</text>
+</g>
+</svg>
