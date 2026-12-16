@@ -14,7 +14,7 @@ coverCredit: "Felipe Camus, CC BY 2.0, via Wikimedia Commons"
 tags: ["Peter Zumthor", "Thinking Architecture", "materials", "stone", "light"]
 ---
 
-Peter Zumthor remembers the garden door handle at his aunt's house. It curved like the back of a spoon. He remembers the crunch of gravel underfoot, the waxed oak stairs, the sound of a heavy door closing, and the kitchen with its dark red hexagonal tiles and the smell of oil paint in the cupboard. He was small then and had never thought about architecture.
+[Peter Zumthor](/en/bai-viet/zumthor-khong-khi-cua-mot-can-phong/) remembers the garden door handle at his aunt's house. It curved like the back of a spoon. He remembers the crunch of gravel underfoot, the waxed oak stairs, the sound of a heavy door closing, and the kitchen with its dark red hexagonal tiles and the smell of oil paint in the cupboard. He was small then and had never thought about architecture.
 
 Years later he wrote that memories like these are the deepest store of material he has when he designs. The line is in *Thinking Architecture*, a slim book of five essays written between 1988 and 1996. The book appeared almost at the same time as the building that made him famous: the thermal baths in Vals, a village in an Alpine valley.
 

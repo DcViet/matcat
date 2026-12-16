@@ -44,7 +44,7 @@ Có hai điều mình thấy đáng để ý ở cách bố trí này.
 
 **Hai là sàn so le giữ cho mọi người nhìn thấy nhau.** Chỗ làm của bố mẹ nằm cạnh chỗ chơi của bé, chỉ cách một khoảng trời. Đây là cách hiểu của mình, sách không nói thẳng như vậy.
 
-Thêm hai cầu thang cho phép đi vòng quanh thay vì ra vào một lối, còn vách *shoji* kéo ra khi cần riêng tư.
+Thêm hai cầu thang cho phép đi vòng quanh thay vì ra vào một lối, còn vách *[shoji](/nghe-thuat/shoji-tam-giay-bien-nang-thanh-anh-sang-diu/)* kéo ra khi cần riêng tư.
 
 | | Cửa sổ ra mặt phố | Sân trời giữa nhà |
 |---|---|---|

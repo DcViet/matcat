@@ -74,7 +74,7 @@ As for power, Ching calls for at least two separate circuits for the small appli
 
 ## Try It Before the Cabinets Go In
 
-The cover is Vermeer's *The Milkmaid*. Look closely: the table comes only to her hip, her elbows are right above the rim of the bowl, and pouring the milk looks effortless. That is a work surface that fits the person working on it.
+The cover is [Vermeer](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/)'s *The Milkmaid*. Look closely: the table comes only to her hip, her elbows are right above the rim of the bowl, and pouring the milk looks effortless. That is a work surface that fits the person working on it.
 
 Panero and Zelnik warn against applying any number before you understand what it is for, and for anything meant to be comfortable they suggest a full-size mockup. Before you call the cabinetmaker, try this one evening: measure the main cook's elbow with a tape, stack books on the dining table until it reaches the height you worked out, and slice a basket of vegetables on it. If your shoulders feel light, that number is yours.
 

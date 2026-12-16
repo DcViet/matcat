@@ -32,7 +32,7 @@ Gordon còn phân tích cả một nhà hàng: bàn nào là tiêu điểm thì 
 
 Rasmussen nhận xét: chỉ cần dời cửa sổ từ giữa tường ra sát góc là tính cách căn phòng đổi hẳn. Cửa sát tường bên cho ánh sáng chạy dọc theo mặt tường, và nếu thành cửa khoét xiên thì nó trở thành tấm phản xạ. Ông cũng chỉ ra một lỗi quen thuộc ở lớp học: một dãy cửa chính đối diện một dãy cửa cao, nên chỗ ngồi sát tường bị tối.
 
-Nhà Hà Lan thế kỷ 17 hẹp và sâu vì đất khó, chỉ nhận sáng từ trước và từ sau, nên cửa sổ được chia thành những phần riêng: ô kính cố định ở trên, cánh chớp ở dưới. Nắng đẹp thì mở cánh dưới để lấy tầm nhìn. Trời xấu thì ô trên vẫn đủ sáng. Trong tranh Vermeer, cửa sổ dài chạy sát bức tường bên trái, tường trắng ở phía sau, và ta cảm nhận cả căn phòng qua ánh sáng phản xạ lên đồ vật.
+Nhà Hà Lan thế kỷ 17 hẹp và sâu vì đất khó, chỉ nhận sáng từ trước và từ sau, nên cửa sổ được chia thành những phần riêng: ô kính cố định ở trên, cánh chớp ở dưới. Nắng đẹp thì mở cánh dưới để lấy tầm nhìn. Trời xấu thì ô trên vẫn đủ sáng. Trong tranh [Vermeer](/nghe-thuat/vermeer-cua-chop-va-anh-sang/), cửa sổ dài chạy sát bức tường bên trái, tường trắng ở phía sau, và ta cảm nhận cả căn phòng qua ánh sáng phản xạ lên đồ vật.
 
 Mình thấy nhà phố hẹp và sâu của ta cũng gặp đúng bài toán của nhà Hà Lan; đó là liên tưởng của mình, không phải của Rasmussen. Chuyện kéo rèm nửa dưới, chừa nửa trên để lấy sáng, cũng là so sánh của mình.
 

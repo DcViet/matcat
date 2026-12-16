@@ -33,7 +33,7 @@ Giáo trình của Vũ Ngọc Cương (2005) gọn hơn: kiến trúc có ba y�
 | Tiện dụng (*utilitas*) | Công năng | Dùng hằng ngày có thuận không? |
 | Đẹp (*venustas*) | Hình tượng nghệ thuật | Ở trong có thấy dễ chịu không? |
 
-Renzo Piano, khi nhận giải Pritzker năm 1998, nói kiến trúc vừa là nghệ thuật vừa là một dịch vụ. Mình thích cách nói ấy, vì nó giữ được cả hai nửa: người ta cần được phục vụ, và người ta cũng cần thấy vui khi bước vào.
+[Renzo Piano](/cong-trinh/renzo-piano-cach-cong-trinh-duoc-lam/), khi nhận giải Pritzker năm 1998, nói kiến trúc vừa là nghệ thuật vừa là một dịch vụ. Mình thích cách nói ấy, vì nó giữ được cả hai nửa: người ta cần được phục vụ, và người ta cũng cần thấy vui khi bước vào.
 
 ## Vì sao cần có kiến trúc
 

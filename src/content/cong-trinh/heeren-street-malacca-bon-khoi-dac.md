@@ -18,7 +18,7 @@ tags: ["Soo Chan", "SCDA", "nhà phố", "bảo tồn", "cải tạo nhà cũ", 
 
 Giả sử bạn thừa kế căn nhà ông bà để lại. Mái dột từ lâu, vữa bong từng mảng, trên tường còn vết của một cái cầu thang đã tháo. Câu nói quen tai nhất lúc này là: "Đập đi làm lại cho sạch." Thợ sẽ trát kín, sơn trắng, ốp gạch mới, và chỉ ba tháng sau bạn có một căn nhà gọn gàng mà chẳng còn dấu nào của ông bà.
 
-Có một kiến trúc sư ở Singapore đã trả lời câu hỏi ấy theo hướng ngược lại, ở một căn nhà còn tệ hơn nhiều. Ông là Soo Chan, người lập văn phòng SCDA, và căn nhà nằm ở Malacca.
+Có một kiến trúc sư ở Singapore đã trả lời câu hỏi ấy theo hướng ngược lại, ở một căn nhà còn tệ hơn nhiều. Ông là [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/), người lập văn phòng SCDA, và căn nhà nằm ở Malacca.
 
 ## Một xác nhà dài 68 mét
 

@@ -124,8 +124,10 @@ const nguoiLam = (b: BaiTrongKho) => {
   return ten && !ten.startsWith('tên ') && ten.length <= 40 ? ten : '';
 };
 
-// Trả về tối đa `n` bài liên quan nhất với `bai` (cùng ngôn ngữ), điểm bằng nhau thì bài mới hơn lên trước.
-export async function baiLienQuan(bai: BaiTrongKho, lang: Lang = 'vi', n = 3) {
+// Điểm liên quan của mọi cặp bài (cùng ngôn ngữ), tính một lần cho cả lần dựng.
+const bangDiem = new Map<string, Promise<Map<string, { b: BaiTrongKho; diem: number }[]>>>();
+
+async function tinhBangDiem(lang: Lang) {
   const tat = await tatCaBai(lang);
   const vector = new Map(tat.map((b) => [b.khu + '/' + b.slug, dacTrung(b)]));
 
@@ -143,26 +145,60 @@ export async function baiLienQuan(bai: BaiTrongKho, lang: Lang = 'vi', n = 3) {
     }
     return { w, chuan: Math.sqrt(binhPhuong) || 1 };
   };
+  const tsAll = new Map(tat.map((b) => [b.khu + '/' + b.slug, trongSo(vector.get(b.khu + '/' + b.slug)!)]));
 
-  const goc = trongSo(vector.get(bai.khu + '/' + bai.slug) ?? new Map());
-  const tenGoc = nguoiLam(bai);
-  const theGoc = new Set(((bai.data as any).tags as string[]).map((t) => t.toLowerCase()));
+  const kq = new Map<string, { b: BaiTrongKho; diem: number }[]>();
+  for (const bai of tat) {
+    const goc = tsAll.get(bai.khu + '/' + bai.slug)!;
+    const tenGoc = nguoiLam(bai);
+    const theGoc = new Set(((bai.data as any).tags as string[]).map((t) => t.toLowerCase()));
+    const ds = tat
+      .filter((b) => !(b.khu === bai.khu && b.slug === bai.slug))
+      .map((b) => {
+        const kia = tsAll.get(b.khu + '/' + b.slug)!;
+        let tich = 0;
+        for (const [k, x] of goc.w) tich += x * (kia.w.get(k) ?? 0);
+        let diem = tich / (goc.chuan * kia.chuan);
+        for (const t of (b.data as any).tags as string[]) if (theGoc.has(t.toLowerCase())) diem += 0.15;
+        if (tenGoc && tenGoc === nguoiLam(b)) diem += 0.3;
+        if (b.khu === bai.khu) diem += 0.02;
+        return { b, diem };
+      })
+      .sort((x, y) => y.diem - x.diem || y.b.data.date.valueOf() - x.b.data.date.valueOf());
+    kq.set(bai.khu + '/' + bai.slug, ds.slice(0, 14));
+  }
+  return kq;
+}
 
-  return tat
-    .filter((b) => !(b.khu === bai.khu && b.slug === bai.slug))
-    .map((b) => {
-      const kia = trongSo(vector.get(b.khu + '/' + b.slug)!);
-      let tich = 0;
-      for (const [k, x] of goc.w) tich += x * (kia.w.get(k) ?? 0);
-      let diem = tich / (goc.chuan * kia.chuan);
-      for (const t of (b.data as any).tags as string[]) if (theGoc.has(t.toLowerCase())) diem += 0.15;
-      if (tenGoc && tenGoc === nguoiLam(b)) diem += 0.3;
-      if (b.khu === bai.khu) diem += 0.02;
-      return { b, diem };
-    })
-    .sort((x, y) => y.diem - x.diem || y.b.data.date.valueOf() - x.b.data.date.valueOf())
-    .slice(0, n)
-    .map((x) => x.b);
+// Chọn bài liên quan cho từng bài theo thứ tự cố định, và trừ nhẹ điểm những bài đã được chọn nhiều lần,
+// để bài ít được trỏ tới cũng có lúc hiện ra. Độ liên quan vẫn là chính (mức trừ có trần), nên bài hiện ra vẫn cùng đề tài.
+const bangChon = new Map<string, Promise<Map<string, BaiTrongKho[]>>>();
+
+async function tinhBangChon(lang: Lang, n: number) {
+  const diem = await (bangDiem.get(lang) ?? bangDiem.set(lang, tinhBangDiem(lang)).get(lang)!);
+  const tat = await tatCaBai(lang);
+  const daChon = new Map<string, number>();
+  const thuTu = [...tat].sort((x, y) => (x.khu + '/' + x.slug).localeCompare(y.khu + '/' + y.slug));
+  const kq = new Map<string, BaiTrongKho[]>();
+  for (const bai of thuTu) {
+    const id = bai.khu + '/' + bai.slug;
+    const ung = (diem.get(id) ?? [])
+      .map((x) => ({ ...x, dieuChinh: x.diem - Math.min(0.06 * (daChon.get(x.b.khu + '/' + x.b.slug) ?? 0), 0.3) }))
+      .sort((x, y) => y.dieuChinh - x.dieuChinh || y.b.data.date.valueOf() - x.b.data.date.valueOf())
+      .slice(0, n)
+      .map((x) => x.b);
+    for (const b of ung) daChon.set(b.khu + '/' + b.slug, (daChon.get(b.khu + '/' + b.slug) ?? 0) + 1);
+    kq.set(id, ung);
+  }
+  return kq;
+}
+
+// Trả về tối đa `n` bài liên quan với `bai` (cùng ngôn ngữ).
+export async function baiLienQuan(bai: BaiTrongKho, lang: Lang = 'vi', n = 3) {
+  const khoa = lang + ':4';
+  if (!bangChon.has(khoa)) bangChon.set(khoa, tinhBangChon(lang, 4));
+  const bang = await bangChon.get(khoa)!;
+  return (bang.get(bai.khu + '/' + bai.slug) ?? []).slice(0, n);
 }
 
 // ---------------------------------------------------------------------------

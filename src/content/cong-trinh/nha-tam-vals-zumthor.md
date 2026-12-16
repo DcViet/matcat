@@ -12,7 +12,7 @@ coverCredit: "Felipe Camus, CC BY 2.0, qua Wikimedia Commons"
 tags: ["Peter Zumthor", "Thinking Architecture", "vật liệu", "đá", "ánh sáng"]
 ---
 
-Peter Zumthor nhớ cái tay nắm cửa vườn nhà dì. Nó cong như lưng một chiếc thìa. Ông nhớ tiếng sỏi dưới chân, bậc thang gỗ sồi đánh sáp, tiếng cánh cửa nặng khép lại, và căn bếp lát gạch lục giác đỏ sẫm có mùi sơn dầu trong tủ. Lúc đó ông còn nhỏ và chưa hề nghĩ về kiến trúc.
+[Peter Zumthor](/bai-viet/zumthor-khong-khi-cua-mot-can-phong/) nhớ cái tay nắm cửa vườn nhà dì. Nó cong như lưng một chiếc thìa. Ông nhớ tiếng sỏi dưới chân, bậc thang gỗ sồi đánh sáp, tiếng cánh cửa nặng khép lại, và căn bếp lát gạch lục giác đỏ sẫm có mùi sơn dầu trong tủ. Lúc đó ông còn nhỏ và chưa hề nghĩ về kiến trúc.
 
 Nhiều năm sau, ông viết rằng những ký ức như thế chính là kho tư liệu sâu nhất của ông mỗi khi thiết kế. Câu đó nằm trong *Thinking Architecture*, một cuốn sách mỏng gồm năm bài viết từ 1988 đến 1996. Cuốn sách ra đời gần như cùng lúc với công trình làm ông nổi tiếng: nhà tắm nước khoáng ở Vals, một ngôi làng trong thung lũng Alps.
 

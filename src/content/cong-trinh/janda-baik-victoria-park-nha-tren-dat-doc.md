@@ -19,7 +19,7 @@ tags: ["Soo Chan", "SCDA", "đất dốc", "nhà trên đồi", "Singapore", "Ma
 
 Hình dung bạn vừa mua một mảnh đất lưng chừng đồi. Đứng dưới đường nhìn lên, cái đẹp hiện ra ngay: thoáng, có tầm nhìn, có gió. Người thợ đến xem đất thì hỏi liền ba câu. Xe lên nhà bằng lối nào? Nền nhà nằm cao hơn mặt đường bao nhiêu? Nước mưa từ trên đồi chảy xuống sẽ đi ngang qua đâu? Chưa câu nào có đáp án, mà phần lớn tiền của cả ngôi nhà đã nằm trong ba câu ấy.
 
-Mình nghĩ tới cảnh này khi đọc cuốn *SCDA Architects* của Robert Powell (lời tựa Aaron Betsky), vì trong sách có hai ngôi nhà của Soo Chan trả lời cùng một câu hỏi bằng hai cách gần như trái nhau. Một ngôi nhà ôm lấy dốc rồi gom lại thành cái sân. Ngôi nhà kia đặt mình lên dốc, rồi vươn ra khỏi nó.
+Mình nghĩ tới cảnh này khi đọc cuốn *SCDA Architects* của Robert Powell (lời tựa Aaron Betsky), vì trong sách có hai ngôi nhà của [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/) trả lời cùng một câu hỏi bằng hai cách gần như trái nhau. Một ngôi nhà ôm lấy dốc rồi gom lại thành cái sân. Ngôi nhà kia đặt mình lên dốc, rồi vươn ra khỏi nó.
 
 ## Victoria Park: dốc 5 mét gom về một sân
 

@@ -23,7 +23,7 @@ In mid-November, the headline of a news story about a townhouse project in the C
 
 Imagine a unit on the sixteenth floor in Singapore. The door opens onto a public corridor, and just outside it is a narrow forecourt, half inside and half outside, big enough for a few pots. This scene is rebuilt from the book's figures. It is not the story of one real person.
 
-The book *Tropical Sustainable Architecture* (2006), edited by Bay Joo Hwa and Ong Boon Lay, has a chapter on Bedok Court. The estate has 280 units in three blocks from 4 to 20 storeys, designed by the architect Cheng Jian Fenn between 1982 and 1985. Its key feature is that each unit has a semi-open forecourt that connects to a corridor which works like a street in the air. The idea draws on the forecourt of the kampong house, the village dwelling of Southeast Asia, where people sit outside and talk with their neighbors.
+The book *Tropical Sustainable Architecture* (2006), edited by Bay Joo Hwa and Ong Boon Lay, has a chapter on [Bedok Court](/en/cong-trinh/bedok-court-lang-keo-len-cao/). The estate has 280 units in three blocks from 4 to 20 storeys, designed by the architect Cheng Jian Fenn between 1982 and 1985. Its key feature is that each unit has a semi-open forecourt that connects to a corridor which works like a street in the air. The idea draws on the forecourt of the kampong house, the village dwelling of Southeast Asia, where people sit outside and talk with their neighbors.
 
 ![Conceptual diagram: a public corridor, a semi-open forecourt with plant pots, and then a room](/images/chau-cay-truoc-hien-en.svg)
 

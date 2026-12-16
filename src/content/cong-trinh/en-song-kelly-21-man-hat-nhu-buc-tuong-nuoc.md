@@ -27,7 +27,7 @@ A fashion store in Singapore solved exactly that with the lightest thing it coul
 
 ## A Store With a Double Frontage on Orchard Road
 
-Song & Kelly 21 sits in Forum Galleria on Orchard Road and was completed in 2001. According to the monograph *SCDA Architects* by Robert Powell (with a foreword by Aaron Betsky), it was the second store for the same owner, after the 1999 Song and Kelly. Soo Chan founded SCDA in 1995 as an interior design studio before moving into architecture, and the office has always designed the interiors of its own architectural projects. For how he handled the terrace house, see [Soo Chan and SCDA: Light Wells, Louvred Screens and the Route Through a Tropical Shophouse](/en/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
+Song & Kelly 21 sits in Forum Galleria on Orchard Road and was completed in 2001. According to the monograph *SCDA Architects* by Robert Powell (with a foreword by Aaron Betsky), it was the second store for the same owner, after the 1999 Song and Kelly. [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/) founded SCDA in 1995 as an interior design studio before moving into architecture, and the office has always designed the interiors of its own architectural projects. For how he handled the terrace house, see [Soo Chan and SCDA: Light Wells, Louvred Screens and the Route Through a Tropical Shophouse](/en/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
 
 The store takes over two back-to-back units. Two frontages face the open-air shopping area, and one faces the air-conditioned indoor "street" of Forum Galleria. The floor plan is narrow, so the first job was to make it feel less cramped.
 

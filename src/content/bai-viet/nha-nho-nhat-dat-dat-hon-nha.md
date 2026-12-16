@@ -44,7 +44,7 @@ Nổi tiếng nhất là Sumiyoshi Nagaya của Tadao Ando (1976). Ông lấy lo
 
 ## Thí nghiệm ba: sàn là đồ đạc, bậc là thứ bậc
 
-Nhà Nhật truyền thống là khung gỗ theo mô-đun, với cửa trượt fusuma, chiếu tatami (khoảng 80 x 182 cm, thay đổi theo vùng) và vách giấy shoji. Chăn đệm cuộn cất ban ngày, nên không cần giường, ghế hay bàn cao. Cái sàn tự nó làm hết các việc ấy. Độ cao và vật liệu của sàn còn cho biết phòng nào trang trọng, phòng nào thân mật (tr. 15, 79, 127), và chỗ cởi giày, genkan, vẫn còn đến nay.
+Nhà Nhật truyền thống là khung gỗ theo mô-đun, với cửa trượt fusuma, chiếu tatami (khoảng 80 x 182 cm, thay đổi theo vùng) và vách giấy [shoji](/nghe-thuat/shoji-tam-giay-bien-nang-thanh-anh-sang-diu/). Chăn đệm cuộn cất ban ngày, nên không cần giường, ghế hay bàn cao. Cái sàn tự nó làm hết các việc ấy. Độ cao và vật liệu của sàn còn cho biết phòng nào trang trọng, phòng nào thân mật (tr. 15, 79, 127), và chỗ cởi giày, genkan, vẫn còn đến nay.
 
 Nhìn như vậy, bậc 35 cm của Fujimoto không phải trò lạ từ đâu rơi xuống. Ông chỉ lấy ý cũ, "sàn là đồ đạc", rồi đẩy nó lên chiều đứng.
 

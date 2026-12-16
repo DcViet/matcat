@@ -53,7 +53,7 @@ Không tẩy là một cách buộc mình đi tiếp. Tờ giấy kín dần cũ
 
 ## Lời hứa chứ không phải bằng chứng
 
-Với Zumthor, bản vẽ dự án là một "lời hứa sơ bộ" về công trình chưa có. Ông khuyên nên chừa vài mảng hở cho trí tưởng tượng, và dừng tay khi không khí mình đang tìm đã hiện ra. Mình đã nói kỹ hơn ở bài [Nhà tắm Vals](/cong-trinh/nha-tam-vals-zumthor/). Điều đáng nhắc ở đây là chỗ dừng ấy: bản phác không cần đầy đủ, chỉ cần đủ để người xem bước vào được.
+Với [Zumthor](/bai-viet/zumthor-khong-khi-cua-mot-can-phong/), bản vẽ dự án là một "lời hứa sơ bộ" về công trình chưa có. Ông khuyên nên chừa vài mảng hở cho trí tưởng tượng, và dừng tay khi không khí mình đang tìm đã hiện ra. Mình đã nói kỹ hơn ở bài [Nhà tắm Vals](/cong-trinh/nha-tam-vals-zumthor/). Điều đáng nhắc ở đây là chỗ dừng ấy: bản phác không cần đầy đủ, chỉ cần đủ để người xem bước vào được.
 
 ## Bản vẽ cũng biết thuyết phục, và biết giấu
 

@@ -22,7 +22,7 @@ tags: ["Soo Chan", "SCDA", "cải tạo nhà cũ", "bảo tồn", "nhà phố", 
 
 Hình dung một căn nhà ông bà để lại. Mặt tiền còn vài nét xưa, còn bên trong thì qua mấy lần sửa đã bị chia nhỏ: chỗ này thêm một vách, chỗ kia bít một cửa. Cả nhà ngồi họp. Người bảo đập hết cho gọn, người bảo giữ nguyên, ai cần tiện nghi thì tự lo. Cuộc họp kiểu ấy thì nhà nào có nhà cũ cũng từng gặp.
 
-Hai căn nhà ở Singapore mình kể hôm nay là hai cách trả lời khác nhau, cùng do văn phòng SCDA của kiến trúc sư Soo Chan làm xong năm 2002: một biệt thự gỗ ở Dalvey Estate và một nhà dãy ở số 153 đường Neil. Mình đọc chúng trong cuốn *SCDA Architects* của Robert Powell, với lời tựa của Aaron Betsky. Sách do chính kiến trúc sư cùng làm, nên giọng thiên về khen, và không có số đo nào về độ mát hay độ sáng sau khi sửa. Vì thế mình chỉ lấy ở đó cách người ta quyết định, không lấy lời bảo đảm về kết quả.
+Hai căn nhà ở Singapore mình kể hôm nay là hai cách trả lời khác nhau, cùng do văn phòng SCDA của kiến trúc sư [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/) làm xong năm 2002: một biệt thự gỗ ở Dalvey Estate và một nhà dãy ở số 153 đường Neil. Mình đọc chúng trong cuốn *SCDA Architects* của Robert Powell, với lời tựa của Aaron Betsky. Sách do chính kiến trúc sư cùng làm, nên giọng thiên về khen, và không có số đo nào về độ mát hay độ sáng sau khi sửa. Vì thế mình chỉ lấy ở đó cách người ta quyết định, không lấy lời bảo đảm về kết quả.
 
 ## Hai căn nhà cũ, hai nỗi khó khác nhau
 

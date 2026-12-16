@@ -29,7 +29,7 @@ Sandalwood, a 2002 housing project by SCDA Architects in Singapore, answers this
 
 According to the book, Sandalwood sits beside Tembeling Road, in what was once the historic Peranakan district of eastern Singapore. The site is L-shaped. On it are 16 shophouses from the early 20th century, conserved, and a five-story apartment block with 23 two-bedroom flats. Both kinds of building wrap around a shared courtyard.
 
-One caution first: Soo Chan, who heads SCDA, also took part in making the book, so it leans toward praise. It also gives no figures on sun, wind or coolness for this project. Read it as an architect telling the story of his own approach, not as an outside assessment. If you want to know what he thinks about light wells and louvred screens, I wrote about that in [Soo Chan and SCDA: Light Wells, Louvred Screens and the Route Through a Tropical Shophouse](/en/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
+One caution first: [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/), who heads SCDA, also took part in making the book, so it leans toward praise. It also gives no figures on sun, wind or coolness for this project. Read it as an architect telling the story of his own approach, not as an outside assessment. If you want to know what he thinks about light wells and louvred screens, I wrote about that in [Soo Chan and SCDA: Light Wells, Louvred Screens and the Route Through a Tropical Shophouse](/en/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
 
 ![Plan diagram of the L-shaped site: a row of 16 shophouses, the five-story block of 23 flats, and a shared courtyard with a garden and a 25-meter pool between them](/images/sandalwood-nha-pho-cu-canh-chung-cu-moi-en.svg)
 

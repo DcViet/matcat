@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Suppose you inherit your grandparents' house. The roof has leaked for years, plaster is peeling in sheets, and one wall still carries the outline of a staircase that was taken down long ago. The most familiar advice at this point is: "Knock it down and start over clean." The builders will skim-coat everything, paint it white, lay new tile, and three months later you have a tidy house with no trace of your grandparents left in it.
 
-An architect in Singapore answered that question the opposite way, on a house in far worse shape. He is Soo Chan, who founded SCDA, and the house is in Malacca.
+An architect in Singapore answered that question the opposite way, on a house in far worse shape. He is [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/), who founded SCDA, and the house is in Malacca.
 
 ## A 68-meter shell
 

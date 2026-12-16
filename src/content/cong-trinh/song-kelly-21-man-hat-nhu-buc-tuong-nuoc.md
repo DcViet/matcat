@@ -25,7 +25,7 @@ Có một cửa hiệu thời trang ở Singapore đã gỡ đúng bài toán �
 
 ## Cửa hiệu hai mặt tiền ở đường Orchard
 
-Song & Kelly 21 nằm ở Forum Galleria, trên đường Orchard, hoàn thành năm 2001. Theo cuốn *SCDA Architects* của Robert Powell (kèm lời tựa của Aaron Betsky), đây là cửa hiệu thứ hai của cùng một chủ, sau cửa hiệu Song and Kelly năm 1999. Soo Chan, người lập SCDA năm 1995 như một xưởng nội thất rồi mới sang kiến trúc, luôn tự thiết kế phần nội thất cho các công trình kiến trúc của văn phòng. Nếu muốn biết ông làm nhà phố ra sao, bạn có thể đọc bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
+Song & Kelly 21 nằm ở Forum Galleria, trên đường Orchard, hoàn thành năm 2001. Theo cuốn *SCDA Architects* của Robert Powell (kèm lời tựa của Aaron Betsky), đây là cửa hiệu thứ hai của cùng một chủ, sau cửa hiệu Song and Kelly năm 1999. [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/), người lập SCDA năm 1995 như một xưởng nội thất rồi mới sang kiến trúc, luôn tự thiết kế phần nội thất cho các công trình kiến trúc của văn phòng. Nếu muốn biết ông làm nhà phố ra sao, bạn có thể đọc bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/).
 
 Cửa hiệu chiếm hai căn lưng sát nhau. Hai mặt tiền quay ra khu mua sắm ngoài trời, còn một mặt quay vào "phố" có điều hòa bên trong Forum Galleria. Mặt cắt của cửa hàng hẹp, nên chuyện đầu tiên là làm sao cho nó đỡ chật.
 

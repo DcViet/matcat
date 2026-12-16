@@ -23,7 +23,7 @@ tags: ["Soo Chan", "SCDA", "renovation", "conservation", "shophouse", "Singapore
 
 Picture a house your grandparents left behind. The front still has a few old touches, but inside, after several rounds of repairs, it has been cut into small rooms: a partition here, a bricked-up door there. The whole family sits down to decide. One person says tear it all down and start clean, another says keep it exactly as it is and let anyone who wants comfort sort it out. Any family with an old house has had that meeting.
 
-The two Singapore houses below are two different answers, both finished in 2002 by the office SCDA of architect Soo Chan: a timber villa on Dalvey Estate and a terrace house at 153 Neil Road. I read them in Robert Powell's *SCDA Architects*, with a foreword by Aaron Betsky. The book was made with the architect's own participation, so it leans toward praise, and it gives no measurements of how cool or bright either house became. So I take from it how decisions were made, not guarantees about results.
+The two Singapore houses below are two different answers, both finished in 2002 by the office SCDA of architect [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/): a timber villa on Dalvey Estate and a terrace house at 153 Neil Road. I read them in Robert Powell's *SCDA Architects*, with a foreword by Aaron Betsky. The book was made with the architect's own participation, so it leans toward praise, and it gives no measurements of how cool or bright either house became. So I take from it how decisions were made, not guarantees about results.
 
 ## Two old houses, two different troubles
 

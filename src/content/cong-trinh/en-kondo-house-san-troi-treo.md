@@ -45,7 +45,7 @@ Two things strike me about this arrangement.
 
 **Second, staggered floors keep everyone in sight of one another.** The parents' work area sits next to the child's play area, separated only by a stretch of sky. This is my reading; the book does not say it that way.
 
-Two staircases let you walk a loop instead of coming and going by one route, and *shoji* screens slide shut when someone needs privacy.
+Two staircases let you walk a loop instead of coming and going by one route, and *[shoji](/en/nghe-thuat/shoji-tam-giay-bien-nang-thanh-anh-sang-diu/)* screens slide shut when someone needs privacy.
 
 | | A window onto the street | A patio at the center |
 |---|---|---|

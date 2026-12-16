@@ -22,7 +22,7 @@ Giữa tháng 11, tiêu đề một bài báo về một dự án nhà phố ở
 
 Hình dung một căn hộ ở tầng mười sáu, Singapore. Cửa căn hộ mở ra một hành lang công cộng, và ngay trước cửa là một khoảng hiên hẹp, nửa trong nửa ngoài, đủ đặt vài chậu cây. Cảnh này dựng lại từ số liệu trong sách.
 
-Cuốn *Tropical Sustainable Architecture* (2006), do Bay Joo Hwa và Ong Boon Lay biên tập, dành một chương cho khu Bedok Court. Khu có 280 căn trong ba khối cao từ 4 đến 20 tầng, do kiến trúc sư Cheng Jian Fenn thiết kế từ 1982 đến 1985. Điều làm khu này đáng nhìn là mỗi căn có một hiên trước bán mở, nối với hành lang kiểu "phố trên không". Ý tưởng lấy từ hiên của nhà kampong, kiểu nhà làng ở Đông Nam Á, nơi người ta ngồi ngoài hiên để trò chuyện với láng giềng.
+Cuốn *Tropical Sustainable Architecture* (2006), do Bay Joo Hwa và Ong Boon Lay biên tập, dành một chương cho khu [Bedok Court](/cong-trinh/bedok-court-lang-keo-len-cao/). Khu có 280 căn trong ba khối cao từ 4 đến 20 tầng, do kiến trúc sư Cheng Jian Fenn thiết kế từ 1982 đến 1985. Điều làm khu này đáng nhìn là mỗi căn có một hiên trước bán mở, nối với hành lang kiểu "phố trên không". Ý tưởng lấy từ hiên của nhà kampong, kiểu nhà làng ở Đông Nam Á, nơi người ta ngồi ngoài hiên để trò chuyện với láng giềng.
 
 ![Sơ đồ khái niệm: hành lang công cộng, hiên bán mở có chậu cây, rồi đến phòng](/images/chau-cay-truoc-hien.svg)
 

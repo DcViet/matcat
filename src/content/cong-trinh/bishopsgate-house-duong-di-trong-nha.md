@@ -22,7 +22,7 @@ Hình dung một buổi tối nhà có khách. Chuông reo, bạn ra mở cổng
 
 ## Nhà đầu tay của một văn phòng chưa kịp thành văn phòng
 
-Theo cuốn *SCDA Architects* của Robert Powell (kèm lời tựa của Aaron Betsky, Images Publishing, Master Architect Series VI), nhiều đơn hàng nhà ở được ký sớm trong năm 1995, ngay sau khi Soo Chan lập SCDA. Một trong số đó là dinh thự gia đình lớn trên khu đất rộng ở Bishopsgate, Singapore. Chan thiết kế khi còn làm ở Architects 61, hãng ông gia nhập khi mới đến Singapore. Ông vẫn là người thiết kế khi lập hãng riêng, còn A61 vẫn là kiến trúc sư thực hiện công trình.
+Theo cuốn *SCDA Architects* của Robert Powell (kèm lời tựa của Aaron Betsky, Images Publishing, Master Architect Series VI), nhiều đơn hàng nhà ở được ký sớm trong năm 1995, ngay sau khi [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/) lập SCDA. Một trong số đó là dinh thự gia đình lớn trên khu đất rộng ở Bishopsgate, Singapore. Chan thiết kế khi còn làm ở Architects 61, hãng ông gia nhập khi mới đến Singapore. Ông vẫn là người thiết kế khi lập hãng riêng, còn A61 vẫn là kiến trúc sư thực hiện công trình.
 
 Sách coi đây là bước đầu Chan chuyển từ nền học vấn Mỹ sang nghề kiến trúc ở châu Á. Ngôi nhà nằm giữa hai bên: lối nhiệt đới dân dã và các ngôi nhà đầu thế kỷ 20 của Frank Lloyd Wright. Theo sách, cảm hứng đến từ quan hệ giữa các phòng với những sân nhỏ thân mật. Trong mô tả của Powell, nhà có trụ gạch, mái ngói đất sét, mái hiên nhô rộng, cột gỗ tròn khỏe và một *pendopo* mở cạnh lối vào chính. Các tiết diện thép để lộ ra, đi cùng gỗ, làm cả ngôi nhà nhẹ nhàng hơn.
 
