@@ -46,7 +46,9 @@ View.prototype.poly=function(pts,fill,alpha,stroke,sw){
  if(stroke){c.strokeStyle=stroke;c.lineWidth=sw||1;c.stroke()}
 };
 View.prototype.text=function(s,x,y,col,align,size,weight){
- const c=this.ctx;c.font=`${weight||400} ${size||12}px "Segoe UI",system-ui,sans-serif`;c.fillStyle=col;c.textAlign=align||'left';c.fillText(s,x,y);
+ const c=this.ctx;c.font=`${weight||400} ${size||12}px "Segoe UI",system-ui,sans-serif`;c.fillStyle=col;c.textAlign=align||'left';
+ if(this.C){c.lineJoin='round';c.lineWidth=3;c.strokeStyle=this.C.bg;c.strokeText(s,x,y)}
+ c.fillText(s,x,y);
 };
 View.prototype.label3=function(s,x,y,z,col,align,size,weight){const q=this.P(x,y,z);this.text(s,q[0],q[1],col||this.C.ink,align||'center',size,weight)};
 /* hộp đặc; o: fill (màu nền mặt), cutTop, cutFront (mặt bị cắt tô nhấn), alpha (độ đậm bóng) */
@@ -83,10 +85,14 @@ View.prototype.person=function(x,z,h,label){
  if(label)this.text(label,b[0]+8,b[1]-2,C.ink,'left',12,600);
 };
 View.prototype.scalebar=function(x,z,len,label){
- const C=this.C,a=this.P(x,0,z),b=this.P(x+len,0,z);
+ const C=this.C,a=this.P(x,0,z),b=this.P(x+len,0,z),c=this.ctx;
+ /* màn hình thấp: đẩy cả thước vào trong khung để chữ số đo không bị cắt */
+ /* bên phải còn có dòng hướng dẫn ở đáy nên phải chừa cao hơn */
+ c.save();c.translate(Math.max(0,8-Math.min(a[0],b[0])),Math.min(0,this.H-(Math.max(a[0],b[0])>this.W-195?24:7)-((a[1]+b[1])/2+16)));
  this.line([[x,0,z],[x+len,0,z]],C.ink,2.4);
  this.line([[x,0,z-.25],[x,0,z+.25]],C.ink,2);this.line([[x+len,0,z-.25],[x+len,0,z+.25]],C.ink,2);
  this.text(label,(a[0]+b[0])/2,(a[1]+b[1])/2+16,C.ink,'center',12,600);
+ c.restore();
 };
 View.prototype.arrow=function(p0,p1,col,w){
  this.line([p0,p1],col,w||2);

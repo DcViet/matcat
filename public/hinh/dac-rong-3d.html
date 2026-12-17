@@ -68,7 +68,7 @@ function analyse(g){
 
 const cv=$('c');cv.setAttribute('aria-label',T.aria);$('hint').textContent=T.hint;
 const v=new MC.View(cv,{center:[7.5,4,9],span:[22,24],yaw:-.35,pitch:.55});
-const HOME={mass:{yaw:-.35,pitch:.55,center:[7.5,4,9],span:[22,24]},plan:{yaw:Math.PI/2,pitch:Math.PI/2,center:[7,0,9],span:[25,22]}};
+const HOME={mass:{yaw:-.35,pitch:.55,center:[7.5,4,9],span:[22,24]},plan:{yaw:Math.PI/2,pitch:Math.PI/2,center:[7,0,9],span:[25.8,22]}};
 
 const rect=(x0,z0,x1,z1,y,ox)=>[[x0+ox,y,z0],[x1+ox,y,z0],[x1+ox,y,z1],[x0+ox,y,z1]];
 function chunks(b,ox){const [x0,y0,z0,x1,y1,z1]=b,nx=Math.max(1,Math.ceil((x1-x0)/3)),nz=Math.max(1,Math.ceil((z1-z0)/3)),r=[];
@@ -119,8 +119,8 @@ function draw(){
   planLot(OXA,rA,C);planLot(OXB,rB,C);v.flush();
  }
  if(S.mode==='mass')v.scalebar(-1.5,D+2.5,5,T.bar);
- else{const bx=-3.2;v.line([[bx,0,0],[bx,0,5]],C.ink,2.4);v.line([[bx-.25,0,0],[bx+.25,0,0]],C.ink,2);v.line([[bx-.25,0,5],[bx+.25,0,5]],C.ink,2);
-  const q=v.P(bx,0,2.5);v.text(T.bar,q[0],q[1]+17,C.ink,'center',12,600)}
+ else{const bx=-3.2,c=v.ctx;c.save();c.translate(0,Math.min(0,v.H-7-(v.P(bx,0,2.5)[1]+17)));v.line([[bx,0,0],[bx,0,5]],C.ink,2.4);v.line([[bx-.25,0,0],[bx+.25,0,0]],C.ink,2);v.line([[bx-.25,0,5],[bx+.25,0,5]],C.ink,2);
+  const q=v.P(bx,0,2.5);v.text(T.bar,q[0],q[1]+17,C.ink,'center',12,600);c.restore()}
  const lab=(txt,x,y,z,col,sz)=>{const q=v.P(x,y,z),c=v.ctx;c.font=`600 ${sz||12}px "Segoe UI",system-ui,sans-serif`;c.textAlign='center';c.lineJoin='round';c.lineWidth=4;c.strokeStyle=C.bg;c.strokeText(txt,q[0],q[1]);c.fillStyle=col||C.ink;c.fillText(txt,q[0],q[1])};
  if(S.mode==='mass'){lab(T.solid,OXA+W/2,H+.6,D/2);lab(T.holed,OXB+W/2,H+.6,D/2)}
  else{lab(T.solid+' · '+fmt(rA.area)+' m²',OXA+W+1.1,0,D/2);lab(T.holed+' · '+fmt(rB.area)+' m²',OXB+W+1.1,0,D/2);

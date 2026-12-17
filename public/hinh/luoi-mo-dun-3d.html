@@ -106,7 +106,7 @@ function drawGrid(){
  v.flush();
  // tên phòng + diện tích, đặt trên sàn
  if(v.pitch>.55)g.rooms.forEach(r=>{const b=r[1],cx=(b[0]+b[2])/2,cz=(b[1]+b[3])/2,ar=(b[2]-b[0])*(b[3]-b[1]);
-  v.label3(T.rooms[r[0]],cx,.02,cz-.15,C.mut,'center',12,600);v.label3(f1(ar)+' m²',cx,.02,cz+.45,C.mut,'center',11.5,400)});
+  const q=v.P(cx,.02,cz);v.text(T.rooms[r[0]],q[0],q[1]-2,C.mut,'center',12,600);v.text(f1(ar)+' m²',q[0],q[1]+12,C.mut,'center',11.5,400)});
  // nhịp
  g.xs.slice(1).forEach((x,i)=>{const a=g.xs[i];v.line([[a,0,D+.9],[x,0,D+.9]],C.mut,1,null,.9);v.line([[a,0,D+.7],[a,0,D+1.1]],C.mut,1,null,.9);v.label3(f1(x-a),(a+x)/2,.02,D+1.6,C.ink,'center',12,600)});
  v.line([[W,0,D+.7],[W,0,D+1.1]],C.mut,1,null,.9);
@@ -128,7 +128,7 @@ function drawTrad(){
  v.line([[x0,rh,zm],[x1,rh,zm]],C.mut,1.6);
  // tên gian và nhịp
  const lab=[];t.w.forEach((w,i)=>{const a=t.xs[i],b=t.xs[i+1],isCh=i===0||i===t.w.length-1;lab.push([isCh?T.chai:T.gian,(a+b)/2,f1(w),isCh])});
- lab.forEach((l,i)=>{const o=(i%2)*1.5;v.label3(l[0],X(l[1]),.02,t.dp+1.0+o,l[3]?C.acc:C.mut,'center',12,600);v.label3(l[2]+' m',X(l[1]),.02,t.dp+1.6+o,C.ink,'center',12,600)});
+ lab.forEach((l,i)=>{const q=v.P(X(l[1]),.02,t.dp+1.0),y=q[1]+(i%2)*28;v.text(l[0],q[0],y,l[3]?C.acc:C.mut,'center',12,600);v.text(l[2]+' m',q[0],y+13,C.ink,'center',12,600)});
  t.xs.slice(1).forEach((x,i)=>{const a=t.xs[i];v.line([[X(a),0,t.dp+.5],[X(x),0,t.dp+.5]],C.mut,1,null,.9)});
  v.person(X(t.wd)+2,3,1.7,T.person);v.scalebar(-2.2,D+1.9,2,T.bar);
 }
