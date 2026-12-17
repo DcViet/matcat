@@ -81,7 +81,7 @@ const json = duong(lang === 'en' ? '/en/search.json' : '/tim-kiem.json');
         loiVao.map((c) => (
           <li class="the-bai">
             <span class="so" aria-hidden="true">{String(c.loiVao!.thuTu).padStart(2, '0')}</span>
-            <img src={duong(c.hinh)} alt="" width="400" height="300" loading="lazy" decoding="async" />
+            <img src={duong(c.hinh)} alt={c.alt} width="400" height="300" loading="lazy" decoding="async" />
             <div>
               <h3><a class="phu-kin" href={c.duong}>{c.loiVao!.ten}</a></h3>
               <p>{c.moTa}</p>

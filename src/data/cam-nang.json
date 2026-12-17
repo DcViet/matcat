@@ -6,6 +6,7 @@
       "bat-dau"
     ],
     "cover": "mat-cat-nha",
+    "alt": {"vi": "Mô hình nhà có sân trong đặt trên bản vẽ", "en": "Courtyard house model on a drawing"},
     "title": {
       "vi": "Xây nhà lần đầu",
       "en": "Building your first home"
@@ -63,6 +64,7 @@
       "cam-nang"
     ],
     "cover": "mai-nha",
+    "alt": {"vi": "Nhà mái dốc với hiên rộng và cửa chớp", "en": "Tropical house with a deep veranda and shutters"},
     "title": {
       "vi": "Thiết kế nhà nhiệt đới",
       "en": "Designing for the tropics"
@@ -116,6 +118,7 @@
       "cam-nang"
     ],
     "cover": "cau-thang",
+    "alt": {"vi": "Nhà ống có mặt tiền gạch thông gió và ban công xanh", "en": "Narrow townhouse with a breeze-block facade and a planted balcony"},
     "title": {
       "vi": "Thiết kế nhà phố và nhà ống",
       "en": "Townhouses and tube houses"
@@ -170,6 +173,7 @@
       "cam-nang"
     ],
     "cover": "gieng-troi",
+    "alt": {"vi": "Nắng chiếu vào sân trong có cây xanh và cửa chớp mở", "en": "Sunlit courtyard with a tree and open shutters"},
     "title": {
       "vi": "Ánh sáng và thông gió",
       "en": "Light and ventilation"
@@ -215,6 +219,7 @@
       "cam-nang"
     ],
     "cover": "noi-that",
+    "alt": {"vi": "Ghế mây, bàn gỗ và đèn thả màu cam", "en": "Cane chair, wooden table and orange pendant lamp"},
     "title": {
       "vi": "Vật liệu và nội thất",
       "en": "Materials and interiors"
@@ -260,6 +265,7 @@
       "bat-dau"
     ],
     "cover": "mat-cat-bao-tang",
+    "alt": {"vi": "Mặt cắt minh họa phòng triển lãm có hai mái vòm", "en": "Illustrative section through a gallery with two barrel vaults"},
     "title": {
       "vi": "Đọc bản vẽ kiến trúc",
       "en": "Reading architectural drawings"
@@ -309,6 +315,7 @@
       "bat-dau"
     ],
     "cover": "bo-cuc",
+    "alt": {"vi": "Hai người ngắm tranh trừu tượng trong phòng triển lãm", "en": "Two visitors looking at an abstract painting"},
     "title": {
       "vi": "Học cách nhìn một tác phẩm nghệ thuật",
       "en": "Learning to look at art"
@@ -358,6 +365,7 @@
       "bat-dau"
     ],
     "cover": "san-trong",
+    "alt": {"vi": "Góc đọc sách kết hợp tủ kệ bên cửa sổ", "en": "Window seat with built-in bookshelves"},
     "title": {
       "vi": "Cải thiện căn nhà đang ở",
       "en": "Improving the home you live in"
@@ -473,6 +481,7 @@
       "bat-dau"
     ],
     "cover": "phac-thao",
+    "alt": {"vi": "Sổ ký họa mở trước nhà nghỉ chân trong công viên", "en": "Open sketchbook facing a park pavilion"},
     "title": {
       "vi": "Học cách quan sát và vẽ",
       "en": "Learning to observe and draw"

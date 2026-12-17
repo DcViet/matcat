@@ -39,7 +39,7 @@ let so = 0;
               <button class="nut-vien" type="button" data-theo-doi aria-pressed="false" hidden>{chu.theoDoi}</button>
             </p>
           </div>
-          <img src={duong(c.hinh)} alt="" width="400" height="300" decoding="async" />
+          <img src={duong(c.hinh)} alt={c.alt} width="400" height="300" decoding="async" />
         </header>
         <h2 class="cn-muc-luc">{chu.mucLucSach}</h2>
         {c.sections.map((s) => (

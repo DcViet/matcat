@@ -13,7 +13,7 @@ const chu = CHU[lang];
 ---
 
 <li class="the-bai the-cam-nang" data-cac-bai={JSON.stringify(c.cacDuong)} data-mau={chu.camNangTienDo(-1, c.bai.length)}>
-  <img src={duong(c.hinh)} alt="" width="400" height="300" loading="lazy" decoding="async" />
+  <img src={duong(c.hinh)} alt={c.alt} width="400" height="300" loading="lazy" decoding="async" />
   <h3><a class="phu-kin" href={c.duong}>{c.ten}</a></h3>
   <p>{c.moTa}</p>
   <p class="phu">
