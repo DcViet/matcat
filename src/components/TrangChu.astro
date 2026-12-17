@@ -138,9 +138,15 @@ const json = duong(lang === 'en' ? '/en/search.json' : '/tim-kiem.json');
   <section id="cam-nang" aria-labelledby="cam-nang-td">
     <div class="de-muc-khu">
       <h2 id="cam-nang-td">{chu.camNang}</h2>
-      <a class="de-muc-them" href={duongNgon(lang, lang === 'en' ? '/guides/' : '/cam-nang/')}>{chu.tatCaMuc} →</a>
+      <span class="de-muc-phai">
+        <span class="xoe-nut" hidden>
+          <button type="button" data-xoe="-1" aria-label={lang === 'vi' ? 'Cẩm nang trước' : 'Previous guides'}>←</button>
+          <button type="button" data-xoe="1" aria-label={lang === 'vi' ? 'Cẩm nang sau' : 'Next guides'}>→</button>
+        </span>
+        <a class="de-muc-them" href={duongNgon(lang, lang === 'en' ? '/guides/' : '/cam-nang/')}>{chu.tatCaMuc} →</a>
+      </span>
     </div>
-    <ul class="ds-cam-nang">
+    <ul class="ds-cam-nang xoe">
       {huongDan.map((c) => <TheCamNang camNang={c} lang={lang} />)}
     </ul>
   </section>
@@ -190,6 +196,16 @@ const json = duong(lang === 'en' ? '/en/search.json' : '/tim-kiem.json');
 </Base>
 
 <script>
+  // Dãy bìa cẩm nang: hai nút kéo ngang.
+  const day = document.querySelector<HTMLElement>('.xoe');
+  const nhomNut = document.querySelector<HTMLElement>('.xoe-nut');
+  if (day && nhomNut) {
+    nhomNut.hidden = false;
+    nhomNut.querySelectorAll<HTMLButtonElement>('[data-xoe]').forEach((b) =>
+      b.addEventListener('click', () => day.scrollBy({ left: Number(b.dataset.xoe) * day.clientWidth * 0.8, behavior: 'smooth' })),
+    );
+  }
+
   // Đọc một bài bất kỳ: chọn ngẫu nhiên trong chỉ mục tìm kiếm.
   const nut = document.querySelector<HTMLButtonElement>('[data-bat-ky]');
   if (nut) {
