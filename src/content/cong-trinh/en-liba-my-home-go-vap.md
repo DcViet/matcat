@@ -7,6 +7,9 @@ draft: false
 architect: "LiBA"
 location: "Gò Vấp, Ho Chi Minh City, Vietnam"
 tags: ["LiBA", "narrow house", "courtyard", "tropical climate", "ventilation"]
+cover: "/images/liba-my-home-go-vap-hinh-ve.jpg"
+coverAlt: "Section of My Home, two blocks on either side of an open void with a tree and water"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after the section in the LiBA monograph (2009)."
 ---
 <!--
 (1) Main idea: My Home (Gò Vấp) has only 60 m² of land but keeps an open patch of sky at the centre of the house; wind and light reach every floor, daily life turns around the garden, and the house is shielded from the street.

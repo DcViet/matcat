@@ -5,6 +5,9 @@ date: 2026-12-10
 draft: false
 lang: "en"
 tags: ["Soo Chan", "SCDA", "Aaron Betsky", "light roof", "tropical housing", "Singapore"]
+cover: "/images/soo-chan-kien-truc-lo-lung-hinh-ve.jpg"
+coverAlt: "Drawing of Namly Hill House at dusk, a thin curved roof over a band of lit timber louvres and a louvred box projecting toward the street"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after a photograph in SCDA Architects (Images Publishing)."
 ---
 <!--
 English edition of the Vietnamese article of the same slug.

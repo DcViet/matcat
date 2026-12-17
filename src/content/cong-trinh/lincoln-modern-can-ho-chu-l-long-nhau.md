@@ -7,6 +7,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Singapore"
 year: "Hoàn thành 2001"
 tags: ["Soo Chan", "SCDA", "Le Corbusier", "chung cư cao tầng", "mặt cắt", "căn hộ hai tầng", "Singapore"]
+cover: "/images/lincoln-modern-can-ho-chu-l-long-nhau-hinh-ve.jpg"
+coverAlt: "Hình vẽ tháp Lincoln Modern, mặt kính chia lam mảnh, hai vách màu cam chạy dọc giữa nhà"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo ảnh trong sách SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Ý chính: căn hộ cao hai tầng, nhìn ra hai phía, có giá của nó: mặt cắt phức tạp, mô-đun lặp, tường chịu cắt, kính nhiều phải che. Lincoln Modern xoay mặt cắt kiểu Unité d'Habitation đi 90 độ để mặt cắt lộ ra mặt đứng.

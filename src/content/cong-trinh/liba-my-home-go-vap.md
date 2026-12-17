@@ -6,6 +6,9 @@ draft: false
 architect: "LiBA"
 location: "Gò Vấp, TP. Hồ Chí Minh"
 tags: ["LiBA", "nhà phố", "sân trong", "khí hậu nhiệt đới", "thông gió"]
+cover: "/images/liba-my-home-go-vap-hinh-ve.jpg"
+coverAlt: "Mặt cắt ngôi nhà My Home, hai khối nhà hai bên một khoảng trời có cây và hồ nước"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo mặt cắt trong sách LiBA 2009."
 ---
 <!--
 (1) Ý chính: My Home (Gò Vấp) chỉ có 60 m² đất nhưng vẫn mở một khoảng trời ở giữa lõi nhà; gió và sáng vào từng tầng, sinh hoạt quanh vườn, nhà tách khỏi ô nhiễm ngoài phố.

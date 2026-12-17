@@ -7,6 +7,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Bishopsgate, Singapore"
 year: "1995"
 tags: ["Soo Chan", "SCDA", "Bishopsgate House", "tuyến đi", "nhà nhiệt đới", "nhà ở Singapore"]
+cover: "/images/bishopsgate-house-duong-di-trong-nha-hinh-ve.jpg"
+coverAlt: "Hình vẽ Bishopsgate House nhìn từ phía hồ bơi, gian hiên mái ngói trước các khối nhà hai tầng tường sáng"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo ảnh trong sách SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Ý chính: Bishopsgate House (1995) là nhà đầu tay của Soo Chan theo lối dân dã nhiệt đới pha Wright; sách nói nhà dựng quanh thứ bậc, "đoàn rước" và chuỗi gian lồng nhau theo trục. Từ đó đặt câu hỏi cho chủ nhà: nhà mình có mấy đường đi, và đường nào dành cho ai. Ví dụ hai tuyến lấy từ Cornwall Gardens (Powell), không phải từ Bishopsgate của SCDA.

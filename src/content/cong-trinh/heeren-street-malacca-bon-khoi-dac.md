@@ -7,6 +7,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Phố Tun Tan Cheng Lock (trước gọi là Heeren Street), Malacca, Malaysia"
 year: "1999 (theo sách)"
 tags: ["Soo Chan", "SCDA", "nhà phố", "bảo tồn", "cải tạo nhà cũ", "Malacca", "giếng trời"]
+cover: "/images/heeren-street-malacca-bon-khoi-dac-hinh-ve.jpg"
+coverAlt: "Hình vẽ sân trong của nhà phố Heeren, hồ nước dài giữa hai bức tường cũ, khung thép đen bắc ngang và mặt nhà xưa ở cuối sân"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo ảnh trong sách SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Ý chính: Heeren Street Shophouse (Malacca) là ví dụ cực đoan của việc giữ cái hỏng như nó đang là: không thay mái, giữ tường chung như objet trouvé, chèn bốn khối Hiện đại đặt theo chỗ các giếng trời, độ tương phản mới và cũ làm rõ lớp ký ức trên tường. Bài rút ra cho chủ nhà cải tạo nhà cũ.

@@ -8,6 +8,9 @@ architect: "Formwerkz Architects"
 location: "Eastern Singapore"
 year: "2013"
 tags: ["Courtyard House", "Formwerkz", "Singapore", "multigenerational house", "courtyard", "siheyuan", "tropical house"]
+cover: "/images/courtyard-house-formwerkz-san-giua-cho-dai-gia-dinh-hinh-ve.jpg"
+coverAlt: "Section of the Courtyard House, two wings on either side of a court with a tree and water, a concrete wall pierced with round holes behind"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after the section in D+A Annual 2013."
 ---
 <!--
 English edition of the Vietnamese article of the same slug.

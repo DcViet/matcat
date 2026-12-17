@@ -7,6 +7,9 @@ architect: "Formwerkz Architects"
 location: "Khu phía đông Singapore"
 year: "2013"
 tags: ["Courtyard House", "Formwerkz", "Singapore", "nhà đa thế hệ", "sân trong", "tứ hợp viện", "nhà nhiệt đới"]
+cover: "/images/courtyard-house-formwerkz-san-giua-cho-dai-gia-dinh-hinh-ve.jpg"
+coverAlt: "Mặt cắt Courtyard House, hai khối nhà hai bên một sân có cây và hồ nước, phía sau là tường bê tông đục lỗ tròn"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo mặt cắt trong sách D+A Annual 2013."
 ---
 <!--
 (1) Ý chính: Courtyard House mượn kiểu tứ hợp viện để gom một đại gia đình quanh sân và hồ; tầng trệt liền một mặt sàn cho sinh hoạt chung, các tầng trên riêng dần, vỏ ngoài che nắng tây và hàng xóm, lòng nhà mở. Bài học cho nhà nhiều thế hệ: sân là chỗ thấy nhau, khoảng cách giữa các phòng là chỗ được yên, và phải tính chân người già từ cổng vào.

@@ -9,6 +9,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Singapore"
 year: "Completed 2001"
 tags: ["Soo Chan", "SCDA", "Le Corbusier", "high-rise housing", "section", "duplex apartment", "Singapore"]
+cover: "/images/lincoln-modern-can-ho-chu-l-long-nhau-hinh-ve.jpg"
+coverAlt: "Drawing of the Lincoln Modern tower, a finely screened glass facade split by two orange walls"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after a photograph in SCDA Architects (Images Publishing)."
 ---
 <!--
 English edition of the Vietnamese article of the same slug.

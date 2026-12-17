@@ -9,6 +9,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Victoria Park, Singapore; Janda Baik, Malaysia"
 year: "Janda Baik 2000; Victoria Park 2001"
 tags: ["Soo Chan", "SCDA", "sloping site", "hillside house", "Singapore", "Malaysia"]
+cover: "/images/janda-baik-victoria-park-nha-tren-dat-doc-hinh-ve.jpg"
+coverAlt: "Drawing of the Janda Baik house, a timber box resting across a concrete one on a forested slope, a long pool on stilts in front"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after a rendering in SCDA Architects (Images Publishing)."
 ---
 <!--
 English edition of the Vietnamese article of the same slug.

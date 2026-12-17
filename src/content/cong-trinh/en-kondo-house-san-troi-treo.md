@@ -8,6 +8,9 @@ architect: "Makiko Tsukada"
 location: "Setagaya, Tokyo, Japan"
 year: "2008"
 tags: ["Makiko Tsukada", "patio", "small house", "steel frame", "multigenerational house"]
+cover: "/images/kondo-house-san-troi-treo-hinh-ve.jpg"
+coverAlt: "Long section of the Kondo house, two light courts bringing daylight from the roof and split levels inside a closed volume"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after the section in Small Houses (Claudia Hildner, 2011)."
 ---
 <!--
 (1) Main idea: when a house is hemmed in on three sides and turns its back on a noisy street, light can only come from above; Tsukada seals the outer shell, hangs the floors and walls from two pairs of steel frames so the interior has no columns, and puts two patios at the core to share light with the whole house.

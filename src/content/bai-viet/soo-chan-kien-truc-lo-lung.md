@@ -4,6 +4,9 @@ description: "Aaron Betsky gọi kiến trúc của Soo Chan là kiến trúc l�
 date: 2026-12-10
 draft: false
 tags: ["Soo Chan", "SCDA", "Aaron Betsky", "mái nhẹ", "nhà nhiệt đới", "Singapore"]
+cover: "/images/soo-chan-kien-truc-lo-lung-hinh-ve.jpg"
+coverAlt: "Hình vẽ Namly Hill House lúc chạng vạng, mái cong mỏng trên dải lam gỗ sáng đèn, hộp lam đua ra phía đường"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo ảnh trong sách SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Ý chính: "lơ lửng" là chữ Betsky dùng cho nhà của Soo Chan: các phần ghép khéo đến mức không đọc được quan hệ giữa chúng, nhà nhẹ mà vẫn có kết cấu. Ba thứ làm nên cảm giác ấy: mái nhẹ, mặt phẳng mỏng tách nhau, ánh sáng đi qua tường. Mang về nhà mình: nhìn mái, tường, chân tường, không bắt chước vẻ ngoài.

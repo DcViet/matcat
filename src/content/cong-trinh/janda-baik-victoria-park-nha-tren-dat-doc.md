@@ -8,6 +8,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Victoria Park, Singapore; Janda Baik, Malaysia"
 year: "Janda Baik 2000; Victoria Park 2001"
 tags: ["Soo Chan", "SCDA", "đất dốc", "nhà trên đồi", "Singapore", "Malaysia"]
+cover: "/images/janda-baik-victoria-park-nha-tren-dat-doc-hinh-ve.jpg"
+coverAlt: "Hình vẽ Janda Baik House, khối gỗ gác lên khối bê tông trên sườn đồi rừng, hồ bơi dài đỡ trên cọc phía trước"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo hình dựng trong sách SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Ý chính: hai cách xử lý một sườn dốc trong cùng một văn phòng: Victoria Park (đất dốc 5 m, gom về sân giữa có hồ bơi, xe xuống hầm, người lên cầu thang ngoài) và Janda Baik (hai hộp lồng nhau so le, lõi phục vụ, cầu Vierendeel, hồ bơi 25 m trên cọc). Từ đó rút ra bảng được và mất, và những câu người có đất dốc nên hỏi kiến trúc sư.

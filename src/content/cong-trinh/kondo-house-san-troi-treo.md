@@ -7,6 +7,9 @@ architect: "Makiko Tsukada"
 location: "Setagaya, Tokyo, Nhật Bản"
 year: "2008"
 tags: ["Makiko Tsukada", "sân trời", "nhà nhỏ", "khung thép", "nhà nhiều thế hệ"]
+cover: "/images/kondo-house-san-troi-treo-hinh-ve.jpg"
+coverAlt: "Mặt cắt dọc Kondo House, hai sân trời đưa ánh sáng từ mái xuống, các tầng sàn so le bên trong khối nhà kín"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo mặt cắt trong sách Small Houses (Claudia Hildner, 2011)."
 ---
 <!--
 (1) Ý chính: khi nhà bị kẹp ba bên và quay lưng với phố ồn, ánh sáng chỉ còn đi từ trên xuống; Tsukada đóng kín vỏ ngoài, treo sàn và tường lên hai cặp khung thép để bên trong không cột, rồi đặt hai sân trời làm lõi chia sáng cho cả nhà.

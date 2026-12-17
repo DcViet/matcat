@@ -8,6 +8,9 @@ architect: "Kerry Hill (Kerry Hill Architects)"
 location: "Garlick Avenue, Singapore"
 year: "Completed in the 2000s (published by Powell in 2009)"
 tags: ["Garlick Avenue House", "Kerry Hill", "Singapore", "tropical house", "tropical atrium", "natural ventilation", "plan"]
+cover: "/images/garlick-avenue-kerry-hill-ba-lop-va-trung-sanh-hinh-ve.jpg"
+coverAlt: "Section of the Garlick Avenue house, a timber-louvred upper box over a glazed ground floor, a flat entrance roof and a pool"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after the section in Singapore Houses (Robert Powell, 2009)."
 ---
 <!--
 English edition of the Vietnamese article of the same slug. Sources and uncertainties are listed in the Vietnamese file.

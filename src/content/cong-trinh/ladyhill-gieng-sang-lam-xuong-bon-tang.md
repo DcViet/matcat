@@ -8,6 +8,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Gần đường Orchard, Singapore"
 year: "Hoàn thành 1999"
 tags: ["Soo Chan", "SCDA", "giếng trời", "riêng tư", "chung cư", "nhà liên kế", "Singapore"]
+cover: "/images/ladyhill-gieng-sang-lam-xuong-bon-tang-hinh-ve.jpg"
+coverAlt: "Hình vẽ The Ladyhill nhìn từ bên hồ, tường đá, giàn lam kim loại, tháp thang kính và mái mỏng đua ra"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo ảnh trong sách SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Ý chính: ở Ladyhill, giếng sáng chung không chỉ lấy sáng mà còn được tính theo mặt cắt để căn trên không nhìn xuống căn dưới; khối kính chịu lửa lên tới mái giữ riêng tư về nhìn và về tiếng. The Lighthouse (1997) làm đối chiếu: cùng ý giếng sáng nhiều độ sâu nhưng cho căn dài hẹp. Mang về nhà liên kế, nhà ống, căn hộ: hỏi "ai nhìn xuống nhà mình".

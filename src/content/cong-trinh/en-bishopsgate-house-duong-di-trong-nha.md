@@ -8,6 +8,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Bishopsgate, Singapore"
 year: "1995"
 tags: ["Soo Chan", "SCDA", "Bishopsgate House", "routes", "tropical house", "Singapore houses"]
+cover: "/images/bishopsgate-house-duong-di-trong-nha-hinh-ve.jpg"
+coverAlt: "Drawing of Bishopsgate House seen from the pool, a tiled pavilion in front of pale two-storey wings"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after a photograph in SCDA Architects (Images Publishing)."
 ---
 <!--
 English edition of the Vietnamese article of the same slug.

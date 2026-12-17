@@ -8,6 +8,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Tun Tan Cheng Lock Street (formerly Heeren Street), Malacca, Malaysia"
 year: "1999 (per the book)"
 tags: ["Soo Chan", "SCDA", "shophouse", "conservation", "renovating an old house", "Malacca", "light well"]
+cover: "/images/heeren-street-malacca-bon-khoi-dac-hinh-ve.jpg"
+coverAlt: "Drawing of the court in the Heeren Street shophouse, a long pool between old walls, black steel beams overhead and the old facade at the far end"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after a photograph in SCDA Architects (Images Publishing)."
 ---
 <!--
 English edition of the Vietnamese article of the same slug.

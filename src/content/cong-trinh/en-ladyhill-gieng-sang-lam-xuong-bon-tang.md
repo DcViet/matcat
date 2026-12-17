@@ -9,6 +9,9 @@ architect: "Soo Chan, SCDA Architects"
 location: "Near Orchard Road, Singapore"
 year: "Completed 1999"
 tags: ["Soo Chan", "SCDA", "light well", "privacy", "condominium", "terrace house", "Singapore"]
+cover: "/images/ladyhill-gieng-sang-lam-xuong-bon-tang-hinh-ve.jpg"
+coverAlt: "Drawing of The Ladyhill seen across the water, stone walls, metal louvre screens, a glass stair tower and thin projecting roofs"
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Drawn after a photograph in SCDA Architects (Images Publishing)."
 ---
 <!--
 (1) Main idea: at Ladyhill the shared light well is worked out in section so that upper units cannot look down into lower ones; fire-rated glass rising to the roof protects privacy of sight and sound. The Lighthouse (1997) is the comparison: the same light wells of varied depth, for long narrow units. Takeaway for terrace houses, tube houses and apartments: ask "who can look down into my home".

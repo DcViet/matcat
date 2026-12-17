@@ -7,6 +7,9 @@ architect: "Kerry Hill (Kerry Hill Architects)"
 location: "Garlick Avenue, Singapore"
 year: "Hoàn thành trong thập niên 2000 (Powell giới thiệu năm 2009)"
 tags: ["Garlick Avenue House", "Kerry Hill", "Singapore", "nhà nhiệt đới", "trung sảnh nhiệt đới", "thông gió tự nhiên", "mặt bằng"]
+cover: "/images/garlick-avenue-kerry-hill-ba-lop-va-trung-sanh-hinh-ve.jpg"
+coverAlt: "Mặt cắt Garlick Avenue House, hộp lam gỗ tầng hai đặt trên tầng trệt kính, mái phẳng ở lối vào và bể bơi phía trước"
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo mặt cắt trong sách Singapore Houses (Robert Powell, 2009)."
 ---
 <!--
 (1) Ý chính: Garlick Avenue House xếp nhà thành ba lớp song song chạy đông tây, ranh giới là những bức tường kéo dài để khung tầm nhìn; lớp giữa có sảnh vào, cầu đá qua ao và một "trung sảnh nhiệt đới" (chữ của Tay Kheng Soon) cao hai tầng, đặt ở rìa, mở hông, thông gió tự nhiên. Bài học cho chủ nhà xứ nóng: sắp phòng thành lớp, mở hai phía, đặt khoảng cao ở rìa nhà.
