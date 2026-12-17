@@ -6,7 +6,7 @@
       "bat-dau"
     ],
     "cover": "mat-cat-nha",
-    "alt": {"vi": "Mô hình nhà có sân trong đặt trên bản vẽ", "en": "Courtyard house model on a drawing"},
+    "alt": {"vi": "Vanna Venturi House · Mặt tiền mái chẻ đôi và lối vào lùi sâu", "en": "Vanna Venturi House · Split gable and recessed entrance"},
     "title": {
       "vi": "Xây nhà lần đầu",
       "en": "Building your first home"
@@ -64,7 +64,7 @@
       "cam-nang"
     ],
     "cover": "mai-nha",
-    "alt": {"vi": "Nhà mái dốc với hiên rộng và cửa chớp", "en": "Tropical house with a deep veranda and shutters"},
+    "alt": {"vi": "Lunuganga · Hiên nhà mái ngói dưới tán cây", "en": "Lunuganga · Tiled veranda under spreading branches"},
     "title": {
       "vi": "Thiết kế nhà nhiệt đới",
       "en": "Designing for the tropics"
@@ -118,7 +118,7 @@
       "cam-nang"
     ],
     "cover": "cau-thang",
-    "alt": {"vi": "Nhà ống có mặt tiền gạch thông gió và ban công xanh", "en": "Narrow townhouse with a breeze-block facade and a planted balcony"},
+    "alt": {"vi": "Stacking Green · Mặt tiền nhà ống với các bồn cây xếp tầng", "en": "Stacking Green · Stacked planters on a narrow house facade"},
     "title": {
       "vi": "Thiết kế nhà phố và nhà ống",
       "en": "Townhouses and tube houses"
@@ -173,7 +173,7 @@
       "cam-nang"
     ],
     "cover": "gieng-troi",
-    "alt": {"vi": "Nắng chiếu vào sân trong có cây xanh và cửa chớp mở", "en": "Sunlit courtyard with a tree and open shutters"},
+    "alt": {"vi": "Bình House · Khoảng thông tầng đón sáng giữa các tầng cây xanh", "en": "Bình House · Daylit void between planted terraces"},
     "title": {
       "vi": "Ánh sáng và thông gió",
       "en": "Light and ventilation"
@@ -219,7 +219,7 @@
       "cam-nang"
     ],
     "cover": "noi-that",
-    "alt": {"vi": "Ghế mây, bàn gỗ và đèn thả màu cam", "en": "Cane chair, wooden table and orange pendant lamp"},
+    "alt": {"vi": "Barcelona Pavilion · Vách đá onyx và ghế Barcelona", "en": "Barcelona Pavilion · Onyx wall and Barcelona chairs"},
     "title": {
       "vi": "Vật liệu và nội thất",
       "en": "Materials and interiors"
@@ -265,7 +265,7 @@
       "bat-dau"
     ],
     "cover": "mat-cat-bao-tang",
-    "alt": {"vi": "Mặt cắt minh họa phòng triển lãm có hai mái vòm", "en": "Illustrative section through a gallery with two barrel vaults"},
+    "alt": {"vi": "Kimbell Art Museum · Nhịp vòm bê tông nhìn từ bậc thềm", "en": "Kimbell Art Museum · Concrete vault seen from the steps"},
     "title": {
       "vi": "Đọc bản vẽ kiến trúc",
       "en": "Reading architectural drawings"
@@ -315,7 +315,7 @@
       "bat-dau"
     ],
     "cover": "bo-cuc",
-    "alt": {"vi": "Hai người ngắm tranh trừu tượng trong phòng triển lãm", "en": "Two visitors looking at an abstract painting"},
+    "alt": {"vi": "Musée de l’Orangerie · Khách xem tranh Hoa súng của Monet", "en": "Musée de l’Orangerie · Visitors viewing Monet’s Water Lilies"},
     "title": {
       "vi": "Học cách nhìn một tác phẩm nghệ thuật",
       "en": "Learning to look at art"
@@ -365,7 +365,7 @@
       "bat-dau"
     ],
     "cover": "san-trong",
-    "alt": {"vi": "Góc đọc sách kết hợp tủ kệ bên cửa sổ", "en": "Window seat with built-in bookshelves"},
+    "alt": {"vi": "Grand Parc Bordeaux · Góc ăn uống trong vườn mùa đông của căn hộ cải tạo", "en": "Grand Parc Bordeaux · Dining area in a renovated apartment’s winter garden"},
     "title": {
       "vi": "Cải thiện căn nhà đang ở",
       "en": "Improving the home you live in"
@@ -426,7 +426,7 @@
       "bat-dau"
     ],
     "cover": "cua-so",
-    "alt": {"vi": "Người cầm sổ ký họa đứng ngắm biệt thự Savoye trên hàng cột", "en": "A person with a sketchbook looking at the Villa Savoye on its slender columns"},
+    "alt": {"vi": "Villa Savoye · Sinh viên ký họa biệt thự từ bãi cỏ", "en": "Villa Savoye · Student sketching the villa from the lawn"},
     "title": {
       "vi": "Học kiến trúc",
       "en": "Studying architecture"
@@ -482,7 +482,7 @@
       "bat-dau"
     ],
     "cover": "phac-thao",
-    "alt": {"vi": "Sổ ký họa mở trước nhà nghỉ chân trong công viên", "en": "Open sketchbook facing a park pavilion"},
+    "alt": {"vi": "Salk Institute · Sinh viên vẽ sân có trục nước hướng ra biển", "en": "Salk Institute · Student sketching the courtyard facing the sea"},
     "title": {
       "vi": "Học cách quan sát và vẽ",
       "en": "Learning to observe and draw"
