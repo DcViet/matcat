@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" font-family="'Segoe UI', sans-serif">
+<rect x="0" y="0" width="760" height="700" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="380" y="34" font-size="19" fill="#1c1b19" text-anchor="middle" font-weight="600" >One chair, 43 cm high and 43 cm deep, two sitters</text>
+<line x1="380" y1="70" x2="380" y2="515" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="190" y="68" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="600" >Small woman (5th percentile)</text>
+<text x="190" y="89" font-size="13" fill="#5f5b53" text-anchor="middle" font-weight="400" >floor to knee 35.5 cm, seat to knee 43.5 cm</text>
+<rect x="62" y="250.4" width="14.4" height="154.8" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/><rect x="62" y="405.2" width="172.8" height="14.4" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/><rect x="62" y="419.6" width="14.4" height="140.4" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/><rect x="213.2" y="419.6" width="14.4" height="140.4" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/>
+<g stroke="#1c1b19" stroke-linecap="round" fill="none"><line x1="112.4" y1="380" x2="105.2" y2="236" stroke="#1c1b19" stroke-width="55.080000000000005" stroke-opacity="0.16"/><circle cx="112.4" cy="174.8" r="36" fill="#1c1b19" fill-opacity="0.16" stroke="none"/></g><polygon points="80,405.2 236.6,405.2 272.6,398 272.6,362 83.6,358.4" fill="#e9e6dd" stroke="#1c1b19" stroke-width="1.8" stroke-linejoin="round"/><polygon points="236.6,405.2 272.6,398 265.4,507.8 308.6,522.2 308.6,533 240.2,533" fill="#e9e6dd" stroke="#1c1b19" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="15" y1="560" x2="365" y2="560" stroke="#1c1b19" stroke-width="1.5" />
+<line x1="46" y1="405.2" x2="46" y2="560" stroke="#5f5b53" stroke-width="1.4" /><line x1="40" y1="405.2" x2="52" y2="405.2" stroke="#5f5b53" stroke-width="1.4" /><line x1="40" y1="560" x2="52" y2="560" stroke="#5f5b53" stroke-width="1.4" />
+<text x="37" y="482.6" font-size="13" fill="#5f5b53" text-anchor="middle" font-weight="400" transform="rotate(-90 37 482.6)">43 cm</text>
+<line x1="80" y1="582" x2="234.8" y2="582" stroke="#5f5b53" stroke-width="1.4" /><line x1="80" y1="576" x2="80" y2="588" stroke="#5f5b53" stroke-width="1.4" /><line x1="234.8" y1="576" x2="234.8" y2="588" stroke="#5f5b53" stroke-width="1.4" />
+<text x="157.4" y="602" font-size="13" fill="#5f5b53" text-anchor="middle" font-weight="400" >seat depth 43 cm</text>
+<line x1="240.2" y1="533" x2="341.8" y2="533" stroke="#b4472e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="333.8" y1="533" x2="333.8" y2="560" stroke="#b4472e" stroke-width="1.4" /><line x1="327.8" y1="533" x2="339.8" y2="533" stroke="#b4472e" stroke-width="1.4" /><line x1="327.8" y1="560" x2="339.8" y2="560" stroke="#b4472e" stroke-width="1.4" />
+<text x="342.8" y="549" font-size="14" fill="#b4472e" text-anchor="start" font-weight="600" >gap 7.5 cm</text>
+<text x="570" y="68" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="600" >Tall man (95th percentile)</text>
+<text x="570" y="89" font-size="13" fill="#5f5b53" text-anchor="middle" font-weight="400" >floor to knee 49 cm, seat to knee 55 cm</text>
+<rect x="437" y="250.4" width="14.4" height="154.8" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/><rect x="437" y="405.2" width="172.8" height="14.4" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/><rect x="437" y="419.6" width="14.4" height="140.4" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/><rect x="588.2" y="419.6" width="14.4" height="140.4" fill="#d9d5c9" stroke="#5f5b53" stroke-width="1.5"/>
+<g stroke="#1c1b19" stroke-linecap="round" fill="none"><line x1="487.4" y1="380" x2="480.2" y2="214.4" stroke="#1c1b19" stroke-width="55.080000000000005" stroke-opacity="0.16"/><circle cx="487.4" cy="153.2" r="36" fill="#1c1b19" fill-opacity="0.16" stroke="none"/></g><polygon points="455,405.2 651.8,383.6 687.8,376.4 687.8,340.4 458.6,358.4" fill="#e9e6dd" stroke="#1c1b19" stroke-width="1.8" stroke-linejoin="round"/><polygon points="651.8,383.6 687.8,376.4 680.6,534.8 723.8,549.2 723.8,560 655.4,560" fill="#e9e6dd" stroke="#1c1b19" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="395" y1="560" x2="745" y2="560" stroke="#1c1b19" stroke-width="1.5" />
+<line x1="421" y1="405.2" x2="421" y2="560" stroke="#5f5b53" stroke-width="1.4" /><line x1="415" y1="405.2" x2="427" y2="405.2" stroke="#5f5b53" stroke-width="1.4" /><line x1="415" y1="560" x2="427" y2="560" stroke="#5f5b53" stroke-width="1.4" />
+<text x="412" y="482.6" font-size="13" fill="#5f5b53" text-anchor="middle" font-weight="400" transform="rotate(-90 412 482.6)">43 cm</text>
+<line x1="455" y1="582" x2="609.8" y2="582" stroke="#5f5b53" stroke-width="1.4" /><line x1="455" y1="576" x2="455" y2="588" stroke="#5f5b53" stroke-width="1.4" /><line x1="609.8" y1="576" x2="609.8" y2="588" stroke="#5f5b53" stroke-width="1.4" />
+<text x="532.4" y="602" font-size="13" fill="#5f5b53" text-anchor="middle" font-weight="400" >seat depth 43 cm</text>
+<line x1="609.8" y1="437.6" x2="651.8" y2="437.6" stroke="#b4472e" stroke-width="1.4" /><line x1="609.8" y1="431.6" x2="609.8" y2="443.6" stroke="#b4472e" stroke-width="1.4" /><line x1="651.8" y1="431.6" x2="651.8" y2="443.6" stroke="#b4472e" stroke-width="1.4" />
+<line x1="651.8" y1="383.6" x2="651.8" y2="437.6" stroke="#b4472e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="519.8" y="442.6" font-size="14" fill="#b4472e" text-anchor="middle" font-weight="600" >12 cm past the edge</text>
+<rect x="290" y="630" width="36" height="7" fill="#1c1b19" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="326" y="630" width="36" height="7" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="362" y="630" width="36" height="7" fill="#1c1b19" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="398" y="630" width="36" height="7" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="434" y="630" width="36" height="7" fill="#1c1b19" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="290" y="654" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400" >0</text>
+<text x="470" y="654" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400" >50 cm</text>
+<text x="380" y="672" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >Chair and legs share one scale; British adult measurements, barefoot.</text>
+<text x="380" y="690" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >Upper body, limb thickness and chair style are only illustrative.</text>
+</svg>

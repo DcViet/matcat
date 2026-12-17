@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 790" font-family="'Segoe UI', system-ui, sans-serif">
+<rect width="760" height="790" fill="#fff"/>
+<polyline points="262.4,222.0 380.0,78.0 497.6,222.0" fill="none" stroke="#5f5b53" stroke-width="3"/>
+<line x1="262.4" y1="222.0" x2="497.6" y2="222.0" stroke="#5f5b53" stroke-width="1.5" />
+<polygon points="192.8,690.0 180.8,690.0 180.8,504.0 192.8,504.0" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="180.8,690.0 104.0,690.0 104.0,522.0 116.0,510.0 116.0,402.0 128.0,378.0 128.0,318.0 164.0,294.0 173.6,318.0 173.6,498.0 180.8,504.0" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="281.6,690.0 262.4,690.0 262.4,222.0 281.6,222.0" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 262.4 570.0 Q 262.4 534.0 227.6 522.0 Q 192.8 534.0 192.8 570.0" fill="none" stroke="#1c1b19" stroke-width="2.5"/>
+<polygon points="262.4,444.0 180.8,504.0 180.8,495.6 262.4,434.4" fill="#5f5b53" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 173.6 456.0 Q 194.0 378.0 262.4 372.0" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<path d="M 173.6 396.0 Q 197.6 327.6 262.4 318.0" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<line x1="186.8" y1="421.5" x2="188.2" y2="365.5" stroke="#1c1b19" stroke-width="2" />
+<line x1="201.7" y1="400.4" x2="203.5" y2="346.3" stroke="#1c1b19" stroke-width="2" />
+<line x1="220.4" y1="385.0" x2="222.0" y2="331.9" stroke="#1c1b19" stroke-width="2" />
+<line x1="243.0" y1="375.4" x2="243.9" y2="322.2" stroke="#1c1b19" stroke-width="2" />
+<path d="M 164.0 294.0 Q 213.2 265.2 262.4 252.0" fill="none" stroke="#1c1b19" stroke-width="5"/>
+<polygon points="567.2,690.0 579.2,690.0 579.2,504.0 567.2,504.0" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="579.2,690.0 656.0,690.0 656.0,522.0 644.0,510.0 644.0,402.0 632.0,378.0 632.0,318.0 596.0,294.0 586.4,318.0 586.4,498.0 579.2,504.0" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="478.4,690.0 497.6,690.0 497.6,222.0 478.4,222.0" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M 497.6 570.0 Q 497.6 534.0 532.4 522.0 Q 567.2 534.0 567.2 570.0" fill="none" stroke="#1c1b19" stroke-width="2.5"/>
+<polygon points="497.6,444.0 579.2,504.0 579.2,495.6 497.6,434.4" fill="#5f5b53" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 586.4 456.0 Q 566.0 378.0 497.6 372.0" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<path d="M 586.4 396.0 Q 562.4 327.6 497.6 318.0" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<line x1="573.2" y1="421.5" x2="571.9" y2="365.5" stroke="#1c1b19" stroke-width="2" />
+<line x1="558.3" y1="400.4" x2="556.5" y2="346.3" stroke="#1c1b19" stroke-width="2" />
+<line x1="539.6" y1="385.0" x2="538.0" y2="331.9" stroke="#1c1b19" stroke-width="2" />
+<line x1="517.0" y1="375.4" x2="516.1" y2="322.2" stroke="#1c1b19" stroke-width="2" />
+<path d="M 596.0 294.0 Q 546.8 265.2 497.6 252.0" fill="none" stroke="#1c1b19" stroke-width="5"/>
+<path d="M 281.6 378.0 A 137.7 137.7 0 0 1 380.0 246.0 A 137.7 137.7 0 0 1 478.4 378.0" fill="none" stroke="#1c1b19" stroke-width="5"/>
+<line x1="60" y1="690" x2="700" y2="690" stroke="#1c1b19" stroke-width="2" />
+<circle cx="344.0" cy="672.6" r="3" fill="#1c1b19"/>
+<path d="M 344.0 675.6 L 344.0 682 M 340.0 690 L 344.0 682 L 348.0 690 M 340.0 680.6 L 348.0 680.6" stroke="#1c1b19" stroke-width="1.6" fill="none"/>
+<text x="353.0" y="684" font-size="13" fill="#5f5b53" text-anchor="start">person, 1.7 m</text>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker></defs>
+<path d="M 394.4 255.6 Q 471.2 286.8 507.2 351.6 L 591.2 418.8 Q 623.6 450.0 624.8 678.0" fill="none" stroke="#b4472e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<text x="24" y="118" font-size="14" fill="#1c1b19" text-anchor="start">Weather roof</text>
+<text x="24" y="136" font-size="14" fill="#1c1b19" text-anchor="start">above the vault</text>
+<line x1="28" y1="143" x2="326.0" y2="147.6" stroke="#5f5b53" stroke-width="1" />
+<circle cx="326.0" cy="147.6" r="2.5" fill="#5f5b53"/>
+<text x="24" y="200" font-size="14" fill="#1c1b19" text-anchor="start">Pointed stone</text>
+<text x="24" y="218" font-size="14" fill="#1c1b19" text-anchor="start">vault with ribs</text>
+<line x1="28" y1="225" x2="312.8" y2="276.0" stroke="#5f5b53" stroke-width="1" />
+<circle cx="312.8" cy="276.0" r="2.5" fill="#5f5b53"/>
+<text x="24" y="282" font-size="14" fill="#1c1b19" text-anchor="start">Slim pier, glass</text>
+<text x="24" y="300" font-size="14" fill="#1c1b19" text-anchor="start">fills between piers</text>
+<line x1="28" y1="307" x2="272.0" y2="342.0" stroke="#5f5b53" stroke-width="1" />
+<circle cx="272.0" cy="342.0" r="2.5" fill="#5f5b53"/>
+<text x="736" y="118" font-size="14" fill="#1c1b19" text-anchor="end">Top flyer</text>
+<line x1="732" y1="125" x2="546.8" y2="268.8" stroke="#5f5b53" stroke-width="1" />
+<circle cx="546.8" cy="268.8" r="2.5" fill="#5f5b53"/>
+<text x="736" y="215" font-size="14" fill="#1c1b19" text-anchor="end">Paired flyers</text>
+<line x1="732" y1="222" x2="550.4" y2="339.6" stroke="#5f5b53" stroke-width="1" />
+<circle cx="550.4" cy="339.6" r="2.5" fill="#5f5b53"/>
+<text x="668" y="545" font-size="14" fill="#1c1b19" text-anchor="start">Outer</text>
+<text x="668" y="563" font-size="14" fill="#1c1b19" text-anchor="start">buttress</text>
+<line x1="664" y1="540" x2="644.0" y2="546.0" stroke="#5f5b53" stroke-width="1" />
+<text x="380" y="414.0" font-size="14" fill="#b4472e" text-anchor="middle">path of</text>
+<text x="380" y="432.0" font-size="14" fill="#b4472e" text-anchor="middle">the thrust</text>
+<text x="380" y="606.0" font-size="13" fill="#5f5b53" text-anchor="middle">nave 16.4 m</text>
+<line x1="281.6" y1="618.0" x2="478.4" y2="618.0" stroke="#5f5b53" stroke-width="1" />
+<line x1="281.6" y1="613.0" x2="281.6" y2="623.0" stroke="#5f5b53" stroke-width="1" />
+<line x1="478.4" y1="613.0" x2="478.4" y2="623.0" stroke="#5f5b53" stroke-width="1" />
+<line x1="380.0" y1="252.0" x2="380.0" y2="366.0" stroke="#5f5b53" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="380" y="382.0" font-size="13" fill="#5f5b53" text-anchor="middle">crown about 37 m</text>
+<line x1="60" y1="718" x2="180.0" y2="718" stroke="#1c1b19" stroke-width="3" />
+<line x1="60" y1="712" x2="60" y2="724" stroke="#1c1b19" stroke-width="1.5" />
+<line x1="180.0" y1="712" x2="180.0" y2="724" stroke="#1c1b19" stroke-width="1.5" />
+<text x="190.0" y="723" font-size="13" fill="#5f5b53" text-anchor="start">10 m</text>
+<text x="380" y="750" font-size="13" fill="#5f5b53" text-anchor="middle">Illustrative drawing, not an actual drawing of the building.</text>
+<text x="380" y="768" font-size="13" fill="#5f5b53" text-anchor="middle">Widths and heights follow published figures; pier sizes, flyer shapes and force path are approximate.</text>
+</svg>
