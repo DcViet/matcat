@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8z" fill="#5f5b53"/></marker></defs>
+<rect width="760" height="400" fill="#ffffff"/>
+<text x="40" y="34" font-size="14" font-weight="600" fill="#1c1b19">Dinh Norodom cũ: cửa vòm để hở</text>
+<text x="40" y="54" fill="#5f5b53">nắng và mưa đi thẳng vào hành lang</text>
+<text x="400" y="34" font-size="14" font-weight="600" fill="#1c1b19">Dinh mới: rèm bê tông trước hành lang</text>
+<text x="400" y="54" fill="#5f5b53">nắng bị cản lại, khe hở vẫn cho sáng và gió</text>
+<rect x="40" y="122" width="290" height="8" fill="#1c1b19"/><rect x="40" y="300" width="290" height="8" fill="#1c1b19"/><rect x="200" y="130" width="12" height="170" fill="#1c1b19"/><rect x="400" y="122" width="290" height="8" fill="#1c1b19"/><rect x="400" y="300" width="290" height="8" fill="#1c1b19"/><rect x="560" y="130" width="12" height="170" fill="#1c1b19"/>
+<line x1="40" y1="133" x2="200" y2="261" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/><line x1="40" y1="183" x2="186" y2="300" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/><line x1="40" y1="233" x2="123.75" y2="300" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/>
+<line x1="420" y1="133.4" x2="432" y2="143" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/><line x1="400" y1="167.4" x2="432" y2="193" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/><line x1="400" y1="215.4" x2="432" y2="241" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/><line x1="400" y1="261.4" x2="432" y2="287" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/>
+<line x1="400" y1="190.4" x2="432" y2="216" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/><line x1="444" y1="225.6" x2="537" y2="300" stroke="#a8a498" stroke-width="1.5" stroke-dasharray="6 4" opacity="1"/>
+<rect x="432" y="130" width="12" height="30" fill="#b4472e"/><rect x="432" y="178" width="12" height="30" fill="#b4472e"/><rect x="432" y="226" width="12" height="30" fill="#b4472e"/><rect x="432" y="274" width="12" height="26" fill="#b4472e"/><line x1="395" y1="169" x2="535" y2="169" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#a)"/><line x1="395" y1="265" x2="535" y2="265" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="480" y="160" fill="#5f5b53" font-size="11">gió</text>
+<text x="40" y="106" fill="#5f5b53" font-size="11.5">nắng xiên, mưa tạt sâu vào trong</text>
+<g text-anchor="middle" fill="#5f5b53">
+<text x="60" y="330">ngoài trời</text><text x="143" y="330">hành lang</text><text x="271" y="330">phòng làm việc</text>
+<text x="420" y="330">ngoài trời</text><text x="503" y="330">hành lang</text><text x="631" y="330">phòng làm việc</text>
+</g>
+<text x="438" y="350" text-anchor="middle" fill="#b4472e" font-weight="600">rèm bê tông</text>
+<text x="40" y="384" fill="#a8a498" font-size="11">Nét đứt: tia nắng xiên. Mũi tên: gió. Mặt cắt ngang một hành lang, vẽ gọn một tầng.</text>
+</svg>

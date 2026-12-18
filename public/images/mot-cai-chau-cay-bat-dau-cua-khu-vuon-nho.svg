@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Khu vườn nhỏ lớn dần từ một chậu ra ba lớp</text>
+
+  <text x="134" y="68" text-anchor="middle" font-weight="600" fill="#1c1b19">1. Một chậu</text>
+  <text x="380" y="68" text-anchor="middle" font-weight="600" fill="#1c1b19">2. Một nhóm chậu</text>
+  <text x="626" y="68" text-anchor="middle" font-weight="600" fill="#1c1b19">3. Sân ba lớp</text>
+
+  <!-- mặt đất -->
+  <line x1="44" y1="220" x2="224" y2="220" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="290" y1="220" x2="470" y2="220" stroke="#a8a498" stroke-width="1.25"/>
+  <line x1="526" y1="220" x2="726" y2="220" stroke="#a8a498" stroke-width="1.25"/>
+
+  <!-- 1: một chậu -->
+  <path d="M104 184 L164 184 L156 220 L112 220 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <circle cx="134" cy="148" r="34" fill="none" stroke="#b4472e" stroke-width="2.5"/>
+  <line x1="134" y1="182" x2="134" y2="168" stroke="#5f5b53" stroke-width="1.25"/>
+
+  <!-- 2: nhóm chậu -->
+  <path d="M322 200 L350 200 L346 220 L326 220 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <circle cx="336" cy="178" r="18" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <path d="M362 182 L402 182 L396 220 L368 220 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <circle cx="382" cy="146" r="30" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <path d="M416 192 L448 192 L443 220 L421 220 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+  <circle cx="432" cy="166" r="22" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+
+  <!-- 3: sân ba lớp -->
+  <circle cx="548" cy="208" r="9" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <circle cx="572" cy="208" r="9" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <circle cx="596" cy="208" r="9" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <ellipse cx="634" cy="184" rx="22" ry="24" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <ellipse cx="672" cy="184" rx="22" ry="24" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+  <line x1="704" y1="220" x2="704" y2="136" stroke="#1c1b19" stroke-width="2"/>
+  <circle cx="704" cy="108" r="34" fill="none" stroke="#b4472e" stroke-width="2.5"/>
+
+  <text x="572" y="240" text-anchor="middle" font-size="11.5" fill="#5f5b53">dưới 1 m</text>
+  <text x="653" y="240" text-anchor="middle" font-size="11.5" fill="#5f5b53">1 đến 3 m</text>
+  <text x="704" y="256" text-anchor="middle" font-size="11.5" fill="#5f5b53">3 đến 5 m</text>
+
+  <!-- mũi tên -->
+  <path d="M236 160 L276 160 M268 154 L276 160 L268 166" fill="none" stroke="#a8a498" stroke-width="1.5"/>
+  <path d="M482 160 L516 160 M508 154 L516 160 L508 166" fill="none" stroke="#a8a498" stroke-width="1.5"/>
+
+  <!-- chú thích -->
+  <text x="134" y="276" text-anchor="middle" font-size="11.5" fill="#5f5b53">một chậu, một dáng cây,</text>
+  <text x="134" y="292" text-anchor="middle" font-size="11.5" fill="#5f5b53">một màu hoa</text>
+  <text x="380" y="276" text-anchor="middle" font-size="11.5" fill="#5f5b53">ba chậu cao thấp khác nhau</text>
+  <text x="380" y="292" text-anchor="middle" font-size="11.5" fill="#5f5b53">thành một nhóm có nhịp</text>
+  <text x="626" y="284" text-anchor="middle" font-size="11.5" fill="#5f5b53">thấp ở trước, cao ở sau:</text>
+  <text x="626" y="300" text-anchor="middle" font-size="11.5" fill="#5f5b53">cây cao che mát, cây thấp che bụi</text>
+</svg>
