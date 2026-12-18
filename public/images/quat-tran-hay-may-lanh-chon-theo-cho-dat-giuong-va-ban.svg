@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b4472e"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5f5b53"/></marker></defs>
+<rect width="760" height="400" fill="#ffffff"/>
+<path d="M20 90.0 H335.0 V300 H20 Z" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<line x1="10" y1="300" x2="345.0" y2="300" stroke="#1c1b19" stroke-width="2"/>
+<circle cx="114.5" cy="188.0" r="7" fill="#5f5b53"/><line x1="114.5" y1="195.0" x2="114.5" y2="244.0" stroke="#5f5b53" stroke-width="3.5"/><line x1="114.5" y1="244.0" x2="108.5" y2="300" stroke="#5f5b53" stroke-width="3.5"/><line x1="114.5" y1="244.0" x2="120.5" y2="300" stroke="#5f5b53" stroke-width="3.5"/>
+<line x1="177.5" y1="90.0" x2="177.5" y2="125.0" stroke="#1c1b19" stroke-width="2"/>
+<line x1="142.5" y1="125.0" x2="212.5" y2="125.0" stroke="#1c1b19" stroke-width="4"/>
+<line x1="100.5" y1="132.0" x2="128.5" y2="132.0" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 3"/>
+<path d="M146.0 131.0 C132.0 195.0, 76.0 185.0, 76.0 247.5" fill="none" stroke="#b4472e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M209.0 131.0 C223.0 195.0, 279.0 185.0, 279.0 247.5" fill="none" stroke="#b4472e" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M177.5 131.0 V265.0" fill="none" stroke="#b4472e" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="20" y="72.0" font-size="13" font-weight="600" fill="#1c1b19">Quạt trần: gió trải rộng, chạy chậm</text>
+<text x="220.5" y="120.0" font-size="11" fill="#5f5b53">cánh cách sàn 2,5 m</text>
+<text x="220.5" y="104.0" font-size="11" fill="#5f5b53">trần cao 3,0 m</text>
+<text x="96.5" y="136.0" font-size="10" fill="#5f5b53" text-anchor="end">tay giơ 2,4 m</text>
+<text x="20" y="336" font-size="11" fill="#1c1b19">Không gắn dưới đèn, vì bóng đèn nhấp nháy.</text>
+<path d="M360 90.0 H675.0 V300 H360 Z" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<line x1="350" y1="300" x2="685.0" y2="300" stroke="#1c1b19" stroke-width="2"/>
+<circle cx="454.5" cy="188.0" r="7" fill="#5f5b53"/><line x1="454.5" y1="195.0" x2="454.5" y2="244.0" stroke="#5f5b53" stroke-width="3.5"/><line x1="454.5" y1="244.0" x2="448.5" y2="300" stroke="#5f5b53" stroke-width="3.5"/><line x1="454.5" y1="244.0" x2="460.5" y2="300" stroke="#5f5b53" stroke-width="3.5"/>
+<rect x="601.0" y="104.0" width="63.0" height="19.6" rx="3" fill="#ffffff" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M597.0 118.0 C443.0 128.0, 444.0 168.0, 468.5 209.0" fill="none" stroke="#5f5b53" stroke-width="1.6" marker-end="url(#g)"/>
+<rect x="672.0" y="109.8" width="6" height="7" fill="#ffffff" stroke="#b4472e" stroke-width="1.6"/>
+<rect x="689.0" y="230.0" width="56.0" height="42.0" rx="3" fill="#ffffff" stroke="#b4472e" stroke-width="1.6"/>
+<circle cx="717.0" cy="251.0" r="14" fill="none" stroke="#b4472e" stroke-width="1.2"/>
+<path d="M678.0 113.8 H717.0 V230.0" fill="none" stroke="#b4472e" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="360" y="72.0" font-size="13" font-weight="600" fill="#1c1b19">Máy lạnh tách: hai cục nối bằng một lỗ ống</text>
+<text x="673.0" y="316" font-size="11" fill="#b4472e" text-anchor="start">dàn nóng</text>
+<text x="601.0" y="137.6" font-size="11" fill="#5f5b53" text-anchor="start">dàn lạnh</text>
+<text x="360" y="336" font-size="11" fill="#1c1b19">Lỗ ống 100 mm, nước ngưng, gió tươi: chừa từ bản phác.</text>
+<line x1="30" y1="368" x2="100" y2="368" stroke="#1c1b19" stroke-width="2"/><line x1="30" y1="363" x2="30" y2="373" stroke="#1c1b19"/><line x1="100" y1="363" x2="100" y2="373" stroke="#1c1b19"/>
+<text x="108" y="372" font-size="11" fill="#5f5b53">1 m. Người đứng cao 1,7 m. Số đo quạt theo Metric Handbook (Adler, 1999).</text>
+<text x="108" y="388" font-size="11" fill="#5f5b53">Bề ngang phòng 4,5 m là ví dụ.</text>
+</svg>

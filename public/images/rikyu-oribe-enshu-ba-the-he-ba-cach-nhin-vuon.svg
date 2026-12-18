@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="300" fill="#ffffff"/>
+  <text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Mỗi thế hệ thêm hay bỏ gì khỏi khu vườn</text>
+  <line x1="60" y1="108" x2="700" y2="108" stroke="#a8a498" stroke-width="1.5"/>
+  <circle cx="110" cy="108" r="7" fill="#ffffff" stroke="#5f5b53" stroke-width="1.5"/>
+  <circle cx="290" cy="108" r="7" fill="#ffffff" stroke="#5f5b53" stroke-width="1.5"/>
+  <circle cx="470" cy="108" r="7" fill="#ffffff" stroke="#5f5b53" stroke-width="1.5"/>
+  <circle cx="650" cy="108" r="7" fill="#b4472e"/>
+  <g text-anchor="middle">
+    <text x="110" y="72" font-size="15" font-weight="600" fill="#1c1b19">Muromachi</text>
+    <text x="110" y="90" font-size="12" fill="#5f5b53">thế kỷ 15 đến 16</text>
+    <text x="110" y="142" fill="#1c1b19" font-weight="600">Bỏ gần hết</text>
+    <text x="110" y="162" font-size="12" fill="#5f5b53">chỉ còn đá và sỏi,</text>
+    <text x="110" y="178" font-size="12" fill="#5f5b53">chừa khoảng trống</text>
+    <text x="290" y="72" font-size="15" font-weight="600" fill="#1c1b19">Rikyu</text>
+    <text x="290" y="90" font-size="12" fill="#5f5b53">1522 đến 1591</text>
+    <text x="290" y="142" fill="#1c1b19" font-weight="600">Bỏ thêm nữa</text>
+    <text x="290" y="162" font-size="12" fill="#5f5b53">đá thô, rêu ẩm,</text>
+    <text x="290" y="178" font-size="12" fill="#5f5b53">túp tranh giữa phố</text>
+    <text x="470" y="72" font-size="15" font-weight="600" fill="#1c1b19">Oribe</text>
+    <text x="470" y="90" font-size="12" fill="#5f5b53">1544 đến 1615</text>
+    <text x="470" y="142" fill="#1c1b19" font-weight="600">Thêm chút tinh nghịch</text>
+    <text x="470" y="162" font-size="12" fill="#5f5b53">đá đẽo xen đá thô,</text>
+    <text x="470" y="178" font-size="12" fill="#5f5b53">kim thông rải sân</text>
+    <text x="650" y="72" font-size="15" font-weight="600" fill="#1c1b19">Enshu</text>
+    <text x="650" y="90" font-size="12" fill="#5f5b53">1579 đến 1647</text>
+    <text x="650" y="142" fill="#b4472e" font-weight="600">Thêm bàn tay người</text>
+    <text x="650" y="162" font-size="12" fill="#5f5b53">cây xén thành khối,</text>
+    <text x="650" y="178" font-size="12" fill="#5f5b53">vết thời gian</text>
+  </g>
+  <line x1="110" y1="232" x2="650" y2="232" stroke="#5f5b53" stroke-width="1.25"/>
+  <polyline points="642,226 650,232 642,238" fill="none" stroke="#5f5b53" stroke-width="1.25"/>
+  <text x="110" y="256" font-size="12" fill="#5f5b53">thiên nhiên để yên</text>
+  <text x="650" y="256" text-anchor="end" font-size="12" fill="#5f5b53">ý người lộ rõ dần</text>
+</svg>
