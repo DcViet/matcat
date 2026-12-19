@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="'Segoe UI', sans-serif" role="img" aria-label="Hai cách đặt đường ống: trên trần treo và ngoài tường">
+<rect width="760" height="430" fill="#fff"/>
+<text x="190" y="34" font-size="18" fill="#1c1b19" font-weight="600" text-anchor="middle">Giấu trên trần</text>
+<text x="570" y="34" font-size="18" fill="#1c1b19" font-weight="600" text-anchor="middle">Đưa ra ngoài</text>
+<line x1="380" y1="20" x2="380" y2="410" stroke="#a8a498" stroke-width="1"/>
+<rect x="40" y="70" width="300" height="16" fill="#a8a498" stroke="none" stroke-width="0"/>
+<rect x="40" y="86" width="14" height="234" fill="#a8a498" stroke="none" stroke-width="0"/>
+<rect x="326" y="86" width="14" height="234" fill="#a8a498" stroke="none" stroke-width="0"/>
+<rect x="40" y="320" width="300" height="12" fill="#a8a498" stroke="none" stroke-width="0"/>
+<text x="190" y="62" font-size="13" fill="#5f5b53" font-weight="400" text-anchor="middle">sàn tầng trên</text>
+<circle cx="100" cy="112" r="17" fill="#fff" stroke="#1c1b19" stroke-width="2"/>
+<circle cx="148" cy="108" r="12" fill="#fff" stroke="#1c1b19" stroke-width="2"/>
+<circle cx="182" cy="112" r="8" fill="#fff" stroke="#1c1b19" stroke-width="2"/>
+<text x="262" y="112" font-size="14" fill="#5f5b53" font-weight="400" text-anchor="middle">ống gió, ống nước</text>
+<line x1="54" y1="146" x2="108" y2="146" stroke="#1c1b19" stroke-width="2"/>
+<line x1="178" y1="146" x2="326" y2="146" stroke="#1c1b19" stroke-width="2"/>
+<line x1="108" y1="146" x2="160" y2="188" stroke="#b4472e" stroke-width="4"/>
+<line x1="108" y1="146" x2="178" y2="146" stroke="#b4472e" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="236" y="178" font-size="15" fill="#b4472e" font-weight="600" text-anchor="middle">lỗ thăm để sửa</text>
+<text x="190" y="270" font-size="14" fill="#5f5b53" font-weight="400" text-anchor="middle">trong phòng</text>
+<text x="190" y="358" font-size="14" fill="#1c1b19" font-weight="400" text-anchor="middle">Được: trần phẳng, ống được che</text>
+<text x="190" y="380" font-size="14" fill="#5f5b53" font-weight="400" text-anchor="middle">Phải lo: rò rỉ khó thấy</text>
+<g transform="translate(-22,0)">
+<rect x="420" y="86" width="230" height="16" fill="#a8a498" stroke="none" stroke-width="0"/>
+<rect x="420" y="102" width="14" height="218" fill="#a8a498" stroke="none" stroke-width="0"/>
+<rect x="636" y="86" width="14" height="234" fill="#a8a498" stroke="none" stroke-width="0"/>
+<rect x="420" y="320" width="230" height="12" fill="#a8a498" stroke="none" stroke-width="0"/>
+<text x="535" y="74" font-size="13" fill="#5f5b53" font-weight="400" text-anchor="middle">sàn tầng trên</text>
+<line x1="668" y1="100" x2="668" y2="320" stroke="#1c1b19" stroke-width="9"/>
+<line x1="690" y1="120" x2="690" y2="320" stroke="#1c1b19" stroke-width="5"/>
+<line x1="650" y1="150" x2="668" y2="150" stroke="#1c1b19" stroke-width="2"/>
+<line x1="650" y1="260" x2="690" y2="260" stroke="#1c1b19" stroke-width="2"/>
+<line x1="672" y1="56" x2="666" y2="72" stroke="#5f5b53" stroke-width="2"/>
+<line x1="696" y1="66" x2="690" y2="82" stroke="#5f5b53" stroke-width="2"/>
+<line x1="720" y1="54" x2="714" y2="70" stroke="#5f5b53" stroke-width="2"/>
+<line x1="708" y1="84" x2="702" y2="100" stroke="#5f5b53" stroke-width="2"/>
+<line x1="734" y1="76" x2="728" y2="92" stroke="#5f5b53" stroke-width="2"/>
+<text x="535" y="200" font-size="14" fill="#5f5b53" font-weight="400" text-anchor="middle">trong phòng</text>
+</g>
+<text x="718" y="214" font-size="13" fill="#b4472e" font-weight="600" text-anchor="middle">sửa từ</text>
+<text x="718" y="232" font-size="13" fill="#b4472e" font-weight="600" text-anchor="middle">bên ngoài</text>
+<text x="570" y="358" font-size="14" fill="#1c1b19" font-weight="400" text-anchor="middle">Được: thấy ống, với tới được</text>
+<text x="570" y="380" font-size="14" fill="#5f5b53" font-weight="400" text-anchor="middle">Phải lo: mưa nắng, sơn sửa</text>
+</svg>

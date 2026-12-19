@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+  <rect width="760" height="390" fill="#ffffff"/>
+  <text x="24" y="34" text-anchor="start" font-size="15" fill="#1c1b19" font-weight="600">Mối đất tìm lên nhà qua những chỗ nào</text>
+  <rect x="40" y="180" width="680" height="14" fill="#ffffff" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="40" y="194" width="680" height="40" fill="#e9e7df" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="40" y="234" width="680" height="100" fill="#f6f5f0"/>
+  <rect x="110" y="66" width="34" height="114" fill="#ffffff" stroke="#1c1b19" stroke-width="1.25"/>
+  <rect x="144" y="84" width="70" height="96" fill="#ffffff" stroke="#5f5b53" stroke-width="1.25"/>
+  <rect x="495" y="130" width="14" height="190" fill="#ffffff" stroke="#5f5b53" stroke-width="1.25"/>
+  <rect x="600" y="262" width="80" height="14" fill="#a8a498" stroke="#5f5b53"/>
+  <path d="M340 194 l 8 12 l -7 12 l 6 16" fill="none" stroke="#1c1b19" stroke-width="1.25"/>
+  <g fill="none" stroke="#b4472e" stroke-width="2.5" stroke-dasharray="6 4">
+    <path d="M70 330 C 90 280 150 270 148 236 L 148 186"/>
+    <path d="M300 330 C 290 280 345 270 347 236 L 348 206 L 341 196 L 343 182"/>
+    <path d="M430 330 C 440 290 490 290 490 250 L 491 182"/>
+    <path d="M580 330 C 590 290 640 310 640 278 C 640 254 690 256 690 236 L 690 182"/>
+  </g>
+  <text x="127" y="58" text-anchor="middle" font-size="11.5" fill="#5f5b53">Tường</text>
+  <text x="179" y="126" text-anchor="middle" font-size="11.5" fill="#5f5b53">Khung cửa,</text>
+  <text x="179" y="142" text-anchor="middle" font-size="11.5" fill="#5f5b53">tủ gỗ</text>
+  <text x="710" y="172" text-anchor="end" font-size="11.5" fill="#5f5b53">Sàn lát gạch</text>
+  <text x="60" y="219" text-anchor="start" font-size="11.5" fill="#5f5b53">Nền bê tông</text>
+  <text x="60" y="262" text-anchor="start" font-size="11.5" fill="#5f5b53">Đất</text>
+  <text x="150" y="354" text-anchor="middle" font-size="13" fill="#1c1b19">Khe sát</text>
+  <text x="150" y="371" text-anchor="middle" font-size="13" fill="#1c1b19">chân tường</text>
+  <text x="330" y="354" text-anchor="middle" font-size="13" fill="#1c1b19">Vết nứt</text>
+  <text x="330" y="371" text-anchor="middle" font-size="13" fill="#1c1b19">trên nền</text>
+  <text x="480" y="354" text-anchor="middle" font-size="13" fill="#1c1b19">Khe quanh ống</text>
+  <text x="480" y="371" text-anchor="middle" font-size="13" fill="#1c1b19">xuyên nền</text>
+  <text x="640" y="354" text-anchor="middle" font-size="13" fill="#1c1b19">Ván cốp pha</text>
+  <text x="640" y="371" text-anchor="middle" font-size="13" fill="#1c1b19">bỏ sót</text>
+</svg>
