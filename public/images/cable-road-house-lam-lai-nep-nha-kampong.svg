@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="'Segoe UI', sans-serif">
+<rect width="760" height="390" fill="#fff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4472e"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="17" fill="#1c1b19" font-weight="600">Cable Road: một gian mở ra hai phía</text>
+<rect x="30" y="56" width="120" height="90" fill="#f1efe9" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="90.0" y="106.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Vườn</text>
+<rect x="158" y="56" width="120" height="90" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<text x="218.0" y="106.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Hiên gỗ</text>
+<rect x="286" y="56" width="188" height="90" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<text x="380.0" y="96.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Phòng khách,</text>
+<text x="380.0" y="116.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">phòng ăn</text>
+<rect x="482" y="56" width="120" height="90" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<text x="542.0" y="106.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Hiên gỗ</text>
+<rect x="610" y="56" width="120" height="90" fill="#f1efe9" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="670.0" y="106.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Vườn</text>
+<line x1="30" y1="171" x2="726" y2="171" stroke="#b4472e" stroke-width="2.5" marker-end="url(#m)"/>
+<text x="282" y="192" text-anchor="middle" font-size="13" fill="#5f5b53" font-weight="400">cửa chớp trượt</text>
+<text x="478" y="192" text-anchor="middle" font-size="13" fill="#5f5b53" font-weight="400">cửa chớp trượt</text>
+<text x="380" y="232" text-anchor="middle" font-size="17" fill="#1c1b19" font-weight="600">Nhà phố hẹp: khoảng trời giữa nhà làm lối mở thứ hai</text>
+<rect x="30" y="252" width="120" height="90" fill="#f1efe9" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="90.0" y="302.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Phố</text>
+<rect x="158" y="252" width="188" height="90" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<text x="252.0" y="302.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Phòng phía trước</text>
+<rect x="354" y="252" width="188" height="90" fill="#f1efe9" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="448.0" y="292.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Sân trong,</text>
+<text x="448.0" y="312.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">giếng trời</text>
+<rect x="550" y="252" width="180" height="90" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<text x="640.0" y="302.0" text-anchor="middle" font-size="15" fill="#1c1b19" font-weight="400">Phòng phía sau</text>
+<line x1="30" y1="367" x2="540" y2="367" stroke="#b4472e" stroke-width="2.5" marker-end="url(#m)"/>
+</svg>

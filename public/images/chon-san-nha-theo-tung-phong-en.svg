@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="'Segoe UI', Arial, sans-serif">
+  <rect width="760" height="360" fill="#ffffff"/>
+  <text x="60" y="34" font-size="16" font-weight="600" fill="#1c1b19">A floor that resists sweating, top to bottom</text>
+  <text x="60" y="58" font-size="12" fill="#5f5b53">Humid air in the room</text>
+  <rect x="60" y="76" width="300" height="48" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.25"/>
+  <text x="210" y="105" text-anchor="middle" font-size="14" fill="#1c1b19">1. Floor finish</text>
+  <line x1="360" y1="100" x2="392" y2="100" stroke="#a8a498"/>
+  <text x="404" y="105" font-size="13" fill="#5f5b53">tile, stone or wood</text>
+  <rect x="60" y="128" width="300" height="48" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.25"/>
+  <text x="210" y="157" text-anchor="middle" font-size="14" fill="#1c1b19">2. Waterproof layer</text>
+  <line x1="360" y1="152" x2="392" y2="152" stroke="#a8a498"/>
+  <text x="404" y="157" font-size="13" fill="#5f5b53">keeps water out of the insulation</text>
+  <rect x="60" y="180" width="300" height="48" fill="#f6e6e1" stroke="#b4472e" stroke-width="2"/>
+  <text x="210" y="209" text-anchor="middle" font-size="14" fill="#1c1b19" font-weight="600">3. Insulation</text>
+  <line x1="360" y1="204" x2="392" y2="204" stroke="#a8a498"/>
+  <text x="404" y="209" font-size="13" fill="#b4472e">lets the surface warm with the air</text>
+  <rect x="60" y="232" width="300" height="48" fill="#f3f1ec" stroke="#5f5b53" stroke-width="1.25"/>
+  <text x="210" y="261" text-anchor="middle" font-size="14" fill="#1c1b19">4. Waterproof layer</text>
+  <line x1="360" y1="256" x2="392" y2="256" stroke="#a8a498"/>
+  <text x="404" y="261" font-size="13" fill="#5f5b53">stops damp rising from below</text>
+  <rect x="60" y="284" width="300" height="48" fill="#e4e1d9" stroke="#5f5b53" stroke-width="1.25"/>
+  <text x="210" y="313" text-anchor="middle" font-size="14" fill="#1c1b19">5. Concrete or brick-rubble concrete</text>
+  <line x1="360" y1="308" x2="392" y2="308" stroke="#a8a498"/>
+  <text x="404" y="313" font-size="13" fill="#5f5b53">the supporting base</text>
+</svg>

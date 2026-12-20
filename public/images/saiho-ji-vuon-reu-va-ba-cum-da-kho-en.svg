@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="24" y="34" text-anchor="start" font-size="15" fill="#1c1b19" font-weight="600">The ground changed its coat, the stones stayed</text>
+<text x="200" y="70" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">1339</text>
+<text x="430" y="70" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">About 200 years ago</text>
+<text x="645" y="70" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">Today</text>
+<text x="24" y="121" text-anchor="start" font-size="13" fill="#5f5b53">Ground</text>
+<text x="24" y="199" text-anchor="start" font-size="13" fill="#b4472e" font-weight="600">Stones</text>
+<rect x="100" y="90" width="200" height="52" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="200" y="112" text-anchor="middle" font-size="13" fill="#1c1b19">White sand, green pines</text>
+<text x="200" y="131" text-anchor="middle" font-size="11.5" fill="#5f5b53">and cherry blossoms in season</text>
+<rect x="330" y="90" width="200" height="52" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="430" y="112" text-anchor="middle" font-size="13" fill="#1c1b19">Moss begins to thicken</text>
+<text x="430" y="131" text-anchor="middle" font-size="11.5" fill="#5f5b53">probably after floods</text>
+<rect x="545" y="90" width="200" height="52" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="645" y="112" text-anchor="middle" font-size="13" fill="#1c1b19">Over 120 kinds of moss</text>
+<text x="645" y="131" text-anchor="middle" font-size="11.5" fill="#5f5b53">hence the name Moss Temple</text>
+<line x1="90" y1="194" x2="736" y2="194" stroke="#b4472e" stroke-width="3"/>
+<circle cx="200" cy="194" r="6" fill="#b4472e"/>
+<circle cx="430" cy="194" r="6" fill="#b4472e"/>
+<circle cx="645" cy="194" r="6" fill="#b4472e"/>
+<text x="200" y="222" text-anchor="middle" font-size="11.5" fill="#5f5b53">Musō Soseki sets the stones</text>
+<text x="430" y="222" text-anchor="middle" font-size="11.5" fill="#5f5b53">the stones remain</text>
+<text x="645" y="222" text-anchor="middle" font-size="11.5" fill="#5f5b53">three groups in the upper garden</text>
+<text x="24" y="270" text-anchor="start" font-size="11.5" fill="#5f5b53">The moss date is approximate; one account has it appearing in the Meiji era (1868 to 1912).</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="24" y="34" text-anchor="start" font-size="15" fill="#1c1b19" font-weight="600">Mặt đất đổi áo, còn đá thì ở lại</text>
+<text x="200" y="70" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">Năm 1339</text>
+<text x="430" y="70" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">Khoảng 200 năm trước</text>
+<text x="645" y="70" text-anchor="middle" font-size="13" fill="#1c1b19" font-weight="600">Ngày nay</text>
+<text x="24" y="121" text-anchor="start" font-size="13" fill="#5f5b53">Mặt đất</text>
+<text x="24" y="199" text-anchor="start" font-size="13" fill="#b4472e" font-weight="600">Đá</text>
+<rect x="100" y="90" width="200" height="52" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="200" y="112" text-anchor="middle" font-size="13" fill="#1c1b19">Cát trắng, thông xanh</text>
+<text x="200" y="131" text-anchor="middle" font-size="11.5" fill="#5f5b53">và hoa anh đào theo mùa</text>
+<rect x="330" y="90" width="200" height="52" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="430" y="112" text-anchor="middle" font-size="13" fill="#1c1b19">Rêu bắt đầu dày lên</text>
+<text x="430" y="131" text-anchor="middle" font-size="11.5" fill="#5f5b53">có lẽ sau những trận lụt</text>
+<rect x="545" y="90" width="200" height="52" fill="none" stroke="#a8a498" stroke-width="1.25"/>
+<text x="645" y="112" text-anchor="middle" font-size="13" fill="#1c1b19">Hơn 120 loại rêu</text>
+<text x="645" y="131" text-anchor="middle" font-size="11.5" fill="#5f5b53">thành tên gọi Chùa Rêu</text>
+<line x1="90" y1="194" x2="736" y2="194" stroke="#b4472e" stroke-width="3"/>
+<circle cx="200" cy="194" r="6" fill="#b4472e"/>
+<circle cx="430" cy="194" r="6" fill="#b4472e"/>
+<circle cx="645" cy="194" r="6" fill="#b4472e"/>
+<text x="200" y="222" text-anchor="middle" font-size="11.5" fill="#5f5b53">Musō Soseki dựng đá</text>
+<text x="430" y="222" text-anchor="middle" font-size="11.5" fill="#5f5b53">đá vẫn đó</text>
+<text x="645" y="222" text-anchor="middle" font-size="11.5" fill="#5f5b53">ba cụm đá ở vườn trên</text>
+<text x="24" y="270" text-anchor="start" font-size="11.5" fill="#5f5b53">Mốc về rêu là ước chừng; có tài liệu cho rằng rêu mọc vào thời Minh Trị (1868 đến 1912).</text>
+</svg>
