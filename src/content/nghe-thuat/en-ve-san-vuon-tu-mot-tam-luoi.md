@@ -21,6 +21,13 @@ Picture this: you have just moved into a row house, and out back there is a yard
 
 The book that got me past that hovering pencil is *From Concept to Form in Landscape Design* by Grant W. Reid, first published in 1993; I read it in the Vietnamese edition translated by the architect Ha Nhat Tan (Van hoa Thong tin, 2006). The book leans toward home gardens and small-scale landscapes, which makes it all the more useful for a backyard.
 
+<figure style="margin:1.5rem auto;">
+<video controls playsinline preload="metadata" poster="/images/ve-san-vuon-tu-mot-tam-luoi-the-fool-poster.jpg" aria-label="A palette-knife oil painting film: the 4 by 6 meter yard seen from above, bubbles snapped onto a 1 meter grid, then a garden" style="width:100%;height:auto;border-radius:6px;">
+<source src="/videos/ve-san-vuon-tu-mot-tam-luoi-the-fool.mp4" type="video/mp4">
+</video>
+<figcaption>Illustrative film in palette-knife oil paint: from a bubble to a garden in the 4 by 6 meter yard</figcaption>
+</figure>
+
 ## Do Not Draw Shapes Yet, Draw Bubbles
 
 Reid's first piece of advice sounds backwards: hold off on shapes. In chapter 1 (pp. 6-11) he teaches the bubble diagram. Each thing you want, the seating, the laundry, the vegetable beds, is a soft "blob" with no definite outline, but its area should be close to the real area. His example is wonderfully practical: a parking lot for fifty cars gets a bubble the size of fifty cars. Paths are arrows, thick for the main route and thin for the minor ones. Anything important, like a tree or a small pool, gets a star. Walls and fences are drawn as zigzag lines.
