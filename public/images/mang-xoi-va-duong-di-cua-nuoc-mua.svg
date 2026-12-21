@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="'Segoe UI', sans-serif" role="img" aria-label="Mặt cắt khái niệm: mái, máng có chỗ tràn, ống đứng, sân dốc xa nhà, hố lắng cát và cống">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" fill="#1c1b19">Đường đi của một trận mưa, từ mái ra đến cống</text>
+<line x1="105" y1="66" x2="96" y2="88" stroke="#a8a498" stroke-width="1.5"/><line x1="150" y1="88" x2="141" y2="110" stroke="#a8a498" stroke-width="1.5"/><line x1="195" y1="62" x2="186" y2="84" stroke="#a8a498" stroke-width="1.5"/><line x1="240" y1="80" x2="231" y2="102" stroke="#a8a498" stroke-width="1.5"/><line x1="285" y1="60" x2="276" y2="82" stroke="#a8a498" stroke-width="1.5"/><line x1="330" y1="84" x2="321" y2="106" stroke="#a8a498" stroke-width="1.5"/><line x1="70" y1="96" x2="61" y2="118" stroke="#a8a498" stroke-width="1.5"/>
+<text x="200" y="128" text-anchor="middle" font-size="14" fill="#5f5b53">Mưa xuống mái</text>
+<path d="M60 150 L360 210" stroke="#1c1b19" stroke-width="6" fill="none"/>
+<path d="M90 160 V340 M310 204 V340 M60 340 H330" stroke="#1c1b19" stroke-width="3" fill="none"/>
+<text x="200" y="285" text-anchor="middle" font-size="14" fill="#5f5b53">Trong nhà</text>
+<path d="M357 210 V232 H390 V210" stroke="#1c1b19" stroke-width="3" fill="none"/>
+<path d="M390 217 C416 217 420 232 420 252" stroke="#b4472e" stroke-width="3" fill="none"/>
+<path d="M414 244 L420 256 L426 244" stroke="#b4472e" stroke-width="3" fill="none"/>
+<text x="408" y="154" font-size="14" fill="#1c1b19">① Máng gom nước</text>
+<text x="408" y="173" font-size="13" fill="#5f5b53">giữ sạch lá</text>
+<line x1="404" y1="168" x2="380" y2="206" stroke="#a8a498"/>
+<text x="436" y="232" font-size="14" fill="#b4472e">Chỗ tràn dự phòng</text>
+<text x="436" y="251" font-size="13" fill="#5f5b53">khi miệng ống bị bít</text>
+<path d="M368 232 V340" stroke="#1c1b19" stroke-width="8" fill="none"/>
+<text x="380" y="306" font-size="14" fill="#1c1b19">② Ống xuống</text>
+<path d="M330 340 H368 L520 356 V384 H570 V356 H640" stroke="#1c1b19" stroke-width="3" fill="none"/>
+<path d="M400 332 L492 342" stroke="#5f5b53" stroke-width="2" fill="none"/>
+<path d="M482 335 L494 342 L481 347" stroke="#5f5b53" stroke-width="2" fill="none"/>
+<text x="360" y="382" text-anchor="middle" font-size="14" fill="#1c1b19">③ Sân dốc ra xa nhà</text>
+<rect x="522" y="370" width="46" height="12" fill="#b4472e"/>
+<text x="545" y="408" text-anchor="middle" font-size="14" fill="#1c1b19">④ Hố lắng cát</text>
+<text x="545" y="427" text-anchor="middle" font-size="13" fill="#5f5b53">mở ra nạo được</text>
+<circle cx="668" cy="368" r="28" stroke="#1c1b19" stroke-width="3" fill="none"/>
+<text x="680" y="310" text-anchor="middle" font-size="14" fill="#1c1b19">⑤ Cống</text>
+<text x="680" y="329" text-anchor="middle" font-size="13" fill="#5f5b53">ngoài đường</text>
+</svg>
