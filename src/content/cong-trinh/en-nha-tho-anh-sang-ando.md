@@ -26,6 +26,10 @@ But it comes very close to what Tadao Ando did in a small church on the outskirt
 
 Ando was born in 1941 in Osaka, taught himself architecture through books and travel (1963–69), and received the Pritzker Prize in 1995. He designed the church in Ibaraki around 1987–88, and people know it as the Church of the Light.
 
+<figure style="margin:1.5rem auto;">
+<iframe src="https://www.youtube-nocookie.com/embed/t_vpsC2G-qQ" title="An oil-painted film about Tadao Ando's Church of the Light: a dark room and a cross made of light" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</figure>
+
 ## A Box Cut at an Angle
 
 In *Architects' Drawings* (2005), Kendra Schank Smith relays how Ando himself describes the building: a rectangular block, sliced at 15 degrees by a freestanding wall. The floor and benches are made of cheap scaffolding boards. There are very few openings, because light only blazes against a dark ground. And the cross on the wall behind the altar is the one place where light gets in.
