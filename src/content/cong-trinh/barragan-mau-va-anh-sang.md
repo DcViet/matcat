@@ -23,6 +23,10 @@ Thử hình dung một cái sân sau, bốn bề là tường cao hơn đầu ng
 
 Ông sinh năm 1902 ở Guadalajara, học làm kỹ sư rồi trở thành kiến trúc sư mà không có bằng kiến trúc. Ông dọn lên Mexico City vào khoảng 1935–36, nhận giải Pritzker năm 1980 và mất năm 1988. Cho đến nay, ông vẫn là người Mexico duy nhất đoạt giải này.
 
+<figure style="margin:1.5rem auto;">
+<iframe src="https://www.youtube-nocookie.com/embed/pnrtDUWD0eA" title="Phim vẽ sơn dầu về Luis Barragán: bức tường, màu sắc, mặt nước và ánh nắng" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</figure>
+
 ## Hai ký ức làm nên một cách nhìn
 
 Luận văn về Casa Cristo, một công trình đầu đời của ông ở Guadalajara, chỉ ra hai trải nghiệm đã định hình cách ông làm. Thứ nhất là ký ức tuổi nhỏ ở trang trại Los Corrales, bang Jalisco: tường quét vôi, sân tĩnh, phố rực màu. Chính ông nói ký ức về trang trại của cha nằm dưới mọi việc ông làm. Thứ hai là chuyến đi châu Âu từ tháng 5 năm 1924 (theo luận văn). Ông xem Alhambra và Generalife, và gặp sách của Ferdinand Bac. Bac nghĩ vườn phải có bí ẩn và giúp người ta tìm ra bản sắc; việc của kiến trúc là che chở tinh thần, nhất là sự thân mật.

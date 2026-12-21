@@ -24,6 +24,10 @@ Picture a backyard with walls on all four sides, taller than a person. Standing 
 
 He was born in 1902 in Guadalajara, trained as an engineer, and became an architect without an architecture degree. He moved to Mexico City around 1935–36, received the Pritzker Prize in 1980, and died in 1988. To this day, he remains the only Mexican to win that prize.
 
+<figure style="margin:1.5rem auto;">
+<iframe src="https://www.youtube-nocookie.com/embed/pnrtDUWD0eA" title="An oil-painted film about Luis Barragán: the wall, color, water, and sunlight" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+</figure>
+
 ## Two memories that made a way of seeing
 
 The thesis on Casa Cristo, an early work of his in Guadalajara, points to two experiences that shaped how he worked. The first is a childhood memory of the Los Corrales ranch in Jalisco: whitewashed walls, a quiet courtyard, streets full of color. He said himself that the memory of his father's ranch lay beneath everything he did. The second is a trip to Europe starting in May 1924 (according to the thesis). He saw the Alhambra and the Generalife, and came across the books of Ferdinand Bac. Bac believed a garden should hold mystery and help people find their identity, and that the job of architecture is to shelter the spirit, above all its sense of intimacy.
