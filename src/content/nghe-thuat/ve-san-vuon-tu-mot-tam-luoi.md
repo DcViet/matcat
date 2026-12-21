@@ -24,7 +24,6 @@ Cuốn sách gỡ cho mình chỗ lơ lửng ấy là *Từ ý đến hình tron
 <video controls playsinline preload="metadata" poster="/images/ve-san-vuon-tu-mot-tam-luoi-the-fool-poster.jpg" aria-label="Phim vẽ bằng nét dao sơn dầu: khoảng sân 4 × 6 m nhìn từ trên xuống, bong bóng thành ô trên lưới 1 m, rồi thành khu vườn" style="width:100%;height:auto;border-radius:6px;">
 <source src="/videos/ve-san-vuon-tu-mot-tam-luoi-the-fool.mp4" type="video/mp4">
 </video>
-<figcaption>Phim minh họa vẽ theo lối sơn dầu dao, lời đọc tiếng Anh: từ bong bóng đến khu vườn trên khoảng sân 4 × 6 m</figcaption>
 </figure>
 
 ## Đừng vẽ hình vội, hãy vẽ bong bóng

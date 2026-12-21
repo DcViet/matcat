@@ -25,7 +25,6 @@ The book that got me past that hovering pencil is *From Concept to Form in Lands
 <video controls playsinline preload="metadata" poster="/images/ve-san-vuon-tu-mot-tam-luoi-the-fool-poster.jpg" aria-label="A palette-knife oil painting film: the 4 by 6 meter yard seen from above, bubbles snapped onto a 1 meter grid, then a garden" style="width:100%;height:auto;border-radius:6px;">
 <source src="/videos/ve-san-vuon-tu-mot-tam-luoi-the-fool.mp4" type="video/mp4">
 </video>
-<figcaption>Illustrative film in palette-knife oil paint: from a bubble to a garden in the 4 by 6 meter yard</figcaption>
 </figure>
 
 ## Do Not Draw Shapes Yet, Draw Bubbles
