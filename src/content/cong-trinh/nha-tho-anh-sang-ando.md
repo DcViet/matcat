@@ -28,7 +28,10 @@ Nhưng nó rất gần với điều Tadao Ando đã làm ở một nhà thờ n
 Ando sinh năm 1941 ở Osaka, tự học kiến trúc qua sách và những chuyến đi (1963–69), nhận giải Pritzker năm 1995. Ông thiết kế ngôi nhà thờ ở Ibaraki vào khoảng 1987–88, và người ta quen gọi nó là Nhà thờ Ánh sáng.
 
 <figure style="margin:1.5rem auto;">
-<iframe src="https://www.youtube-nocookie.com/embed/t_vpsC2G-qQ" title="Phim vẽ sơn dầu về Nhà thờ Ánh sáng của Tadao Ando: căn phòng tối và cây thánh giá bằng ánh sáng" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+<a href="https://www.youtube.com/watch?v=t_vpsC2G-qQ" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-nha-tho-anh-sang-ando.jpg" alt="Phim vẽ sơn dầu về Nhà thờ Ánh sáng của Tadao Ando: căn phòng tối và cây thánh giá bằng ánh sáng" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
 </figure>
 
 ## Khối hộp bị một bức tường cắt chéo

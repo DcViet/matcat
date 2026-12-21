@@ -25,7 +25,10 @@ Picture a backyard with walls on all four sides, taller than a person. Standing 
 He was born in 1902 in Guadalajara, trained as an engineer, and became an architect without an architecture degree. He moved to Mexico City around 1935–36, received the Pritzker Prize in 1980, and died in 1988. To this day, he remains the only Mexican to win that prize.
 
 <figure style="margin:1.5rem auto;">
-<iframe src="https://www.youtube-nocookie.com/embed/pnrtDUWD0eA" title="An oil-painted film about Luis Barragán: the wall, color, water, and sunlight" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+<a href="https://www.youtube.com/watch?v=pnrtDUWD0eA" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-barragan-mau-va-anh-sang.jpg" alt="An oil-painted film about Luis Barragán: the wall, color, water, and sunlight" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
 </figure>
 
 ## Two memories that made a way of seeing

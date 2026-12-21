@@ -27,7 +27,10 @@ But it comes very close to what Tadao Ando did in a small church on the outskirt
 Ando was born in 1941 in Osaka, taught himself architecture through books and travel (1963–69), and received the Pritzker Prize in 1995. He designed the church in Ibaraki around 1987–88, and people know it as the Church of the Light.
 
 <figure style="margin:1.5rem auto;">
-<iframe src="https://www.youtube-nocookie.com/embed/t_vpsC2G-qQ" title="An oil-painted film about Tadao Ando's Church of the Light: a dark room and a cross made of light" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+<a href="https://www.youtube.com/watch?v=t_vpsC2G-qQ" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-nha-tho-anh-sang-ando.jpg" alt="An oil-painted film about Tadao Ando's Church of the Light: a dark room and a cross made of light" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
 </figure>
 
 ## A Box Cut at an Angle

@@ -22,9 +22,10 @@ Picture this: you have just moved into a row house, and out back there is a yard
 The book that got me past that hovering pencil is *From Concept to Form in Landscape Design* by Grant W. Reid, first published in 1993; I read it in the Vietnamese edition translated by the architect Ha Nhat Tan (Van hoa Thong tin, 2006). The book leans toward home gardens and small-scale landscapes, which makes it all the more useful for a backyard.
 
 <figure style="margin:1.5rem auto;">
-<video controls playsinline preload="metadata" poster="/images/ve-san-vuon-tu-mot-tam-luoi-the-fool-poster.jpg" aria-label="A palette-knife oil painting film: the 4 by 6 meter yard seen from above, bubbles snapped onto a 1 meter grid, then a garden" style="width:100%;height:auto;border-radius:6px;">
-<source src="/videos/ve-san-vuon-tu-mot-tam-luoi-the-fool.mp4" type="video/mp4">
-</video>
+<a href="https://www.youtube.com/watch?v=g9uB3tFiSuw" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-ve-san-vuon-tu-mot-tam-luoi.jpg" alt="An oil-painted film: a 4 by 6 meter yard, bubbles snapped onto a 1 meter grid, then a garden" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
 </figure>
 
 ## Do Not Draw Shapes Yet, Draw Bubbles

@@ -24,7 +24,10 @@ Thử hình dung một cái sân sau, bốn bề là tường cao hơn đầu ng
 Ông sinh năm 1902 ở Guadalajara, học làm kỹ sư rồi trở thành kiến trúc sư mà không có bằng kiến trúc. Ông dọn lên Mexico City vào khoảng 1935–36, nhận giải Pritzker năm 1980 và mất năm 1988. Cho đến nay, ông vẫn là người Mexico duy nhất đoạt giải này.
 
 <figure style="margin:1.5rem auto;">
-<iframe src="https://www.youtube-nocookie.com/embed/pnrtDUWD0eA" title="Phim vẽ sơn dầu về Luis Barragán: bức tường, màu sắc, mặt nước và ánh nắng" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+<a href="https://www.youtube.com/watch?v=pnrtDUWD0eA" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-barragan-mau-va-anh-sang.jpg" alt="Phim vẽ sơn dầu về Luis Barragán: bức tường, màu sắc, mặt nước và ánh nắng" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
 </figure>
 
 ## Hai ký ức làm nên một cách nhìn
