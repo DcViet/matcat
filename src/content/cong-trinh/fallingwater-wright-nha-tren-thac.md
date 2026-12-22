@@ -1,5 +1,5 @@
 ---
-title: "Fallingwater: ngôi nhà ngồi trên thác"
+title: "Fallingwater: nhà trên thác"
 description: "Những tầng sàn bê tông thò ra phía trên thác nước, một lõi đá đứng giữ chúng lại. Vì sao Rasmussen đọc căn nhà của Wright ở Pennsylvania như một nét baroque giữa lòng kiến trúc hiện đại?"
 date: 2026-12-09
 draft: false

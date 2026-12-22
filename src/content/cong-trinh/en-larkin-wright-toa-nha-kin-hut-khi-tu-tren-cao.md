@@ -1,6 +1,6 @@
 ---
-title: "The Larkin Building: Wright Sealed the Windows So People Inside Could Breathe"
-description: "Beside smoky railroad tracks, Frank Lloyd Wright sealed an office building and drew in air from high up. What can a house on a dusty road learn from it?"
+title: "The Larkin Building: Wright Sealed the Windows So People Inside Could Breathe Cleaner Air"
+description: "Beside smoky railroad tracks, Frank Lloyd Wright sealed an office building and drew in air from high up so the people inside had cleaner air. If your house sits on a dusty road, what can you learn from that decision?"
 date: 2026-12-21
 draft: false
 lang: "en"

@@ -1,5 +1,5 @@
 ---
-title: "Fallingwater: The House That Sits on a Waterfall"
+title: "Fallingwater: The House on the Waterfall"
 description: "Concrete floors that jut out above a waterfall, held back by an upright stone core. Why did Rasmussen read Wright's Pennsylvania house as a touch of the baroque inside modern architecture?"
 date: 2026-12-09
 draft: false

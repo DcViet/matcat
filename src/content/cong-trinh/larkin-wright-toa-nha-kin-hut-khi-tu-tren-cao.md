@@ -1,6 +1,6 @@
 ---
-title: "Tòa Larkin: Wright đóng kín cửa sổ để người bên trong được thở"
-description: "Cạnh đường sắt mù khói, Frank Lloyd Wright làm một tòa văn phòng kín cửa, lấy khí từ trên cao. Nhà bạn bên đường bụi học được gì từ quyết định ấy?"
+title: "Tòa Larkin: Wright đóng kín cửa sổ để người bên trong thở được"
+description: "Cạnh đường sắt mù khói, Frank Lloyd Wright làm một tòa văn phòng kín cửa, lấy khí từ trên cao để người bên trong có không khí sạch hơn. Nhà bạn bên con đường nhiều bụi, bạn học được gì từ quyết định ấy?"
 date: 2026-12-21
 draft: false
 architect: "Frank Lloyd Wright"
