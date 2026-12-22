@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="760" fill="#ffffff"/>
+<defs><pattern id="wd" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a98a66" stroke-width="0.8"/></pattern><pattern id="fl" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker></defs>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#1c1b19">Mặt bếp theo cùi chỏ: một người đứng nấu, một cây thước chung</text>
+<rect x="20" y="560.0" width="720" height="10" fill="url(#fl)" stroke="none"/>
+<line x1="20" y1="560.0" x2="740" y2="560.0" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="240" y="287.0" width="180" height="273.0" fill="#d8c2a0" stroke="#5f5b53" stroke-width="1"/>
+<rect x="240" y="287.0" width="180" height="273.0" fill="url(#wd)"/>
+<rect x="240" y="530.0" width="180" height="30" fill="#8c7a62" stroke="#5f5b53"/>
+<line x1="300" y1="295.0" x2="300" y2="526.0" stroke="#876a4a"/><line x1="360" y1="295.0" x2="360" y2="526.0" stroke="#876a4a"/>
+<line x1="244" y1="295.0" x2="416" y2="295.0" stroke="#876a4a"/>
+<rect x="288" y="301.0" width="3" height="22" fill="#5f5b53"/>
+<rect x="236" y="275.0" width="96" height="12" fill="#5f5b53" stroke="#1c1b19"/>
+<rect x="412" y="275.0" width="12" height="12" fill="#5f5b53" stroke="#1c1b19"/>
+<rect x="332" y="275.0" width="80" height="52.5" fill="#eef3f4"/>
+<path d="M332 275.0 V327.5 H412 V275.0" fill="none" stroke="#1c1b19" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="324" y="267.5" width="12" height="7.5" fill="#5f5b53"/><rect x="408" y="267.5" width="12" height="7.5" fill="#5f5b53"/>
+<ellipse cx="372" cy="324.5" rx="22" ry="3.2" fill="#ffffff" stroke="#5f5b53" stroke-width="0.9"/>
+<ellipse cx="372" cy="321.5" rx="21" ry="3.2" fill="#ffffff" stroke="#5f5b53" stroke-width="0.9"/>
+<ellipse cx="372" cy="318.5" rx="20" ry="3.2" fill="#ffffff" stroke="#5f5b53" stroke-width="0.9"/>
+<ellipse cx="398" cy="323.5" rx="7" ry="3.5" fill="#ffffff" stroke="#5f5b53" stroke-width="0.9"/>
+<path d="M414 267.5 V237.5 Q414 225.5 402 225.5 H392 V233.5" fill="none" stroke="#5f5b53" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="250" y="269.0" width="62" height="6" fill="#c9aa82" stroke="#876a4a" stroke-width="0.8"/>
+<g stroke="#5f5b53" stroke-width="1.2" stroke-linejoin="round">
+<path d="M156 292 L160 548 L180 548 L186 292 Z" fill="#d9d5c8"/>
+<path d="M158 560 L158 546 L180 544 L200 553 L201 560 Z" fill="#8c8678"/>
+<path d="M146 168 Q140 210 149 296 L192 296 Q201 220 194 172 Q170 154 146 168 Z" fill="#cfc9b8"/>
+<rect x="162" y="132" width="16" height="28" fill="#e6d8c4"/>
+<circle cx="170" cy="110" r="25" fill="#ecdfcc"/>
+<path d="M146 106 Q146 83 170 84 Q192 85 195 104 Q180 96 160 99 Q152 100 146 106 Z" fill="#5f5b53"/>
+<path d="M193 108 L202 115 L193 118" fill="#ecdfcc"/>
+</g>
+<path d="M172 174 L170 260.0" stroke="#5f5b53" stroke-width="16" stroke-linecap="round"/><path d="M172 174 L170 260.0" stroke="#d9d5c8" stroke-width="13.5" stroke-linecap="round"/>
+<path d="M170 260.0 L250 259.0" stroke="#5f5b53" stroke-width="14" stroke-linecap="round"/><path d="M170 260.0 L250 259.0" stroke="#e6d8c4" stroke-width="11.5" stroke-linecap="round"/>
+<circle cx="256" cy="259.0" r="7" fill="#ecdfcc" stroke="#5f5b53" stroke-width="1.2"/>
+<path d="M258 261.0 L292 269.0" stroke="#1c1b19" stroke-width="2.5" stroke-linecap="round"/><path d="M270 264.0 L292 269.0 L286 270.0" fill="#c9c7bf" stroke="#5f5b53" stroke-width="0.8"/>
+<line x1="84" y1="560.0" x2="84" y2="260.0" stroke="#b4472e" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="78" y1="260.0" x2="170" y2="260.0" stroke="#b4472e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="76" y="406.0" text-anchor="end" font-weight="600" fill="#b4472e">cùi chỏ</text>
+<text x="76" y="422.0" text-anchor="end" font-weight="600" fill="#b4472e">1000 mm</text>
+<rect x="480" y="215.0" width="52" height="30.0" fill="#efe7d2" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="506.0" y="234.0" text-anchor="middle" font-size="10.5" fill="#1c1b19">>1050</text>
+<text x="506.0" y="206.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1b19">Tinh</text>
+<rect x="538" y="245.0" width="52" height="45.0" fill="#dfd2b0" stroke="#a8a498" stroke-width="1"/>
+<text x="564.0" y="271.5" text-anchor="middle" font-size="10.5" fill="#1c1b19">900–1050</text>
+<text x="564.0" y="206.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1b19">Vừa sức</text>
+<rect x="596" y="260.0" width="52" height="90.0" fill="#cbb98f" stroke="#a8a498" stroke-width="1"/>
+<text x="622.0" y="309.0" text-anchor="middle" font-size="10.5" fill="#1c1b19">700–1000</text>
+<text x="622.0" y="206.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1c1b19">Nặng</text>
+<line x1="474" y1="215.0" x2="474" y2="365.0" stroke="#5f5b53" stroke-width="1.25"/>
+<line x1="470" y1="365.0" x2="474" y2="365.0" stroke="#5f5b53"/>
+<line x1="466" y1="350.0" x2="474" y2="350.0" stroke="#5f5b53"/>
+<line x1="470" y1="335.0" x2="474" y2="335.0" stroke="#5f5b53"/>
+<line x1="466" y1="320.0" x2="474" y2="320.0" stroke="#5f5b53"/>
+<line x1="470" y1="305.0" x2="474" y2="305.0" stroke="#5f5b53"/>
+<line x1="466" y1="290.0" x2="474" y2="290.0" stroke="#5f5b53"/>
+<line x1="470" y1="275.0" x2="474" y2="275.0" stroke="#5f5b53"/>
+<line x1="466" y1="260.0" x2="474" y2="260.0" stroke="#5f5b53"/>
+<line x1="470" y1="245.0" x2="474" y2="245.0" stroke="#5f5b53"/>
+<line x1="466" y1="230.0" x2="474" y2="230.0" stroke="#5f5b53"/>
+<line x1="470" y1="215.0" x2="474" y2="215.0" stroke="#5f5b53"/>
+<text x="463" y="354.0" text-anchor="end" font-size="10.5" fill="#5f5b53">700</text>
+<text x="463" y="324.0" text-anchor="end" font-size="10.5" fill="#5f5b53">800</text>
+<text x="463" y="234.0" text-anchor="end" font-size="10.5" fill="#5f5b53">1100</text>
+<text x="474" y="206.0" text-anchor="middle" font-size="10.5" fill="#5f5b53">mm</text>
+<rect x="424" y="285.8" width="230" height="4.199999999999989" fill="#a8a498" opacity="0.35"/>
+<line x1="424" y1="290.0" x2="654" y2="290.0" stroke="#5f5b53" stroke-width="0.9" stroke-dasharray="4 3"/>
+<line x1="424" y1="275.0" x2="654" y2="275.0" stroke="#5f5b53" stroke-width="0.9" stroke-dasharray="4 3"/>
+<line x1="424" y1="267.5" x2="654" y2="267.5" stroke="#5f5b53" stroke-width="0.9" stroke-dasharray="4 3"/>
+<line x1="170" y1="260.0" x2="654" y2="260.0" stroke="#b4472e" stroke-width="1.5"/>
+<polyline points="654,260.0 660,243 664,243" fill="none" stroke="#b4472e" stroke-width="0.9"/>
+<text x="667" y="247" font-size="11" fill="#b4472e" font-weight="600">1000 cùi chỏ</text>
+<polyline points="654,267.5 660,259 664,259" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="667" y="263" font-size="11" fill="#1c1b19">975 mặt bồn rửa</text>
+<polyline points="654,275.0 660,275 664,275" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="667" y="279" font-size="11" fill="#1c1b19">950 mặt bếp</text>
+<polyline points="654,290.0 660,293 664,293" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="667" y="297" font-size="11" fill="#1c1b19">900–914 đóng sẵn</text>
+<polyline points="372,327.5 372,339.5 436,339.5 436,408 440,408" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="446" y="412" font-size="11.5" fill="#1c1b19">Mép bồn 975, nhưng bát nằm ở đáy bồn,</text>
+<text x="446" y="428" font-size="11.5" fill="#1c1b19">nên tay rửa bát làm việc ở mặt thấp hơn mặt bếp.</text>
+<rect x="446" y="478" width="75.0" height="6" fill="#1c1b19"/><rect x="521.0" y="478" width="75.0" height="6" fill="#ffffff" stroke="#1c1b19"/>
+<text x="446" y="497" text-anchor="middle" font-size="10.5" fill="#5f5b53">0</text><text x="521.0" y="497" text-anchor="middle" font-size="10.5" fill="#5f5b53">250</text><text x="596.0" y="497" text-anchor="middle" font-size="10.5" fill="#5f5b53">500 mm</text>
+<rect x="24" y="600" width="14" height="12" fill="#efe7d2" stroke="#a8a498" stroke-dasharray="3 3"/>
+<text x="46" y="610" font-size="11.5" fill="#1c1b19">Việc tinh, cần nhìn kỹ: cao hơn cùi chỏ từ 50 mm trở lên.</text>
+<rect x="24" y="622" width="14" height="12" fill="#dfd2b0" stroke="#a8a498"/>
+<text x="46" y="632" font-size="11.5" fill="#1c1b19">Việc vừa sức mà cần chính xác (thái rau, gọt trái): từ 50 mm trên đến 100 mm dưới cùi chỏ.</text>
+<rect x="24" y="644" width="14" height="12" fill="#cbb98f" stroke="#a8a498"/>
+<text x="46" y="654" font-size="11.5" fill="#1c1b19">Việc nặng, phải ép tay xuống vật (nhào bột): thấp hơn cùi chỏ, có thể đến khoảng 300 mm.</text>
+<line x1="24" y1="672" x2="38" y2="672" stroke="#5f5b53" stroke-dasharray="4 3"/>
+<text x="46" y="676" font-size="11.5" fill="#1c1b19">Quy tắc của Panero và Zelnik: mặt bàn thấp hơn cùi chỏ chừng 76 mm, tức 924 mm với cùi chỏ 1000 mm.</text>
+<text x="24" y="722" font-size="10.5" fill="#5f5b53">Cao độ tính từ sàn, đơn vị mm. Số đo: Adler (chủ biên), Metric Handbook (1999), người Anh, tính cả giày;</text>
+<text x="24" y="737" font-size="10.5" fill="#5f5b53">Panero và Zelnik, Human Dimension and Interior Space (1979). Cùi chỏ 1000 mm là số lấy làm mốc để vẽ.</text>
+<text x="24" y="752" font-size="10.5" fill="#5f5b53">Chỉ là minh họa: dáng người, độ sâu bồn 200 mm, bề dày mặt bếp 40 mm. Toàn hình theo một tỉ lệ, thanh tỉ lệ ở góc.</text>
+</svg>
