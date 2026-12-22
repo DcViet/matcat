@@ -6,9 +6,6 @@ draft: false
 architect: "Soo Chan, SCDA Architects"
 location: "Forum Galleria, đường Orchard, Singapore"
 year: "Hoàn thành 2001"
-cover: "/images/song-kelly-21-man-hat-nhu-buc-tuong-nuoc-terenceong.jpg"
-coverAlt: "Mặt tiền trung tâm mua sắm Forum trên đường Orchard, Singapore: khung cửa sổ vòm lớn có đồng hồ, mặt kính phản chiếu các tòa nhà đối diện, lối vào có vài người đi bộ. Ảnh cho thấy tòa nhà chứa cửa hiệu, không phải nội thất cửa hiệu Song & Kelly 21."
-coverCredit: "Terence Ong, Forum The Shopping Mall, CC BY-SA 3.0, qua Wikimedia Commons"
 tags: ["Soo Chan", "SCDA", "nội thất", "cửa hiệu", "rèm hạt", "vách ngăn", "Singapore"]
 ---
 <!--

@@ -6,9 +6,6 @@ draft: false
 architect: "WOHA (Wong Mun Summ và Richard Hassell)"
 location: "Singapore, cạnh Vườn Bách thảo"
 year: "Hoàn thành trước năm 2008"
-cover: "/images/wind-house-woha-ngoi-nha-bat-gio-mua-basile-morin.jpg"
-coverAlt: "Những cành đa cong rủ rễ phụ xuống mặt hồ xanh lục ở Vườn Bách thảo Singapore, tán lá dày phía trên và bóng cây in loang trên nước."
-coverCredit: "Basile Morin, CC BY-SA 4.0, qua Wikimedia Commons"
 tags: ["WOHA", "nhà nhiệt đới", "thông gió", "gió mùa", "Singapore", "xây nhà"]
 ---
 <!--

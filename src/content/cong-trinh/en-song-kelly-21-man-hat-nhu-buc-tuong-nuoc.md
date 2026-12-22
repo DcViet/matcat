@@ -8,9 +8,6 @@ lang: "en"
 architect: "Soo Chan, SCDA Architects"
 location: "Forum Galleria, Orchard Road, Singapore"
 year: "Completed 2001"
-cover: "/images/song-kelly-21-man-hat-nhu-buc-tuong-nuoc-terenceong.jpg"
-coverAlt: "The facade of the Forum shopping mall on Orchard Road, Singapore: a large arched window frame with a clock, glass reflecting the buildings opposite, and an entrance with a few pedestrians. The photo shows the building that houses the store, not the interior of Song & Kelly 21."
-coverCredit: "Terence Ong, CC BY-SA 3.0, via Wikimedia Commons"
 tags: ["Soo Chan", "SCDA", "interiors", "retail store", "bead curtain", "partition", "Singapore"]
 ---
 <!--

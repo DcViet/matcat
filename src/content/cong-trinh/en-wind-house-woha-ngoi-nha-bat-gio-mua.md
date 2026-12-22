@@ -7,9 +7,6 @@ lang: "en"
 architect: "WOHA (Wong Mun Summ and Richard Hassell)"
 location: "Singapore, beside the Botanic Gardens"
 year: "Completed before 2008"
-cover: "/images/wind-house-woha-ngoi-nha-bat-gio-mua-basile-morin.jpg"
-coverAlt: "Curved banyan branches trailing aerial roots down to a green lake at the Singapore Botanic Gardens, with a dense canopy above and the trees reflected in the water."
-coverCredit: "Basile Morin, CC BY-SA 4.0, via Wikimedia Commons"
 tags: ["WOHA", "tropical house", "ventilation", "monsoon", "Singapore", "building a home"]
 ---
 <!--
