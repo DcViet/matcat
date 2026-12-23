@@ -85,4 +85,6 @@ Với kiến trúc sư, bản yêu cầu rõ giúp bớt những vòng vẽ lạ
 
 Bạn có thể thử ngay tối nay. Viết năm mục trên, mỗi mục ba đến năm câu, trong khoảng nửa giờ. Sau đó đọc to lên. Chỗ nào bạn vấp khi đọc thành tiếng thường là chỗ bạn chưa nghĩ kỹ, và đó chính là chỗ nên hỏi thêm khi gặp kiến trúc sư.
 
+**Muốn viết ra bản yêu cầu của mình?** Mình đã làm sẵn một bộ phiếu điền để bạn viết theo từng mục. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc) (14 USD, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

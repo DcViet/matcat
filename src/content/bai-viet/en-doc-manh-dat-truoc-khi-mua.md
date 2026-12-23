@@ -82,4 +82,6 @@ Tadao Ando has a line that Tom Heneghan records in *The Colours of Light* (Pare,
 
 Next time you go to see land, try bringing a sheet of paper. Draw the plot as a rectangle and add an arrow pointing north. On each visit, write one more thing on it: a patch of sun, a puddle, a barking dog, the tree you want to keep. After the fourth visit, take that sheet straight to your first meeting with an architect.
 
+**About to visit a plot of land?** My set of sheets includes a site visit sheet you can take with you. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc) (US$14).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

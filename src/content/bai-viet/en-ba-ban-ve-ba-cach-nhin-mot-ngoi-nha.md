@@ -72,4 +72,6 @@ Each question fits inside one drawing, but a good answer often needs a glance at
 
 Take the drawings of the house you live in now, or of a house you like. Pick one window. Find it on the plan, as a gap in a wall. Find it on the elevation, as a rectangle on the wall surface. Find it on the section, as a gap in the vertical wall, with a height for its lower edge and upper edge. When all three drawings point to the same opening, you have read the drawings.
 
+**About to receive the drawings for your house?** My set of sheets has a part that walks through the drawings in five real-life scenarios, plus a glossary. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc) (US$14).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

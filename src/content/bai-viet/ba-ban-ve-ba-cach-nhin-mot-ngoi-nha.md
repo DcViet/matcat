@@ -72,4 +72,6 @@ Câu hỏi nào cũng nằm trọn trong một bản vẽ, nhưng câu trả l�
 
 Lấy bản vẽ nhà bạn đang ở, hoặc bản vẽ của một ngôi nhà bạn thích. Chọn một cửa sổ. Tìm nó trên mặt bằng, là một chỗ hở trên tường. Tìm nó trên mặt đứng, là một hình chữ nhật trên mặt tường. Tìm nó trên mặt cắt, là một khoảng hở trên tường đứng, với chiều cao mép dưới và mép trên. Khi cả ba hình cùng chỉ về một ô cửa, bạn đã đọc được bản vẽ.
 
+**Sắp nhận bản vẽ nhà của mình?** Bộ phiếu của mình có phần đi qua bản vẽ theo năm tình huống sống thật, kèm bảng thuật ngữ. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc) (14 USD, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

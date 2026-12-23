@@ -87,5 +87,7 @@ For the architect, a clear brief means fewer rounds of redrawing caused by misun
 
 You can try it tonight. Write the five parts above, three to five sentences each, in about half an hour. Then read it aloud. Wherever you stumble, you have probably not thought the point through yet, and that is the place to ask more when you meet the architect.
 
+**Want to write your own brief?** I made a set of fill-in sheets that take you through it part by part. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc) (US$14).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.
 

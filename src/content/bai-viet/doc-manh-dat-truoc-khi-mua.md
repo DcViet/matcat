@@ -81,4 +81,6 @@ Tadao Ando có một câu mà Tom Heneghan chép lại trong *The Colours of Lig
 
 Lần tới đi xem đất, bạn thử mang theo một tờ giấy, vẽ mảnh đất thành một hình chữ nhật, đánh mũi tên chỉ hướng bắc. Mỗi lần đến, bạn ghi thêm lên đó một thứ: vệt nắng, vũng nước, tiếng chó sủa, cái cây muốn giữ... Tới lần thứ tư, bạn mang luôn tờ giấy ấy tới buổi gặp kiến trúc sư đầu tiên.
 
+**Sắp đi xem một mảnh đất?** Bộ phiếu của mình có sẵn phiếu đi xem đất để mang theo. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc) (14 USD, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.
