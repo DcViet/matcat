@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 858" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="858" fill="#ffffff"/>
+<defs><pattern id="gr" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern><pattern id="tl" width="8" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 Q4 0 8 5" fill="none" stroke="#876a4a" stroke-width="0.8"/></pattern><pattern id="lv" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)"><line x1="0" y1="0" x2="4" y2="0" stroke="#876a4a" stroke-width="1"/></pattern><marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#a8a498"/></marker><marker id="as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c8a24a"/></marker></defs>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Cùng một buổi nắng: nhà mái dốc xứ lạnh và nhà theo lối Hébrard</text>
+<rect x="10" y="400.0" width="740" height="12" fill="url(#gr)"/><line x1="10" y1="400.0" x2="750" y2="400.0" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="70" y="184.0" width="210" height="216.0" fill="#efeae0"/>
+<rect x="70" y="184.0" width="6" height="216.0" fill="#5f5b53"/>
+<rect x="274" y="184.0" width="6" height="216.0" fill="#5f5b53"/>
+<rect x="70" y="292.0" width="210" height="6" fill="#5f5b53"/>
+<rect x="70" y="184.0" width="210" height="6" fill="#5f5b53"/>
+<rect x="69" y="334.0" width="8" height="36.0" fill="#ffffff"/>
+<rect x="69" y="334.0" width="8" height="36.0" fill="#cfe4ea" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="273" y="334.0" width="8" height="36.0" fill="#ffffff"/>
+<rect x="273" y="334.0" width="8" height="36.0" fill="#cfe4ea" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="69" y="226.0" width="8" height="36.0" fill="#ffffff"/>
+<rect x="69" y="226.0" width="8" height="36.0" fill="#cfe4ea" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="273" y="226.0" width="8" height="36.0" fill="#ffffff"/>
+<rect x="273" y="226.0" width="8" height="36.0" fill="#cfe4ea" stroke="#5f5b53" stroke-width="0.8"/>
+<polygon points="60,184.0 84,138.0 175.0,118.0 266,138.0 290,184.0" fill="#f1e6d9" stroke="none"/>
+<polygon points="60,184.0 84,138.0 175.0,118.0 266,138.0 290,184.0" fill="url(#tl)"/>
+<polyline points="60,184.0 84,138.0 175.0,118.0 266,138.0 290,184.0" fill="none" stroke="#5f5b53" stroke-width="5" stroke-linejoin="round"/>
+<line x1="60" y1="184.0" x2="290" y2="184.0" stroke="#5f5b53" stroke-width="3"/>
+<rect x="163.0" y="136.0" width="24" height="22" fill="#cfe4ea" stroke="#5f5b53" stroke-width="2"/>
+<polygon points="159.0,136.0 175.0,124.0 191.0,136.0" fill="#efeae0" stroke="#5f5b53" stroke-width="2"/>
+<line x1="18.0" y1="285.7" x2="68.0" y2="360.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="18.0" y1="225.7" x2="68.0" y2="300.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="18.0" y1="175.7" x2="68.0" y2="250.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="18.0" y1="135.7" x2="68.0" y2="210.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="38.0" y1="79.7" x2="90.0" y2="154.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<path d="M44 316.0 H67" stroke="#a8a498" stroke-width="1.3" fill="none" marker-end="url(#ag)"/>
+<path d="M283 316.0 H306" stroke="#a8a498" stroke-width="1.3" fill="none" marker-end="url(#ag)"/>
+<g stroke="#5f5b53" stroke-width="0.9" stroke-linejoin="round">
+<path d="M168.5 375.5 L169.0 398.5 L172.0 398.5 L173.1 375.5 Z" fill="#d9d5c8"/>
+<path d="M168.5 400.0 L168.5 398.0 L172.0 398.0 L175.1 399.5 L175.1 400.0 Z" fill="#8c8678"/>
+<path d="M166.9 358.2 Q165.9 369.4 167.4 376.0 L174.1 376.0 Q175.1 366.9 173.6 358.7 Q170.0 356.1 166.9 358.2 Z" fill="#cfc9b8"/>
+<circle cx="170.5" cy="353.1" r="3.6" fill="#ecdfcc"/>
+</g>
+<rect x="432" y="184.0" width="210" height="216.0" fill="#efeae0"/>
+<rect x="372" y="184.0" width="60" height="216.0" fill="#f7f5ef"/>
+<rect x="642" y="184.0" width="60" height="216.0" fill="#f7f5ef"/>
+<rect x="372" y="292.0" width="330" height="6" fill="#5f5b53"/>
+<rect x="432" y="184.0" width="91.0" height="6" fill="#5f5b53"/><rect x="551.0" y="184.0" width="91.0" height="6" fill="#5f5b53"/>
+<rect x="369" y="166.92307692307693" width="6" height="233.07692307692307" fill="#5f5b53"/>
+<rect x="699" y="166.92307692307693" width="6" height="233.07692307692307" fill="#5f5b53"/>
+<rect x="372" y="262.0" width="60" height="3" fill="#5f5b53"/>
+<line x1="382.0" y1="262.0" x2="382.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="392.0" y1="262.0" x2="392.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="402.0" y1="262.0" x2="402.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="412.0" y1="262.0" x2="412.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="422.0" y1="262.0" x2="422.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="642" y="262.0" width="60" height="3" fill="#5f5b53"/>
+<line x1="652.0" y1="262.0" x2="652.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="662.0" y1="262.0" x2="662.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="672.0" y1="262.0" x2="672.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="682.0" y1="262.0" x2="682.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="692.0" y1="262.0" x2="692.0" y2="292.0" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="426" y="316.0" width="6" height="18.0" fill="#5f5b53"/>
+<rect x="426" y="298.0" width="6" height="18.0" fill="url(#lv)" stroke="#876a4a" stroke-width="0.6"/>
+<rect x="426" y="292.0" width="6" height="6.0" fill="#5f5b53"/>
+<rect x="642" y="316.0" width="6" height="18.0" fill="#5f5b53"/>
+<rect x="642" y="298.0" width="6" height="18.0" fill="url(#lv)" stroke="#876a4a" stroke-width="0.6"/>
+<rect x="642" y="292.0" width="6" height="6.0" fill="#5f5b53"/>
+<rect x="426" y="208.0" width="6" height="18.0" fill="#5f5b53"/>
+<rect x="426" y="190.0" width="6" height="18.0" fill="url(#lv)" stroke="#876a4a" stroke-width="0.6"/>
+<rect x="426" y="184.0" width="6" height="6.0" fill="#5f5b53"/>
+<rect x="642" y="208.0" width="6" height="18.0" fill="#5f5b53"/>
+<rect x="642" y="190.0" width="6" height="18.0" fill="url(#lv)" stroke="#876a4a" stroke-width="0.6"/>
+<rect x="642" y="184.0" width="6" height="6.0" fill="#5f5b53"/>
+<polygon points="342,170.0 537.0,98 732,170.0 732,178.0 537.0,106 342,178.0" fill="#e4cdb4"/>
+<polygon points="342,170.0 537.0,98 732,170.0 732,178.0 537.0,106 342,178.0" fill="url(#tl)"/>
+<polygon points="342,170.0 537.0,98 732,170.0 732,178.0 537.0,106 342,178.0" fill="none" stroke="#5f5b53" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="503.0" y1="110.55384615384615" x2="503.0" y2="92" stroke="#5f5b53" stroke-width="3"/>
+<line x1="571.0" y1="110.55384615384615" x2="571.0" y2="92" stroke="#5f5b53" stroke-width="3"/>
+<polygon points="489.0,92 537.0,74 585.0,92" fill="#e4cdb4" stroke="#5f5b53" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="489.0,92 537.0,74 585.0,92" fill="url(#tl)"/>
+<rect x="523.0" y="96" width="28" height="12" fill="#efeae0"/>
+<line x1="437.0" y1="36.1" x2="492.0" y2="114.6" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="287.0" y1="99.5" x2="426.0" y2="298.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="317.0" y1="219.5" x2="426.0" y2="375.1" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="252.0" y1="261.5" x2="307.0" y2="340.0" stroke="#c8a24a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#as)"/>
+<line x1="395.0" y1="117.1" x2="404.0" y2="147.1" stroke="#7d8a91" stroke-width="1"/>
+<line x1="417.0" y1="109.0" x2="426.0" y2="139.0" stroke="#7d8a91" stroke-width="1"/>
+<line x1="439.0" y1="100.9" x2="448.0" y2="130.9" stroke="#7d8a91" stroke-width="1"/>
+<path d="M324 340.0 H754" fill="none" stroke="#b4472e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)"/>
+<path d="M324 232.0 H754" fill="none" stroke="#b4472e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)"/>
+<path d="M537.0 220.0 V192.0 L537.0 94" fill="none" stroke="#b4472e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)"/>
+<g stroke="#5f5b53" stroke-width="0.9" stroke-linejoin="round">
+<path d="M518.5 375.5 L519.0 398.5 L522.0 398.5 L523.1 375.5 Z" fill="#d9d5c8"/>
+<path d="M518.5 400.0 L518.5 398.0 L522.0 398.0 L525.1 399.5 L525.1 400.0 Z" fill="#8c8678"/>
+<path d="M516.9 358.2 Q515.9 369.4 517.5 376.0 L524.1 376.0 Q525.1 366.9 523.6 358.7 Q520.0 356.1 516.9 358.2 Z" fill="#cfc9b8"/>
+<circle cx="520.5" cy="353.1" r="3.6" fill="#ecdfcc"/>
+</g>
+<g stroke="#5f5b53" stroke-width="0.9" stroke-linejoin="round">
+<path d="M558.5 267.5 L559.0 290.5 L562.0 290.5 L563.1 267.5 Z" fill="#d9d5c8"/>
+<path d="M558.5 292.0 L558.5 290.0 L562.0 290.0 L565.1 291.5 L565.1 292.0 Z" fill="#8c8678"/>
+<path d="M556.9 250.2 Q555.9 261.4 557.5 268.0 L564.1 268.0 Q565.1 258.9 563.6 250.7 Q560.0 248.1 556.9 250.2 Z" fill="#cfc9b8"/>
+<circle cx="560.5" cy="245.1" r="3.6" fill="#ecdfcc"/>
+</g>
+<line x1="90" y1="156.0" x2="98" y2="100" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="98" cy="100" r="8.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="98" y="104" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">1</text>
+<line x1="73" y1="344.0" x2="36" y2="345" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="36" cy="345" r="8.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="36" y="349" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">2</text>
+<line x1="356" y1="174.0" x2="352" y2="128" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="352" cy="128" r="8.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="352" y="132" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">3</text>
+<line x1="412.0" y1="364.0" x2="356" y2="336" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="356" cy="336" r="8.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="356" y="340" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">4</text>
+<line x1="645" y1="314.0" x2="742" y2="330" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="742" cy="330" r="8.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="742" y="334" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">5</text>
+<line x1="557.0" y1="176.0" x2="662" y2="62" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="662" cy="62" r="8.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="662" y="66" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">6</text>
+<text x="175.0" y="430.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1b19">Nhà mái dốc kiểu xứ lạnh</text>
+<text x="537.0" y="430.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1b19">Nhà theo cách Hébrard chuộng</text>
+<circle cx="32" cy="60" r="7" fill="#e8c76a" stroke="#c8a24a"/><text x="46" y="64" font-size="10.5" fill="#876a4a">nắng 55° (minh họa)</text>
+<text x="426" y="98.98461538461538" font-size="10.5" fill="#7d8a91" text-anchor="middle">mưa tạt</text>
+<text x="328" y="226.0" font-size="10.5" fill="#b4472e" font-weight="600">gió</text>
+<rect x="24" y="450.0" width="30.0" height="5" fill="#1c1b19"/><rect x="54.0" y="450.0" width="30.0" height="5" fill="#fff" stroke="#1c1b19"/>
+<text x="24" y="467.0" text-anchor="middle" font-size="10" fill="#5f5b53">0</text><text x="54.0" y="467.0" text-anchor="middle" font-size="10" fill="#5f5b53">1</text><text x="84.0" y="467.0" text-anchor="middle" font-size="10" fill="#5f5b53">2 m</text>
+<circle cx="110" cy="474.0" r="8" fill="#fff" stroke="#1c1b19"/><text x="110" y="478.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1b19">1</text>
+<text x="126" y="478.0" font-size="11.5" fill="#1c1b19">Mái mansard và gác mái: dưới mái dốc là một khối không khí nóng bị nhốt.</text>
+<circle cx="110" cy="493.0" r="8" fill="#fff" stroke="#1c1b19"/><text x="110" y="497.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1b19">2</text>
+<text x="126" y="497.0" font-size="11.5" fill="#1c1b19">Cửa sổ bé, mỗi phòng một hai ô: nắng hắt thẳng vào tường, gió khó xuyên qua phòng.</text>
+<circle cx="110" cy="512.0" r="8" fill="#fff" stroke="#1c1b19"/><text x="110" y="516.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1b19">3</text>
+<text x="126" y="516.0" font-size="11.5" fill="#1c1b19">Mái hắt rộng: nắng và mưa dừng lại ở mép mái, không chạm tới tường.</text>
+<circle cx="110" cy="531.0" r="8" fill="#fff" stroke="#1c1b19"/><text x="110" y="535.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1b19">4</text>
+<text x="126" y="535.0" font-size="11.5" fill="#1c1b19">Hiên và ban công có mái: một lớp đệm giữa nắng và phòng.</text>
+<circle cx="110" cy="550.0" r="8" fill="#fff" stroke="#1c1b19"/><text x="110" y="554.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1b19">5</text>
+<text x="126" y="554.0" font-size="11.5" fill="#1c1b19">Cửa chớp và lỗ thông gió trên cửa, hai mặt đối nhau: gió đi xuyên phòng.</text>
+<circle cx="110" cy="569.0" r="8" fill="#fff" stroke="#1c1b19"/><text x="110" y="573.0" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1c1b19">6</text>
+<text x="126" y="573.0" font-size="11.5" fill="#1c1b19">Phòng rộng, trần cao, khe thoát nóng ở mái hai lớp: hơi nóng bay lên và ra.</text>
+<text x="24" y="596.0" font-size="10" fill="#5f5b53">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình nào. Phần cắt ngang là ví dụ để so hai cách ứng phó khí hậu,</text>
+<text x="24" y="610.0" font-size="10" fill="#5f5b53">dựa trên mô tả của Saigoneer và Goodman (hiên, mái hắt, cửa sổ có mái hắt, ban công che lưới, phòng rộng để gió đi qua).</text>
+<text x="24" y="624.0" font-size="10" fill="#5f5b53">Số đo là giả định minh họa, theo một tỉ lệ (người 1,7 m; tầng cao 3,6 m; hiên sâu 2 m; mái hắt 1 m). Mốc năm theo Wikipedia, Saigoneer, Hirschhausen (2018).</text>
+<line x1="24" y1="646.0" x2="736" y2="646.0" stroke="#a8a498" stroke-width="0.8"/>
+<text x="24" y="668.0" font-size="13" font-weight="600" fill="#1c1b19">Từ lúc Hébrard đến Hà Nội đến khi người Việt tự đứng ra làm</text>
+<line x1="40" y1="768.0" x2="720" y2="768.0" stroke="#a8a498" stroke-width="1.5"/>
+<line x1="60.0" y1="768.0" x2="60.0" y2="774.0" stroke="#5f5b53"/>
+<text x="60.0" y="787.0" text-anchor="middle" font-size="10" fill="#a8a498">1920</text>
+<line x1="183.0769230769231" y1="768.0" x2="183.0769230769231" y2="774.0" stroke="#5f5b53"/>
+<text x="183.0769230769231" y="787.0" text-anchor="middle" font-size="10" fill="#a8a498">1925</text>
+<line x1="306.1538461538462" y1="768.0" x2="306.1538461538462" y2="774.0" stroke="#5f5b53"/>
+<text x="306.1538461538462" y="787.0" text-anchor="middle" font-size="10" fill="#a8a498">1930</text>
+<line x1="429.2307692307692" y1="768.0" x2="429.2307692307692" y2="774.0" stroke="#5f5b53"/>
+<text x="429.2307692307692" y="787.0" text-anchor="middle" font-size="10" fill="#a8a498">1935</text>
+<line x1="552.3076923076924" y1="768.0" x2="552.3076923076924" y2="774.0" stroke="#5f5b53"/>
+<text x="552.3076923076924" y="787.0" text-anchor="middle" font-size="10" fill="#a8a498">1940</text>
+<line x1="675.3846153846154" y1="768.0" x2="675.3846153846154" y2="774.0" stroke="#5f5b53"/>
+<text x="675.3846153846154" y="787.0" text-anchor="middle" font-size="10" fill="#a8a498">1945</text>
+<rect x="404.61538461538464" y="764.0" width="270.7692307692307" height="8" fill="#b4472e"/>
+<line x1="84.61538461538461" y1="738.0" x2="84.61538461538461" y2="768.0" stroke="#a8a498" stroke-width="1.2"/>
+<circle cx="84.61538461538461" cy="768.0" r="5" fill="#1c1b19"/>
+<text x="84.61538461538461" y="692.0" text-anchor="middle" font-weight="600" fill="#1c1b19">1921</text>
+<text x="84.61538461538461" y="708.0" text-anchor="middle" font-size="11" fill="#5f5b53">Hébrard đến</text>
+<text x="84.61538461538461" y="723.0" text-anchor="middle" font-size="11" fill="#5f5b53">Hà Nội</text>
+<line x1="207.69230769230768" y1="738.0" x2="207.69230769230768" y2="768.0" stroke="#a8a498" stroke-width="1.2"/>
+<circle cx="207.69230769230768" cy="768.0" r="5" fill="#1c1b19"/>
+<text x="207.69230769230768" y="692.0" text-anchor="middle" font-weight="600" fill="#1c1b19">1926</text>
+<text x="207.69230769230768" y="708.0" text-anchor="middle" font-size="11" fill="#5f5b53">Mở khoa kiến trúc</text>
+<text x="207.69230769230768" y="723.0" text-anchor="middle" font-size="11" fill="#5f5b53">ở trường Mỹ thuật</text>
+<line x1="256.9230769230769" y1="768.0" x2="256.9230769230769" y2="802.0" stroke="#a8a498" stroke-width="1.2"/>
+<circle cx="256.9230769230769" cy="768.0" r="5" fill="#1c1b19"/>
+<text x="256.9230769230769" y="818.0" text-anchor="middle" font-weight="600" fill="#1c1b19">1928</text>
+<text x="256.9230769230769" y="833.0" text-anchor="middle" font-size="11" fill="#5f5b53">Bộ Tài chính xong</text>
+<text x="256.9230769230769" y="848.0" text-anchor="middle" font-size="11" fill="#5f5b53">nay: Bộ Ngoại giao</text>
+<line x1="330.7692307692308" y1="738.0" x2="330.7692307692308" y2="768.0" stroke="#a8a498" stroke-width="1.2"/>
+<circle cx="330.7692307692308" cy="768.0" r="5" fill="#1c1b19"/>
+<text x="330.7692307692308" y="692.0" text-anchor="middle" font-weight="600" fill="#1c1b19">1931</text>
+<text x="330.7692307692308" y="708.0" text-anchor="middle" font-size="11" fill="#5f5b53">Hébrard rời</text>
+<text x="330.7692307692308" y="723.0" text-anchor="middle" font-size="11" fill="#5f5b53">Đông Dương</text>
+<line x1="380.0" y1="768.0" x2="380.0" y2="802.0" stroke="#a8a498" stroke-width="1.2"/>
+<circle cx="380.0" cy="768.0" r="5" fill="#1c1b19"/>
+<text x="380.0" y="818.0" text-anchor="middle" font-weight="600" fill="#1c1b19">1933</text>
+<text x="380.0" y="833.0" text-anchor="middle" font-size="11" fill="#5f5b53">Hébrard mất; Nguyễn</text>
+<text x="380.0" y="848.0" text-anchor="middle" font-size="11" fill="#5f5b53">Cao Luyện ra trường</text>
+<line x1="540.0" y1="738.0" x2="540.0" y2="764.0" stroke="#a8a498" stroke-width="1.2"/>
+<text x="540.0" y="692.0" text-anchor="middle" font-weight="600" fill="#b4472e">1934 đến 1945</text>
+<text x="540.0" y="708.0" text-anchor="middle" font-size="11" fill="#5f5b53">văn phòng toàn người Việt:</text>
+<text x="540.0" y="723.0" text-anchor="middle" font-size="11" fill="#5f5b53">khoảng 200 biệt thự,</text>
+<text x="540.0" y="738.0" text-anchor="middle" font-size="11" fill="#5f5b53">Art Deco và hiện đại</text>
+</svg>
