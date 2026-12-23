@@ -67,4 +67,6 @@ Your home may not need sliding walls, but Mrs. Schröder's question works anywhe
 
 Try this one evening: stand in the middle of your living room or bedroom and imagine one wall in your home that slides. Where would it go, what would you see in the morning, and what would you see at night?
 
+**Want to keep this building in your hands?** It is card 4 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

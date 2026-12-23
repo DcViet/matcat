@@ -88,4 +88,6 @@ I would add one more thing: in a hot, humid climate, a tall wall around a courty
 
 Try this one afternoon: sit where a wall catches slanting sun, and watch its color change until the sun is gone. Does that patch of color belong to the wall, or to the sun?
 
+**Want to keep this building in your hands?** It is card 20 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

@@ -74,4 +74,6 @@ Lấy bản vẽ nhà bạn đang ở, hoặc bản vẽ của một ngôi nhà 
 
 **Sắp nhận bản vẽ nhà của mình?** Bộ phiếu của mình có phần đi qua bản vẽ theo năm tình huống sống thật, kèm bảng thuật ngữ. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc) (14 USD, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói).
 
+**Muốn tập vẽ chính ngôi nhà sắp xây?** [30 Ngày Tập Nhìn Kiến Trúc](https://practicelab.gumroad.com/l/mpxjo) cho bạn mỗi ngày một bài mười lăm phút, từ nét thẳng và hình khối tới bức phác của riêng bạn (9 USD, in được, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói). [Dùng thử ba ngày miễn phí](https://practicelab.gumroad.com/l/jbjglj).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

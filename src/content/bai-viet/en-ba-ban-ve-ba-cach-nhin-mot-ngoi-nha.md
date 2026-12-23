@@ -74,4 +74,6 @@ Take the drawings of the house you live in now, or of a house you like. Pick one
 
 **About to receive the drawings for your house?** My set of sheets has a part that walks through the drawings in five real-life scenarios, plus a glossary. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc) (US$14).
 
+**Want to learn to draw the house you are about to build?** [30 Days of Seeing Architecture](https://practicelab.gumroad.com/l/mpxjo) gives you one 15-minute exercise a day, from lines and boxes to your own finished sketch (US$9, printable). [Three days are free](https://practicelab.gumroad.com/l/jbjglj).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

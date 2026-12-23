@@ -62,4 +62,6 @@ Nói vậy không phải để chê ảnh. Ảnh giúp bạn và kiến trúc s�
 
 Bạn cứ ra đứng ở cửa nhà mình vào lúc chiều muộn, khi nắng đã dịu. Đứng yên chừng một phút, cảm xem gió chạm vào má bên nào. Rồi bạn đi vòng ra cửa sau, hay ra ban công, làm lại y như vậy. Nếu nhà sắp xây, hãy ra chính mảnh đất ấy mà đứng, và ghi lại: gió đến từ phía nào, mạnh hay nhẹ, lúc mấy giờ. Đến lúc viết bản yêu cầu, bạn đặt mấy dòng ấy lên đầu trang, trước cả số phòng ngủ. Mình tin kiến trúc sư của bạn sẽ mừng lắm khi nhận được một bản yêu cầu bắt đầu bằng gió.
 
+**Muốn giữ công trình này trong tay?** Nó là thẻ số 18 trong bộ [Kiến trúc qua những tấm thẻ](https://practicelab.gumroad.com/l/azzvsb): hai mươi công trình, mỗi thẻ một hình vẽ, một ý chính và một câu hỏi về chính ngôi nhà của bạn (7 USD, in được, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói). Bạn cũng có thể [thử 5 thẻ miễn phí](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

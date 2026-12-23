@@ -76,4 +76,6 @@ Nhà bạn hay con ngõ bạn đi hằng ngày cũng có "mỏm đá" riêng: g�
 
 Nếu bạn thích kiểu đọc một người làm việc cạnh Siza, bài về [Souto de Moura và bức tường đá cứ để là đá](/cong-trinh/souto-de-moura-buc-tuong-da/) cho thấy một người từng làm việc cạnh Siza đi theo hướng khác với đá: giữ đá thô ngay trên tường.
 
+**Muốn giữ công trình này trong tay?** Nó là thẻ số 17 trong bộ [Kiến trúc qua những tấm thẻ](https://practicelab.gumroad.com/l/azzvsb): hai mươi công trình, mỗi thẻ một hình vẽ, một ý chính và một câu hỏi về chính ngôi nhà của bạn (7 USD, in được, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói). Bạn cũng có thể [thử 5 thẻ miễn phí](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

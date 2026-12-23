@@ -74,4 +74,6 @@ Hang a necklace or a piece of string between two nails and add a few paper clips
 
 Draw on the photo: a column at each foot, an opening at the top. What kind of house shows up, and how is it different from the ones you draw when you pick up a pen over a blank page?
 
+**Want to keep this building in your hands?** It is card 19 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

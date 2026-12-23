@@ -95,4 +95,6 @@ Nhà mình thì chẳng ai xây vòm. Nhưng giếng trời, ô thông tầng ha
 
 Rồi thử nghĩ xem: nếu căn phòng ấy bớt đi một ô cửa bên, bạn sẽ mất gì, và sẽ nhìn thấy thêm điều gì?
 
+**Muốn giữ công trình này trong tay?** Nó là thẻ số 1 trong bộ [Kiến trúc qua những tấm thẻ](https://practicelab.gumroad.com/l/azzvsb): hai mươi công trình, mỗi thẻ một hình vẽ, một ý chính và một câu hỏi về chính ngôi nhà của bạn (7 USD, in được, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói). Bạn cũng có thể [thử 5 thẻ miễn phí](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

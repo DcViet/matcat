@@ -80,4 +80,6 @@ Try it once. Take a sheet of paper with your house plan on it and color the plac
 
 If there isn't, where would you leave room to look up at the sky?
 
+**Want to keep this building in your hands?** It is card 8 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

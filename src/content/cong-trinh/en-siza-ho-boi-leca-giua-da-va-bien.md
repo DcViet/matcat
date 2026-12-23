@@ -74,4 +74,6 @@ Your house or the lane you walk every day has its own "outcrops": a tree trunk, 
 
 If you like reading someone who worked beside Siza, the piece on [Souto de Moura: A Stone Wall Left as Stone](/en/cong-trinh/souto-de-moura-buc-tuong-da/) shows a man who once worked in his office going another way with stone: keeping it raw right in the wall.
 
+**Want to keep this building in your hands?** It is card 17 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.
