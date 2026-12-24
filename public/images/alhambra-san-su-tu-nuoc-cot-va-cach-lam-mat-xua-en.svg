@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1.2"/></pattern><pattern id="p" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f4f1ea"/><path d="M0 0H10V10" fill="none" stroke="#e3dfd3" stroke-width="0.8"/></pattern></defs>
+<rect width="760" height="570" fill="#fff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Two courts of the Alhambra at the same scale</text>
+<text x="50" y="48" font-weight="600" fill="#1c1b19">Court of the Myrtles (Comares)</text>
+<text x="50" y="62" font-size="11" fill="#5f5b53">36.6 × 23 to 23.5 m, open to the sky</text>
+<rect x="50" y="100" width="232" height="366" fill="url(#p)" stroke="#1c1b19" stroke-width="2.5"/>
+<rect x="130.5" y="113" width="71" height="340" fill="#9fbcc6" stroke="#5f5b53" stroke-width="1.5"/>
+<path d="M135.5 155.5 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<path d="M135.5 198 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<path d="M135.5 240.5 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<path d="M135.5 283 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<path d="M135.5 325.5 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<path d="M135.5 368 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<path d="M135.5 410.5 q10 -3 20 0 t20 0 t20 0" fill="none" stroke="#fff" stroke-width="1" opacity="0.8"/>
+<text x="166" y="283" text-anchor="middle" font-size="11" fill="#1c1b19" transform="rotate(-90 166 283)">Pool 34 × 7.1 m</text>
+<g stroke="#5f5b53" stroke-width="1" fill="none"><path d="M50 96 H282 M50 96 v-5 M282 96 v-5"/><path d="M44 100 V466 M44 100 h-5 M44 466 h-5"/></g>
+<text x="166" y="92" text-anchor="middle" font-size="10.5" fill="#5f5b53">23 – 23.5 m</text>
+<text x="40" y="283" text-anchor="middle" font-size="10.5" fill="#5f5b53" transform="rotate(-90 40 283)">36.6 m</text>
+<g transform="translate(308 114)"><path d="M0 18 V-6 M-4 0 L0 -8 L4 0" fill="none" stroke="#1c1b19" stroke-width="1.5"/><text x="0" y="-12" text-anchor="middle" font-size="11" fill="#1c1b19">N</text></g>
+<rect x="360" y="266" width="357" height="196" fill="url(#h)" stroke="#1c1b19" stroke-width="2.5"/>
+<rect x="395" y="286" width="287" height="156" fill="url(#p)" stroke="#1c1b19" stroke-width="1.5"/>
+<g stroke="#9fbcc6" stroke-width="3" stroke-linecap="round"><line x1="395" y1="364" x2="682" y2="364"/><line x1="538.5" y1="286" x2="538.5" y2="442"/></g>
+<circle cx="538.5" cy="364" r="9" fill="#fff" stroke="#5f5b53" stroke-width="2"/><circle cx="538.5" cy="364" r="3.5" fill="#9fbcc6"/>
+
+<g stroke="#5f5b53" stroke-width="0.8" fill="none"><path d="M545.5 371 L566.5 410 H572.5"/><path d="M370 276 V262"/></g>
+<text x="575.5" y="414" font-size="11" fill="#1c1b19">lion fountain</text>
+<text x="588.5" y="356" font-size="11" fill="#1c1b19">water channel</text>
+<text x="376" y="258" font-size="11" fill="#1c1b19">Columned gallery</text>
+<text x="568.5" y="258" text-anchor="middle" font-size="11" fill="#5f5b53">Hall of the Two Sisters</text>
+<text x="538.5" y="476" text-anchor="middle" font-size="11" fill="#5f5b53">Hall of the Abencerrajes</text>
+
+<text x="731" y="364" text-anchor="middle" font-size="11" fill="#5f5b53" transform="rotate(-90 731 364)">Hall of the Kings</text>
+<text x="352" y="364" text-anchor="middle" font-size="11" fill="#5f5b53" transform="rotate(-90 352 364)">Hall of the Muqarnas</text>
+<text x="363" y="457" font-size="11" fill="#1c1b19"></text>
+<g font-size="10.5" fill="#1c1b19"><text x="713" y="260"></text></g>
+<g stroke="#5f5b53" stroke-width="1" fill="none"><path d="M395 488 H682 M395 488 v5 M682 488 v5"/></g>
+<text x="538.5" y="502" text-anchor="middle" font-size="10.5" fill="#5f5b53">28.7 m</text>
+
+<text x="360" y="80" font-weight="600" fill="#1c1b19">Court of the Lions</text>
+<text x="360" y="102" font-size="11.5" fill="#5f5b53">Court 28.7 × 15.6 m, ringed by four columned galleries.</text>
+<text x="360" y="120" font-size="11.5" fill="#5f5b53">Galleries about 2 m deep (long sides) and 3.5 m (ends).</text>
+<text x="360" y="138" font-size="11.5" fill="#5f5b53">Water runs along four stone channels to the central fountain.</text>
+<line x1="360" y1="168" x2="360" y2="202" stroke="#b4472e" stroke-width="2"/>
+<text x="370" y="184" font-size="12" font-weight="600" fill="#b4472e">Hall of the Two Sisters ran 8 to 11 degrees C cooler</text>
+<text x="370" y="200" font-size="11.5" fill="#5f5b53">than outdoors (measured October 1997, doors open).</text>
+<g stroke="#1c1b19" stroke-width="1.5" fill="none"><path d="M50 510 h100 M50 510 v-5 M100 510 v-5 M150 510 v-5"/></g>
+<text x="50" y="524" font-size="10.5" fill="#5f5b53">0</text><text x="150" y="524" font-size="10.5" text-anchor="end" fill="#5f5b53">10 m</text>
+<g fill="#1c1b19"><circle cx="190" cy="495.2" r="2.2"/><rect x="187.8" y="497.6" width="4.4" height="6.4" rx="1.5"/><rect x="187.8" y="504" width="1.8" height="6"/><rect x="190.4" y="504" width="1.8" height="6"/></g>
+<text x="199" y="507" font-size="10.5" fill="#5f5b53">person 1.7 m</text>
+<text x="24" y="540" font-size="11" fill="#1c1b19">Illustrative drawing, not an actual drawing of the building.</text>
+<text x="24" y="553" font-size="10.5" fill="#5f5b53">Dimensions: Arnold (2017) for courts and pool; Jiménez Alcalá, PLEA 1999, for galleries. Fountain, channels and columns are symbols.</text>
+</svg>

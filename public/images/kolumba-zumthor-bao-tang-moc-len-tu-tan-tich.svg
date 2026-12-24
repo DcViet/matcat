@@ -1,0 +1,370 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 995" font-family="'Segoe UI', Arial, sans-serif">
+<rect width="760" height="995" fill="#fff"/>
+<defs>
+<pattern id="hr" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#a8a498" stroke-width="1.2"/></pattern>
+<pattern id="hs" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 4.5 H9 M4.5 0 V4.5" stroke="#5f5b53" stroke-width="0.8" fill="none"/></pattern>
+<pattern id="hb" width="12" height="4" patternUnits="userSpaceOnUse"><line x1="0" y1="2" x2="12" y2="2" stroke="#a8a498" stroke-width="0.9"/></pattern>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker>
+</defs>
+<text x="24" y="28" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Mặt cắt qua Kolumba: nhà mới đứng trên đầu tàn tích</text>
+<line x1="24" y1="345" x2="150" y2="345" stroke="#1c1b19" stroke-width="2"/>
+<line x1="610" y1="345" x2="736" y2="345" stroke="#1c1b19" stroke-width="2"/>
+<rect x="24" y="345" width="126" height="107" fill="url(#hs)"/>
+<rect x="610" y="345" width="126" height="107" fill="url(#hs)"/>
+<rect x="172" y="361" width="416" height="91" fill="#fff"/>
+<rect x="205" y="408" width="26" height="44" fill="url(#hr)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="262" y="422" width="18" height="30" fill="url(#hr)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="305" y="400" width="30" height="52" fill="url(#hr)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="468" y="416" width="24" height="36" fill="url(#hr)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="515" y="404" width="34" height="48" fill="url(#hr)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="556" y="426" width="14" height="26" fill="url(#hr)" stroke="#5f5b53" stroke-width="1"/>
+<line x1="172" y1="452" x2="588" y2="452" stroke="#1c1b19" stroke-width="2.5"/>
+<rect x="150" y="331" width="22" height="121" fill="url(#hr)" stroke="#1c1b19" stroke-width="1.2"/>
+<polygon points="150,331 157,326 163,332 172,327 172,331" fill="#a8a498" stroke="#1c1b19" stroke-width="1"/>
+<rect x="588" y="331" width="22" height="121" fill="url(#hr)" stroke="#1c1b19" stroke-width="1.2"/>
+<polygon points="588,331 595,326 601,332 610,327 610,331" fill="#a8a498" stroke="#1c1b19" stroke-width="1"/>
+<rect x="150" y="72" width="22" height="143" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="150" y="215" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="224" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="233" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="242" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="251" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="260" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="269" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="278" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="287" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="296" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="305" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="314" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="323" width="22" height="4" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="150" y="215" width="22" height="112" fill="none" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="588" y="72" width="22" height="143" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="588" y="215" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="224" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="233" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="242" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="251" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="260" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="269" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="278" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="287" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="296" width="22" height="9" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="305" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="314" width="22" height="9" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="323" width="22" height="4" fill="#fff" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="588" y="215" width="22" height="112" fill="none" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="172" y="227" width="416" height="100" fill="#efede6"/>
+<rect x="195.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="225.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="240.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="270.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="330.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="345.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="375.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="390.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="420.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="435.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="465.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="480.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="495.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="510.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="540.0" y="235" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="187.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="217.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="247.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="262.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="277.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="292.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="322.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="337.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="352.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="367.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="382.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="397.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="412.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="427.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="457.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="472.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="487.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="502.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="547.0" y="244" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="180.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="240.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="300.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="330.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="345.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="360.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="375.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="390.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="450.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="465.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="540.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="555.0" y="253" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="232.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="247.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="262.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="277.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="292.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="307.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="337.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="352.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="367.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="382.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="442.0" y="262" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="225.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="240.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="330.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="345.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="360.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="375.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="450.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="495.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="510.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="540.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="570.0" y="271" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="187.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="202.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="217.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="277.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="292.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="307.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="352.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="367.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="382.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="397.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="412.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="427.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="457.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="547.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="562.0" y="280" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="180.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="195.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="210.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="225.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="315.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="330.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="345.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="360.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="375.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="390.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="420.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="435.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="450.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="465.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="480.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="510.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="540.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="555.0" y="289" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="202.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="217.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="277.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="292.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="322.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="337.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="352.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="382.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="427.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="442.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="457.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="472.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="487.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="502.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="517.0" y="298" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="195.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="255.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="285.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="300.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="315.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="330.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="345.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="360.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="375.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="390.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="420.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="465.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="495.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="510.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="525.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="555.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="570.0" y="307" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="187.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="217.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="262.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="277.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="292.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="307.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="322.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="337.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="352.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="367.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="382.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="397.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="412.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="427.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="442.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="457.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="472.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="487.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="502.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="532.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="547.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<rect x="562.0" y="316" width="8" height="3.4" fill="#fff" stroke="#a8a498" stroke-width="0.5"/>
+<line x1="120" y1="262" x2="212" y2="278" stroke="#b4472e" stroke-width="1.8" marker-end="url(#m)"/>
+<line x1="120" y1="300" x2="212" y2="316" stroke="#b4472e" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="150" y="205" width="460" height="10" fill="#5f5b53" stroke="#1c1b19" stroke-width="1"/>
+<rect x="150" y="205" width="482" height="10" fill="#5f5b53" stroke="#1c1b19" stroke-width="1"/>
+<line x1="300" y1="82" x2="300" y2="205" stroke="#1c1b19" stroke-width="2"/>
+<line x1="440" y1="82" x2="440" y2="205" stroke="#1c1b19" stroke-width="2"/>
+<rect x="150" y="64" width="482" height="8" fill="#1c1b19"/>
+<rect x="192" y="72" width="88" height="10" fill="#dfe9ea" stroke="#1c1b19" stroke-width="1"/>
+<rect x="460" y="72" width="108" height="10" fill="#dfe9ea" stroke="#1c1b19" stroke-width="1"/>
+<line x1="172" y1="150" x2="300" y2="150" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="440" y1="130" x2="588" y2="130" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="190" y="100" width="22" height="30" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="225" y="106" width="40" height="24" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="320" y="90" width="14" height="40" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="345" y="96" width="36" height="30" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="460" y="82" width="30" height="26" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="505" y="78" width="20" height="40" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="540" y="90" width="28" height="28" fill="#fff" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="226" y="215" width="8" height="237" fill="#5f5b53" stroke="#1c1b19" stroke-width="1"/>
+<rect x="326" y="215" width="8" height="237" fill="#5f5b53" stroke="#1c1b19" stroke-width="1"/>
+<rect x="541" y="215" width="8" height="237" fill="#5f5b53" stroke="#1c1b19" stroke-width="1"/>
+<rect x="172" y="345" width="416" height="7" fill="url(#hb)" stroke="#1c1b19" stroke-width="1.2"/>
+<polygon points="368,345 368,285 384,267 484,267 500,285 500,345" fill="#e6e3da" stroke="#1c1b19" stroke-width="2"/>
+<rect x="418" y="295" width="32" height="50" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="434" y1="295" x2="434" y2="345" stroke="#1c1b19" stroke-width="1"/>
+<text x="24" y="96" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Phòng trưng bày</text>
+<text x="24" y="111" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">nâng cao khoảng</text>
+<text x="24" y="126" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">12 m trên tàn tích</text>
+<line x1="124" y1="100" x2="215" y2="118" stroke="#5f5b53" stroke-width="1"/><circle cx="215" cy="118" r="2.5" fill="#5f5b53"/>
+<text x="24" y="240" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Tường gạch lọc:</text>
+<text x="24" y="255" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">lỗ thưa cho gió</text>
+<text x="24" y="270" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">và sáng mờ lọt vào</text>
+<line x1="124" y1="244" x2="161" y2="262" stroke="#5f5b53" stroke-width="1"/><circle cx="161" cy="262" r="2.5" fill="#5f5b53"/>
+<text x="24" y="398" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Tường Gothic cũ,</text>
+<text x="24" y="413" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">tường mới xây</text>
+<text x="24" y="428" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">trên mép vỡ</text>
+<line x1="142" y1="402" x2="161" y2="405" stroke="#5f5b53" stroke-width="1"/><circle cx="161" cy="405" r="2.5" fill="#5f5b53"/>
+<text x="634" y="100" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Gạch Kolumba xám,</text>
+<text x="634" y="115" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">dài mà mỏng</text>
+<line x1="630" y1="104" x2="599" y2="120" stroke="#5f5b53" stroke-width="1"/><circle cx="599" cy="120" r="2.5" fill="#5f5b53"/>
+<text x="634" y="172" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Cột thép bọc</text>
+<text x="634" y="187" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">bê tông, mảnh,</text>
+<text x="634" y="202" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">giữa tàn tích</text>
+<line x1="630" y1="176" x2="549" y2="250" stroke="#5f5b53" stroke-width="1"/><circle cx="549" cy="250" r="2.5" fill="#5f5b53"/>
+<text x="634" y="232" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Nhà nguyện của</text>
+<text x="634" y="247" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Böhm (1950) nằm</text>
+<text x="634" y="262" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">gọn bên trong</text>
+<line x1="630" y1="236" x2="497" y2="300" stroke="#5f5b53" stroke-width="1"/><circle cx="497" cy="300" r="2.5" fill="#5f5b53"/>
+<text x="634" y="302" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Lối đi gỗ vắt qua</text>
+<text x="634" y="317" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">khu khai quật</text>
+<text x="634" y="332" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">rộng 900 m²</text>
+<line x1="630" y1="306" x2="570" y2="347" stroke="#5f5b53" stroke-width="1"/><circle cx="570" cy="347" r="2.5" fill="#5f5b53"/>
+<text x="634" y="410" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Vết tích La Mã,</text>
+<text x="634" y="425" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Trung cổ, Gothic</text>
+<line x1="630" y1="414" x2="549" y2="432" stroke="#5f5b53" stroke-width="1"/><circle cx="549" cy="432" r="2.5" fill="#5f5b53"/>
+<text x="24" y="490" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Mặt cắt không theo tỉ lệ.</text>
+<line x1="24" y1="500" x2="736" y2="500" stroke="#a8a498" stroke-width="1"/>
+<text x="24" y="522" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">So cỡ viên gạch: cùng một tỉ lệ, cạnh người cao 1,7 m</text>
+<line x1="24" y1="920" x2="736" y2="920" stroke="#1c1b19" stroke-width="2"/>
+<circle cx="78" cy="602.0" r="22" fill="none" stroke="#1c1b19" stroke-width="2.5"/>
+<path d="M 44 692.0 Q 44 632.0 78 630.0 Q 112 632.0 112 692.0 L 104 780.0 L 98 780.0 L 98 916 L 82 916 L 80 785.0 L 76 785.0 L 74 916 L 58 916 L 58 780.0 L 52 780.0 Z" fill="#efede6" stroke="#1c1b19" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="78" y="940" font-size="12" fill="#5f5b53" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">người 1,7 m</text>
+<line x1="130" y1="580.0" x2="130" y2="920" stroke="#5f5b53" stroke-width="1"/>
+<line x1="124" y1="580.0" x2="136" y2="580.0" stroke="#5f5b53" stroke-width="1"/>
+<rect x="190" y="579.6" width="105.6" height="340.4" fill="#efede6" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="190" y1="912.6" x2="295.6" y2="912.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="905.2" x2="295.6" y2="905.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="897.8" x2="295.6" y2="897.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="890.4" x2="295.6" y2="890.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="883.0" x2="295.6" y2="883.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="875.6" x2="295.6" y2="875.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="868.2" x2="295.6" y2="868.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="860.8" x2="295.6" y2="860.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="853.4" x2="295.6" y2="853.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="846.0" x2="295.6" y2="846.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="838.6" x2="295.6" y2="838.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="831.2" x2="295.6" y2="831.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="823.8" x2="295.6" y2="823.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="816.4" x2="295.6" y2="816.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="809.0" x2="295.6" y2="809.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="801.6" x2="295.6" y2="801.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="794.2" x2="295.6" y2="794.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="786.8" x2="295.6" y2="786.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="779.4" x2="295.6" y2="779.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="772.0" x2="295.6" y2="772.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="764.6" x2="295.6" y2="764.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="757.2" x2="295.6" y2="757.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="749.8" x2="295.6" y2="749.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="742.4" x2="295.6" y2="742.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="735.0" x2="295.6" y2="735.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="727.6" x2="295.6" y2="727.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="720.2" x2="295.6" y2="720.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="712.8" x2="295.6" y2="712.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="705.4" x2="295.6" y2="705.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="698.0" x2="295.6" y2="698.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="690.6" x2="295.6" y2="690.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="683.2" x2="295.6" y2="683.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="675.8" x2="295.6" y2="675.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="668.4" x2="295.6" y2="668.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="661.0" x2="295.6" y2="661.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="653.6" x2="295.6" y2="653.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="646.2" x2="295.6" y2="646.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="638.8" x2="295.6" y2="638.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="631.4" x2="295.6" y2="631.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="624.0" x2="295.6" y2="624.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="616.6" x2="295.6" y2="616.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="609.2" x2="295.6" y2="609.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="601.8" x2="295.6" y2="601.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="594.4" x2="295.6" y2="594.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="190" y1="587.0" x2="295.6" y2="587.0" stroke="#5f5b53" stroke-width="0.6"/>
+<rect x="330" y="579.2" width="48.0" height="340.8" fill="#efede6" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="330" y1="905.8" x2="378.0" y2="905.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="891.6" x2="378.0" y2="891.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="877.4" x2="378.0" y2="877.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="863.2" x2="378.0" y2="863.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="849.0" x2="378.0" y2="849.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="834.8" x2="378.0" y2="834.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="820.6" x2="378.0" y2="820.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="806.4" x2="378.0" y2="806.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="792.2" x2="378.0" y2="792.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="778.0" x2="378.0" y2="778.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="763.8" x2="378.0" y2="763.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="749.6" x2="378.0" y2="749.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="735.4" x2="378.0" y2="735.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="721.2" x2="378.0" y2="721.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="707.0" x2="378.0" y2="707.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="692.8" x2="378.0" y2="692.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="678.6" x2="378.0" y2="678.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="664.4" x2="378.0" y2="664.4" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="650.2" x2="378.0" y2="650.2" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="636.0" x2="378.0" y2="636.0" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="621.8" x2="378.0" y2="621.8" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="607.6" x2="378.0" y2="607.6" stroke="#5f5b53" stroke-width="0.6"/>
+<line x1="330" y1="593.4" x2="378.0" y2="593.4" stroke="#5f5b53" stroke-width="0.6"/>
+<text x="182" y="546.0" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Xếp đủ 1,7 m cần</text>
+<text x="182" y="561.0" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">khoảng 46 viên Kolumba</text>
+<text x="398.0" y="592.0" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">còn gạch Đức</text>
+<text x="398.0" y="607.0" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">thông dụng chỉ</text>
+<text x="398.0" y="622.0" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">cần khoảng 24</text>
+<line x1="176" y1="580.0" x2="392.0" y2="580.0" stroke="#b4472e" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="500" y="600" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Gạch Kolumba</text>
+<text x="500" y="617" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">52,8 × 10,8 × 3,7 cm</text>
+<rect x="500" y="636" width="105.6" height="21.6" fill="#b4472e" fill-opacity="0.18" stroke="#b4472e" stroke-width="1.6"/>
+<text x="617.6" y="650" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">nhìn từ trên</text>
+<rect x="500" y="671.6" width="105.6" height="7.4" fill="#b4472e" fill-opacity="0.18" stroke="#b4472e" stroke-width="1.6"/>
+<text x="617.6" y="679.6" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">nhìn ngang</text>
+<text x="500" y="741.6" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Gạch tiêu chuẩn Đức (NF)</text>
+<text x="500" y="758.6" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">24 × 11,5 × 7,1 cm</text>
+<rect x="500" y="777.6" width="48.0" height="23.0" fill="#efede6" stroke="#1c1b19" stroke-width="1.6"/>
+<text x="560.0" y="793.6" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">nhìn từ trên</text>
+<rect x="500" y="814.6" width="48.0" height="14.2" fill="#efede6" stroke="#1c1b19" stroke-width="1.6"/>
+<text x="560.0" y="825.6" font-size="12" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">nhìn ngang</text>
+<line x1="560" y1="906" x2="660.0" y2="906" stroke="#1c1b19" stroke-width="3"/>
+<line x1="560" y1="901" x2="560" y2="911" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="660.0" y1="901" x2="660.0" y2="911" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="610.0" y="896" font-size="12" fill="#5f5b53" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">50 cm</text>
+<text x="24" y="958" font-size="11" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Số đo gạch: Petersen Tegl (528 × 108 × 37 mm) và khổ NF của Đức (240 × 115 × 71 mm).</text>
+<text x="24" y="973" font-size="11" fill="#5f5b53" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Chưa tính mạch vữa. Chiều cao khoảng 12 m: Architectural Record; khu khai quật 900 m²: Kolumba.</text>
+</svg>
