@@ -24,6 +24,13 @@ Hold a necklace by both ends and let it sag between your hands. You don't have t
 
 But it sits close to a real working method of Antoni Gaudí, who let a string find the shape of an arch for him instead of drawing one and guessing whether it would stand.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=TtyUmZkKPKY" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-gaudi-mo-hinh-day-xich.jpg" alt="An oil-painted film about Gaudí and the hanging chain model: turning a string over to find an arch" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Hang the String, Add the Weights
 
 In Kendra Schank Smith's *Architects' Drawings* (2005), Gaudí used a hanging model called a *funicular*, or a *polyfunicular* when the strings hang in many tiers. Small weights hang from the strings. Look at the cover photo: thousands of little bags tied to strings, drooping in several sagging tiers. Smith writes that this model shows the stresses in the arches, and that it was Gaudí's main design tool. The sketch was secondary.

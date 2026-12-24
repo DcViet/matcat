@@ -24,6 +24,13 @@ Cầm hai đầu một sợi dây chuyền, để nó tự võng xuống giữa 
 
 Nhưng nó gần với một cách làm có thật của Antoni Gaudí, người chịu nhờ một sợi dây tìm giúp hình vòm thay vì tự vẽ rồi đoán xem vòm ấy có đứng được không.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=TtyUmZkKPKY" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-gaudi-mo-hinh-day-xich.jpg" alt="Phim vẽ sơn dầu về Gaudí và mô hình dây treo: lật ngược sợi dây để tìm hình vòm" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Treo dây, thả quả cân
 
 Trong cuốn *Architects' Drawings* (Kendra Schank Smith, 2005), Gaudí dùng một mô hình dây treo, gọi là *funicular*, hay *polyfunicular* khi dây chằng chịt nhiều tầng. Trên dây gắn những quả cân nhỏ. Nhìn ảnh bìa bạn sẽ thấy: hàng nghìn túi nhỏ buộc vào dây, rũ xuống thành nhiều tầng võng. Smith viết rằng mô hình này cho thấy ứng lực của các vòm, và nó là phương tiện thiết kế chính của Gaudí; bản phác chỉ là phần phụ.
