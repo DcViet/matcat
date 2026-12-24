@@ -81,6 +81,6 @@ Trước buổi họp tiếp theo, bạn thử viết ba dòng. Mình đang ở 
 
 Rồi thử hỏi họ một câu: "Ý chính của nhà này là gì?" Câu trả lời có thể làm bạn bất ngờ. Và đó là lúc ý còn đổi được bằng một tờ giấy nháp.
 
-**Sắp làm việc với kiến trúc sư?** Bộ phiếu của mình đi theo từng giai đoạn, từ bản yêu cầu tới báo giá, thay đổi và nghiệm thu. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc) (14 USD, trang bán bằng tiếng Anh, có bản tiếng Việt trong gói).
+**Sắp làm việc với kiến trúc sư?** Bộ phiếu của mình đi theo từng giai đoạn, từ bản yêu cầu tới báo giá, thay đổi và nghiệm thu. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc).
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

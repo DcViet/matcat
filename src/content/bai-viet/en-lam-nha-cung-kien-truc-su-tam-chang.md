@@ -83,6 +83,6 @@ Before your next meeting, try writing three lines. Which stage am I in? What nee
 
 Then try asking them one question: "What is the central idea of this house?" The answer may surprise you. And that is the moment when an idea can still change with a sheet of scrap paper.
 
-**About to work with an architect?** My set of sheets follows the stages, from the brief to quotes, changes and inspections. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc) (US$14).
+**About to work with an architect?** My set of sheets follows the stages, from the brief to quotes, changes and inspections. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.
