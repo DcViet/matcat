@@ -23,6 +23,13 @@ Thử một việc nhỏ trên bàn làm việc. Lấy một tấm ván mỏng, 
 
 Bạn nhìn ảnh bìa là thấy ngay: ở đó có tấm ván rất lớn, và có chồng sách rất nặng.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=XDTXP3SXEMo" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-fallingwater-wright-nha-tren-thac.jpg" alt="Phim vẽ sơn dầu về Fallingwater của Frank Lloyd Wright: tháp đá và những sàn nhà vươn ra trên thác" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một nhà nghỉ cuối tuần cho chủ cửa hàng
 
 Căn nhà này là của gia đình Kaufmann, chủ cửa hàng bách hóa lớn nhất Pittsburgh, và họ dùng nó làm nhà nghỉ. Người con trai Edgar Kaufmann Jr. là người giới thiệu Frank Lloyd Wright với cha mẹ. Gia đình mua khu đất ở Bear Run vào tháng 7 năm 1933, mời Wright năm 1934, ông phác thảo năm 1935 và công trình khởi công năm 1936. Nhà chính xong năm 1937, gia đình dọn vào tháng 11 năm ấy; nhà khách và phần phụ hoàn tất năm 1939. Nơi này nằm ở vùng đồi Laurel Highlands, cách Pittsburgh khoảng 116 km về phía đông nam.

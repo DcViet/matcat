@@ -25,6 +25,13 @@ Mình kể vì ở Roma có một căn phòng làm đúng việc ấy, chỉ là
 
 Ngôi đền ta thấy ngày nay là bản xây lại dưới thời hoàng đế Hadrian, khoảng năm 118 đến 128. Cuốn *The Fundamentals of Architecture* (AVA, 2007) xếp nó vào thời La Mã, khoảng 118–126. Chuyện ai thiết kế thì chưa ai chắc, mình kể ở phần về cái vòm.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=Eh6-l3aeJWE" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-pantheon-anh-sang-tu-tren.jpg" alt="Phim vẽ kiểu tranh khắc đồng về đền Pantheon: mái vòm bê tông và lỗ tròn đón nắng" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Từ phố bước vào
 
 Trong chương VIII cuốn *Trải nghiệm kiến trúc* (1959), chương bàn về ánh sáng tự nhiên, Steen Eiler Rasmussen kể lại đường vào đền. Người ta đi qua một đám phố rối rắm, bước lên hiên cột, rồi vào căn phòng tròn lớn và gặp một thứ ánh sáng êm dịu rót từ trên cao xuống.

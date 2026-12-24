@@ -26,6 +26,13 @@ I bring it up because there is a room in Rome that does the same thing, only muc
 
 *The Fundamentals of Architecture* (AVA, 2007) places the Pantheon in the Roman period, around 118–126. The temple you see today is a rebuilding under the emperor Hadrian, somewhere between about 118 and 128. Who designed it is not certain, and I come back to that in the section on the dome.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=Eh6-l3aeJWE" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-pantheon-anh-sang-tu-tren.jpg" alt="An engraving-style film about the Pantheon: the concrete dome and the round hole that lets in the sun" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Coming in from the Street
 
 In chapter VIII of *Experiencing Architecture* (1959), the chapter on daylight, Steen Eiler Rasmussen describes the way in. You walk through a tangle of streets, step up into the columned portico, then enter the great round room and meet a gentle light pouring down from high above.

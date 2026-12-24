@@ -24,6 +24,13 @@ Try a small experiment at your desk. Take a thin board and slide it past the edg
 
 Look at the cover photo and you see it at once: there is a very large board, and there is a very heavy stack of books.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=XDTXP3SXEMo" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-fallingwater-wright-nha-tren-thac.jpg" alt="An oil-painted film about Frank Lloyd Wright's Fallingwater: the stone tower and the floors reaching over the waterfall" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A weekend house for a department store owner
 
 The house belonged to the Kaufmann family, owners of Pittsburgh's largest department store, and they used it as a getaway. Their son Edgar Kaufmann Jr. introduced his parents to Frank Lloyd Wright's work. The family bought the Bear Run site in July 1933 and hired Wright in 1934. He sketched the house in 1935 and construction began in 1936. The main house was finished in 1937, and the family moved in that November; the guest house and service wing were done by 1939. The place sits in the Laurel Highlands, about 116 km (72 miles) southeast of Pittsburgh.
