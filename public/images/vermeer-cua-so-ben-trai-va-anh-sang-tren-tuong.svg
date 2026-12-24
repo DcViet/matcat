@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="'Segoe UI', sans-serif">
+<defs>
+<linearGradient id="wm" x1="0" x2="1"><stop offset="0" stop-color="#8f8a78"/><stop offset=".35" stop-color="#cfc9b5"/><stop offset="1" stop-color="#e9e5d6"/></linearGradient>
+<linearGradient id="wb" x1="0" x2="1"><stop offset="0" stop-color="#5d5a62"/><stop offset=".2" stop-color="#8a8793"/><stop offset="1" stop-color="#75727d"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1b19" stop-opacity="0"/><stop offset="1" stop-color="#1c1b19" stop-opacity=".55"/></linearGradient>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 z" fill="#b4472e"/></marker>
+</defs>
+<rect width="760" height="640" fill="#fff"/>
+<text x="380" y="30" text-anchor="middle" font-size="17" font-weight="600" fill="#1c1b19">Hai bức tranh, cùng một cách đặt cửa sổ</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#5f5b53">Cửa sổ bên trái, một người, một chiếc bàn. Vẽ cùng tỉ lệ thật của khung tranh.</text>
+<g clip-path="url(#c1)"><clipPath id="c1"><rect x="70" y="92" width="287.0" height="318.5"/></clipPath>
+<rect x="70.0" y="92.0" width="287.0" height="318.5" fill="url(#wm)" />
+<rect x="70" y="340.4" width="287.0" height="70.1" fill="#a2603f"/>
+<rect x="276.6" y="346.8" width="86.1" height="15.9" fill="#d7d3c6" stroke="#6b7fa8" stroke-width=".6" stroke-dasharray="3 5"/>
+<rect x="70.0" y="92.0" width="24.4" height="127.4" fill="#f3efe0" />
+<line x1="74.9" y1="92.0" x2="74.9" y2="213.0" stroke="#7a7466" stroke-width=".8"/>
+<line x1="79.8" y1="92.0" x2="79.8" y2="213.0" stroke="#7a7466" stroke-width=".8"/>
+<line x1="84.6" y1="92.0" x2="84.6" y2="213.0" stroke="#7a7466" stroke-width=".8"/>
+<line x1="89.5" y1="92.0" x2="89.5" y2="213.0" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="106.2" x2="94.4" y2="106.2" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="120.3" x2="94.4" y2="120.3" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="134.5" x2="94.4" y2="134.5" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="148.6" x2="94.4" y2="148.6" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="162.8" x2="94.4" y2="162.8" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="176.9" x2="94.4" y2="176.9" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="191.1" x2="94.4" y2="191.1" stroke="#7a7466" stroke-width=".8"/>
+<line x1="70.0" y1="205.2" x2="94.4" y2="205.2" stroke="#7a7466" stroke-width=".8"/>
+<polygon points="70.0,219.4 107.3,225.8 107.3,251.2 70.0,244.9" fill="#5e5846"/>
+<ellipse cx="130.3" cy="152.5" rx="23.0" ry="22.3" fill="#b99a58"/><ellipse cx="147.5" cy="200.3" rx="12.9" ry="14.3" fill="#9b7d32"/>
+<rect x="70.0" y="314.9" width="143.5" height="95.5" fill="#365a57" />
+<ellipse cx="127.4" cy="308.6" rx="40.2" ry="12.7" fill="#8a5a33"/>
+<polygon points="213.5,267.2 265.2,251.2 282.4,353.2 276.6,410.5 213.5,410.5" fill="#2f55a8"/>
+<polygon points="202.0,200.3 270.9,200.3 276.6,267.2 213.5,276.7" fill="#d2a93f"/>
+<circle cx="236.5" cy="171.6" r="18.7" fill="#d9b290"/><path d="M207.8,187.6 Q219.2,136.6 253.7,146.1 Q265.2,181.2 259.4,190.7 Q236.5,155.7 213.5,190.7z" fill="#f2efe4"/>
+<rect x="322.6" y="365.9" width="28.7" height="25.5" fill="#a07b3f"/>
+<rect x="70" y="92" width="287.0" height="318.5" fill="url(#sh)" opacity=".25"/></g>
+<rect x="70" y="92" width="287.0" height="318.5" fill="none" stroke="#1c1b19" stroke-width="1.5"/>
+<clipPath id="c2"><rect x="402" y="113.0" width="266.0" height="297.5"/></clipPath><g clip-path="url(#c2)">
+<rect x="402.0" y="113.0" width="266.0" height="297.5" fill="url(#wb)" />
+<rect x="407.3" y="113.0" width="26.6" height="133.9" fill="#d49a2a"/>
+<polygon points="433.9,113.0 447.2,113.0 441.9,196.3 433.9,196.3" fill="#f1ede3"/>
+<polygon points="447.2,113.0 508.4,113.0 481.8,237.9 455.2,246.9" fill="#fff" opacity=".16"/>
+<rect x="402.0" y="130.8" width="18.6" height="89.2" fill="#1c1b19" />
+<rect x="532.3" y="113.0" width="130.3" height="142.8" fill="#2b2a22" />
+<rect x="532.3" y="113.0" width="130.3" height="142.8" fill="none" stroke="#9b7d32" stroke-width="2"/>
+<rect x="455.2" y="291.5" width="122.4" height="47.6" fill="#7e6a4e" />
+<path d="M402.0,261.8 Q468.5,249.8 503.1,291.5 L508.4,410.5 L402.0,410.5z" fill="#1d2f66"/>
+<polygon points="566.9,226.1 625.4,232.0 641.4,336.1 646.7,410.5 548.3,410.5 561.6,321.2" fill="#223a78"/>
+<polygon points="548.3,336.1 646.7,327.2 657.4,410.5 548.3,410.5" fill="#7a6232"/>
+<circle cx="593.5" cy="202.2" r="17.3" fill="#d9b290"/><path d="M566.9,232.0 Q566.9,157.6 598.8,163.6 Q630.8,172.5 625.4,246.9 Q598.8,211.2 577.6,237.9z" fill="#f2efe4"/>
+</g>
+<rect x="402" y="113.0" width="266.0" height="297.5" fill="none" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="98.7" y1="162.1" x2="196.3" y2="130.2" stroke="#b4472e" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="447.2" y1="148.7" x2="524.4" y2="178.4" stroke="#b4472e" stroke-width="2" marker-end="url(#ar)" opacity=".0"/>
+<circle cx="46.0" cy="139.8" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="46.0" y="143.8" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1</text><line x1="56" y1="139.8" x2="78.6" y2="139.8" stroke="#1c1b19" stroke-width=".8"/>
+<circle cx="379.0" cy="235.3" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="379.0" y="239.3" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">2</text><line x1="369.0" y1="235.3" x2="328.3" y2="235.3" stroke="#1c1b19" stroke-width=".8"/>
+<circle cx="379.0" cy="378.7" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="379.0" y="382.7" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">3</text><line x1="369.0" y1="378.7" x2="328.3" y2="378.7" stroke="#1c1b19" stroke-width=".8"/>
+<circle cx="378.0" cy="157.6" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="378.0" y="161.6" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1</text><line x1="388" y1="157.6" x2="418.0" y2="157.6" stroke="#1c1b19" stroke-width=".8"/>
+<circle cx="690.0" cy="291.5" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="690.0" y="295.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">4</text><line x1="680.0" y1="291.5" x2="649.4" y2="291.5" stroke="#1c1b19" stroke-width=".8"/>
+<text x="70" y="432.5" font-size="13" font-weight="600" fill="#1c1b19">Người hầu sữa</text>
+<text x="70" y="448.5" font-size="11" fill="#5f5b53">Rijksmuseum, c. 1657–58, 45,5 × 41 cm</text>
+<text x="402" y="432.5" font-size="13" font-weight="600" fill="#1c1b19">Người phụ nữ cầm cân</text>
+<text x="402" y="448.5" font-size="11" fill="#5f5b53">NGA Washington, c. 1662–64, 42,5 × 38 cm</text>
+<rect x="70" y="470.5" width="70.0" height="5" fill="#1c1b19"/><text x="148.0" y="476.5" font-size="11" fill="#5f5b53">10 cm</text>
+<circle cx="56.0" cy="500.5" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="56.0" y="504.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1</text><text x="74" y="504.5" font-size="12" fill="#1c1b19">Cửa sổ ở mép trái khung tranh: một bên thấy cả ô kính, bên kia chỉ còn tấm rèm vàng.</text>
+<circle cx="56.0" cy="524.5" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="56.0" y="528.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">2</text><text x="74" y="528.5" font-size="12" fill="#1c1b19">Người hầu sữa: bức tường trắng bên phải hứng ánh sáng từ cửa sổ rồi trải đều khắp phòng.</text>
+<circle cx="56.0" cy="548.5" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="56.0" y="552.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">3</text><text x="74" y="552.5" font-size="12" fill="#1c1b19">Bàn kê về phía cửa sổ, bánh mì và bình sữa nằm đúng chỗ sáng.</text>
+<circle cx="56.0" cy="572.5" r="10" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/><text x="56.0" y="576.5" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">4</text><text x="74" y="576.5" font-size="12" fill="#1c1b19">Người phụ nữ cầm cân: ánh sáng chỉ còn một vệt trên tường, phần còn lại của phòng chìm trong bóng.</text>
+<text x="56" y="626" font-size="10.5" fill="#5f5b53">Số đo khung tranh theo Rijksmuseum và National Gallery of Art; bố cục tranh được lược giản.</text>
+</svg>

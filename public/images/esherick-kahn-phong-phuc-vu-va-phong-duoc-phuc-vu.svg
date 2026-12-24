@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 774" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="774" fill="#ffffff"/>
+<defs><pattern id="st" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#dcd7ca"/><circle cx="1.5" cy="1.5" r="0.6" fill="#b9b3a3"/><circle cx="5" cy="4.6" r="0.5" fill="#c4bfb0"/></pattern><pattern id="sh" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#9a6a48"/><path d="M0 4L4 0" stroke="#8a5a3a" stroke-width="1"/></pattern><marker id="ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#5f5b53"/></marker></defs>
+<text x="146.0" y="24" text-anchor="middle" font-size="10" font-weight="600" fill="#b4472e">PHỤC VỤ</text>
+<path d="M103.0 32H189.0" stroke="#b4472e" stroke-width="1.5"/>
+<text x="253.0" y="24" text-anchor="middle" font-size="10" font-weight="600" fill="#5f5b53">ĐƯỢC PHỤC VỤ</text>
+<path d="M195.0 32H311.0" stroke="#5f5b53" stroke-width="1.5"/>
+<text x="339.1" y="24" text-anchor="middle" font-size="10" font-weight="600" fill="#b4472e">PHỤC VỤ</text>
+<path d="M317.0 32H361.3" stroke="#b4472e" stroke-width="1.5"/>
+<text x="433.8" y="24" text-anchor="middle" font-size="10" font-weight="600" fill="#5f5b53">ĐƯỢC PHỤC VỤ</text>
+<path d="M367.3 32H500.3" stroke="#5f5b53" stroke-width="1.5"/>
+<text x="100.0" y="290" font-size="12" font-weight="600" fill="#1c1b19">A · Mặt đứng nhìn từ phố</text>
+<rect x="71.9" y="55.7" width="25.2" height="194.3" fill="#c9c4b6" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="69.9" y="52.7" width="29.2" height="4" fill="#1c1b19"/>
+<rect x="515.1" y="55.7" width="24.7" height="194.3" fill="#c9c4b6" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="513.1" y="52.7" width="28.7" height="4" fill="#1c1b19"/>
+<rect x="100.0" y="83.1" width="403.3" height="166.9" fill="url(#st)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="98.0" y="80.1" width="407.3" height="4" fill="#1c1b19"/>
+<path d="M86.0 250.0H553.8" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="192.0" y="91.8" width="28.7" height="77.7" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<path d="M192.0 130.7H220.7" stroke="#1c1b19" stroke-width="1"/>
+<rect x="281.1" y="91.8" width="32.9" height="77.7" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<path d="M281.1 130.7H314.0" stroke="#1c1b19" stroke-width="1"/>
+<rect x="220.7" y="91.8" width="60.4" height="59.4" fill="#bcd0d8" stroke="#1c1b19" stroke-width="1.1" />
+<path d="M224.7 147.2L247.9 95.8" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+<rect x="220.7" y="151.2" width="60.4" height="18.3" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<rect x="235.3" y="173.2" width="30.2" height="44.8" fill="#bcd0d8" stroke="#1c1b19" stroke-width="1.1" />
+<path d="M239.3 214.0L248.9 177.2" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+<rect x="235.3" y="218.0" width="30.2" height="32.0" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<rect x="314.0" y="91.8" width="50.3" height="158.2" fill="#8f8a7c" stroke="#1c1b19" stroke-width="1.1" />
+<rect x="321.3" y="180.5" width="34.7" height="69.5" fill="#3b2a20" stroke="#1c1b19" stroke-width="1" />
+<rect x="314.0" y="169.5" width="50.3" height="5.5" fill="#6c685e" stroke="#1c1b19" stroke-width="1" />
+<rect x="322.2" y="94.6" width="33.8" height="71.3" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<path d="M339.1 165.9V94.6" stroke="#1c1b19" stroke-width="1"/>
+<path d="M319.5 167.7V143.9H358.8V167.7" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<rect x="373.4" y="91.8" width="123.4" height="39.3" fill="#bcd0d8" stroke="#1c1b19" stroke-width="1.1" />
+<path d="M377.4 127.1L429.0 95.8" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+<rect x="425.5" y="192.4" width="15.5" height="57.6" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<rect x="425.5" y="133.9" width="15.5" height="58.5" fill="url(#sh)" stroke="#1c1b19" stroke-width="1" />
+<path d="M192.0 36V250" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 3"/>
+<path d="M314.0 36V250" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 3"/>
+<path d="M364.3 36V250" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 3"/>
+<path d="M250.9 70.0L250.9 91.8" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="250.9" cy="62.0" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="250.9" y="66.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">1</text>
+<path d="M339.1 70.0L339.1 91.8" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="339.1" cy="62.0" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="339.1" y="66.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">2</text>
+<path d="M434.7 70.0L434.7 91.8" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="434.7" cy="62.0" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="434.7" y="66.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">3</text>
+<path d="M145.7 70.0L145.7 122.0" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="145.7" cy="62.0" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="145.7" y="66.0" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">4</text>
+<g fill="#1c1b19"><circle cx="46.0" cy="204.0" r="5"/><path d="M40.0 211.0H52.0L51.0 227.1H48.0V250.0H44.0V227.1H41.0z"/></g>
+<text x="46.0" y="264.0" text-anchor="middle" font-size="10" fill="#5f5b53">người 1,7 m</text>
+<path d="M100.0 270.0H503.3M100.0 266.0V274.0M503.3 266.0V274.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="301.6" y="282.0" text-anchor="middle" font-size="11" fill="#5f5b53">13,44 m</text>
+<circle cx="574" cy="62" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="574" y="66" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">1</text>
+<text x="588" y="66" font-size="11" fill="#1c1b19">Phòng ăn và phòng ngủ: kính cố</text>
+<text x="588" y="80" font-size="11" fill="#1c1b19">định, cửa chớp apitong mở ra</text>
+<text x="588" y="94" font-size="11" fill="#1c1b19">ngoài, khung chữ T</text>
+<circle cx="574" cy="116" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="574" y="120" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">2</text>
+<text x="588" y="120" font-size="11" fill="#1c1b19">Hiên vào nhà vuông chừng 1,7 m,</text>
+<text x="588" y="134" font-size="11" fill="#1c1b19">ban công nằm ngay phía trên</text>
+<circle cx="574" cy="156" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="574" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">3</text>
+<text x="588" y="160" font-size="11" fill="#1c1b19">Phòng khách cao hai tầng: một ô</text>
+<text x="588" y="174" font-size="11" fill="#1c1b19">kính dài, chân chữ T là cửa chớp</text>
+<circle cx="574" cy="196" r="8" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="574" y="200" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">4</text>
+<text x="588" y="200" font-size="11" fill="#1c1b19">Đầu phục vụ: tường kín, cả mặt</text>
+<text x="588" y="214" font-size="11" fill="#1c1b19">phố lẫn mặt vườn</text>
+<text x="566" y="244" font-size="11" fill="#5f5b53">Mái cao 5,56 m, ống khói 6,48 m,</text>
+<text x="566" y="258" font-size="11" fill="#5f5b53">tính từ sàn tầng một.</text>
+<text x="100.0" y="330" font-size="12" font-weight="600" fill="#1c1b19">B · Mặt bằng tầng trệt (phố nằm ở phía dưới hình)</text>
+<rect x="100.0" y="346.0" width="92.0" height="288.0" fill="#f2dcd4"/>
+<rect x="192.0" y="346.0" width="122.0" height="288.0" fill="#f6f4ee"/>
+<rect x="314.0" y="346.0" width="50.3" height="288.0" fill="#f2dcd4"/>
+<rect x="364.3" y="346.0" width="139.0" height="288.0" fill="#f6f4ee"/>
+<rect x="71.9" y="477.4" width="28.1" height="25.2" fill="#c9c4b6" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="503.3" y="477.4" width="36.6" height="25.2" fill="#c9c4b6" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="509.3" y="471.4" text-anchor="start" font-size="10" fill="#5f5b53">lò sưởi</text>
+<rect x="100.0" y="346.0" width="403.3" height="288.0" fill="none" stroke="#1c1b19" stroke-width="7"/>
+<rect x="314.0" y="583.7" width="50.3" height="50.3" fill="#ffffff"/>
+<path d="M314.0 634.0V583.7H364.3V634.0" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<rect x="314.0" y="346.0" width="50.3" height="36.6" fill="#ffffff"/>
+<path d="M314.0 346.0V382.6H364.3V346.0" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<path d="M192.0 346.0V564.0M192.0 594.0V634.0" stroke="#1c1b19" stroke-width="3.5"/>
+<path d="M100.0 490.0H192.0" stroke="#1c1b19" stroke-width="3"/>
+<path d="M314.0 382.6V583.7" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M364.3 382.6V583.7" stroke="#1c1b19" stroke-width="2.2"/>
+<path d="M346.1 404.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 411.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 418.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 425.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 432.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 439.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 446.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 453.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 460.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 467.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 474.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 481.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 488.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 495.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 502.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 509.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 516.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 523.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 530.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 537.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 544.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 551.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<path d="M346.1 558.6H359.3" stroke="#a8a498" stroke-width="1"/>
+<rect x="192.4" y="343.5" width="28.3" height="5" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="220.7" y="343.5" width="59.4" height="5" fill="#bcd0d8" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="280.1" y="343.5" width="29.3" height="5" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="374.3" y="343.5" width="30.2" height="5" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="404.5" y="343.5" width="58.5" height="5" fill="#bcd0d8" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="463.0" y="343.5" width="28.3" height="5" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="235.3" y="631.5" width="30.2" height="5" fill="#bcd0d8" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="425.5" y="631.5" width="15.5" height="5" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="96.5" y="546.0" width="7" height="32" fill="#b4472e"/>
+<rect x="96.5" y="409.0" width="7" height="18" fill="#b4472e"/>
+<rect x="367.3" y="621.5" width="133.0" height="9" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="149.0" y="566.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1c1b19">bếp</text>
+<text x="149.0" y="412.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1c1b19">giặt,</text>
+<text x="149.0" y="425.0" text-anchor="middle" font-size="11" font-weight="400" fill="#1c1b19">vệ sinh</text>
+<text x="253.0" y="484.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1c1b19">tiền sảnh,</text>
+<text x="253.0" y="498.0" text-anchor="middle" font-size="12" font-weight="400" fill="#1c1b19">phòng ăn</text>
+<text x="253.0" y="514.0" text-anchor="middle" font-size="10" font-weight="400" fill="#5f5b53">(tầng trên: phòng ngủ)</text>
+<text x="433.8" y="482.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1c1b19">phòng khách</text>
+<text x="433.8" y="497.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1c1b19">cao hai tầng</text>
+<text x="451.8" y="612.0" text-anchor="middle" font-size="10" font-weight="400" fill="#5f5b53">tủ sách đóng sẵn</text>
+<g transform="translate(328.1 483.2) rotate(-90)"><text text-anchor="middle" font-size="9.5" fill="#5f5b53">thang và lối đi suốt từ</text><text y="11" text-anchor="middle" font-size="9.5" fill="#5f5b53">cửa phố ra cửa vườn</text></g>
+<text x="339.1" y="611.9" text-anchor="middle" font-size="10" fill="#5f5b53">hiên</text>
+<text x="339.1" y="367.3" text-anchor="middle" font-size="10" fill="#5f5b53">hiên</text>
+<path d="M102.0 648.0H190.0M102.0 644.0V652.0M190.0 644.0V652.0" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="146.0" y="663.0" text-anchor="middle" font-size="10" fill="#5f5b53">≈ 3,1 m</text>
+<path d="M194.0 648.0H312.0M194.0 644.0V652.0M312.0 644.0V652.0" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="253.0" y="663.0" text-anchor="middle" font-size="10" fill="#5f5b53">≈ 4,1 m</text>
+<path d="M316.0 648.0H362.3M316.0 644.0V652.0M362.3 644.0V652.0" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="339.1" y="663.0" text-anchor="middle" font-size="10" fill="#5f5b53">≈ 1,7 m</text>
+<path d="M366.3 648.0H501.3M366.3 644.0V652.0M501.3 644.0V652.0" stroke="#5f5b53" stroke-width="0.9"/>
+<text x="433.8" y="663.0" text-anchor="middle" font-size="10" fill="#5f5b53">≈ 4,6 m</text>
+<path d="M55.9 346.0V634.0M51.9 346.0H59.9M51.9 634.0H59.9" stroke="#5f5b53" stroke-width="1"/>
+<g transform="translate(49.9 490.0) rotate(-90)"><text text-anchor="middle" font-size="11" fill="#5f5b53">9,60 m</text></g>
+<rect x="566" y="343.0" width="16" height="12" fill="#f2dcd4" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="590" y="352.0" font-size="11" fill="#1c1b19">Dải phục vụ: bếp, giặt, vệ sinh,</text>
+<text x="590" y="366.0" font-size="11" fill="#1c1b19">thang và lối đi</text>
+<rect x="566" y="381.0" width="16" height="12" fill="#f6f4ee" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="590" y="390.0" font-size="11" fill="#1c1b19">Dải được phục vụ: phòng ăn,</text>
+<text x="590" y="404.0" font-size="11" fill="#1c1b19">phòng khách</text>
+<rect x="572" y="417.0" width="5" height="16" fill="#b4472e"/>
+<text x="590" y="428.0" font-size="11" fill="#1c1b19">Cửa sổ mở được: chỉ có ở</text>
+<text x="590" y="442.0" font-size="11" fill="#1c1b19">đầu phục vụ</text>
+<rect x="566" y="457.0" width="16" height="12" fill="#bcd0d8" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="590" y="466.0" font-size="11" fill="#1c1b19">Kính cố định</text>
+<rect x="566" y="481.0" width="16" height="12" fill="url(#sh)" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="590" y="490.0" font-size="11" fill="#1c1b19">Cửa chớp gỗ</text>
+<path d="M100.0 692.0360000000001H250.0" stroke="#1c1b19" stroke-width="2"/>
+<path d="M100.0 688.0360000000001V696.0360000000001" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M130.0 688.0360000000001V696.0360000000001" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M160.0 688.0360000000001V696.0360000000001" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M190.0 688.0360000000001V696.0360000000001" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M220.0 688.0360000000001V696.0360000000001" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M250.0 688.0360000000001V696.0360000000001" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="100.0" y="708.0360000000001" text-anchor="middle" font-size="10" fill="#5f5b53">0</text>
+<text x="250.0" y="708.0360000000001" text-anchor="middle" font-size="10" fill="#5f5b53">5 m</text>
+<text x="24" y="730.0360000000001" font-size="11.5" fill="#1c1b19">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+<text x="24" y="746.0360000000001" font-size="10.5" fill="#5f5b53">Số đo: khối nhà 44 ft 1 in × 31 ft 6 in, mái 18 ft 3 in, ống khói 21 ft 3 in (HABS PA-6775, 2009).</text>
+<text x="24" y="760.0360000000001" font-size="10.5" fill="#5f5b53">Vị trí ô cửa đọc từ bản vẽ mặt đứng của HABS; bề rộng các dải trong mặt bằng suy ra từ đó, nên chỉ là số xấp xỉ.</text>
+</svg>
