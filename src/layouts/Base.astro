@@ -172,6 +172,32 @@ const coBanKia = kia !== null;
   </head>
   <body>
     <a class="bo-qua" href="#noi-dung">{chu.boQua}</a>
+    <div class="nam-moi" id="nam-moi" hidden data-het="2027-01-20">
+      <span class="nam-moi-so" aria-hidden="true">2027</span>
+      <p>
+        {
+          lang === 'vi'
+            ? 'Chúc mừng năm mới! Chúc bạn một năm nhiều ánh sáng, đủ gió, và những căn nhà đáng sống.'
+            : 'Happy New Year! Wishing you a year with plenty of light, enough breeze, and homes worth living in.'
+        }
+      </p>
+      <button type="button" class="nam-moi-dong" aria-label={lang === 'vi' ? 'Đóng lời chúc' : 'Close greeting'}>×</button>
+    </div>
+    <script is:inline>
+      (function () {
+        var e = document.getElementById('nam-moi');
+        if (!e) return;
+        var het = new Date(e.getAttribute('data-het') + 'T23:59:59');
+        var daDong = false;
+        try { daDong = localStorage.getItem('nam-moi-2027') === '1'; } catch (x) {}
+        if (new Date() > het || daDong) return;
+        e.hidden = false;
+        e.querySelector('button').addEventListener('click', function () {
+          e.hidden = true;
+          try { localStorage.setItem('nam-moi-2027', '1'); } catch (x) {}
+        });
+      })();
+    </script>
     <header class="dau-trang">
       <div class="khung">
         <a class="ten-trang" href={duongNgon(lang, '/')}>

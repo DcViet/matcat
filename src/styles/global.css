@@ -1203,3 +1203,59 @@ html {
   color: var(--do-gach);
 }
 .mo-dau .nhan + h1::first-letter { text-transform: uppercase; }
+
+/* Lời chúc năm mới 2027: tự ẩn sau 20/01/2027 (data-het trong Base.astro), bấm × để đóng. */
+.nam-moi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: 0.5rem 2.6rem 0.5rem 1rem;
+  background: var(--muc);
+  color: var(--giay);
+  font-family: var(--chu-de);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  position: relative;
+}
+.nam-moi[hidden] {
+  display: none;
+}
+.nam-moi p {
+  margin: 0;
+  text-align: center;
+}
+.nam-moi-so {
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #e8a08c;
+  padding-right: 0.9rem;
+  border-right: 1px solid rgba(247, 244, 238, 0.3);
+}
+.nam-moi-dong {
+  position: absolute;
+  right: 0.6rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: var(--giay);
+  font-size: 1.3rem;
+  line-height: 1;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  opacity: 0.7;
+}
+.nam-moi-dong:hover {
+  opacity: 1;
+}
+@media (max-width: 560px) {
+  .nam-moi {
+    font-size: 0.78rem;
+    gap: 0.6rem;
+    padding-right: 2.2rem;
+  }
+  .nam-moi-so {
+    padding-right: 0.6rem;
+  }
+}
