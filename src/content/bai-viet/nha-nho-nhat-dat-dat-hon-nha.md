@@ -13,7 +13,7 @@ tags: ["nhà nhỏ", "nhà ở Nhật", "cầu thang", "nhà phố", "Hildner"]
 (2) Sách nguồn + trang: Claudia Hildner, Small Houses: Contemporary Japanese Dwellings (2011), lời giới thiệu và tiểu luận Ulf Meyer tr. 7 đến 23; Final Wooden House tr. 56 đến 59; House H tr. 122 đến 125; Tower Machiya tr. 150 đến 153; sàn và bậc tr. 15, 79, 127. Bay và Ong, Tropical Sustainable Architecture (2006), chương 12, tr. 228 đến 240 (nhà thử nghiệm Hà Nội của Kojima).
 (3) Ghi chú thư viện đã dùng: NHÀ NHỎ NHẬT LÀ PHÒNG THÍ NGHIỆM, ĐẤT ĐẮT HƠN NHÀ; NHÀ LÀ CẦU THANG, FINAL WOODEN HOUSE, HOUSE H, TOWER MACHIYA; NHÀ QUAY VÀO TRONG VÀ QUY ĐỊNH ÁNH SÁNG Ở NHẬT; SÀN, BẬC VÀ THỨ BẬC TRONG NHÀ NHẬT; SPACE BLOCK VÀ CẤU TRÚC XỐP CỦA KOJIMA.
 (4) Ý của người viết ngoài sách: ví dụ mở bài tự nghĩ; ba câu hỏi rút cho nhà phố Việt Nam; nhận xét nhà ở Việt Nam là tài sản dài hạn nên thí nghiệm phải chậm hơn; bài tập cuối bài; sơ đồ bậc 35 cm là hình minh họa của mình, chỉ chiều cao đúng tỉ lệ.
-(5) Chỗ chưa chắc: số 25 năm là số sách dẫn, không phải thống kê mình kiểm; kích thước lô 4,2 x 4,2 m của Final Wooden House và 3,5 x 14 m của Sumiyoshi là số trong sách, tài liệu khác cho số hơi khác (tra web: Final Wooden House khu đất 89,3 m2, diện tích xây 15,13 m2; Sumiyoshi lô 57 m2); tên kiến trúc sư và năm lấy theo bản trích sách; ảnh bìa là một nhà ở Tokyo bất kỳ, không phải nhà nào trong bài.
+(5) Chỗ chưa chắc: số 25 năm là số sách dẫn, không phải thống kê mình kiểm; sách ghi 4,2 x 4,2 m là lô đất của Final Wooden House nhưng hồ sơ tỉnh Kumamoto ghi khu đất 89,30 m2, diện tích xây 15,13 m2, nhà nghỉ, bài theo hồ sơ tỉnh (soát ngày 2026-12-24); kích thước 3,5 x 14 m của Sumiyoshi là số trong sách, tài liệu khác ghi lô 57 m2; tên kiến trúc sư và năm lấy theo bản trích sách; ảnh bìa là một nhà ở Tokyo bất kỳ, không phải nhà nào trong bài.
 -->
 
 Một cặp vợ chồng mua được mảnh đất bốn mét rưỡi bề ngang ở một khu đông dân. Họ ngồi với kiến trúc sư và hỏi câu quen thuộc: "Nhà này ở được bao lâu?" Ở nhiều nơi, người ta mong câu trả lời là "ba, bốn đời". Ở Nhật thì câu trả lời thật hơn nhiều, và nó đổi cả cách người ta làm nhà.
@@ -28,7 +28,7 @@ Mình thử xem ba thí nghiệm, mỗi cái trả lời một câu hỏi khác 
 
 ## Thí nghiệm một: nhà chỉ còn là cầu thang
 
-Final Wooden House của Sou Fujimoto (Kumamoto, 2008) là cái cực đoan nhất. Hildner ghi lô đất 4,2 x 4,2 m. Kết cấu, mặt ngoài và nội thất đều làm từ những thanh tuyết tùng vuông dày xếp so le thành bậc, mỗi bậc cao bội số của 35 cm (tr. 56 đến 59). Một bậc là chỗ ngồi, hai bậc là mặt bàn, ba bậc là chỗ đứng làm việc. Ngôi nhà vì thế không có đồ đạc: khối đặc và khối rỗng khớp vào nhau như âm với dương.
+Final Wooden House của Sou Fujimoto (Kumamoto, 2008) là cái cực đoan nhất. Đó là một nhà nghỉ nhỏ trong khu nghỉ dưỡng Kyusendo ở huyện Ashikita. Khối gỗ mỗi cạnh chừng bốn mét, diện tích xây dựng 15,13 m² và nằm trên khu đất rộng 89,3 m² (theo hồ sơ công trình của tỉnh Kumamoto). Kết cấu, mặt ngoài và nội thất đều làm từ những thanh tuyết tùng vuông dày xếp so le thành bậc, mỗi bậc cao bội số của 35 cm (tr. 56 đến 59). Một bậc là chỗ ngồi, hai bậc là mặt bàn, ba bậc là chỗ đứng làm việc. Ngôi nhà vì thế không có đồ đạc: khối đặc và khối rỗng khớp vào nhau như âm với dương.
 
 ![Bốn bậc cao 35 cm đặt cạnh một người cao 1,7 m: một bậc làm ghế, hai bậc làm bàn, ba bậc làm bàn đứng](/images/nha-nho-nhat-dat-dat-hon-nha.svg)
 
@@ -58,7 +58,7 @@ Mình thấy đáng mang về ba câu hỏi, không phải ba hình dáng.
 
 Về nhà ống, bài học thật nằm ở chỗ thử nghiệm có tính toán. Kazuhiro Kojima đề xuất ghép các khối lập phương theo một mô-đun, mỗi khối tương đương một hộ nhà ống, thành "cấu trúc xốp" có sân đứng để lấy gió và sáng. Một nhà thử nghiệm của ông được xây ở Đại học Xây dựng Hà Nội, xong tháng 9 năm 2003, bằng khung bê tông cốt thép, gạch trát vữa sơn trắng như nhà thường ở Việt Nam (Bay và Ong, 2006, tr. 228 đến 240). Ông thử trên một ngôi nhà thật, giá gần mức trung bình, ai cũng làm được, chứ không dựng một khối lạ.
 
-Cũng nên dè dặt. Sách giới thiệu các thí nghiệm này như những ý hay, chưa bàn chuyện bảo trì, trẻ nhỏ, người già hay khí hậu ẩm. Final Wooden House đặt trong một khu vườn riêng, không phải nhà ở thường trực điển hình. Và vòng đời 25 năm của nhà Nhật khó áp dụng ở ta: nhà Việt thường là tài sản dài hạn, nhiều thế hệ cùng ở. Theo mình, điều đó có nghĩa là thí nghiệm ở ta nên chậm hơn và kín đáo hơn, ví dụ thử ở một góc cầu thang trước khi thử cả ngôi nhà.
+Cũng nên dè dặt. Sách giới thiệu các thí nghiệm này như những ý hay, chưa bàn chuyện bảo trì, trẻ nhỏ, người già hay khí hậu ẩm. Final Wooden House là nhà nghỉ cho khách ở ít ngày, nên nó chưa hề được thử bằng đời sống quanh năm của một gia đình. Và vòng đời 25 năm của nhà Nhật khó áp dụng ở ta: nhà Việt thường là tài sản dài hạn, nhiều thế hệ cùng ở. Theo mình, điều đó có nghĩa là thí nghiệm ở ta nên chậm hơn và kín đáo hơn, ví dụ thử ở một góc cầu thang trước khi thử cả ngôi nhà.
 
 Bạn thử một việc nhỏ nhé. Đo chiều cao các bậc cầu thang nhà bạn, rồi hỏi mình: bậc nào đang đủ cao để ngồi, và chỗ nào có thể thêm hai bậc nữa để thành cái bàn?
 

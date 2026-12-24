@@ -14,7 +14,7 @@ English edition of the Vietnamese article of the same slug.
 (1) Main idea: in Japan the land costs more than the house, houses are short-lived, clients accept the unusual, so small houses become laboratories; three experiments (the house as staircase, the introverted house, floor and steps); lessons and limits for Vietnamese town houses.
 (2) Sources: Claudia Hildner, Small Houses: Contemporary Japanese Dwellings (2011), introduction and Ulf Meyer's essay pp. 7-23; Final Wooden House pp. 56-59; House H pp. 122-125; Tower Machiya pp. 150-153; floor and steps pp. 15, 79, 127. Bay and Ong, Tropical Sustainable Architecture (2006), chapter 12, pp. 228-240 (Kojima's Hanoi test house).
 (4) Mine, not from the books: the opening example, the three questions for Vietnamese town houses, the remark that Vietnamese homes are long-term assets so experiments should go slower, the closing exercise, and the 35 cm step diagram (only the heights are to scale).
-(5) Uncertain: the 25-year figure is the book's, not a statistic I checked; the plot sizes (4.2 x 4.2 m for the Final Wooden House, 3.5 x 14 m for Sumiyoshi) are the book's and other sources differ slightly; names and years follow the excerpt; the cover is a generic Tokyo house, not one from the article.
+(5) Uncertain: the 25-year figure is the book's, not a statistic I checked; the book gives 4.2 x 4.2 m as the Final Wooden House plot, but the Kumamoto Prefecture record gives a 89.30 m2 site and 15.13 m2 building area (checked 2026-12-24); the 3.5 x 14 m Sumiyoshi plot is the book's and other sources differ; names and years follow the excerpt; the cover is a generic Tokyo house, not one from the article.
 -->
 
 A couple buys a plot four and a half meters wide in a crowded neighborhood. They sit down with an architect and ask the usual question: "How long will this house last?" In many places people hope to hear "three or four generations." In Japan the true answer is blunter, and it changes the way people build.
@@ -29,7 +29,7 @@ Let me look at three experiments, each answering a different question.
 
 ## Experiment One: The House Is Just a Staircase
 
-Sou Fujimoto's Final Wooden House (Kumamoto, 2008) is the most extreme. Hildner gives the plot as 4.2 x 4.2 m. The structure, the outer skin, and the interior are all made of square cedar beams stacked in a staggered pattern into steps, each step a multiple of 35 cm high (pp. 56-59). One step is a seat, two steps are a tabletop, three steps are a place to stand and work. So the house has no furniture: solid and void fit into each other like yin and yang.
+Sou Fujimoto's Final Wooden House (Kumamoto, 2008) is the most extreme. It is a small guest lodge at the Kyusendo recreation village in Ashikita: a wooden cube about four meters on each side, with a building area of 15.13 m² on a site of 89.3 m² (figures from the Kumamoto Prefecture project record). The structure, the outer skin, and the interior are all made of square cedar beams stacked in a staggered pattern into steps, each step a multiple of 35 cm high (pp. 56-59). One step is a seat, two steps are a tabletop, three steps are a place to stand and work. So the house has no furniture: solid and void fit into each other like yin and yang.
 
 ![Four 35 cm steps next to a 1.7 m person: one step as a seat, two as a table, three as a standing desk](/images/nha-nho-nhat-dat-dat-hon-nha-en.svg)
 
@@ -59,7 +59,7 @@ I think three questions are worth bringing home, not three shapes.
 
 For the tube house, the real lesson is experimenting with a plan. Kazuhiro Kojima proposed stacking cubes on one module, each cube equal to one tube-house unit, into a "porous structure" with vertical courtyards for air and light. One of his test houses was built at the Hanoi University of Civil Engineering, finished in September 2003, with a reinforced concrete frame and plastered brick painted white, like an ordinary Vietnamese house (Bay and Ong, 2006, pp. 228-240). He tested on a real house, at close to an average price, something anyone could build, rather than putting up a strange object.
 
-A few cautions are in order. The book presents these experiments as good ideas and does not discuss maintenance, small children, older people, or a humid climate. The Final Wooden House sits in a private garden and is not a typical permanent home. And the 25-year life of Japanese houses hardly translates to us: Vietnamese homes are usually long-term assets that several generations share. To me that means experiments here should be slower and quieter, for example trying one corner of the stair before trying the whole house.
+A few cautions are in order. The book presents these experiments as good ideas and does not discuss maintenance, small children, older people, or a humid climate. The Final Wooden House is a lodge for short stays, so it has never been tested by a family living there all year. And the 25-year life of Japanese houses hardly translates to us: Vietnamese homes are usually long-term assets that several generations share. To me that means experiments here should be slower and quieter, for example trying one corner of the stair before trying the whole house.
 
 Try one small thing. Measure the height of the steps in your own home, then ask yourself: which step is already high enough to sit on, and where could two more steps turn into a table?
 
