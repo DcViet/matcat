@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 985" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1.4"/></pattern>
+ <pattern id="w" width="8" height="4" patternUnits="userSpaceOnUse"><path d="M0 2 Q2 0 4 2 T8 2" fill="none" stroke="#a8a498" stroke-width="0.8"/></pattern>
+ <marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5f5b53"/></marker>
+ <marker id="ac" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#b4472e"/></marker></defs>
+<rect width="760" height="985" fill="#fff"/>
+<text x="24" y="30" font-size="14.5" fill="#1c1b19" text-anchor="start" font-weight="600">A. Mặt bằng: nghị trường nằm giữa các lớp bao quanh (không theo tỉ lệ)</text>
+<path d="M 190 382 V 132 Q 190 42 280 42 H 480 Q 570 42 570 132 V 382" fill="none" stroke="#a8a498" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="351" y="86" width="58" height="58" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="351" y="320" width="58" height="58" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="234" y="203" width="58" height="58" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="468" y="203" width="58" height="58" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<circle cx="292" cy="144" r="30" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<circle cx="468" cy="144" r="30" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<circle cx="292" cy="320" r="30" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<circle cx="468" cy="320" r="30" fill="#ddd9cf" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="455" y="307" width="26" height="26" fill="none" stroke="#1c1b19" stroke-width="1.3" transform="rotate(12 468 320)"/>
+<polygon points="416.5,144.0 468.0,195.5 468.0,268.5 416.5,320.0 343.5,320.0 292.0,268.5 292.0,195.5 343.5,144.0" fill="#b4472e" fill-opacity="0.18" stroke="#1c1b19" stroke-width="1.5"/>
+<polygon points="399.9,184.0 428.0,212.1 428.0,251.9 399.9,280.0 360.1,280.0 332.0,251.9 332.0,212.1 360.1,184.0" fill="#fff" stroke="#1c1b19" stroke-width="2"/>
+<polygon points="399.9,184.0 428.0,212.1 428.0,251.9 399.9,280.0 360.1,280.0 332.0,251.9 332.0,212.1 360.1,184.0" fill="url(#h)" opacity="0.55"/>
+<polygon points="389.9,208.0 404.0,222.1 404.0,241.9 389.9,256.0 370.1,256.0 356.0,241.9 356.0,222.1 370.1,208.0" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<text x="24" y="92" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Khối văn phòng</text>
+<text x="24" y="106" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">cao 110 ft</text>
+<path d="M150 98L351 108" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="24" y="232" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Vành hành lang</text>
+<text x="24" y="246" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">lấy sáng từ mái</text>
+<path d="M150 236L310 240" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="24" y="330" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Hồ nhân tạo</text>
+<text x="24" y="344" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">bao ba phía</text>
+<path d="M110 326L190 327" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="560" y="92" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Nghị trường</text>
+<text x="560" y="106" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">khối giữa cao 155 ft, 354 ghế</text>
+<path d="M556 98L402 210" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="580" y="300" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Khối góc</text>
+<text x="580" y="314" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">nhiều công năng,</text>
+<text x="580" y="328" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">có nhà nguyện xoay nhẹ</text>
+<text x="580" y="342" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">về hướng Mecca</text>
+<path d="M576 306L490 338" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="560" y="378" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">Khe sáng giữa các khối</text>
+<path d="M556 374L423 332" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="24" y="452" font-size="14.5" fill="#1c1b19" text-anchor="start" font-weight="600">B. Mặt cắt qua tâm: chiều cao theo tỉ lệ thật, bề ngang chỉ minh họa</text>
+<rect x="40" y="878" width="680" height="16" fill="url(#w)"/>
+<text x="724" y="908" font-size="10.5" fill="#5f5b53" text-anchor="end" font-weight="400">mặt hồ</text>
+<rect x="190" y="647" width="20" height="84" fill="url(#h)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="190" y="795" width="20" height="83" fill="url(#h)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="550" y="647" width="20" height="61" fill="url(#h)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="550" y="838" width="20" height="40" fill="url(#h)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="190" y="647" width="42" height="9" fill="#1c1b19"/>
+<rect x="252" y="647" width="24" height="9" fill="#1c1b19"/>
+<rect x="484" y="647" width="24" height="9" fill="#1c1b19"/>
+<rect x="528" y="647" width="42" height="9" fill="#1c1b19"/>
+<rect x="264" y="552.5" width="12" height="325.5" fill="url(#h)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="484" y="552.5" width="12" height="325.5" fill="url(#h)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="264" y="552.5" width="232" height="9" fill="#1c1b19"/>
+<rect x="364" y="551.5" width="32" height="11" fill="#fff"/>
+<line x1="364" y1="552.5" x2="364" y2="561.5" stroke="#1c1b19" stroke-width="1.5"/><line x1="396" y1="552.5" x2="396" y2="561.5" stroke="#1c1b19" stroke-width="1.5"/>
+<path d="M276 731 Q380 533.5999999999999 484 731" fill="none" stroke="#1c1b19" stroke-width="6"/>
+<rect x="300" y="871" width="160" height="7" fill="url(#h)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="312" y="864" width="136" height="7" fill="url(#h)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="324" y="857" width="112" height="7" fill="url(#h)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="336" y="850" width="88" height="7" fill="url(#h)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="348" y="843" width="64" height="7" fill="url(#h)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="360" y="836" width="40" height="7" fill="url(#h)" stroke="#1c1b19" stroke-width="1"/>
+<line x1="190" y1="878" x2="570" y2="878" stroke="#1c1b19" stroke-width="3"/>
+<line x1="40" y1="878" x2="190" y2="878" stroke="#1c1b19" stroke-width="1.4"/><line x1="570" y1="878" x2="720" y2="878" stroke="#1c1b19" stroke-width="1.4"/>
+<line x1="494" y1="552.5" x2="588" y2="552.5" stroke="#a8a498" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="494" y1="632.3" x2="588" y2="632.3" stroke="#a8a498" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="494" y1="647" x2="588" y2="647" stroke="#a8a498" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="594" y="556.5" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">155 ft khối giữa</text>
+<text x="594" y="629.3" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">117 ft nghị trường</text>
+<text x="594" y="660" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">110 ft khối ngoài</text>
+<line x1="140" y1="625.979797785108" x2="190" y2="671" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140" y1="661.979797785108" x2="190" y2="707" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="140" y1="697.979797785108" x2="190" y2="743" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="230" y1="595" x2="242" y2="655" stroke="#5f5b53" stroke-width="1.2"/>
+<path d="M242 657 L247 709" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="3 3" fill="none" marker-end="url(#a)"/>
+<line x1="506" y1="595" x2="518" y2="655" stroke="#5f5b53" stroke-width="1.2"/>
+<path d="M518 657 L523 709" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="3 3" fill="none" marker-end="url(#a)"/>
+<line x1="371" y1="504.5" x2="378" y2="560.5" stroke="#5f5b53" stroke-width="1.2"/><line x1="389" y1="504.5" x2="383" y2="560.5" stroke="#5f5b53" stroke-width="1.2"/>
+<path d="M380 566.5 L380 620.3" stroke="#5f5b53" stroke-width="1.2" fill="none" marker-end="url(#a)" stroke-dasharray="3 3"/>
+<polygon points="210,749.0080808859568 264,797.6298992780402 264,843.6218183920834 210,795" fill="#b4472e" fill-opacity="0.22"/>
+<line x1="150" y1="694.9838382280864" x2="264" y2="797.6298992780402" stroke="#b4472e" stroke-width="1.4"/><line x1="150" y1="740.9757573421296" x2="264" y2="843.6218183920834" stroke="#b4472e" stroke-width="1.4" marker-end="url(#ac)"/>
+<rect x="262" y="797.6298992780402" width="3.5" height="45.991919114043185" fill="#b4472e"/>
+<path d="M104 793 C 140 791 180 777 222 769" fill="none" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#a)"/>
+<g stroke="#1c1b19" stroke-width="1.6" fill="#1c1b19"><circle cx="243" cy="867.887544" r="1.8"/><line x1="243" y1="869.687544" x2="243" y2="873.5"/><line x1="243" y1="873.5" x2="240.8" y2="878"/><line x1="243" y1="873.5" x2="245.2" y2="878"/></g>
+<line x1="243" y1="881" x2="243" y2="895" stroke="#a8a498" stroke-width="1"/>
+<rect x="199" y="895" width="88" height="14" fill="#fff"/>
+<text x="243" y="906" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">người cao 1,7 m</text>
+<path d="M32 878V773M26 878H38M26 773H38" stroke="#5f5b53" stroke-width="1.2" fill="none"/>
+<text x="44" y="823.5" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">50 ft</text>
+<text x="44" y="837.5" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400">≈ 15 m</text>
+<text x="24" y="652" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Tường ngoài dày,</text>
+<text x="24" y="666" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">khoét lỗ lớn</text>
+<path d="M130 660L191 700" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="24" y="500" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">Nắng chỉ lọt qua ô khoét,</text>
+<text x="24" y="514" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">đổ lên vách trong</text>
+<path d="M120 520L238 771" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="24" y="562" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">Phần nắng còn lại</text>
+<text x="24" y="576" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">dội ra ngoài</text>
+<path d="M70 590L146 645" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="104" y="815" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">Gió đi</text>
+<text x="104" y="829" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">qua ô khoét</text>
+<text x="594" y="588" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Thùng tám cạnh</text>
+<text x="594" y="602" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">phản xạ sáng xuống</text>
+<path d="M590 594L490 602.5" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="594" y="690" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Mái vỏ cong</text>
+<text x="594" y="704" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">của nghị trường</text>
+<path d="M590 694L440 725" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="594" y="745" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Vành hành lang cao,</text>
+<text x="594" y="759" font-size="11.5" fill="#5f5b53" text-anchor="start" font-weight="400">lấy sáng từ khe mái</text>
+<path d="M590 751L540 778" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="24" y="935" font-size="12" fill="#1c1b19" text-anchor="start" font-weight="600">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+<text x="24" y="952" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">Số đo chiều cao: Banglapedia, “Jatiya Sangsad Bhaban” và Wikipedia, cùng tên (110 ft ≈ 33,5 m; 155 ft ≈ 47 m; 117 ft ≈ 36 m).</text>
+<text x="24" y="968" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">Mặt bằng và bề ngang của mặt cắt chỉ để minh họa vị trí các lớp, không theo tỉ lệ.</text>
+</svg>
