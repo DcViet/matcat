@@ -70,6 +70,6 @@ The other is the way of thinking. Before asking "what does this glass look like?
 
 Try a small exercise: take any scrap of paper, draw ONE bay of the room you are sitting in (a window, a stretch of wall, a cabinet), and write beside it how it repeats. You may find a whole house folded into one bay.
 
-**Want to keep this building in your hands?** It is card 3 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 3 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

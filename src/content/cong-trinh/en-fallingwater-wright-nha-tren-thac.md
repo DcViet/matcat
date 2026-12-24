@@ -73,6 +73,6 @@ If you would like to see someone else set a building among rock and water in a v
 
 Try this one afternoon: stand in front of your home, or a house you pass often, and find what is "reaching out" and what is "holding back." Then look closely at how the two differ: rough or smooth, upright or flat, heavy or light.
 
-**Want to keep this building in your hands?** It is card 7 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 7 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

@@ -63,6 +63,6 @@ None of this is an argument against pictures. Pictures help you and your archite
 
 Go and stand at the front door of your home in the late afternoon, once the sun has softened. Stand still for about a minute and feel which cheek the breeze touches. Then walk around to the back door, or out onto the balcony, and do the same. If you are about to build, go and stand on the plot itself, and write it down: where the wind comes from, whether it is strong or light, and what time it is. A few different afternoons are better than one. When you sit down to write your brief, put those lines at the top of the page, before the number of bedrooms. I think your architect will be glad to receive a brief that begins with the wind.
 
-**Want to keep this building in your hands?** It is card 18 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 18 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

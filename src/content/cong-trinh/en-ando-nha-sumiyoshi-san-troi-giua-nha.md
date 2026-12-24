@@ -67,6 +67,6 @@ You can write the four answers straight into [your brief for the architect](/en/
 
 Tonight, walk from your bed to the bathroom, then from the kitchen to the place you sit most, and count how many spots along the way show you the sky. If the answer is none, how much comfort would you be willing to trade for one?
 
-**Want to keep this building in your hands?** It is card 13 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 13 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

@@ -74,6 +74,6 @@ One more caution: a single screen does not make a whole house cool. The sources 
 
 Next time you pass an old house in Saigon with louvers on its balcony, try stopping to look up. What are they there for, which side do they shade, and where are the gaps? Maybe you will realize that more than sixty years ago someone faced exactly this problem and chose to put one layer on the outside.
 
-**Want to keep this building in your hands?** It is card 16 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 16 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

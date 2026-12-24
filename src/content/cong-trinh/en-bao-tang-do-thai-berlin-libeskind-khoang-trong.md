@@ -66,6 +66,6 @@ A home is of course not a memorial. Still, if yours already has a strong trait, 
 
 Tonight, stand in the doorway of the room you sit in most and find one thing the house itself gives it. Then move away, just for a day, whatever is covering it or competing with it. You may find that the bare stretch of wall is lovely in its own way.
 
-**Want to keep this building in your hands?** It is card 15 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 15 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

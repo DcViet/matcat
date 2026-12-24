@@ -73,6 +73,6 @@ One small detail deserves thought. In 2013 the museum added Renzo Piano's buildi
 
 Try finding, in your own home, a surface that is doing the reflector's work: a white ceiling, the wall opposite a window, a sheer curtain. Does the sun pass through it before it reaches your eyes, or go straight in?
 
-**Want to keep this building in your hands?** It is card 9 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 9 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

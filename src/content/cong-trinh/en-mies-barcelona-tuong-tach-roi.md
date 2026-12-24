@@ -72,6 +72,6 @@ One more thing to ask an engineer before you knock out any wall: is it holding u
 
 Take the floor plan of the house you live in, or the one you want to build, and go through each wall asking one question: is this one holding up the roof? For each wall that is not, try crossing it out, and write next to it what you would lose, whether smell, noise or privacy. My guess is you will keep a few walls you first thought you could drop... and maybe also pick one just to stand alone, the way they do in Barcelona.
 
-**Want to keep this building in your hands?** It is card 5 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 5 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

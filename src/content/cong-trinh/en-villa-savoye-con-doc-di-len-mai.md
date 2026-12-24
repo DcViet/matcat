@@ -65,6 +65,6 @@ What you can take home is a way of thinking about paths. Before you sign off on 
 
 Tonight, try walking from your front door to your favorite seat at half your usual speed. Count how many times your eyes get something worth seeing. If the answer is none, moving a single cabinet might be enough to change that path.
 
-**Want to keep this building in your hands?** It is card 6 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 6 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

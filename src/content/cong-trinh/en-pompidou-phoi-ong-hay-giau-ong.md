@@ -72,6 +72,6 @@ The third question sounds minor, yet it is well worth asking, because a ceiling 
 
 One more task costs very little. On the day the pipes and cables are in, before the ceiling goes up, walk around and photograph every corner with a tape measure in the shot. Years later, when you need to drill a hole or trace a leak, those pictures will be precious. And if your ceiling is already closed, do you know what is up there above your head?
 
-**Want to keep this building in your hands?** It is card 11 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 11 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

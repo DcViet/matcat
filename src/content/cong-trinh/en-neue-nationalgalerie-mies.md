@@ -71,6 +71,6 @@ The next time you clear your living room for a family gathering or a class reuni
 
 Then try hanging one small photograph on the emptiest wall, and step back to see whether it can hold your eye. If it cannot, will you draw the curtains, as they did in Berlin, or go looking for a bigger photograph? My guess is that every household will answer differently... and maybe that is the very thing Mies wanted to leave open.
 
-**Want to keep this building in your hands?** It is card 10 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home (US$7, printable). You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
+**Want to keep this building in your hands?** It is card 10 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.
