@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 824" font-family="'Segoe UI', Arial, sans-serif" font-size="11">
+<defs>
+<pattern id="wl" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern>
+<pattern id="tile" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#f3f1ec"/><path d="M0 0H14V14" fill="none" stroke="#e1ddd3" stroke-width="0.8"/></pattern>
+<pattern id="wood" width="26" height="5" patternUnits="userSpaceOnUse"><rect width="26" height="5" fill="#faf8f3"/><line x1="0" y1="4.5" x2="26" y2="4.5" stroke="#ece7dc" stroke-width="0.8"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker>
+<marker id="dm" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#5f5b53"/></marker>
+</defs>
+<rect width="760" height="824" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Two kitchen layouts in the same 4 m wide, 6 m deep town house</text>
+<text x="38.0" y="66.0" font-size="14" fill="#1c1b19" text-anchor="start" font-weight="600">A. Open kitchen</text>
+<text x="38.0" y="82.0" font-size="10.5" fill="#5f5b53" text-anchor="start">kitchen joined to the dining room, one volume</text>
+<text x="38.0" y="116.9" font-size="10" fill="#5f5b53" text-anchor="start">rear yard / light well</text>
+<rect x="38" y="152" width="312" height="468" fill="url(#wood)"/>
+<rect x="38" y="152" width="312" height="351" fill="url(#tile)"/>
+<rect x="22.4" y="136.4" width="15.600000000000001" height="483.6" fill="url(#wl)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="350" y="136.4" width="15.600000000000001" height="483.6" fill="url(#wl)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="22.4" y="136.4" width="343.20000000000005" height="15.600000000000001" fill="url(#wl)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="233" y="136.4" width="93.6" height="15.600000000000001" fill="#e8f0f3" stroke="#1c1b19" stroke-width="1"/>
+<line x1="38" y1="620" x2="350" y2="620" stroke="#a8a498" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="194.0" y="634.0" font-size="10" fill="#5f5b53" text-anchor="middle">living room</text>
+<rect x="38.0" y="152.0" width="54.6" height="54.6" fill="#eef0f1" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="66.9" y="179.3" font-size="8.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 66.9 179.3)">fridge</text>
+<rect x="38.0" y="206.6" width="46.8" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<rect x="38.0" y="253.4" width="46.8" height="70.2" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<rect x="44.24" y="259.64" width="34.32" height="57.72" rx="4" fill="#e3edf1" stroke="#1c1b19" stroke-width="1"/>
+<text x="61.4" y="288.5" font-size="9" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 61.4 288.5)">sink</text>
+<rect x="38.0" y="323.6" width="46.8" height="62.4" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<rect x="38.0" y="386.0" width="46.8" height="62.4" fill="#d9d4c7" stroke="#1c1b19" stroke-width="1.1"/>
+<circle cx="61.4" cy="401.6" r="7.8" fill="none" stroke="#1c1b19" stroke-width="1"/><circle cx="61.4" cy="401.6" r="3.1" fill="#1c1b19"/>
+<circle cx="61.4" cy="432.8" r="7.8" fill="none" stroke="#1c1b19" stroke-width="1"/><circle cx="61.4" cy="432.8" r="3.1" fill="#1c1b19"/>
+<rect x="38.0" y="448.4" width="46.8" height="39.0" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="50.4" y="417.2" font-size="9" fill="#1c1b19" transform="rotate(-90 50.4 417.2)" text-anchor="middle">gas hob</text>
+<rect x="38" y="378.2" width="58.5" height="78" fill="none" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="178.4" y="253.4" width="70.2" height="156.0" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="213.5" y="331.4" font-size="9" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 213.5 331.4)">island</text>
+<rect x="178.4" y="518.6" width="124.8" height="62.4" fill="#efe6d6" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="240.8" y="556.7" font-size="10" fill="#1c1b19" text-anchor="middle">table</text>
+<rect x="186.2" y="481.2" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="186.2" y="585.7" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="233.0" y="481.2" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="233.0" y="585.7" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="272.0" y="481.2" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="272.0" y="585.7" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<line x1="84.8" y1="233.9" x2="178.4" y2="233.9" stroke="#5f5b53" stroke-width="1" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="156.6" y="228.9" font-size="10" fill="#5f5b53" text-anchor="middle">1.2 m</text>
+<g transform="translate(112.1 417.2) rotate(90)"><ellipse rx="17.6" ry="10.1" fill="#d9d4c7" stroke="#1c1b19" stroke-width="1.1"/><circle r="7.8" fill="#f0ece2" stroke="#1c1b19" stroke-width="1.1"/></g>
+<path d="M84.8 401.6 C 162.8 428.9, 155 467.9, 209.60000000000002 475.70000000000005" fill="none" stroke="#b4472e" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M84.8 425 C 131.6 425, 225.2 440.6, 303.2 460.1" fill="none" stroke="#b4472e" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M84.8 440.6 C 123.80000000000001 479.6, 194 479.6, 264.2 495.20000000000005" fill="none" stroke="#b4472e" stroke-width="1.6" marker-end="url(#ar)"/>
+<polyline points="131.6,191.0 131.6,288.5 131.6,417.2 131.6,499.1 217.4,499.1 217.4,518.6" fill="none" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#ag)"/>
+<circle cx="131.6" cy="191.0" r="7.5" fill="#1c1b19"/><text x="131.6" y="194.5" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<circle cx="131.6" cy="288.5" r="7.5" fill="#1c1b19"/><text x="131.6" y="292.0" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<circle cx="131.6" cy="417.2" r="7.5" fill="#1c1b19"/><text x="131.6" y="420.7" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<circle cx="217.4" cy="512.4" r="7.5" fill="#1c1b19"/><text x="217.4" y="515.9" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<text x="414.0" y="66.0" font-size="14" fill="#1c1b19" text-anchor="start" font-weight="600">B. Split kitchen</text>
+<text x="414.0" y="82.0" font-size="10.5" fill="#5f5b53" text-anchor="start">wet kitchen behind glass, dry kitchen by the dining room</text>
+<text x="414.0" y="116.9" font-size="10" fill="#5f5b53" text-anchor="start">rear yard / light well</text>
+<rect x="414" y="152" width="312" height="468" fill="url(#wood)"/>
+<rect x="414" y="152" width="312" height="187.2" fill="url(#tile)"/>
+<rect x="398.4" y="136.4" width="15.600000000000001" height="483.6" fill="url(#wl)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="726" y="136.4" width="15.600000000000001" height="483.6" fill="url(#wl)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="398.4" y="136.4" width="343.20000000000005" height="15.600000000000001" fill="url(#wl)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="453" y="136.4" width="85.80000000000001" height="15.600000000000001" fill="#e8f0f3" stroke="#1c1b19" stroke-width="1"/>
+<line x1="414" y1="620" x2="726" y2="620" stroke="#a8a498" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="570.0" y="634.0" font-size="10" fill="#5f5b53" text-anchor="middle">living room</text>
+<rect x="414.0" y="152.0" width="62.4" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="445.2" y="181.5" font-size="8.5" fill="#1c1b19" text-anchor="middle">prep</text>
+<rect x="476.4" y="152.0" width="78.0" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<rect x="482.64" y="158.24" width="29.64" height="34.32" rx="4" fill="#e3edf1" stroke="#1c1b19" stroke-width="1"/><rect x="518.52" y="158.24" width="29.64" height="34.32" rx="4" fill="#e3edf1" stroke="#1c1b19" stroke-width="1"/>
+<rect x="554.4" y="152.0" width="46.8" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<rect x="601.2" y="152.0" width="62.4" height="46.8" fill="#d9d4c7" stroke="#1c1b19" stroke-width="1.1"/>
+<circle cx="616.8" cy="175.4" r="7.8" fill="none" stroke="#1c1b19" stroke-width="1"/><circle cx="616.8" cy="175.4" r="3.1" fill="#1c1b19"/>
+<circle cx="648.0" cy="175.4" r="7.8" fill="none" stroke="#1c1b19" stroke-width="1"/><circle cx="648.0" cy="175.4" r="3.1" fill="#1c1b19"/>
+<rect x="663.6" y="152.0" width="62.4" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="515.4" y="209.8" font-size="9" fill="#1c1b19" text-anchor="middle">sink</text>
+<text x="690.9" y="209.8" font-size="9" fill="#1c1b19" text-anchor="middle">gas hob</text>
+<rect x="593.4" y="152" width="78" height="58.5" fill="none" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="632.4" cy="144.2" r="10.920000000000002" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/><path d="M627.4 139.2 L637.4 149.2 M637.4 139.2 L627.4 149.2" stroke="#1c1b19" stroke-width="1"/>
+<path d="M632.4 181.64 L 632.4 113" fill="none" stroke="#b4472e" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M671.4 187.1 C 663.6 167.6, 651.9 159.8, 644.1 155.9" fill="none" stroke="#b4472e" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="414.0" y="292.4" width="70.2" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="449.1" y="318.8" font-size="8.5" fill="#1c1b19" text-anchor="middle">pantry</text>
+<rect x="484.2" y="292.4" width="70.2" height="46.8" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="519.3" y="318.8" font-size="8.5" fill="#1c1b19" text-anchor="middle">prep</text>
+<line x1="414" y1="339.2" x2="632.4" y2="339.2" stroke="#6fa3b5" stroke-width="3"/>
+<line x1="710.4" y1="339.2" x2="726" y2="339.2" stroke="#6fa3b5" stroke-width="3"/>
+<line x1="562.2" y1="334.52" x2="632.4" y2="334.52" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="632.4" y1="339.2" x2="710.4" y2="339.2" stroke="#6fa3b5" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="527.1" y="351.2" font-size="9" fill="#3d7487" text-anchor="middle">sliding glass</text>
+<text x="530.0" y="251.8" font-size="10" fill="#5f5b53" text-anchor="middle" font-weight="600">wet kitchen</text>
+<text x="585.6" y="452.3" font-size="10" fill="#5f5b53" text-anchor="middle" font-weight="600">dry kitchen</text>
+<line x1="437.4" y1="198.8" x2="437.4" y2="292.4" stroke="#5f5b53" stroke-width="1" marker-start="url(#dm)" marker-end="url(#dm)"/>
+<text x="442.4" y="249.5" font-size="10" fill="#5f5b53" text-anchor="start">1.2 m aisle</text>
+<rect x="414.0" y="354.8" width="54.6" height="54.6" fill="#eef0f1" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="442.9" y="382.1" font-size="8.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 442.9 382.1)">fridge</text>
+<rect x="414.0" y="409.4" width="46.8" height="78.0" fill="#f7f5ef" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="437.4" y="448.4" font-size="9" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 437.4 448.4)">dishes</text>
+<rect x="554.4" y="518.6" width="124.8" height="62.4" fill="#efe6d6" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="616.8" y="556.7" font-size="10" fill="#1c1b19" text-anchor="middle">table</text>
+<rect x="562.2" y="481.2" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="562.2" y="585.7" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="609.0" y="481.2" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="609.0" y="585.7" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="648.0" y="481.2" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="648.0" y="585.7" width="31.2" height="31.2" fill="#ffffff" stroke="#5f5b53" stroke-width="1"/>
+<g transform="translate(632.4 230.0) rotate(0)"><ellipse rx="17.6" ry="10.1" fill="#d9d4c7" stroke="#1c1b19" stroke-width="1.1"/><circle r="7.8" fill="#f0ece2" stroke="#1c1b19" stroke-width="1.1"/></g>
+<polyline points="507.6,382.1 671.4,382.1 671.4,331.4 671.4,269.0 515.4,226.1 632.4,226.1 671.4,269.0 671.4,479.6 624.6,499.1 624.6,518.6" fill="none" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#ag)"/>
+<circle cx="503.7" cy="382.1" r="7.5" fill="#1c1b19"/><text x="503.7" y="385.6" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<circle cx="515.4" cy="226.1" r="7.5" fill="#1c1b19"/><text x="515.4" y="229.6" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<circle cx="612.9" cy="226.1" r="7.5" fill="#1c1b19"/><text x="612.9" y="229.6" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<circle cx="624.6" cy="510.8" r="7.5" fill="#1c1b19"/><text x="624.6" y="514.3" font-size="9.5" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<text x="38.0" y="660.0" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="600">One cooking round walks 5.3 m</text>
+<text x="414.0" y="660.0" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="600">One cooking round walks 11.5 m</text>
+<text x="38.0" y="678.0" font-size="10.5" fill="#5f5b53" text-anchor="start">Vapor from a high flame drifts freely</text>
+<text x="38.0" y="692.0" font-size="10.5" fill="#5f5b53" text-anchor="start">past the island and table into the living room.</text>
+<text x="414.0" y="678.0" font-size="10.5" fill="#5f5b53" text-anchor="start">The hood sits close to the hob with a short duct</text>
+<text x="414.0" y="692.0" font-size="10.5" fill="#5f5b53" text-anchor="start">to the back wall; the glass door keeps smell inside.</text>
+<line x1="38" y1="720" x2="116" y2="720" stroke="#1c1b19" stroke-width="2"/><line x1="38" y1="716" x2="38" y2="724" stroke="#1c1b19" stroke-width="2"/><line x1="116" y1="716" x2="116" y2="724" stroke="#1c1b19" stroke-width="2"/>
+<text x="124.0" y="724.0" font-size="10.5" fill="#1c1b19" text-anchor="start">1 m</text>
+<g transform="translate(180 720)"><ellipse rx="17.6" ry="10.1" fill="#d9d4c7" stroke="#1c1b19" stroke-width="1.1"/><circle r="7.8" fill="#f0ece2" stroke="#1c1b19" stroke-width="1.1"/></g>
+<text x="204.0" y="724.0" font-size="10.5" fill="#1c1b19" text-anchor="start">person standing (shoulders 0.45 m)</text>
+<line x1="394" y1="720" x2="424" y2="720" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="5 3" marker-end="url(#ag)"/>
+<text x="432.0" y="724.0" font-size="10.5" fill="#1c1b19" text-anchor="start">cooking path: fridge, sink, hob, table</text>
+<line x1="38" y1="742" x2="68" y2="742" stroke="#b4472e" stroke-width="1.8" marker-end="url(#ar)"/>
+<text x="76.0" y="746.0" font-size="10.5" fill="#1c1b19" text-anchor="start">path of oil vapor</text>
+<rect x="390" y="735" width="26" height="12" fill="none" stroke="#5f5b53" stroke-dasharray="4 3"/>
+<text x="424.0" y="746.0" font-size="10.5" fill="#1c1b19" text-anchor="start">hood (overhead)</text>
+<text x="38.0" y="774.0" font-size="10" fill="#5f5b53" text-anchor="start">Cabinet sizes and the aisle between two runs follow Ching (2008) and Panero and Zelnik;</text>
+<text x="38.0" y="788.0" font-size="10" fill="#5f5b53" text-anchor="start">room sizes are assumed to compare the two layouts.</text>
+</svg>

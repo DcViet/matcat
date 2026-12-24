@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 730" width="760" height="730" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Illustrative section of the Chichu museum buried in a hill, with daylight passing through the court, light wells and rooms; below, the De Maria sphere and the Monet paintings beside a 1.7 m person at one scale">
+<defs><pattern id="soil" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="9" stroke="#a8a498" stroke-width="1"/><circle cx="4.5" cy="4" r="0.9" fill="#bdb8a8"/></pattern>
+<pattern id="tile" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#f6f4ee"/><path d="M0 0H6M0 0V6" stroke="#d9d5c8" stroke-width="0.6"/></pattern>
+<marker id="ar" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#1c1b19"/></marker>
+<marker id="arA" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#b4472e"/></marker></defs>
+<rect width="760" height="730" fill="#fff"/>
+<text x="40" y="24" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Illustrative section: the museum sits under the hill, light comes from above</text>
+<rect x="640" y="150" width="80" height="180" fill="#d3e4e7"/>
+<path d="M646 168 q8 -5 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9fc3cc" stroke-width="1.2"/>
+<path d="M646 190 q8 -5 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9fc3cc" stroke-width="1.2"/>
+<path d="M646 214 q8 -5 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9fc3cc" stroke-width="1.2"/>
+<path d="M646 240 q8 -5 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9fc3cc" stroke-width="1.2"/>
+<path d="M646 270 q8 -5 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#9fc3cc" stroke-width="1.2"/>
+<path d="M40 80 L260 84 L400 96 L560 128 L640 146 L640 330 L40 330 Z" fill="#f3f1ea"/><path d="M40 80 L260 84 L400 96 L560 128 L640 146 L640 330 L40 330 Z" fill="url(#soil)" stroke="none"/>
+<path d="M40 80 L260 84 L400 96 L560 128 L640 146" fill="none" stroke="#1c1b19" stroke-width="2.5"/>
+<line x1="40" y1="330" x2="640" y2="330" stroke="#1c1b19" stroke-width="1"/>
+<line x1="75" y1="80.63636363636364" x2="75" y2="72.63636363636364" stroke="#5f5b53" stroke-width="2"/><polygon points="64,72.63636363636364 86,72.63636363636364 75,46.63636363636364" fill="#8da58f" stroke="#1c1b19" stroke-width="1"/><polygon points="67,58.63636363636364 83,58.63636363636364 75,38.63636363636364" fill="#7a967e" stroke="#1c1b19" stroke-width="1"/>
+<line x1="482" y1="112.4" x2="482" y2="104.4" stroke="#5f5b53" stroke-width="2"/><polygon points="471,104.4 493,104.4 482,78.4" fill="#8da58f" stroke="#1c1b19" stroke-width="1"/><polygon points="474,90.4 490,90.4 482,70.4" fill="#7a967e" stroke="#1c1b19" stroke-width="1"/>
+<line x1="606" y1="138.35" x2="606" y2="130.35" stroke="#5f5b53" stroke-width="2"/><polygon points="595,130.35 617,130.35 606,104.35" fill="#8da58f" stroke="#1c1b19" stroke-width="1"/><polygon points="598,116.35 614,116.35 606,96.35" fill="#7a967e" stroke="#1c1b19" stroke-width="1"/>
+<rect x="44" y="56" width="10" height="24.163636363636357" fill="#cfcbbf" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="118" y="81.41818181818182" width="86" height="96.58181818181818" fill="#fff" stroke="none"/>
+<polygon points="118,81.41818181818182 204,82.98181818181818 204,178 118,178" fill="#fbf2cf" fill-opacity="0.9"/>
+<path d="M118 100 L118 100 L124 100 L124 110 L130 110 L130 120 L136 120 L136 130 L142 130 L142 140 L148 140 L148 150 L154 150 L154 160 L160 160 L160 170 L166 170  L166 178 L118 178 Z" fill="#e4e0d3" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M118 81.41818181818182 V178 H204 V82.98181818181818" fill="none" stroke="#b4472e" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="150" y1="92" x2="172" y2="150" stroke="#1c1b19" stroke-width="1.1" marker-end="url(#ar)"/>
+<line x1="178" y1="90" x2="194" y2="138" stroke="#1c1b19" stroke-width="1.1" marker-end="url(#ar)"/>
+<polygon points="270,84.85714285714286 300,87.42857142857143 300,198 270,198" fill="#fbf2cf"/>
+<rect x="232" y="198" width="106" height="58" fill="url(#tile)" stroke="#1c1b19" stroke-width="3.5"/>
+<polygon points="270,198 300,198 332,254 238,254" fill="#f6e3a0" fill-opacity="0.45"/>
+<path d="M270 84.85714285714286 V198 M300 87.42857142857143 V198" stroke="#1c1b19" stroke-width="3.5" fill="none"/>
+<line x1="270" y1="150" x2="300" y2="150" stroke="#5f5b53" stroke-width="3"/>
+<line x1="275" y1="85.28571428571429" x2="275" y2="92.28571428571429" stroke="#5f5b53" stroke-width="1"/>
+<line x1="280" y1="85.71428571428571" x2="280" y2="92.71428571428571" stroke="#5f5b53" stroke-width="1"/>
+<line x1="285" y1="86.14285714285714" x2="285" y2="93.14285714285714" stroke="#5f5b53" stroke-width="1"/>
+<line x1="290" y1="86.57142857142857" x2="290" y2="93.57142857142857" stroke="#5f5b53" stroke-width="1"/>
+<line x1="295" y1="87" x2="295" y2="94" stroke="#5f5b53" stroke-width="1"/>
+<line x1="270" y1="84.85714285714286" x2="300" y2="87.42857142857143" stroke="#5f5b53" stroke-width="2"/>
+<line x1="285" y1="110" x2="285" y2="140" stroke="#1c1b19" stroke-width="1.1" marker-end="url(#ar)"/>
+<line x1="285" y1="160" x2="262" y2="236" stroke="#1c1b19" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#ar)"/><line x1="285" y1="160" x2="308" y2="236" stroke="#1c1b19" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+<path d="M242 252 q0 -8 8 -8 M328 252 q0 -8 -8 -8" fill="none" stroke="#5f5b53" stroke-width="1"/>
+<rect x="246" y="214" width="20" height="12" fill="#dde8e3" stroke="#1c1b19" stroke-width="1"/><rect x="274" y="214" width="20" height="12" fill="#dde8e3" stroke="#1c1b19" stroke-width="1"/><rect x="302" y="214" width="20" height="12" fill="#dde8e3" stroke="#1c1b19" stroke-width="1"/>
+<polygon points="428,101.6 458,107.6 458,205 428,205" fill="#fbf2cf"/>
+<rect x="380" y="205" width="126" height="90" fill="url(#tile)" stroke="#1c1b19" stroke-width="3.5"/>
+<polygon points="428,205 458,205 500,292 386,292" fill="#f6e3a0" fill-opacity="0.45"/>
+<path d="M428 101.6 V205 M458 107.6 V205" stroke="#1c1b19" stroke-width="3.5" fill="none"/>
+<ellipse cx="443" cy="104.6" rx="15" ry="2.5" fill="none" stroke="#5f5b53" stroke-width="2"/>
+<line x1="443" y1="122" x2="443" y2="190" stroke="#1c1b19" stroke-width="1.1" marker-end="url(#ar)"/>
+<path d="M386 292 L386 292 L393 292 L393 286 L400 286 L400 280 L407 280 L407 274 L414 274 L414 268 L421 268  L421 262 L421 292 Z" fill="#e4e0d3" stroke="#1c1b19" stroke-width="1"/>
+<circle cx="452" cy="270" r="17" fill="#e2c46b" stroke="#1c1b19" stroke-width="1.6"/><path d="M441 264 q6 -8 14 -6" fill="none" stroke="#fff" stroke-width="2"/>
+<polygon points="548,125.6 572,130.7 572,232 548,232" fill="#fbf2cf"/>
+<rect x="520" y="232" width="86" height="50" fill="url(#tile)" stroke="#1c1b19" stroke-width="3.5"/>
+<polygon points="548,232 572,232 598,280 524,280" fill="#f6e3a0" fill-opacity="0.45"/>
+<path d="M548 125.6 V232 M572 130.7 V232" stroke="#1c1b19" stroke-width="3.5" fill="none"/>
+<line x1="560" y1="152" x2="560" y2="222" stroke="#1c1b19" stroke-width="1.1" marker-end="url(#ar)"/>
+<rect x="588" y="152" width="52" height="54" fill="#f6f4ee" stroke="#1c1b19" stroke-width="3.5"/>
+<line x1="640" y1="154" x2="640" y2="204" stroke="#6fa3b0" stroke-width="5"/>
+<line x1="632" y1="178" x2="652" y2="178" stroke="#1c1b19" stroke-width="1.1" marker-end="url(#ar)" transform="translate(0,0)"/>
+<path d="M161 178 V312 H560 V282" fill="none" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M286 312 V256" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M443 312 V295" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M590 312 H620 V206" fill="none" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/><path d="M560 312 H590" stroke="#5f5b53" stroke-width="1.5" stroke-dasharray="2 5"/>
+<text x="160" y="46" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">triangular court, open to sky</text>
+<line x1="160" y1="51" x2="160" y2="86" stroke="#a8a498" stroke-width="1"/>
+<text x="285" y="66" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">Monet skylight</text>
+<line x1="285" y1="71" x2="285" y2="100" stroke="#a8a498" stroke-width="1"/>
+<text x="443" y="46" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">De Maria ceiling opening</text>
+<line x1="443" y1="51" x2="443" y2="112" stroke="#a8a498" stroke-width="1"/>
+<text x="570" y="66" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">Open Sky (Turrell)</text>
+<line x1="570" y1="71" x2="570" y2="140" stroke="#a8a498" stroke-width="1"/>
+<text x="285" y="352" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">Monet room</text>
+<line x1="285" y1="340" x2="285" y2="258" stroke="#a8a498" stroke-width="1"/>
+<text x="443" y="352" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">De Maria room</text>
+<line x1="443" y1="340" x2="443" y2="297" stroke="#a8a498" stroke-width="1"/>
+<text x="650" y="352" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">cafe facing the sea</text>
+<line x1="650" y1="338" x2="632" y2="208" stroke="#a8a498" stroke-width="1"/>
+<text x="560" y="376" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">Turrell room</text>
+<line x1="560" y1="364" x2="560" y2="320" stroke="#a8a498" stroke-width="1"/>
+<text x="180" y="376" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">underground route linking the rooms</text>
+<line x1="180" y1="364" x2="161" y2="314" stroke="#a8a498" stroke-width="1"/>
+<text x="682" y="236" font-size="11" fill="#6b8f99" text-anchor="middle" font-weight="400">Inland Sea</text>
+<polygon points="672,48 742,48 707,108" fill="#eeece5" stroke="#b4472e" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="684,54 730,54 707,94" fill="#fff" stroke="#5f5b53" stroke-width="1"/>
+<polygon points="690,59 724,59 707,87" fill="none" stroke="#a8a498" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="707" y="123" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">triangular court,</text>
+<text x="707" y="136" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">seen from above</text>
+<line x1="40" y1="388" x2="720" y2="388" stroke="#a8a498" stroke-width="1"/>
+<text x="40" y="416" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Real sizes: the sphere and the Monet paintings beside a 1.7 m person</text>
+<rect x="40" y="560" width="680" height="14" fill="url(#tile)" stroke="none"/><line x1="40" y1="560" x2="720" y2="560" stroke="#1c1b19" stroke-width="2"/>
+<g stroke="#1c1b19" stroke-width="2" stroke-linecap="round" fill="none"><circle cx="72" cy="510.1" r="4.5" fill="#fff"/><line x1="72" y1="514.6" x2="72" y2="535.52"/><line x1="72" y1="519.6" x2="63" y2="531.712"/><line x1="72" y1="519.6" x2="81" y2="531.712"/><line x1="72" y1="535.52" x2="66" y2="560"/><line x1="72" y1="535.52" x2="78" y2="560"/></g>
+<circle cx="172" cy="524.8" r="35.2" fill="#e2c46b" stroke="#1c1b19" stroke-width="2"/><path d="M150.88 516 q8.8 -17.6 22.880000000000003 -17.6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<line x1="221.2" y1="489.6" x2="221.2" y2="560" stroke="#b4472e" stroke-width="1.6" marker-start="url(#arA)" marker-end="url(#arA)"/>
+<text x="227.2" y="528.8" font-size="12" fill="#b4472e" text-anchor="start" font-weight="600">2.2 m</text>
+<rect x="300" y="496" width="64" height="64" fill="#dde8e3" stroke="#1c1b19" stroke-width="2"/>
+<ellipse cx="319.2" cy="537.6" rx="7.04" ry="3.84" fill="#8fb09f"/><ellipse cx="339.68" cy="521.6" rx="8.96" ry="4.48" fill="#8fb09f"/><ellipse cx="332" cy="547.2" rx="6.4" ry="3.2" fill="#a9c4ce"/><path d="M303 515.2 q16 -4 32 0 t26 0" fill="none" stroke="#a9c4ce" stroke-width="1.2"/>
+<rect x="372" y="528" width="64" height="32" fill="#dde8e3" stroke="#1c1b19" stroke-width="2"/>
+<ellipse cx="391.2" cy="548.8" rx="7.04" ry="1.92" fill="#8fb09f"/><ellipse cx="411.68" cy="540.8" rx="8.96" ry="2.24" fill="#8fb09f"/><ellipse cx="404" cy="553.6" rx="6.4" ry="1.6" fill="#a9c4ce"/><path d="M375 537.6 q16 -4 32 0 t26 0" fill="none" stroke="#a9c4ce" stroke-width="1.2"/>
+<rect x="444" y="528" width="64" height="32" fill="#dde8e3" stroke="#1c1b19" stroke-width="2"/>
+<ellipse cx="463.2" cy="548.8" rx="7.04" ry="1.92" fill="#8fb09f"/><ellipse cx="483.68" cy="540.8" rx="8.96" ry="2.24" fill="#8fb09f"/><ellipse cx="476" cy="553.6" rx="6.4" ry="1.6" fill="#a9c4ce"/><path d="M447 537.6 q16 -4 32 0 t26 0" fill="none" stroke="#a9c4ce" stroke-width="1.2"/>
+<rect x="516" y="496" width="96" height="64" fill="#dde8e3" stroke="#1c1b19" stroke-width="2"/>
+<ellipse cx="544.8" cy="537.6" rx="10.56" ry="3.84" fill="#8fb09f"/><ellipse cx="575.52" cy="521.6" rx="13.440000000000001" ry="4.48" fill="#8fb09f"/><ellipse cx="564" cy="547.2" rx="9.600000000000001" ry="3.2" fill="#a9c4ce"/><path d="M519 515.2 q24 -4 48 0 t42 0" fill="none" stroke="#a9c4ce" stroke-width="1.2"/>
+<rect x="620" y="496" width="96" height="64" fill="#dde8e3" stroke="#1c1b19" stroke-width="2"/>
+<ellipse cx="648.8" cy="537.6" rx="10.56" ry="3.84" fill="#8fb09f"/><ellipse cx="679.52" cy="521.6" rx="13.440000000000001" ry="4.48" fill="#8fb09f"/><ellipse cx="668" cy="547.2" rx="9.600000000000001" ry="3.2" fill="#a9c4ce"/><path d="M623 515.2 q24 -4 48 0 t42 0" fill="none" stroke="#a9c4ce" stroke-width="1.2"/>
+<text x="332" y="590" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">200 × 200</text>
+<text x="404" y="590" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">100 × 200</text>
+<text x="476" y="590" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">100 × 200</text>
+<text x="564" y="590" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">200 × 300</text>
+<text x="668" y="590" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">200 × 300</text>
+<text x="72" y="590" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="400">1.7 m person</text>
+<text x="172" y="590" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="400">De Maria sphere</text>
+<path d="M300 596 H716" stroke="#a8a498" stroke-width="1"/>
+<text x="508" y="612" font-size="12" fill="#5f5b53" text-anchor="middle" font-weight="400">five Monet Water Lilies (height × width, cm)</text>
+<line x1="40" y1="640" x2="104" y2="640" stroke="#1c1b19" stroke-width="2"/>
+<line x1="40" y1="635" x2="40" y2="645" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="72" y1="635" x2="72" y2="645" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="104" y1="635" x2="104" y2="645" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="40" y="638" width="32" height="4" fill="#1c1b19"/>
+<text x="40" y="660" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">0</text>
+<text x="72" y="660" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">1</text>
+<text x="104" y="660" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">2 m</text>
+<text x="120" y="644" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400">scale</text>
+<text x="40" y="684" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="400">Illustrative drawing, not an actual drawing of the building.</text>
+<text x="40" y="700" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">The section above is not to scale. The lower figure uses one scale; objects share a baseline for comparison, not as they are displayed.</text>
+<text x="40" y="716" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">Sizes: sphere 2.2 m (Benesse Art Site); Monet paintings per Wikipedia, height × width; person 1.7 m.</text>
+</svg>

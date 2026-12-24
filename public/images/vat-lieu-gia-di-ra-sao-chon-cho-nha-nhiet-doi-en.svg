@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<defs>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="0.8"/></pattern>
+<pattern id="agg" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.4" fill="#9d998d"/><circle cx="10" cy="9" r="1.8" fill="#aaa699"/><circle cx="6" cy="12" r="1" fill="#8f8b80"/></pattern>
+</defs>
+<rect width="760" height="800" fill="#ffffff"/>
+<text x="24" y="28" font-size="16" fill="#1c1b19" font-weight="600">Four materials outdoors in a hot, humid climate at four ages</text>
+<text x="24" y="48" font-size="12" fill="#5f5b53">Each row has its own scale bar; a section or elevation of one piece of material</text>
+<text x="219" y="74" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1c1b19">New</text>
+<text x="365" y="74" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1c1b19">10 years</text>
+<text x="511" y="74" text-anchor="middle" font-size="13.5" font-weight="600" fill="#1c1b19">30 years</text>
+<text x="657" y="74" text-anchor="middle" font-size="13.5" font-weight="600" fill="#b4472e">50 years</text>
+<line x1="24" y1="80" x2="726" y2="80" stroke="#a8a498" stroke-width="0.8"/>
+<text x="24" y="114" font-size="13" font-weight="600" fill="#1c1b19">Timber board</text>
+<text x="24" y="130" font-size="10.5" fill="#5f5b53">section, board 20 mm thick</text>
+<path d="M156 120 L276 120 L276 180 L156 180 Z" fill="#b07a4c" stroke="#1c1b19" stroke-width="1"/>
+<path d="M159 172 Q 216 165 273 172" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M159 161 Q 216 154 273 161" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M159 150 Q 216 143 273 150" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M159 139 Q 216 132 273 139" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<rect x="154" y="180" width="124" height="6" fill="url(#hatch)" stroke="#a8a498" stroke-width="0.8"/>
+<text x="217" y="213" font-size="11" fill="#5f5b53" text-anchor="middle">fresh brown</text>
+<path d="M302 121.8 L422 121.8 L422 180 L302 180 Z" fill="#a98a6a" stroke="#1c1b19" stroke-width="1"/>
+<path d="M305 172 Q 362 165 419 172" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M305 161 Q 362 154 419 161" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M305 150 Q 362 143 419 150" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M305 139 Q 362 132 419 139" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<line x1="302" y1="121.8" x2="422" y2="121.8" stroke="#d6d2c6" stroke-width="2"/>
+<line x1="298" y1="120" x2="426" y2="120" stroke="#5f5b53" stroke-width="0.9" stroke-dasharray="4 3"/>
+<line x1="430" y1="120" x2="430" y2="121.8" stroke="#b4472e" stroke-width="1.6"/>
+<line x1="427" y1="120" x2="433" y2="120" stroke="#b4472e" stroke-width="1.2"/><line x1="427" y1="121.8" x2="433" y2="121.8" stroke="#b4472e" stroke-width="1.2"/>
+<text x="426" y="115" font-size="10.5" fill="#b4472e" font-weight="600" text-anchor="end">−0.6 mm</text>
+<rect x="300" y="180" width="124" height="6" fill="url(#hatch)" stroke="#a8a498" stroke-width="0.8"/>
+<text x="363" y="213" font-size="11" fill="#5f5b53" text-anchor="middle">turning silver</text>
+<path d="M448 125.4 L568 125.4 L568 180 L448 180 Z" fill="#a39682" stroke="#1c1b19" stroke-width="1"/>
+<path d="M451 172 Q 508 165 565 172" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M451 161 Q 508 154 565 161" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M451 150 Q 508 143 565 150" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M451 139 Q 508 132 565 139" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<line x1="448" y1="125.4" x2="568" y2="125.4" stroke="#d6d2c6" stroke-width="2"/>
+<path d="M470 125.4 l1.5 5 l-1 5 l1 4" fill="none" stroke="#3b2a1a" stroke-width="1"/>
+<path d="M506 125.4 l1.5 5 l-1 5 l1 4" fill="none" stroke="#3b2a1a" stroke-width="1"/>
+<line x1="444" y1="120" x2="572" y2="120" stroke="#5f5b53" stroke-width="0.9" stroke-dasharray="4 3"/>
+<line x1="576" y1="120" x2="576" y2="125.4" stroke="#b4472e" stroke-width="1.6"/>
+<line x1="573" y1="120" x2="579" y2="120" stroke="#b4472e" stroke-width="1.2"/><line x1="573" y1="125.4" x2="579" y2="125.4" stroke="#b4472e" stroke-width="1.2"/>
+<text x="572" y="115" font-size="10.5" fill="#b4472e" font-weight="600" text-anchor="end">−1.8 mm</text>
+<rect x="446" y="180" width="124" height="6" fill="url(#hatch)" stroke="#a8a498" stroke-width="0.8"/>
+<text x="509" y="213" font-size="11" fill="#5f5b53" text-anchor="middle">grey, grain checks</text>
+<path d="M594 129 L714 129 L714 180 L594 180 Z" fill="#9d9588" stroke="#1c1b19" stroke-width="1"/>
+<path d="M597 172 Q 654 165 711 172" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M597 161 Q 654 154 711 161" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M597 150 Q 654 143 711 150" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<path d="M597 139 Q 654 132 711 139" fill="none" stroke="#7a5230" stroke-width="0.7" opacity="0.55"/>
+<line x1="594" y1="129" x2="714" y2="129" stroke="#d6d2c6" stroke-width="2"/>
+<path d="M618 129 l1.5 5 l-1 5 l1 4" fill="none" stroke="#3b2a1a" stroke-width="1"/>
+<path d="M654 129 l1.5 5 l-1 5 l1 4" fill="none" stroke="#3b2a1a" stroke-width="1"/>
+<path d="M690 129 l1.5 5 l-1 5 l1 4" fill="none" stroke="#3b2a1a" stroke-width="1"/>
+<line x1="590" y1="120" x2="718" y2="120" stroke="#5f5b53" stroke-width="0.9" stroke-dasharray="4 3"/>
+<line x1="722" y1="120" x2="722" y2="129" stroke="#b4472e" stroke-width="1.6"/>
+<line x1="719" y1="120" x2="725" y2="120" stroke="#b4472e" stroke-width="1.2"/><line x1="719" y1="129" x2="725" y2="129" stroke="#b4472e" stroke-width="1.2"/>
+<text x="718" y="115" font-size="10.5" fill="#b4472e" font-weight="600" text-anchor="end">−3 mm</text>
+<rect x="592" y="180" width="124" height="6" fill="url(#hatch)" stroke="#a8a498" stroke-width="0.8"/>
+<text x="655" y="213" font-size="11" fill="#5f5b53" text-anchor="middle">grey, worn hollows</text>
+<text x="24" y="146" font-size="10" fill="#5f5b53">- - -  original surface</text>
+<line x1="24" y1="170" x2="54" y2="170" stroke="#1c1b19" stroke-width="2"/><line x1="24" y1="166" x2="24" y2="174" stroke="#1c1b19"/><line x1="54" y1="166" x2="54" y2="174" stroke="#1c1b19"/>
+<text x="24" y="186" font-size="10.5" fill="#5f5b53">10 mm</text>
+<text x="24" y="278" font-size="13" font-weight="600" fill="#1c1b19">Fired brick</text>
+<text x="24" y="294" font-size="10.5" fill="#5f5b53">elevation, 10 mm joints</text>
+<clipPath id="cb0"><rect x="150" y="264" width="134" height="96"/></clipPath>
+<rect x="150" y="264" width="134" height="96" fill="#cfc9b8"/>
+<g clip-path="url(#cb0)">
+<rect x="150" y="264" width="134" height="96" fill="#cfc9b8"/>
+<rect x="58" y="336" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="150" y="336" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="242" y="336" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="334" y="336" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="14" y="310" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="106" y="310" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="198" y="310" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="290" y="310" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="58" y="284" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="150" y="284" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="242" y="284" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="334" y="284" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="14" y="258" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="106" y="258" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="198" y="258" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+<rect x="290" y="258" width="88" height="22" fill="#b5694a" stroke="none" stroke-width="0.8"/>
+</g>
+<rect x="150" y="264" width="134" height="96" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<text x="217" y="377" font-size="11" fill="#5f5b53" text-anchor="middle">bright red</text>
+<clipPath id="cb1"><rect x="296" y="264" width="134" height="96"/></clipPath>
+<rect x="296" y="264" width="134" height="96" fill="#cfc9b8"/>
+<g clip-path="url(#cb1)">
+<rect x="296" y="264" width="134" height="96" fill="#c9c3b2"/>
+<rect x="204" y="336" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="296" y="336" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="388" y="336" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="480" y="336" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="160" y="310" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="252" y="310" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="266" y="314" width="34" height="7" rx="3" fill="#ece9e0" opacity="0.75"/>
+<rect x="344" y="310" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="436" y="310" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="204" y="284" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="296" y="284" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="388" y="284" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="408" y="293" width="36" height="7" rx="3" fill="#ece9e0" opacity="0.7"/>
+<rect x="480" y="284" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="160" y="258" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="252" y="258" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="344" y="258" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<rect x="436" y="258" width="88" height="22" fill="#b0684c" stroke="none" stroke-width="0.8"/>
+<path d="M296 360 L296 355.99992330158125 L302 354.710929676197 L308 355.5950678424887 L314 355.7052287071502 L320 354.97888107336075 L326 355.2541999739847 L332 355.53896276109805 L338 354.94712577469045 L344 354.9428952228012 L350 355.24000961977987 L356 355.0416796405994 L362 355.10971955373407 L368 354.85653960809884 L374 355.66119331683086 L380 355.47607597656366 L386 355.0089381053154 L392 355.022736036043 L398 355.9245577751308 L404 355.04252662260205 L410 355.3449460723181 L416 354.7086374503135 L422 354.86962741886714 L428 355.82802890000306 L430 360 Z" fill="#8d9a7a" opacity="0.55"/>
+</g>
+<rect x="296" y="264" width="134" height="96" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<text x="363" y="377" font-size="11" fill="#5f5b53" text-anchor="middle">white salt streaks</text>
+<clipPath id="cb2"><rect x="442" y="264" width="134" height="96"/></clipPath>
+<rect x="442" y="264" width="134" height="96" fill="#cfc9b8"/>
+<g clip-path="url(#cb2)">
+<rect x="442" y="264" width="134" height="96" fill="#a9a395"/>
+<rect x="350" y="336" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="442" y="336" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="534" y="336" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="626" y="336" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="306" y="310" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="398" y="310" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="490" y="310" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="582" y="310" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="350" y="284" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="442" y="284" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="534" y="284" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="626" y="284" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="306" y="258" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="398" y="258" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="490" y="258" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="582" y="258" width="88" height="22" fill="#9c6a52" stroke="none" stroke-width="0.8"/>
+<rect x="510.54054464518117" y="264" width="4.754005772412757" height="76.15841167800055" fill="#2f3a2a" opacity="0.22"/>
+<rect x="525.9629997657439" y="264" width="5.647981991827479" height="58.87163680459914" fill="#2f3a2a" opacity="0.22"/>
+<rect x="557.1834310112444" y="264" width="3.34154511119311" height="48.61229067138037" fill="#2f3a2a" opacity="0.22"/>
+<rect x="548.7861727666045" y="264" width="2.610292768390054" height="46.61257979767983" fill="#2f3a2a" opacity="0.22"/>
+<path d="M442 360 L442 348.95826145981357 L448 348.5003550867552 L454 348.96794309419016 L460 346.71958405441586 L466 348.04920256722215 L472 347.44754730278976 L478 346.92751798775396 L484 349.79482018099856 L490 349.0427820428939 L496 348.037794918538 L502 348.2191958677579 L508 348.5249494065181 L514 349.3246753499027 L520 346.8186058142775 L526 349.80792056154826 L532 348.7208779420335 L538 348.7955717573853 L544 347.6745263748684 L550 346.7647824125666 L556 348.1980080069965 L562 349.42057358982066 L568 348.58032411620036 L574 349.0074209794437 L576 360 Z" fill="#4f6b3a" opacity="0.85"/>
+</g>
+<rect x="442" y="264" width="134" height="96" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<text x="509" y="377" font-size="11" fill="#5f5b53" text-anchor="middle">moss at base, black streaks</text>
+<clipPath id="cb3"><rect x="588" y="264" width="134" height="96"/></clipPath>
+<rect x="588" y="264" width="134" height="96" fill="#8c8576"/>
+<g clip-path="url(#cb3)">
+<rect x="588" y="264" width="134" height="96" fill="#6f695c"/>
+<rect x="497.2" y="337.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="589.2" y="337.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="681.2" y="337.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="773.2" y="337.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="453.2" y="311.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="545.2" y="311.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="637.2" y="311.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<path d="M686 310 l10 0 l3 7 l-7 4 l-6 -4 z" fill="#c8c2b2"/>
+<rect x="729.2" y="311.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="497.2" y="285.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="589.2" y="285.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="681.2" y="285.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="773.2" y="285.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="453.2" y="259.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="545.2" y="259.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="637.2" y="259.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="729.2" y="259.2" width="85.6" height="19.6" fill="#8d6a58" stroke="#4d463a" stroke-width="0.8"/>
+<rect x="639.0058919577887" y="264" width="3.330286585413984" height="51.19751464165631" fill="#2f3a2a" opacity="0.34"/>
+<rect x="658.7359110586046" y="264" width="2.932922352539805" height="60.70218727490966" fill="#2f3a2a" opacity="0.34"/>
+<rect x="702.9663845267921" y="264" width="5.452046202240533" height="52.89183974400714" fill="#2f3a2a" opacity="0.34"/>
+<rect x="670.9453711709684" y="264" width="4.064974105947173" height="61.717487485947785" fill="#2f3a2a" opacity="0.34"/>
+<rect x="655.5840602971539" y="264" width="5.758290408066609" height="64.44975180758618" fill="#2f3a2a" opacity="0.34"/>
+<rect x="642.8132070772411" y="264" width="3.0044830986319497" height="65.41158779310602" fill="#2f3a2a" opacity="0.34"/>
+<path d="M588 360 L588 338.30278403619434 L594 339.7912963182625 L600 339.91722103763243 L606 339.53397948813347 L612 336.99325705878124 L618 336.4713869360608 L624 341.3002343738453 L630 336.83912121743856 L636 341.51030148957403 L642 339.4371352709537 L648 341.0324989189545 L654 341.5093308685391 L660 335.7239075364656 L666 340.61396537787 L672 338.0161058610846 L678 341.0912072486203 L684 339.1202275617142 L690 338.26462973112456 L696 341.1318910104837 L702 336.1922131991443 L708 336.4272380187303 L714 336.38938080016027 L720 336.4231082940116 L722 360 Z" fill="#4f6b3a" opacity="0.85"/>
+</g>
+<rect x="588" y="264" width="134" height="96" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<text x="655" y="377" font-size="11" fill="#5f5b53" text-anchor="middle">joints eroded, thick moss</text>
+<line x1="24" y1="334" x2="64" y2="334" stroke="#1c1b19" stroke-width="2"/><line x1="24" y1="330" x2="24" y2="338" stroke="#1c1b19"/><line x1="64" y1="330" x2="64" y2="338" stroke="#1c1b19"/>
+<text x="24" y="350" font-size="10.5" fill="#5f5b53">100 mm</text>
+<text x="24" y="442" font-size="13" font-weight="600" fill="#1c1b19">Reinforced concrete</text>
+<text x="24" y="458" font-size="10.5" fill="#5f5b53">section, 12 mm bar</text>
+<rect x="158" y="428" width="126" height="96" fill="#d6d2c6"/>
+<rect x="158" y="428" width="126" height="96" fill="url(#agg)"/>
+<circle cx="224" cy="454" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="224" cy="498" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<path d="M284 428 l-5 12 l5 12 l-5 12 l5 12 l-5 12 l5 12 l-5 12" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<line x1="158" y1="428" x2="284" y2="428" stroke="#1c1b19"/><line x1="158" y1="524" x2="284" y2="524" stroke="#1c1b19"/><line x1="158" y1="428" x2="158" y2="524" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="158" y1="437" x2="215" y2="437" stroke="#b4472e" stroke-width="1.6"/><line x1="158" y1="434" x2="158" y2="440" stroke="#b4472e"/><line x1="215" y1="434" x2="215" y2="440" stroke="#b4472e"/>
+<text x="220" y="441" font-size="10" fill="#b4472e" font-weight="600">38 mm</text>
+<text x="217" y="541" font-size="11" fill="#5f5b53" text-anchor="middle">no change yet</text>
+<rect x="304" y="428" width="126" height="96" fill="#d6d2c6"/>
+<rect x="304" y="428" width="126" height="96" fill="url(#agg)"/>
+<rect x="304" y="428" width="14" height="96" fill="#7d786b" opacity="0.28"/>
+<line x1="318" y1="428" x2="318" y2="524" stroke="#5f5b53" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="301" y="428" width="3" height="96" fill="#8d9a7a"/>
+<circle cx="370" cy="454" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="370" cy="498" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<path d="M430 428 l-5 12 l5 12 l-5 12 l5 12 l-5 12 l5 12 l-5 12" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<line x1="304" y1="428" x2="430" y2="428" stroke="#1c1b19"/><line x1="304" y1="524" x2="430" y2="524" stroke="#1c1b19"/><line x1="304" y1="428" x2="304" y2="524" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="363" y="541" font-size="11" fill="#5f5b53" text-anchor="middle">darker, mildew</text>
+<rect x="450" y="428" width="126" height="96" fill="#d6d2c6"/>
+<rect x="450" y="428" width="126" height="96" fill="url(#agg)"/>
+<rect x="450" y="428" width="42" height="96" fill="#7d786b" opacity="0.28"/>
+<line x1="492" y1="428" x2="492" y2="524" stroke="#5f5b53" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="447" y="428" width="3" height="96" fill="#4f6b3a"/>
+<circle cx="516" cy="454" r="10.5" fill="#b0623a" opacity="0.7"/>
+<circle cx="516" cy="454" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="516" cy="498" r="10.5" fill="#b0623a" opacity="0.7"/>
+<circle cx="516" cy="498" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<path d="M576 428 l-5 12 l5 12 l-5 12 l5 12 l-5 12 l5 12 l-5 12" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<line x1="450" y1="428" x2="576" y2="428" stroke="#1c1b19"/><line x1="450" y1="524" x2="576" y2="524" stroke="#1c1b19"/><line x1="450" y1="428" x2="450" y2="524" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="509" y="541" font-size="11" fill="#5f5b53" text-anchor="middle">reaches the steel</text>
+<rect x="596" y="428" width="126" height="96" fill="#d6d2c6"/>
+<rect x="596" y="428" width="126" height="96" fill="url(#agg)"/>
+<rect x="596" y="428" width="78" height="96" fill="#7d786b" opacity="0.28"/>
+<line x1="674" y1="428" x2="674" y2="524" stroke="#5f5b53" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="593" y="428" width="3" height="96" fill="#4f6b3a"/>
+<circle cx="662" cy="454" r="14" fill="#8a4a24" opacity="0.8"/>
+<circle cx="662" cy="454" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="662" cy="498" r="14" fill="#8a4a24" opacity="0.8"/>
+<circle cx="662" cy="498" r="9" fill="#3d3a34" stroke="#1c1b19" stroke-width="0.8"/>
+<path d="M654 454 L636 452 L610 448 L596 450" fill="none" stroke="#1c1b19" stroke-width="1.1"/>
+<path d="M596 442 L610 448 L608 464 L596 468 Z" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<path d="M654 498 L634 502 L606 508 L596 506" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<path d="M722 428 l-5 12 l5 12 l-5 12 l5 12 l-5 12 l5 12 l-5 12" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<line x1="596" y1="428" x2="722" y2="428" stroke="#1c1b19"/><line x1="596" y1="524" x2="722" y2="524" stroke="#1c1b19"/><line x1="596" y1="428" x2="596" y2="524" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="655" y="541" font-size="11" fill="#5f5b53" text-anchor="middle">steel swells, cover spalls</text>
+<line x1="24" y1="498" x2="54" y2="498" stroke="#1c1b19" stroke-width="2"/><line x1="24" y1="494" x2="24" y2="502" stroke="#1c1b19"/><line x1="54" y1="494" x2="54" y2="502" stroke="#1c1b19"/>
+<text x="24" y="514" font-size="10.5" fill="#5f5b53">20 mm</text>
+<text x="24" y="606" font-size="13" font-weight="600" fill="#1c1b19">Exterior steel plate</text>
+<text x="24" y="622" font-size="10.5" fill="#5f5b53">section, plate 3 mm thick</text>
+<rect x="154" y="640" width="126" height="40" fill="#d6d2c6" stroke="#a8a498" stroke-width="0.8"/>
+<path d="M154 622 L211 622 L211 634 L154 634 Z M223 622 L280 622 L280 634 L223 634 Z" fill="#6d727a" stroke="#1c1b19" stroke-width="1"/>
+<rect x="213" y="616" width="8" height="30" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/><rect x="208" y="613" width="18" height="5" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/>
+<line x1="154" y1="620.5" x2="205" y2="620.5" stroke="#4b6d8a" stroke-width="2.4"/>
+<text x="217" y="705" font-size="11" fill="#5f5b53" text-anchor="middle">fresh paint</text>
+<rect x="300" y="640" width="126" height="40" fill="#d6d2c6" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="330" y="640" width="8" height="19" fill="#9a5a34" opacity="0.37"/>
+<path d="M300 622 L357 622 L357 634 L300 634 Z M369 622 L426 622 L426 634 L369 634 Z" fill="#6d727a" stroke="#1c1b19" stroke-width="1"/>
+<rect x="359" y="616" width="8" height="30" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/><rect x="354" y="613" width="18" height="5" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/>
+<ellipse cx="354" cy="628" rx="4.5" ry="7" fill="#a2561f" opacity="0.9"/><ellipse cx="372" cy="628" rx="4.5" ry="7" fill="#a2561f" opacity="0.9"/>
+<rect x="351" y="611" width="24" height="3" fill="#a2561f" opacity="0.9"/>
+<text x="363" y="705" font-size="11" fill="#5f5b53" text-anchor="middle">rust at the fixing</text>
+<rect x="446" y="640" width="126" height="40" fill="#d6d2c6" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="476" y="640" width="10" height="28" fill="#9a5a34" opacity="0.49"/>
+<rect x="510" y="640" width="10" height="28" fill="#9a5a34" opacity="0.49"/>
+<path d="M446 622 L503 622 L503 634 L446 634 Z M515 622 L572 622 L572 634 L515 634 Z" fill="#757371" stroke="#1c1b19" stroke-width="1"/>
+<rect x="505" y="616" width="8" height="30" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/><rect x="500" y="613" width="18" height="5" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/>
+<ellipse cx="500" cy="628" rx="6" ry="7" fill="#a2561f" opacity="0.9"/><ellipse cx="518" cy="628" rx="6" ry="7" fill="#a2561f" opacity="0.9"/>
+<rect x="497" y="611" width="24" height="3" fill="#a2561f" opacity="0.9"/>
+<path d="M555.4849032291606 622 q4 -7 8 0 z" fill="#b5641f"/>
+<path d="M538.7685725031274 622 q4 -7 8 0 z" fill="#b5641f"/>
+<path d="M483.3980600626199 622 q4 -7 8 0 z" fill="#b5641f"/>
+<path d="M453.1954724524149 622 q4 -7 8 0 z" fill="#b5641f"/>
+<path d="M480.30550773735416 622 q4 -7 8 0 z" fill="#b5641f"/>
+<path d="M460.6685417111351 622 q4 -7 8 0 z" fill="#b5641f"/>
+<text x="509" y="705" font-size="11" fill="#5f5b53" text-anchor="middle">peeling, rust scale</text>
+<rect x="592" y="640" width="126" height="40" fill="#d6d2c6" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="622" y="640" width="12" height="37" fill="#9a5a34" opacity="0.61"/>
+<rect x="656" y="640" width="12" height="37" fill="#9a5a34" opacity="0.61"/>
+<rect x="690" y="640" width="12" height="37" fill="#9a5a34" opacity="0.61"/>
+<path d="M592 622 L649 622 L649 634 L592 634 Z M661 622 L718 622 L718 634 L661 634 Z" fill="#7a746b" stroke="#1c1b19" stroke-width="1"/>
+<rect x="651" y="616" width="8" height="30" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/><rect x="646" y="613" width="18" height="5" fill="#4a4d52" stroke="#1c1b19" stroke-width="0.8"/>
+<ellipse cx="646" cy="628" rx="7.5" ry="7" fill="#a2561f" opacity="0.9"/><ellipse cx="664" cy="628" rx="7.5" ry="7" fill="#a2561f" opacity="0.9"/>
+<rect x="643" y="611" width="24" height="3" fill="#a2561f" opacity="0.9"/>
+<path d="M598.1805390474295 622 q4 -8.5 8 0 z" fill="#b5641f"/>
+<path d="M624.3768959941235 622 q4 -8.5 8 0 z" fill="#b5641f"/>
+<path d="M682.4909732334739 622 q4 -8.5 8 0 z" fill="#b5641f"/>
+<path d="M676.3778864482315 622 q4 -8.5 8 0 z" fill="#b5641f"/>
+<path d="M625.137535426364 622 q4 -8.5 8 0 z" fill="#b5641f"/>
+<circle cx="695.5012153990107" cy="633" r="2.2" fill="#ffffff" stroke="#1c1b19" stroke-width="0.7"/>
+<circle cx="626.9272111723792" cy="633" r="2.2" fill="#ffffff" stroke="#1c1b19" stroke-width="0.7"/>
+<circle cx="696.7933924853771" cy="633" r="2.2" fill="#ffffff" stroke="#1c1b19" stroke-width="0.7"/>
+<circle cx="614.5475017328503" cy="633" r="2.2" fill="#ffffff" stroke="#1c1b19" stroke-width="0.7"/>
+<path d="M688 622 l6 12 l-8 0 z" fill="#ffffff" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="655" y="705" font-size="11" fill="#5f5b53" text-anchor="middle">pitted, stains on wall base</text>
+<line x1="24" y1="662" x2="44" y2="662" stroke="#1c1b19" stroke-width="2"/><line x1="24" y1="658" x2="24" y2="666" stroke="#1c1b19"/><line x1="44" y1="658" x2="44" y2="666" stroke="#1c1b19"/>
+<text x="24" y="678" font-size="10.5" fill="#5f5b53">5 mm</text>
+<text x="24" y="762" font-size="10.5" fill="#5f5b53">Measurements from books: brick 220 × 55 mm (Vietnamese construction textbook); concrete cover about 38 mm (Ching, 2008, citing ACI);</text>
+<text x="24" y="776" font-size="10.5" fill="#5f5b53">wood erodes about 6 mm per century (Forest Products Laboratory, after Browne, 1960; measured in the US). The board, the steel plate and the</text>
+<text x="24" y="790" font-size="10.5" fill="#5f5b53">12 mm bar are example sizes. Moss, staining, rust and the depth of carbonation at each age are for illustration only; real results vary.</text>
+</svg>

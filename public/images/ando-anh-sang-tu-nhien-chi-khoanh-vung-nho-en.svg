@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 524" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<defs>
+  <pattern id="hat" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#5f5b53"/><line x1="0" y1="0" x2="0" y2="6" stroke="#8f8a7e" stroke-width="1.2"/></pattern>
+  <pattern id="gro" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern>
+  <linearGradient id="glowR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b4472e" stop-opacity="0.85"/><stop offset="0.55" stop-color="#b4472e" stop-opacity="0.35"/><stop offset="1" stop-color="#b4472e" stop-opacity="0"/></linearGradient>
+  <linearGradient id="glowC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a58f" stop-opacity="0.55"/><stop offset="1" stop-color="#e8a58f" stop-opacity="0"/></linearGradient>
+  <radialGradient id="ring" cx="0.5" cy="0.5" r="0.5"><stop offset="0.6" stop-color="#b4472e" stop-opacity="0"/><stop offset="0.82" stop-color="#b4472e" stop-opacity="0.22"/><stop offset="1" stop-color="#b4472e" stop-opacity="0.55"/></radialGradient>
+  <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#5f5b53"/></marker>
+  <marker id="al" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#b4472e"/></marker>
+</defs>
+<rect width="760" height="524" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">UNESCO Meditation Space (Paris, 1995): one narrow ring of light overhead, the rest left dark</text>
+<g transform="translate(0,-90)">
+<text x="196" y="170" font-size="13" font-weight="600" fill="#1c1b19">Section</text>
+<line x1="150" y1="430" x2="462.8" y2="430" stroke="#a8a498" stroke-width="1.25"/>
+<rect x="150" y="430" width="312.8" height="18" fill="url(#gro)"/>
+<rect x="196" y="430" width="226.79999999999998" height="14" fill="url(#hat)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="212.2" y="214" width="194.4" height="216" fill="#34322e"/>
+<rect x="399.6" y="221.4" width="7" height="92" fill="url(#glowR)"/>
+<rect x="212.2" y="214" width="194.4" height="46" fill="url(#glowC)"/>
+<line x1="214.2" y1="217.2" x2="403.6" y2="247.4" stroke="#b4472e" stroke-width="1.1" stroke-dasharray="6 4" marker-end="url(#al)" opacity="0.9"/>
+<line x1="214.2" y1="217.2" x2="403.6" y2="275.4" stroke="#b4472e" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#al)" opacity="0.9"/>
+<line x1="214.2" y1="217.2" x2="403.6" y2="303.4" stroke="#b4472e" stroke-width="1.1" stroke-dasharray="6 4" marker-end="url(#al)" opacity="0.9"/>
+<rect x="196" y="219.4" width="16.2" height="210.6" fill="url(#hat)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="406.6" y="219.4" width="16.2" height="210.6" fill="url(#hat)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="196" y="203.2" width="226.79999999999998" height="10.8" fill="url(#hat)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="196" y="214" width="16.2" height="5.4" fill="#fbeee8"/>
+<rect x="406.6" y="214" width="16.2" height="5.4" fill="#fbeee8"/>
+<rect x="212.2" y="426" width="194.4" height="4" fill="#b9b4a6"/>
+<line x1="240.2" y1="426" x2="240.2" y2="430" stroke="#7d786c" stroke-width="0.8"/>
+<line x1="268.2" y1="426" x2="268.2" y2="430" stroke="#7d786c" stroke-width="0.8"/>
+<line x1="296.2" y1="426" x2="296.2" y2="430" stroke="#7d786c" stroke-width="0.8"/>
+<line x1="324.2" y1="426" x2="324.2" y2="430" stroke="#7d786c" stroke-width="0.8"/>
+<line x1="352.2" y1="426" x2="352.2" y2="430" stroke="#7d786c" stroke-width="0.8"/>
+<line x1="380.2" y1="426" x2="380.2" y2="430" stroke="#7d786c" stroke-width="0.8"/>
+<g fill="#d9d6cd"><circle cx="278" cy="370.2" r="5.4"/><path d="M270 376.8 h16 l2 24 h-4 l-1 25 h-6 v-23 h-2 v23 h-6 l-1 -25 h-4 z" transform="translate(0,0)"/></g>
+<text x="296" y="395.4" font-size="11" fill="#d9d6cd">person 1.7 m</text>
+<text x="224.2" y="280" font-size="11" fill="#d9d6cd" font-style="italic">sunlight grazes the opposite wall</text>
+<text x="176" y="190" text-anchor="end" fill="#1c1b19">Concrete roof set</text>
+<text x="176" y="204" text-anchor="end" fill="#1c1b19">apart from the wall</text>
+<polyline points="180,193 188,193 232,208.6" fill="none" stroke="#5f5b53" stroke-width="0.9"/><circle cx="232" cy="208.6" r="2" fill="#5f5b53"/>
+<text x="176" y="232" text-anchor="end" fill="#1c1b19">Slit of light running</text>
+<text x="176" y="246" text-anchor="end" fill="#1c1b19">all the way round, between</text>
+<text x="176" y="260" text-anchor="end" fill="#1c1b19">wall and roof</text>
+<polyline points="180,242 188,242 204.1,216.7" fill="none" stroke="#5f5b53" stroke-width="0.9"/><circle cx="204.1" cy="216.7" r="2" fill="#5f5b53"/>
+<text x="176" y="310" text-anchor="end" fill="#1c1b19">Reinforced concrete</text>
+<text x="176" y="324" text-anchor="end" fill="#1c1b19">wall, surface still</text>
+<text x="176" y="338" text-anchor="end" fill="#1c1b19">showing the formwork</text>
+<polyline points="180,320 188,320 204.1,320" fill="none" stroke="#5f5b53" stroke-width="0.9"/><circle cx="204.1" cy="320" r="2" fill="#5f5b53"/>
+<text x="176" y="404" text-anchor="end" fill="#1c1b19">Floor of stone given by</text>
+<text x="176" y="418" text-anchor="end" fill="#1c1b19">the city of Hiroshima</text>
+<polyline points="180,407 188,407 266,428" fill="none" stroke="#5f5b53" stroke-width="0.9"/><circle cx="266" cy="428" r="2" fill="#5f5b53"/>
+<line x1="442.8" y1="203.2" x2="442.8" y2="430" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="426.8" y1="203.2" x2="448.8" y2="203.2" stroke="#a8a498" stroke-width="0.8"/>
+<text x="450.8" y="320.6" fill="#1c1b19">6.3 m</text>
+<line x1="196" y1="474" x2="422.8" y2="474" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="309.4" y="490" text-anchor="middle" fill="#1c1b19">6.3 m</text>
+<text x="508.6" y="170" font-size="13" font-weight="600" fill="#1c1b19">Plan</text>
+<line x1="508.6" y1="196" x2="735.4" y2="196" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="622" y="190" text-anchor="middle" fill="#1c1b19">6.3 m</text>
+<circle cx="622" cy="336" r="113.4" fill="url(#hat)" stroke="#1c1b19" stroke-width="1"/>
+<circle cx="622" cy="336" r="97.2" fill="#34322e"/>
+<circle cx="622" cy="336" r="97.2" fill="url(#ring)"/>
+<circle cx="622" cy="336" r="92.2" fill="none" stroke="#b4472e" stroke-width="1" stroke-dasharray="3 4" opacity="0.8"/>
+<text x="622" y="332" text-anchor="middle" font-size="11" fill="#cfcabb">darker in the middle</text>
+<circle cx="644" cy="370" r="7" fill="#d9d6cd"/>
+<text x="655" y="374" font-size="11" fill="#d9d6cd">person</text>
+<text x="508.6" y="478" fill="#1c1b19">Ring of light along the</text>
+<text x="508.6" y="492" fill="#1c1b19">wall, seen from above</text>
+<polyline points="538.6,470 538.6,411.32 554.68,403.32" fill="none" stroke="#5f5b53" stroke-width="0.9"/><circle cx="554.68" cy="403.32" r="2" fill="#5f5b53"/>
+<rect x="196" y="526" width="36" height="6" fill="#1c1b19"/><rect x="232" y="526" width="36" height="6" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/><rect x="196" y="526" width="72" height="6" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<text x="196" y="546" text-anchor="middle" fill="#1c1b19">0</text><text x="232" y="546" text-anchor="middle" fill="#1c1b19">1</text><text x="270" y="546" text-anchor="middle" fill="#1c1b19">2 m</text>
+</g>
+<text x="24" y="476" font-size="11.5" fill="#5f5b53">Illustrative drawing, not an actual drawing of the building.</text>
+<text x="24" y="492" font-size="11.5" fill="#5f5b53">Diameter and height of 6.3 m from Arquitectura Viva; both views share one scale (36 px per metre).</text>
+<text x="24" y="508" font-size="11.5" fill="#5f5b53">Wall and roof thickness, slit width and the roof support are drawn for illustration; the path of the sun is illustrative.</text>
+</svg>
