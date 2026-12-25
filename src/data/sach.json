@@ -1,0 +1,26 @@
+{
+  "_ghiChu": "Trang /sach/. Khi 'gia' và 'muaUrl' còn trống, trang chỉ ghi 'Sắp phát hành' và không hiện nút mua. Điền giá (chuỗi, ví dụ '149.000 đ') và muaUrl (địa chỉ trang thanh toán) thì nút mua tự hiện. Không điền giá hay đánh giá giả.",
+  "ten": "Thiết kế ngôi nhà từ con người",
+  "phuDe": "Cẩm nang tư duy thiết kế dành cho chủ nhà",
+  "tacGia": "The Fool",
+  "soTrang": 88,
+  "dinhDang": "PDF, khổ A4",
+  "bia": "/images/sach-thiet-ke-ngoi-nha-tu-con-nguoi.webp",
+  "gia": "14 USD",
+  "muaUrl": "https://practicelab.gumroad.com/l/qwptsp",
+  "chuong": [
+    "Ngôi nhà bạn đang ở đang nói gì với bạn",
+    "Lắng nghe từng người trong nhà",
+    "Những nếp quen và hai mươi năm tới",
+    "Mong muốn và nhu cầu thật",
+    "Tuyên ngôn của ngôi nhà",
+    "Mảnh đất, số tiền và những giới hạn",
+    "Cảm hứng có chủ đích và bản yêu cầu gửi kiến trúc sư",
+    "Chọn và làm việc với kiến trúc sư",
+    "Đọc bản vẽ và chọn phương án",
+    "Sống thử trước khi xây",
+    "Phần kỹ thuật chủ nhà cần hiểu",
+    "Từ bản vẽ đến công trường",
+    "Sau khi dọn vào"
+  ]
+}
