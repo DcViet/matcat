@@ -232,6 +232,13 @@ const coBanKia = kia !== null;
               ))}
             </ul>
           </details>
+          {
+            lang === 'vi' && (
+              <a href={duong('/sach/')} aria-current={phan.startsWith('/sach') ? 'page' : undefined}>
+                Sách
+              </a>
+            )
+          }
           <a
             href={duongNgon(lang, lang === 'en' ? '/about/' : '/gioi-thieu/')}
             aria-current={phan.startsWith('/gioi-thieu') || phan.startsWith('/about') ? 'page' : undefined}
