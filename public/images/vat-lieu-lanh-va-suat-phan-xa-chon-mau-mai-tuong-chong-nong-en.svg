@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 740" font-family="'Segoe UI', system-ui, sans-serif">
+<defs><pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#a8a498" stroke-width="1"/></pattern><pattern id="ins" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 L6 0" stroke="#bdb8a8" stroke-width="1"/><path d="M0 0 L6 6" stroke="#d6d2c6" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="760" height="740" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="24" y="28" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">One roof, only the outer skin changed: sunlight sent back or kept decides how hot the house gets</text>
+<text x="28" y="52" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">1  White paint</text>
+<text x="28" y="68" font-size="11.5" fill="#5f5b53" text-anchor="start">absorbs about 30%</text>
+<line x1="54.0" y1="126.0" x2="107.5" y2="181.1" stroke="#d9a521" stroke-width="12.0"/>
+<polygon points="120.0,194.0 99.7,188.6 115.2,173.6" fill="#d9a521"/>
+<line x1="136.0" y1="194.0" x2="191.2" y2="137.0" stroke="#b9b5a8" stroke-width="8.4"/>
+<polygon points="200.0,128.0 196.7,142.3 185.8,131.8" fill="#b9b5a8"/>
+<line x1="140.0" y1="184.0" x2="140.0" y2="198.0" stroke="#8a6d3b" stroke-width="3.6"/>
+<polygon points="140.0,206.0 135.0,198.0 145.0,198.0" fill="#8a6d3b"/>
+<text x="54" y="116" font-size="11" fill="#5f5b53" text-anchor="start">sun 100%</text>
+<text x="202" y="118" font-size="11" fill="#5f5b53" text-anchor="start">reflected 70%</text>
+<rect x="34" y="198" width="204" height="6" fill="#fbfaf6" stroke="#1c1b19" stroke-width="1"/>
+<rect x="34" y="204" width="204" height="18" fill="url(#ins)" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="34" y="222" width="204" height="4" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="38" y="226" width="196" height="60" fill="#f6f4ee" stroke="none" stroke-width="1"/>
+<rect x="34" y="226" width="4" height="60" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="234" y="226" width="4" height="60" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<line x1="28" y1="286" x2="244" y2="286" stroke="#1c1b19" stroke-width="2"/>
+<rect x="28" y="286" width="216" height="6" fill="url(#h)" stroke="none" stroke-width="1"/>
+<circle cx="84" cy="256" r="4" fill="#1c1b19"/>
+<path d="M84 260 L84 270.7 M78 265 L90 265 M79 286 L84 270.7 L89 286" stroke="#1c1b19" stroke-width="1.4" fill="none"/>
+<line x1="174.0" y1="208.0" x2="174.0" y2="250.5" stroke="#5f5b53" stroke-width="5.0"/>
+<polygon points="174.0,262.0 169.0,250.5 179.0,250.5" fill="#5f5b53"/>
+<text x="162" y="246" font-size="11" fill="#5f5b53" text-anchor="end">heat into</text>
+<text x="162" y="259" font-size="11" fill="#5f5b53" text-anchor="end">the house</text>
+<text x="34" y="312" font-size="11.5" fill="#5f5b53" text-anchor="start">Solar heat factor</text>
+<rect x="34" y="318" width="204" height="10" fill="#f1efe9" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="34" y="318" width="56.1" height="10" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<line x1="170" y1="314" x2="170" y2="332" stroke="#1c1b19" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="170" y="344" font-size="11" fill="#1c1b19" text-anchor="middle">limit 4%</text>
+<text x="34" y="364" font-size="11.5" fill="#5f5b53" text-anchor="start">1.1 × 0.30 ÷ 20 = </text>
+<text x="132" y="364" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">1.65%</text>
+<text x="272" y="52" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">2  New galvanised sheet</text>
+<text x="272" y="68" font-size="11.5" fill="#5f5b53" text-anchor="start">absorbs about 25%</text>
+<line x1="298.0" y1="126.0" x2="351.5" y2="181.1" stroke="#d9a521" stroke-width="12.0"/>
+<polygon points="364.0,194.0 343.7,188.6 359.2,173.6" fill="#d9a521"/>
+<line x1="380.0" y1="194.0" x2="434.6" y2="137.7" stroke="#b9b5a8" stroke-width="9.0"/>
+<polygon points="444.0,128.0 440.4,143.3 428.8,132.1" fill="#b9b5a8"/>
+<line x1="384.0" y1="184.0" x2="384.0" y2="198.0" stroke="#8a6d3b" stroke-width="3.0"/>
+<polygon points="384.0,206.0 379.0,198.0 389.0,198.0" fill="#8a6d3b"/>
+<text x="298" y="116" font-size="11" fill="#5f5b53" text-anchor="start">sun 100%</text>
+<text x="446" y="118" font-size="11" fill="#5f5b53" text-anchor="start">reflected 75%</text>
+<rect x="278" y="198" width="204" height="6" fill="#c8ccd0" stroke="#1c1b19" stroke-width="1"/>
+<rect x="278" y="204" width="204" height="18" fill="url(#ins)" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="278" y="222" width="204" height="4" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="282" y="226" width="196" height="60" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="278" y="226" width="4" height="60" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="478" y="226" width="4" height="60" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<line x1="272" y1="286" x2="488" y2="286" stroke="#1c1b19" stroke-width="2"/>
+<rect x="272" y="286" width="216" height="6" fill="url(#h)" stroke="none" stroke-width="1"/>
+<circle cx="328" cy="256" r="4" fill="#1c1b19"/>
+<path d="M328 260 L328 270.7 M322 265 L334 265 M323 286 L328 270.7 L333 286" stroke="#1c1b19" stroke-width="1.4" fill="none"/>
+<line x1="418.0" y1="208.0" x2="418.0" y2="250.8" stroke="#5f5b53" stroke-width="4.1"/>
+<polygon points="418.0,262.0 413.0,250.8 423.0,250.8" fill="#5f5b53"/>
+<text x="406" y="246" font-size="11" fill="#5f5b53" text-anchor="end">heat into</text>
+<text x="406" y="259" font-size="11" fill="#5f5b53" text-anchor="end">the house</text>
+<text x="278" y="312" font-size="11.5" fill="#5f5b53" text-anchor="start">Solar heat factor</text>
+<rect x="278" y="318" width="204" height="10" fill="#f1efe9" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="278" y="318" width="46.75000000000001" height="10" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<line x1="414" y1="314" x2="414" y2="332" stroke="#1c1b19" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="414" y="344" font-size="11" fill="#1c1b19" text-anchor="middle">limit 4%</text>
+<text x="278" y="364" font-size="11.5" fill="#5f5b53" text-anchor="start">1.1 × 0.25 ÷ 20 = </text>
+<text x="376" y="364" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">1.38%</text>
+<text x="516" y="52" font-size="13" fill="#b4472e" text-anchor="start" font-weight="600">3  The same sheet once rusted</text>
+<text x="516" y="68" font-size="11.5" fill="#5f5b53" text-anchor="start">absorbs about 90%</text>
+<line x1="542.0" y1="126.0" x2="595.5" y2="181.1" stroke="#d9a521" stroke-width="12.0"/>
+<polygon points="608.0,194.0 587.7,188.6 603.2,173.6" fill="#d9a521"/>
+<line x1="624.0" y1="194.0" x2="682.4" y2="133.7" stroke="#b9b5a8" stroke-width="1.5"/>
+<polygon points="688.0,128.0 686.0,137.2 678.8,130.3" fill="#b9b5a8"/>
+<line x1="628.0" y1="184.0" x2="628.0" y2="198.0" stroke="#8a6d3b" stroke-width="10.8"/>
+<polygon points="628.0,206.0 618.3,198.0 637.7,198.0" fill="#8a6d3b"/>
+<text x="542" y="116" font-size="11" fill="#5f5b53" text-anchor="start">sun 100%</text>
+<text x="690" y="118" font-size="11" fill="#5f5b53" text-anchor="start">reflected 10%</text>
+<rect x="522" y="198" width="204" height="6" fill="#8a4a2b" stroke="#1c1b19" stroke-width="1"/>
+<rect x="522" y="204" width="204" height="18" fill="url(#ins)" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="522" y="222" width="204" height="4" fill="#a8a498" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="526" y="226" width="196" height="60" fill="#f0dccd" stroke="none" stroke-width="1"/>
+<rect x="522" y="226" width="4" height="60" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="722" y="226" width="4" height="60" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<line x1="516" y1="286" x2="732" y2="286" stroke="#1c1b19" stroke-width="2"/>
+<rect x="516" y="286" width="216" height="6" fill="url(#h)" stroke="none" stroke-width="1"/>
+<circle cx="572" cy="256" r="4" fill="#1c1b19"/>
+<path d="M572 260 L572 270.7 M566 265 L578 265 M567 286 L572 270.7 L577 286" stroke="#1c1b19" stroke-width="1.4" fill="none"/>
+<line x1="662.0" y1="208.0" x2="662.0" y2="247.5" stroke="#b4472e" stroke-width="14.9"/>
+<polygon points="662.0,262.0 648.6,247.5 675.4,247.5" fill="#b4472e"/>
+<text x="650" y="246" font-size="11" fill="#b4472e" text-anchor="end">heat into</text>
+<text x="650" y="259" font-size="11" fill="#b4472e" text-anchor="end">the house</text>
+<text x="522" y="312" font-size="11.5" fill="#5f5b53" text-anchor="start">Solar heat factor</text>
+<rect x="522" y="318" width="204" height="10" fill="#f1efe9" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="522" y="318" width="168.3" height="10" fill="#b4472e" stroke="none" stroke-width="1"/>
+<line x1="658" y1="314" x2="658" y2="332" stroke="#1c1b19" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="658" y="344" font-size="11" fill="#1c1b19" text-anchor="middle">limit 4%</text>
+<text x="522" y="364" font-size="11.5" fill="#5f5b53" text-anchor="start">1.1 × 0.90 ÷ 20 = </text>
+<text x="620" y="364" font-size="13" fill="#b4472e" text-anchor="start" font-weight="600">4.95%</text>
+<text x="94" y="282" font-size="10.5" fill="#5f5b53" text-anchor="start">person 1.7 m</text>
+<line x1="24.0" y1="390.0" x2="43.0" y2="390.0" stroke="#d9a521" stroke-width="4.0"/>
+<polygon points="50.0,390.0 43.0,395.0 43.0,385.0" fill="#d9a521"/>
+<text x="58" y="394" font-size="11" fill="#5f5b53" text-anchor="start">incoming sun</text>
+<line x1="150.0" y1="390.0" x2="169.0" y2="390.0" stroke="#b9b5a8" stroke-width="4.0"/>
+<polygon points="176.0,390.0 169.0,395.0 169.0,385.0" fill="#b9b5a8"/>
+<text x="184" y="394" font-size="11" fill="#5f5b53" text-anchor="start">reflected</text>
+<line x1="240.0" y1="390.0" x2="259.0" y2="390.0" stroke="#8a6d3b" stroke-width="4.0"/>
+<polygon points="266.0,390.0 259.0,395.0 259.0,385.0" fill="#8a6d3b"/>
+<text x="274" y="394" font-size="11" fill="#5f5b53" text-anchor="start">absorbed</text>
+<line x1="330.0" y1="390.0" x2="349.0" y2="390.0" stroke="#5f5b53" stroke-width="4.0"/>
+<polygon points="356.0,390.0 349.0,395.0 349.0,385.0" fill="#5f5b53"/>
+<text x="364" y="394" font-size="11" fill="#5f5b53" text-anchor="start">heat reaching the room (thicker arrow, more heat)</text>
+<line x1="24" y1="404" x2="736" y2="404" stroke="#a8a498" stroke-width="1"/>
+<text x="24" y="426" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">How much of the incoming sun each material absorbs</text>
+<text x="24" y="441" font-size="11" fill="#5f5b53" text-anchor="start">Data: Metric Handbook (Adler, 1999), Table VII</text>
+<line x1="190.0" y1="452" x2="190.0" y2="612" stroke="#a8a498" stroke-width="1"/>
+<text x="190.0" y="626" font-size="11" fill="#5f5b53" text-anchor="middle">0%</text>
+<line x1="320.0" y1="452" x2="320.0" y2="612" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="320.0" y="626" font-size="11" fill="#5f5b53" text-anchor="middle">50%</text>
+<line x1="450.0" y1="452" x2="450.0" y2="612" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="450.0" y="626" font-size="11" fill="#5f5b53" text-anchor="middle">100%</text>
+<rect x="24" y="457" width="14" height="14" fill="#f6f3ea" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="46" y="469" font-size="11.5" fill="#1c1b19" text-anchor="start">Fresh whitewash</text>
+<rect x="190" y="457" width="26.0" height="14" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="216.0" y="457" width="13.0" height="14" fill="#d9d5c9" stroke="none" stroke-width="1"/>
+<text x="237.0" y="469" font-size="11.5" fill="#1c1b19" text-anchor="start">10 to 15%</text>
+<rect x="24" y="483" width="14" height="14" fill="#fbfaf6" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="46" y="495" font-size="11.5" fill="#1c1b19" text-anchor="start">White paint</text>
+<rect x="190" y="483" width="65.0" height="14" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="255.0" y="483" width="13.0" height="14" fill="#d9d5c9" stroke="none" stroke-width="1"/>
+<text x="276.0" y="495" font-size="11.5" fill="#1c1b19" text-anchor="start">25 to 30%</text>
+<rect x="24" y="509" width="14" height="14" fill="#c8ccd0" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="46" y="521" font-size="11.5" fill="#1c1b19" text-anchor="start">New galvanised sheet</text>
+<rect x="190" y="509" width="65.0" height="14" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<text x="263.0" y="521" font-size="11.5" fill="#1c1b19" text-anchor="start">about 25%</text>
+<rect x="24" y="535" width="14" height="14" fill="#b5654a" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="46" y="547" font-size="11.5" fill="#1c1b19" text-anchor="start">Red brick</text>
+<rect x="190" y="535" width="195.0" height="14" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="385.0" y="535" width="26.0" height="14" fill="#d9d5c9" stroke="none" stroke-width="1"/>
+<text x="419.0" y="547" font-size="11.5" fill="#1c1b19" text-anchor="start">75 to 85%</text>
+<rect x="24" y="561" width="14" height="14" fill="#3a3836" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="46" y="573" font-size="11.5" fill="#1c1b19" text-anchor="start">Bitumen</text>
+<rect x="190" y="561" width="221.0" height="14" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<rect x="411.0" y="561" width="13.0" height="14" fill="#d9d5c9" stroke="none" stroke-width="1"/>
+<text x="432.0" y="573" font-size="11.5" fill="#1c1b19" text-anchor="start">85 to 90%</text>
+<rect x="24" y="587" width="14" height="14" fill="#8a4a2b" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="46" y="599" font-size="11.5" fill="#b4472e" text-anchor="start" font-weight="600">Rusted galvanised sheet</text>
+<rect x="190" y="587" width="234.0" height="14" fill="#b4472e" stroke="none" stroke-width="1"/>
+<text x="432.0" y="599" font-size="11.5" fill="#1c1b19" text-anchor="start">about 90%</text>
+<text x="548" y="426" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">Painted aluminium test</text>
+<text x="548" y="441" font-size="11" fill="#5f5b53" text-anchor="start">Wong and Chen, Singapore simulation</text>
+<rect x="548" y="452" width="52" height="52" fill="#fafafa" stroke="#1c1b19" stroke-width="1"/>
+<text x="574" y="520" font-size="11.5" fill="#1c1b19" text-anchor="middle">White</text>
+<rect x="548" y="528" width="52" height="8" fill="#f1efe9" stroke="#a8a498" stroke-width="0.6"/>
+<rect x="548" y="528" width="43.16" height="8" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<text x="574" y="550" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">83%</text>
+<rect x="612" y="452" width="52" height="52" fill="#b9bcc0" stroke="#1c1b19" stroke-width="1"/>
+<text x="638" y="520" font-size="11.5" fill="#1c1b19" text-anchor="middle">Silver</text>
+<rect x="612" y="528" width="52" height="8" fill="#f1efe9" stroke="#a8a498" stroke-width="0.6"/>
+<rect x="612" y="528" width="31.72" height="8" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<text x="638" y="550" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">61%</text>
+<rect x="676" y="452" width="52" height="52" fill="#222222" stroke="#1c1b19" stroke-width="1"/>
+<text x="702" y="520" font-size="11.5" fill="#1c1b19" text-anchor="middle">Black</text>
+<rect x="676" y="528" width="52" height="8" fill="#f1efe9" stroke="#a8a498" stroke-width="0.6"/>
+<rect x="676" y="528" width="2.2880000000000003" height="8" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<text x="702" y="550" font-size="11.5" fill="#1c1b19" text-anchor="middle" font-weight="600">4.4%</text>
+<text x="548" y="566" font-size="11" fill="#5f5b53" text-anchor="start">share of sun reflected</text>
+<text x="548" y="590" font-size="11" fill="#1c1b19" text-anchor="start">The dark face runs about 7 °C</text>
+<text x="548" y="604" font-size="11" fill="#1c1b19" text-anchor="start">hotter than the light one</text>
+<text x="548" y="618" font-size="11" fill="#1c1b19" text-anchor="start">(typical-day simulation).</text>
+<text x="548" y="642" font-size="11" fill="#1c1b19" text-anchor="start">Berkeley Lab: a clean white roof</text>
+<text x="548" y="656" font-size="11" fill="#1c1b19" text-anchor="start">(80% reflective) runs about 31 °C</text>
+<text x="548" y="670" font-size="11" fill="#1c1b19" text-anchor="start">cooler than a grey one (20%).</text>
+<text x="380" y="694" font-size="10.5" fill="#5f5b53" text-anchor="middle">Sources: Metric Handbook (Adler, 1999), ch. 37; Bay and Ong (eds), Tropical Sustainable Architecture (2006), ch. 10, pp. 194 to 196; Lawrence Berkeley National Laboratory.</text>
+<text x="380" y="708" font-size="10.5" fill="#5f5b53" text-anchor="middle">Example lightweight roof with U = 1.1, worked out by the solar heat factor formula = U × absorptance ÷ 20 (Metric Handbook, 4.03); roof layers drawn enlarged.</text>
+<text x="380" y="722" font-size="10.5" fill="#5f5b53" text-anchor="middle">Person 1.7 m and a 3 m room (assumed, 20 px = 1 m). New sheet taken at about 25% absorption. Arrow thickness is illustrative of the share of sun.</text>
+</svg>
