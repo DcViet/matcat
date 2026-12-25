@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 840" font-family="'Segoe UI', system-ui, sans-serif">
+<rect width="760" height="840" fill="#fff"/>
+<defs>
+<marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker>
+<marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker>
+<pattern id="tile" width="9" height="6" patternUnits="userSpaceOnUse"><rect width="9" height="6" fill="#c9a77f"/><path d="M0 5.5 H9" stroke="#8c6a48" stroke-width="1"/><path d="M4.5 0 V5.5" stroke="#a98456" stroke-width="0.8"/></pattern>
+<pattern id="stone" width="12" height="6" patternUnits="userSpaceOnUse"><rect width="12" height="6" fill="#cfd2d0"/><path d="M0 5.6 H12 M6 0 V5.6" stroke="#8f9693" stroke-width="0.8"/></pattern>
+<pattern id="hat" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern>
+<pattern id="grain" width="6" height="14" patternUnits="userSpaceOnUse"><rect width="6" height="14" fill="#d9c4a0"/><path d="M1.5 0 V14 M4.5 0 V14" stroke="#c4aa80" stroke-width="0.6"/></pattern>
+<pattern id="wave" width="16" height="6" patternUnits="userSpaceOnUse"><rect width="16" height="6" fill="#dbe5ec"/><path d="M0 3 Q4 0 8 3 T16 3" stroke="#8fa9ba" stroke-width="1" fill="none"/></pattern>
+<pattern id="brick" width="14" height="7" patternUnits="userSpaceOnUse"><rect width="14" height="7" fill="#efe9dd"/><path d="M0 0.3 H14 M0 3.8 H14 M0.3 0 V3.8 M7.3 3.8 V7" stroke="#d5cdb9" stroke-width="0.7" fill="none"/></pattern>
+</defs>
+<text x="14" y="22" font-size="12.5" fill="#1c1b19" text-anchor="start" font-weight="600">Long section as described: from Nguyen Thai Hoc Street, past the open court, to the river wharf</text>
+<rect x="14" y="360" width="732" height="26" fill="url(#hat)" stroke="none"/>
+<line x1="14" y1="360" x2="746" y2="360" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="650" y="336" width="96" height="24" fill="url(#wave)" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="650" y="360" width="96" height="26" fill="#fff"/><rect x="650" y="360" width="96" height="26" fill="url(#wave)" opacity=".6"/>
+<rect x="14" y="357" width="76" height="3" fill="#5f5b53"/>
+<rect x="98" y="210" width="132" height="150" fill="url(#brick)" opacity="0"/>
+<rect x="98" y="210" width="132" height="4" fill="#8c6a48"/>
+<rect x="98" y="282" width="132" height="6" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<rect x="98" y="210" width="132" height="4" fill="none"/>
+<polygon points="90,210 164,155 238,210" fill="#f6f2ea" stroke="none"/>
+<path d="M98 210 L164 161 L230 210 M98 210 H230 M164 161 V210" stroke="#8c6a48" stroke-width="1.4" fill="none"/>
+<path d="M90 210 L164 155 L238 210" stroke="url(#tile)" stroke-width="7" fill="none" stroke-linejoin="miter"/>
+<path d="M90 213.5 L164 158.5 L238 213.5" stroke="#7a5a3a" stroke-width="0.8" fill="none"/>
+<rect x="99" y="210" width="6" height="144" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="102" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="127" y="210" width="6" height="144" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="130" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="162" y="210" width="6" height="144" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="165" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="195" y="210" width="6" height="144" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="198" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="223" y="210" width="6" height="144" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="226" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="146" y="282" width="14" height="6" fill="#fff" stroke="#5f5b53" stroke-width="1"/>
+<rect x="93" y="288" width="5" height="72" fill="#5f4a35"/>
+<rect x="93" y="284" width="5" height="4" fill="#5f4a35"/>
+<circle cx="95.5" cy="300" r="2.4" fill="#fff"/><circle cx="95.5" cy="308" r="2.4" fill="#fff"/>
+<polygon points="229,265 278.5,225 328,265" fill="#f6f2ea" stroke="none"/>
+<path d="M235 265 L278.5 231 L322 265 M235 265 H322 M278.5 231 V265" stroke="#8c6a48" stroke-width="1.4" fill="none"/>
+<path d="M229 265 L278.5 225 L328 265" stroke="url(#tile)" stroke-width="7" fill="none" stroke-linejoin="miter"/>
+<path d="M229 268.5 L278.5 228.5 L328 268.5" stroke="#7a5a3a" stroke-width="0.8" fill="none"/>
+<rect x="235" y="265" width="6" height="89" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="238" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="275" y="265" width="6" height="89" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="278" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="316" y="265" width="6" height="89" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="319" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="233" y="261" width="91" height="4" fill="#8c6a48"/>
+<rect x="98" y="357" width="224" height="3" fill="#b4694a"/>
+<rect x="330" y="357" width="82" height="3" fill="url(#stone)" stroke="#8f9693" stroke-width="0.5"/>
+<polygon points="414,265 461,225 508,265" fill="#f6f2ea" stroke="none"/>
+<path d="M420 265 L461 231 L502 265 M420 265 H502 M461 231 V265" stroke="#8c6a48" stroke-width="1.4" fill="none"/>
+<path d="M414 265 L461 225 L508 265" stroke="url(#tile)" stroke-width="7" fill="none" stroke-linejoin="miter"/>
+<path d="M414 268.5 L461 228.5 L508 268.5" stroke="#7a5a3a" stroke-width="0.8" fill="none"/>
+<rect x="420" y="265" width="6" height="89" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="423" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="458" y="265" width="6" height="89" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="461" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="496" y="265" width="6" height="89" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="499" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="418" y="261" width="86" height="4" fill="#8c6a48"/>
+<rect x="420" y="357" width="82" height="3" fill="#b4694a"/>
+<rect x="512" y="278" width="128" height="6" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<polygon points="504,235 576,182 648,235" fill="#f6f2ea" stroke="none"/>
+<path d="M512 235 L576 188 L640 235 M512 235 H640 M576 188 V235" stroke="#8c6a48" stroke-width="1.4" fill="none"/>
+<path d="M504 235 L576 182 L648 235" stroke="url(#tile)" stroke-width="7" fill="none" stroke-linejoin="miter"/>
+<path d="M504 238.5 L576 185.5 L648 238.5" stroke="#7a5a3a" stroke-width="0.8" fill="none"/>
+<rect x="513" y="235" width="6" height="119" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="516" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="541" y="235" width="6" height="119" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="544" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="573" y="235" width="6" height="119" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="576" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="605" y="235" width="6" height="119" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="608" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="633" y="235" width="6" height="119" fill="url(#grain)" stroke="#8c6a48" stroke-width="0.8"/>
+<ellipse cx="636" cy="356" rx="6.5" ry="3" fill="#cfd2d0" stroke="#8f9693" stroke-width="0.8"/>
+<rect x="530" y="266" width="16" height="12" rx="3" fill="#e6dcc6" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="552" y="266" width="16" height="12" rx="3" fill="#e6dcc6" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="541" y="254" width="16" height="12" rx="3" fill="#e6dcc6" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="590" y="266" width="18" height="12" rx="3" fill="#e6dcc6" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="612" y="266" width="16" height="12" rx="3" fill="#e6dcc6" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="512" y="357" width="128" height="3" fill="#b4694a"/>
+<path d="M668 352 H726 L716 362 H678 Z" fill="#e9e1cf" stroke="#1c1b19" stroke-width="1.1"/><path d="M697 352 V330 L714 348" fill="none" stroke="#1c1b19" stroke-width="1"/>
+<path d="M334 145 L334 356 M408 145 L408 356" stroke="#a8a498" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M346 155 L340 320" stroke="#b4472e" stroke-width="1.3" marker-end="url(#ma)"/>
+<path d="M366 163 L360 320" stroke="#b4472e" stroke-width="1.3" marker-end="url(#ma)"/>
+<path d="M386 155 L380 320" stroke="#b4472e" stroke-width="1.3" marker-end="url(#ma)"/>
+<path d="M402 163 L396 320" stroke="#b4472e" stroke-width="1.3" marker-end="url(#ma)"/>
+<path d="M352 160 L388 296" stroke="#5f5b53" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#mk)" opacity="0"/>
+<path d="M96 248 H332" stroke="#5f5b53" stroke-width="1" stroke-dasharray="2 3" marker-end="url(#mk)" opacity="0"/>
+<text x="98" y="52" font-size="11" fill="#1c1b19" text-anchor="start">Hall 1: two storeys, 6 rows of columns</text>
+<text x="98" y="65" font-size="10.5" fill="#5f5b53" text-anchor="start">columns on round stone bases</text>
+<path d="M150 68 L150 164" stroke="#a8a498" stroke-width="0.9" fill="none"/><circle cx="150" cy="164" r="2" fill="#5f5b53"/>
+<text x="236" y="100" font-size="11" fill="#1c1b19" text-anchor="start">Hall 2: one storey only</text>
+<path d="M278 104 L278 226" stroke="#a8a498" stroke-width="0.9" fill="none"/><circle cx="278" cy="226" r="2" fill="#5f5b53"/>
+<text x="332" y="52" font-size="11" fill="#b4472e" text-anchor="start" font-weight="600">Open court: the one place</text>
+<text x="332" y="65" font-size="11" fill="#b4472e" text-anchor="start" font-weight="600">the house meets the sky</text>
+<text x="512" y="52" font-size="11" fill="#1c1b19" text-anchor="start">Hall 4: wide loft used as storeroom</text>
+<path d="M580 56 L580 190" stroke="#a8a498" stroke-width="0.9" fill="none"/><circle cx="580" cy="190" r="2" fill="#5f5b53"/>
+<text x="512" y="100" font-size="10.5" fill="#5f5b53" text-anchor="start">Thick yin-yang roof tiles:</text>
+<text x="512" y="113" font-size="10.5" fill="#5f5b53" text-anchor="start">cool in summer, warm in winter</text>
+<path d="M548 118 L548 220" stroke="#a8a498" stroke-width="0.9" fill="none"/><circle cx="548" cy="220" r="2" fill="#5f5b53"/>
+<text x="164" y="378" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="600">Hall 1</text>
+<text x="278" y="378" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="600">Hall 2</text>
+<text x="460" y="378" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="600">Hall 3</text>
+<text x="576" y="378" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="600">Hall 4</text>
+<text x="370" y="378" font-size="11" fill="#b4472e" text-anchor="middle" font-weight="600">Open court</text>
+<text x="14" y="404" font-size="11" fill="#1c1b19" text-anchor="start">Nguyen Thai Hoc Street</text>
+<text x="738" y="404" font-size="11" fill="#1c1b19" text-anchor="end">Wharf, Hoai River</text>
+<text x="14" y="418" font-size="10.5" fill="#5f5b53" text-anchor="start">Front opens to the shop</text>
+<text x="738" y="418" font-size="10.5" fill="#5f5b53" text-anchor="end">Back sends goods to boats</text>
+<text x="14" y="444" font-size="10.5" fill="#5f5b53" text-anchor="start">Main door, two door eyes  |  Square hatch, side about 1 m</text>
+<text x="14" y="458" font-size="10.5" fill="#5f5b53" text-anchor="start">No outer windows: light and air come in through the open court</text>
+<text x="417" y="156" font-size="10.5" fill="#b4472e" text-anchor="start">rain falls</text>
+<line x1="14" y1="460" x2="746" y2="460" stroke="#a8a498" stroke-width="0.8"/>
+<text x="14" y="478" font-size="12.5" fill="#1c1b19" text-anchor="start" font-weight="600">Floodwater beside a 1.7 m person (one common scale)</text>
+<rect x="14" y="740" width="732" height="14" fill="url(#hat)"/><line x1="14" y1="740" x2="746" y2="740" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="268" y="570" width="26" height="170" fill="url(#brick)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="60" y="620" width="260" height="60" fill="#9fb4c4" opacity=".45"/>
+<rect x="60" y="680" width="260" height="60" fill="#9fb4c4" opacity=".7"/>
+<line x1="60" y1="680" x2="330" y2="680" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="5 3"/>
+<line x1="60" y1="620" x2="330" y2="620" stroke="#b4472e" stroke-width="1.6"/>
+<text x="336" y="684" font-size="11.5" fill="#5f5b53" text-anchor="start">Low flood: 1 m</text>
+<text x="336" y="624" font-size="11.5" fill="#b4472e" text-anchor="start" font-weight="600">High flood: 2 m</text>
+<path d="M44 740 V680 M39 740 H49 M39 680 H49" stroke="#1c1b19" stroke-width="1.4" fill="none"/>
+<text x="34" y="714" font-size="11" fill="#1c1b19" text-anchor="end">1 m</text>
+<g stroke="#1c1b19" stroke-width="2.2" fill="none" stroke-linecap="round"><circle cx="130" cy="647" r="9" fill="#fff"/><path d="M130 656 V688 M130 668 L116 694 M130 668 L144 694 M130 688 L119 740 M130 688 L141 740"/></g>
+<path d="M164 740 V638 M159 638 H169" stroke="#a8a498" stroke-width="1" fill="none"/>
+<text x="174" y="642" font-size="10.5" fill="#5f5b53" text-anchor="start">Person, 1.7 m</text>
+<text x="336" y="504" font-size="11.5" fill="#1c1b19" text-anchor="start">Flood season runs from September to December.</text>
+<text x="336" y="521" font-size="11.5" fill="#1c1b19" text-anchor="start">Water inside the house rose one to two metres.</text>
+<text x="336" y="538" font-size="11.5" fill="#1c1b19" text-anchor="start">In 1964 the water reached the ground-floor ceiling.</text>
+<text x="336" y="555" font-size="11.5" fill="#1c1b19" text-anchor="start">Flood marks are still visible on the walls.</text>
+<text x="336" y="578" font-size="11.5" fill="#b4472e" text-anchor="start" font-weight="600">Rain comes from above, floodwater from the river side.</text>
+<text x="14" y="742" font-size="11.5" fill="#1c1b19" text-anchor="start"></text>
+<text x="14" y="806" font-size="10.5" fill="#5f5b53" text-anchor="start">Illustrative drawing, not an actual drawing of the building. Length of about 30 m, four halls, storeys, open court and lofts follow the</text>
+<text x="14" y="820" font-size="10.5" fill="#5f5b53" text-anchor="start">description by Nguyen Phuoc Tuong (2007); spacing and heights are assumed. Only the 1 to 2 m flood levels and the 1.7 m person share a scale.</text>
+</svg>

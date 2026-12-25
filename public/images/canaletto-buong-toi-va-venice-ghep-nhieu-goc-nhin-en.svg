@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Two stations to catch a whole row of buildings (imagine a 140 m row of facades)</text>
+<text x="24" y="52" font-size="11" fill="#5f5b53" letter-spacing="1">PLAN, scale 3 px = 1 m</text>
+<rect x="40" y="82" width="420" height="14" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="40" y1="82" x2="40" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="100" y1="82" x2="100" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="160" y1="82" x2="160" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="220" y1="82" x2="220" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="280" y1="82" x2="280" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="340" y1="82" x2="340" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="400" y1="82" x2="400" y2="96" stroke="#ffffff" stroke-width="1"/>
+<line x1="460" y1="82" x2="460" y2="96" stroke="#ffffff" stroke-width="1"/>
+<text x="40" y="74" fill="#1c1b19" font-weight="600">row of facades, 140 m</text>
+<rect x="40" y="96" width="420" height="40" fill="#eef1f2"/>
+<text x="454" y="120" text-anchor="end" font-size="11" fill="#5f5b53">canal</text>
+<polygon points="40,96 460,96 250,459.73066958946424" fill="none" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="250" cy="459.73066958946424" r="4" fill="#ffffff" stroke="#5f5b53" stroke-width="1.5"/>
+<text x="262" y="457.73066958946424" fill="#5f5b53">a single station:</text><text x="262" y="473.73066958946424" fill="#5f5b53">must stand back 121 m</text>
+<polygon points="161.2435565298214,306 40,96 282.4871130596428,96" fill="#1c1b19" fill-opacity="0.07" stroke="#1c1b19" stroke-width="1.2"/>
+<polygon points="338.75644347017857,306 217.5128869403572,96 460,96" fill="#1c1b19" fill-opacity="0.07" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="217.5128869403572" y="82" width="64.97422611928562" height="14" fill="#b4472e" fill-opacity="0.85"/>
+<text x="250" y="74" text-anchor="middle" font-size="11" fill="#b4472e" font-weight="600">22 m overlap</text>
+<circle cx="161.2435565298214" cy="306" r="4.5" fill="#1c1b19"/>
+<text x="161.2435565298214" y="328" text-anchor="middle" font-weight="600" fill="#1c1b19">station A</text>
+<circle cx="338.75644347017857" cy="306" r="4.5" fill="#1c1b19"/>
+<text x="338.75644347017857" y="328" text-anchor="middle" font-weight="600" fill="#1c1b19">station B</text>
+<g transform="translate(66.2435565298214,306)"><circle cx="0" cy="-4.5" r="1.3" fill="#1c1b19"/><rect x="-1.2" y="-3" width="2.4" height="3" fill="#1c1b19"/></g>
+<text x="75.2435565298214" y="309" font-size="10.5" fill="#5f5b53">person 1.7 m</text>
+<text x="40" y="502" font-size="11" fill="#5f5b53">each station 70 m back, 60° view: covers 81 m of width</text>
+<line x1="40" y1="534" x2="100" y2="534" stroke="#1c1b19" stroke-width="2"/><line x1="40" y1="529" x2="40" y2="539" stroke="#1c1b19"/><line x1="100" y1="529" x2="100" y2="539" stroke="#1c1b19"/>
+<text x="108" y="538" fill="#5f5b53">20 m</text>
+<text x="490" y="52" font-size="11" fill="#5f5b53" letter-spacing="1">COMPOSITE PICTURE</text>
+<text x="490" y="68" font-size="10.5" fill="#5f5b53">(frames joined at the seam, own scale)</text>
+<rect x="490" y="223.14285714285717" width="65.14285714285714" height="66.85714285714285" fill="#e6e3da" stroke="#1c1b19" stroke-width="1"/>
+<rect x="496.85714285714283" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="496.85714285714283" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="508.85714285714283" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="508.85714285714283" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="520.8571428571429" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="520.8571428571429" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="532.8571428571429" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="532.8571428571429" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="544.8571428571429" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="544.8571428571429" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="555.1428571428571" y="205.31428571428572" width="20.57142857142857" height="84.68571428571428" fill="#e6e3da" stroke="#1c1b19" stroke-width="1"/>
+<rect x="562" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="562" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="575.7142857142857" y="200.85714285714286" width="61.71428571428571" height="89.14285714285714" fill="#e6e3da" stroke="#1c1b19" stroke-width="1"/>
+<rect x="582.5714285714286" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="582.5714285714286" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="582.5714285714286" y="209.22857142857143" width="2.6" height="5" fill="#a8a498"/>
+<rect x="594.5714285714286" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="594.5714285714286" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="594.5714285714286" y="209.22857142857143" width="2.6" height="5" fill="#a8a498"/>
+<rect x="606.5714285714286" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="606.5714285714286" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="606.5714285714286" y="209.22857142857143" width="2.6" height="5" fill="#a8a498"/>
+<rect x="618.5714285714286" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="618.5714285714286" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="618.5714285714286" y="209.22857142857143" width="2.6" height="5" fill="#a8a498"/>
+<rect x="630.5714285714286" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="630.5714285714286" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="630.5714285714286" y="209.22857142857143" width="2.6" height="5" fill="#a8a498"/>
+<rect x="637.4285714285714" y="214.22857142857143" width="30.857142857142854" height="75.77142857142857" fill="#e6e3da" stroke="#1c1b19" stroke-width="1"/>
+<rect x="644.2857142857142" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="644.2857142857142" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="656.2857142857142" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="656.2857142857142" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="668.2857142857142" y="227.6" width="61.71428571428571" height="62.400000000000006" fill="#e6e3da" stroke="#1c1b19" stroke-width="1"/>
+<rect x="675.1428571428571" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="675.1428571428571" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="687.1428571428571" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="687.1428571428571" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="699.1428571428571" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="699.1428571428571" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="711.1428571428571" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="711.1428571428571" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<rect x="723.1428571428571" y="262.7142857142857" width="2.6" height="5" fill="#a8a498"/>
+<rect x="723.1428571428571" y="235.97142857142856" width="2.6" height="5" fill="#a8a498"/>
+<path d="M 587.7142857142857 200.85714285714286 A 18.857142857142858 22.62857142857143 0 0 1 625.4285714285714 200.85714285714286" fill="none" stroke="#5f5b53" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M 587.7142857142857 200.85714285714286 A 18.857142857142858 37.714285714285715 0 0 1 625.4285714285714 200.85714285714286" fill="#b4472e" fill-opacity="0.15" stroke="#b4472e" stroke-width="2"/>
+<line x1="486" y1="290" x2="734" y2="290" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="490" y="155" width="138.56406460551017" height="141" fill="none" stroke="#1c1b19" stroke-width="1.2" stroke-dasharray="6 3"/>
+<rect x="591.4359353944898" y="159" width="138.56406460551017" height="141" fill="none" stroke="#1c1b19" stroke-width="1.2" stroke-dasharray="6 3"/>
+<text x="494" y="312" font-size="11" fill="#1c1b19">frame A</text>
+<text x="726" y="312" text-anchor="end" font-size="11" fill="#1c1b19">frame B</text>
+<line x1="610" y1="147" x2="610" y2="298" stroke="#b4472e" stroke-width="1.5"/>
+<text x="610" y="328" text-anchor="middle" font-size="11" fill="#b4472e" font-weight="600">seam</text>
+<line x1="616" y1="183.8857142857143" x2="660" y2="120" stroke="#a8a498" stroke-width="0.8"/>
+<text x="730" y="124" text-anchor="end" font-size="11" fill="#5f5b53">real dome</text>
+<line x1="606.5714285714286" y1="163.14285714285714" x2="660" y2="94" stroke="#b4472e" stroke-width="0.8"/>
+<text x="730" y="90" text-anchor="end" font-size="11" fill="#b4472e" font-weight="600">painted dome, raised</text>
+<text x="490" y="380" font-size="12" fill="#1c1b19">Each frame is correct in perspective</text>
+<text x="490" y="397" font-size="12" fill="#1c1b19">from its own station; the picture has</text>
+<text x="490" y="414" font-size="12" fill="#1c1b19">no single station like that.</text>
+</svg>

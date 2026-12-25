@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="690" fill="#ffffff"/>
+<defs><pattern id="con" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#d9d5c8"/><circle cx="1.5" cy="1.5" r="0.6" fill="#a8a498"/><circle cx="4.5" cy="4.5" r="0.6" fill="#a8a498"/></pattern><linearGradient id="dmp" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c9bfa6" stop-opacity="0.85"/><stop offset="1" stop-color="#c9bfa6" stop-opacity="0"/></linearGradient></defs>
+<text x="24" y="30" font-size="16" fill="#1c1b19" font-weight="600">Bốn dáng vết nứt trên một mảng tường</text>
+<line x1="20" y1="392.0" x2="570" y2="392.0" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="76.0" y="84.8" width="480.0" height="307.2" fill="#f4f1e8" stroke="#5f5b53" stroke-width="1"/>
+<rect x="95.2" y="332.5" width="460.8" height="59.5" fill="url(#dmp)"/>
+<rect x="76.0" y="84.8" width="19.2" height="307.2" fill="url(#con)" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="95.2" y="84.8" width="460.8" height="19.2" fill="url(#con)" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="200.8" y="190.4" width="86.4" height="201.6" fill="#e6dfcd" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="207.8" y="198.4" width="72.4" height="81.6" fill="none" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="207.8" y="281.6" width="72.4" height="100.8" fill="none" stroke="#a8a498" stroke-width="0.8"/>
+<circle cx="277.2" cy="296.0" r="2.6" fill="#5f5b53"/>
+<rect x="181.6" y="176.0" width="124.8" height="14.4" fill="none" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 2"/>
+<rect x="373.6" y="190.4" width="115.2" height="115.2" fill="#e3ecee" stroke="#1c1b19" stroke-width="1.6"/>
+<line x1="431.2" y1="190.4" x2="431.2" y2="305.6" stroke="#5f5b53" stroke-width="1"/>
+<line x1="370.6" y1="307.6" x2="491.8" y2="307.6" stroke="#1c1b19" stroke-width="2.4"/>
+<polyline points="112.7,285.6 119.6,285.1 126.4,287.1 133.3,286.3" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="112.7,285.6 112.8,277.2 115.1,269.0 115.8,260.6" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="115.8,260.6 123.3,259.0 130.1,255.6 136.7,251.9" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="115.8,260.6 117.2,250.8 113.7,241.1 114.7,231.3" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="114.7,231.3 121.0,232.8 127.6,231.2 133.8,232.9" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="114.7,231.3 111.6,222.4 112.3,212.8 110.2,203.8" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="110.2,203.8 119.7,202.3 129.4,201.7 138.7,198.7" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="110.2,203.8 110.8,195.4 110.4,187.0 110.0,178.7" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="110.0,178.7 119.4,178.7 128.8,180.2 138.2,179.1" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="133.3,286.3 143.9,286.4 154.5,287.2 165.1,286.8" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="136.7,251.9 145.7,254.5 154.5,257.8 163.9,258.1" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="136.7,251.9 135.0,245.7 134.4,239.3 133.8,232.9" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="133.8,232.9 141.7,231.6 149.3,233.6 157.1,234.2" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="138.2,179.1 144.4,177.1 150.9,176.8 157.4,177.0" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="165.1,286.8 171.9,286.9 178.0,282.8 184.9,283.1" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="165.1,286.8 164.9,277.2 165.7,267.6 163.9,258.1" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="163.9,258.1 170.4,260.3 177.4,259.1 184.0,260.7" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="163.9,258.1 161.1,250.3 160.7,241.8 157.1,234.2" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="157.1,234.2 164.4,232.6 171.8,232.3 179.3,233.1" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="158.6,200.2 158.6,192.4 157.0,184.8 157.4,177.0" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="184.9,283.1 184.1,275.6 184.5,268.2 184.0,260.7" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="184.0,260.7 183.1,251.4 180.9,242.3 179.3,233.1" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="179.3,233.1 181.9,223.8 181.7,213.8 185.3,204.7" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polyline points="185.3,204.7 185.1,195.3 184.2,186.0 181.7,176.9" fill="none" stroke="#5f5b53" stroke-width="0.6" stroke-linejoin="round"/>
+<polygon points="287.5,190.7 295.9,184.3 302.2,175.7 309.8,168.3 316.4,160.1 325.6,154.4 331.3,145.3 338.9,137.9 347.8,131.9 345.7,129.8 337.0,136.0 329.6,143.5 324.0,152.8 315.1,158.7 308.6,167.2 301.3,174.7 295.2,183.5 286.9,190.1" fill="#b4472e"/>
+<polygon points="373.3,305.3 368.1,312.1 362.2,318.2 355.6,323.6 350.4,330.4 344.5,336.5 337.9,341.9 332.0,348.0 324.7,352.7 326.5,354.5 333.7,349.7 339.4,343.4 345.8,337.8 351.6,331.6 356.6,324.6 363.1,319.1 368.9,312.9 373.9,305.9" fill="#b4472e"/>
+<line x1="287.2" y1="190.4" x2="368.8" y2="190.4" stroke="#5f5b53" stroke-width="0.8" stroke-dasharray="3 2"/>
+<path d="M 327.5 190.4 A 40.3 40.3 0 0 0 315.7 161.9" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="331.5" y="184.4" font-size="11" fill="#5f5b53">≈ 45°</text>
+<polyline points="104.8,367.0 111.3,366.5 117.8,365.3 124.3,368.4 130.9,367.5 137.4,365.8 143.9,366.1 150.4,366.5 156.9,366.6 163.4,365.7 169.9,368.3 176.5,368.8 183.0,366.9 189.5,367.0 196.0,367.0" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<polyline points="296.8,367.0 304.3,365.5 311.9,365.6 319.4,366.5 327.0,366.2 334.5,368.2 342.1,365.8 349.6,365.3 357.1,368.7 364.7,367.1 372.2,365.8 379.8,367.2 387.3,365.3 394.9,367.1 402.4,367.0" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<circle cx="527.5" cy="374.9" r="0.9" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="217.6" cy="382.5" r="0.6" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="438.3" cy="380.0" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="247.2" cy="384.7" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="530.3" cy="375.1" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="458.3" cy="376.8" r="0.6" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="328.4" cy="382.7" r="0.5" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="116.9" cy="383.9" r="0.7" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="404.0" cy="373.5" r="0.8" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="509.6" cy="373.0" r="1.1" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="262.3" cy="384.8" r="0.6" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="189.8" cy="385.0" r="0.9" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="493.7" cy="375.3" r="0.8" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="386.9" cy="375.9" r="0.6" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="390.2" cy="374.2" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="428.9" cy="380.8" r="0.6" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="445.7" cy="383.1" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="524.6" cy="382.1" r="0.7" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="513.8" cy="377.0" r="0.6" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="159.7" cy="385.8" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="453.2" cy="385.9" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="528.3" cy="378.1" r="0.7" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="341.8" cy="386.1" r="0.5" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="524.2" cy="378.2" r="0.8" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="508.1" cy="381.5" r="1.0" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<circle cx="461.7" cy="384.9" r="0.7" fill="#ffffff" stroke="#a8a498" stroke-width="0.3"/>
+<polyline points="99.0,386.2 98.5,373.5 98.3,360.8 99.3,348.0 98.4,335.3 98.8,322.5 98.0,309.8 100.2,297.0 98.6,284.3 98.9,271.6 99.3,258.8 100.2,246.1 98.8,233.3 100.2,220.6 99.0,207.9 99.1,195.1 99.1,182.4 97.7,169.6 98.9,156.9 98.2,144.1 97.7,131.4 99.9,118.7 99.0,105.9" fill="none" stroke="#1c1b19" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="148.0" cy="125.1" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="148.0" y="129.1" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">A</text>
+<circle cx="342.9" cy="113.6" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="342.9" y="117.6" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">B</text>
+<circle cx="152.8" cy="342.1" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="152.8" y="346.1" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">C</text>
+<circle cx="311.2" cy="363.2" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="311.2" y="367.2" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">B</text>
+<circle cx="133.6" cy="300.8" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="133.6" y="304.8" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">D</text>
+<text x="246.0" y="98.4" font-size="10.5" fill="#5f5b53" text-anchor="middle">Dầm</text>
+<text x="85.6" y="78.8" font-size="10.5" fill="#5f5b53" text-anchor="middle">Cột</text>
+<text x="244.0" y="248.0" font-size="10.5" fill="#5f5b53" text-anchor="middle">Cửa đi</text>
+<text x="431.2" y="322.6" font-size="10.5" fill="#5f5b53" text-anchor="middle">Cửa sổ</text>
+<text x="469.6" y="382.4" font-size="10" fill="#5f5b53" text-anchor="middle">vệt ẩm, muối trắng</text>
+<g stroke="#1c1b19" stroke-width="1.4" fill="none" stroke-linecap="round"><circle cx="38.0" cy="238.4" r="9.6" fill="#ffffff"/><line x1="38.0" y1="248.0" x2="38.0" y2="313.3"/><line x1="38.0" y1="259.5" x2="29.0" y2="300.8"/><line x1="38.0" y1="259.5" x2="47.0" y2="300.8"/><line x1="38.0" y1="313.3" x2="31.0" y2="392.0"/><line x1="38.0" y1="313.3" x2="45.0" y2="392.0"/></g>
+<text x="38.0" y="222.8" font-size="10.5" fill="#5f5b53" text-anchor="middle">1,7 m</text>
+<line x1="76.0" y1="410.0" x2="172.0" y2="410.0" stroke="#1c1b19" stroke-width="1.6"/>
+<line x1="76.0" y1="406.0" x2="76.0" y2="414.0" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="124.0" y1="406.0" x2="124.0" y2="414.0" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="172.0" y1="406.0" x2="172.0" y2="414.0" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="180.0" y="414.0" font-size="11" fill="#5f5b53">1 m</text>
+<circle cx="591.0" cy="99.0" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="591.0" y="103.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">A</text>
+<text x="606.0" y="99.0" fill="#1c1b19" font-size="12">Nứt tóc, hình mạng nhện:</text>
+<text x="606.0" y="114.0" fill="#1c1b19" font-size="12">lớp trát co ngót khi khô</text>
+<circle cx="591.0" cy="163.0" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="591.0" y="167.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">B</text>
+<text x="606.0" y="163.0" fill="#1c1b19" font-size="12">Nứt chéo từ góc cửa:</text>
+<text x="606.0" y="178.0" fill="#1c1b19" font-size="12">lún lệch, hoặc lanh tô</text>
+<text x="606.0" y="193.0" fill="#1c1b19" font-size="12">chưa đủ sức</text>
+<circle cx="591.0" cy="242.0" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="591.0" y="246.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">C</text>
+<text x="606.0" y="242.0" fill="#1c1b19" font-size="12">Rạn ngang sát chân tường:</text>
+<text x="606.0" y="257.0" fill="#1c1b19" font-size="12">hơi ẩm từ nền đi lên</text>
+<circle cx="591.0" cy="306.0" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1"/>
+<text x="591.0" y="310.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1b19">D</text>
+<text x="606.0" y="306.0" fill="#1c1b19" font-size="12">Nứt đứng ở mối nối:</text>
+<text x="606.0" y="321.0" fill="#1c1b19" font-size="12">cột bê tông và tường</text>
+<text x="606.0" y="336.0" fill="#1c1b19" font-size="12">gạch dãn nở khác nhau</text>
+<text x="24" y="440.0" font-size="11" fill="#5f5b53">Tường mẫu 5,0 × 3,2 m, cửa đi cao 2,1 m, mọi hình cùng một tỉ lệ. Vị trí vết nứt chỉ để minh họa.</text>
+<line x1="24" y1="458" x2="736" y2="458" stroke="#a8a498" stroke-width="0.8"/>
+<text x="24" y="480" font-size="14" font-weight="600" fill="#1c1b19">Ba bậc bề rộng, vẽ phóng to gấp 10 lần</text>
+<text x="134" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Dưới 0,3 mm</text>
+<rect x="44" y="528" width="180" height="80" fill="#f4f1e8" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="132.5" y="528" width="3.0" height="80" fill="#1c1b19"/>
+<text x="148" y="572" font-size="11" fill="#5f5b53">0,3 mm</text>
+<text x="134" y="632" text-anchor="middle" font-size="12" fill="#1c1b19">Mảnh như sợi tóc.</text>
+<text x="134" y="648" text-anchor="middle" font-size="12" fill="#1c1b19">Để mắt, trét khi sơn lại.</text>
+<text x="366" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Từ 1 đến 5 mm</text>
+<rect x="276" y="528" width="180" height="80" fill="#f4f1e8" stroke="#a8a498" stroke-width="0.8"/>
+<polygon points="361.0,528 371.0,528 391.0,608 341.0,608" fill="#1c1b19"/>
+<text x="384" y="540" font-size="11" fill="#5f5b53">1 mm</text>
+<text x="400" y="602" font-size="11" fill="#5f5b53">5 mm</text>
+<text x="366" y="632" text-anchor="middle" font-size="12" fill="#1c1b19">Lấp được bằng tay thợ.</text>
+<text x="366" y="648" text-anchor="middle" font-size="12" fill="#1c1b19">Dán tem theo dõi trước.</text>
+<text x="598" y="510" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">Trên 5 mm</text>
+<rect x="508" y="528" width="180" height="80" fill="#f4f1e8" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="568.0" y="528" width="60" height="80" fill="#1c1b19"/>
+<text x="636" y="572" font-size="11" fill="#5f5b53">&gt; 5 mm</text>
+<text x="598" y="632" text-anchor="middle" font-size="12" fill="#1c1b19">Đừng tự trét.</text>
+<text x="598" y="648" text-anchor="middle" font-size="12" fill="#1c1b19">Gọi kỹ sư đến xem.</text>
+<text x="24" y="674" font-size="11" fill="#5f5b53">Bề rộng vẽ phóng 10 lần. Mốc theo BRE Digest 251 (bản sửa 1995), làm tròn cho dễ nhớ.</text>
+</svg>

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 720" font-family="'Segoe UI', system-ui, sans-serif">
+<rect width="760" height="720" fill="#fff"/>
+<text x="20" y="28" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">Mặt đứng minh họa: cột và lưới cáp (4,5 px = 1 m)</text>
+<text x="440" y="28" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">Chi tiết lưới nhìn từ trên xuống (100 px = 1 m)</text>
+<rect x="10" y="452" width="415" height="150" fill="#f2f0ea"/>
+<line x1="10" y1="462" x2="0" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="24" y1="462" x2="14" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="38" y1="462" x2="28" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="52" y1="462" x2="42" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="66" y1="462" x2="56" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="80" y1="462" x2="70" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="94" y1="462" x2="84" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="108" y1="462" x2="98" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="122" y1="462" x2="112" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="136" y1="462" x2="126" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="150" y1="462" x2="140" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="164" y1="462" x2="154" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="178" y1="462" x2="168" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="192" y1="462" x2="182" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="206" y1="462" x2="196" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="220" y1="462" x2="210" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="234" y1="462" x2="224" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="248" y1="462" x2="238" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="262" y1="462" x2="252" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="276" y1="462" x2="266" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="290" y1="462" x2="280" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="304" y1="462" x2="294" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="318" y1="462" x2="308" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="332" y1="462" x2="322" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="346" y1="462" x2="336" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="360" y1="462" x2="350" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="374" y1="462" x2="364" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="388" y1="462" x2="378" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="402" y1="462" x2="392" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="416" y1="462" x2="406" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="10" y1="452" x2="425" y2="452" stroke="#1c1b19" stroke-width="2"/>
+<rect x="385" y="452" width="36" height="135" fill="#d9d5c9" stroke="#1c1b19" stroke-width="1.4"/>
+<line x1="385" y1="466" x2="421" y2="454" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="385" y1="484" x2="421" y2="472" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="385" y1="502" x2="421" y2="490" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="385" y1="520" x2="421" y2="508" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="385" y1="538" x2="421" y2="526" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="385" y1="556" x2="421" y2="544" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="385" y1="574" x2="421" y2="562" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="22" y="452" width="34" height="94.5" fill="#d9d5c9" stroke="#1c1b19" stroke-width="1.4"/>
+<line x1="431" y1="452" x2="431" y2="587" stroke="#5f5b53" stroke-width="1"/><line x1="427" y1="452" x2="435" y2="452" stroke="#5f5b53"/><line x1="427" y1="587" x2="435" y2="587" stroke="#5f5b53"/>
+<line x1="115" y1="92" x2="44" y2="460" stroke="#5f5b53" stroke-width="2.2"/>
+<line x1="330" y1="222.5" x2="403" y2="460" stroke="#5f5b53" stroke-width="2.2"/>
+<path d="M115.0 96.0 L119.5 110.0 L124.1 123.5 L128.7 136.4 L133.4 148.8 L138.0 160.6 L142.8 171.9 L147.6 182.6 L152.4 192.7 L157.3 202.3 L162.2 211.4 L167.1 219.9 L172.1 227.9 L177.2 235.3 L182.3 242.1 L187.4 248.4 L192.6 254.2 L197.8 259.4 L203.1 264.0 L208.4 268.1 L213.8 271.6 L219.1 274.6 L224.6 277.0 L230.1 278.9 L235.6 280.3 L241.2 281.0 L246.8 281.3 L252.4 280.9 L258.1 280.1 L263.9 278.6 L269.7 276.7 L275.5 274.1 L281.4 271.0 L287.3 267.4 L293.3 263.2 L299.3 258.5 L305.4 253.2 L311.4 247.3 L317.6 240.9 L323.8 234.0 L330.0 226.5 L330.0 233.5 L323.8 241.0 L317.6 247.9 L311.4 254.3 L305.4 260.2 L299.3 265.5 L293.3 270.2 L287.3 274.4 L281.4 278.0 L275.5 281.1 L269.7 283.7 L263.9 285.6 L258.1 287.1 L252.4 287.9 L246.8 288.3 L241.2 288.0 L235.6 287.3 L230.1 285.9 L224.6 284.0 L219.1 281.6 L213.8 278.6 L208.4 275.1 L203.1 271.0 L197.8 266.4 L192.6 261.2 L187.4 255.4 L182.3 249.1 L177.2 242.3 L172.1 234.9 L167.1 226.9 L162.2 218.4 L157.3 209.3 L152.4 199.7 L147.6 189.6 L142.8 178.9 L138.0 167.6 L133.4 155.8 L128.7 143.4 L124.1 130.5 L119.5 117.0 L115.0 103.0 Z" fill="#e8f0f3" stroke="#1c1b19" stroke-width="1"/>
+<line x1="119.5" y1="110.0" x2="119.5" y2="117.0" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="124.1" y1="123.5" x2="124.1" y2="130.5" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="128.7" y1="136.4" x2="128.7" y2="143.4" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="133.4" y1="148.8" x2="133.4" y2="155.8" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="138.0" y1="160.6" x2="138.0" y2="167.6" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="142.8" y1="171.9" x2="142.8" y2="178.9" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="147.6" y1="182.6" x2="147.6" y2="189.6" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="152.4" y1="192.7" x2="152.4" y2="199.7" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="157.3" y1="202.3" x2="157.3" y2="209.3" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="162.2" y1="211.4" x2="162.2" y2="218.4" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="167.1" y1="219.9" x2="167.1" y2="226.9" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="172.1" y1="227.9" x2="172.1" y2="234.9" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="177.2" y1="235.3" x2="177.2" y2="242.3" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="182.3" y1="242.1" x2="182.3" y2="249.1" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="187.4" y1="248.4" x2="187.4" y2="255.4" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="192.6" y1="254.2" x2="192.6" y2="261.2" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="197.8" y1="259.4" x2="197.8" y2="266.4" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="203.1" y1="264.0" x2="203.1" y2="271.0" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="208.4" y1="268.1" x2="208.4" y2="275.1" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="213.8" y1="271.6" x2="213.8" y2="278.6" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="219.1" y1="274.6" x2="219.1" y2="281.6" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="224.6" y1="277.0" x2="224.6" y2="284.0" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="230.1" y1="278.9" x2="230.1" y2="285.9" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="235.6" y1="280.3" x2="235.6" y2="287.3" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="241.2" y1="281.0" x2="241.2" y2="288.0" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="246.8" y1="281.3" x2="246.8" y2="288.3" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="252.4" y1="280.9" x2="252.4" y2="287.9" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="258.1" y1="280.1" x2="258.1" y2="287.1" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="263.9" y1="278.6" x2="263.9" y2="285.6" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="269.7" y1="276.7" x2="269.7" y2="283.7" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="275.5" y1="274.1" x2="275.5" y2="281.1" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="281.4" y1="271.0" x2="281.4" y2="278.0" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="287.3" y1="267.4" x2="287.3" y2="274.4" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="293.3" y1="263.2" x2="293.3" y2="270.2" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="299.3" y1="258.5" x2="299.3" y2="265.5" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="305.4" y1="253.2" x2="305.4" y2="260.2" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="311.4" y1="247.3" x2="311.4" y2="254.3" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="317.6" y1="240.9" x2="317.6" y2="247.9" stroke="#a8a498" stroke-width="0.6"/>
+<line x1="323.8" y1="234.0" x2="323.8" y2="241.0" stroke="#a8a498" stroke-width="0.6"/>
+<path d="M115.0 103.0 L119.5 117.0 L124.1 130.5 L128.7 143.4 L133.4 155.8 L138.0 167.6 L142.8 178.9 L147.6 189.6 L152.4 199.7 L157.3 209.3 L162.2 218.4 L167.1 226.9 L172.1 234.9 L177.2 242.3 L182.3 249.1 L187.4 255.4 L192.6 261.2 L197.8 266.4 L203.1 271.0 L208.4 275.1 L213.8 278.6 L219.1 281.6 L224.6 284.0 L230.1 285.9 L235.6 287.3 L241.2 288.0 L246.8 288.3 L252.4 287.9 L258.1 287.1 L263.9 285.6 L269.7 283.7 L275.5 281.1 L281.4 278.0 L287.3 274.4 L293.3 270.2 L299.3 265.5 L305.4 260.2 L311.4 254.3 L317.6 247.9 L323.8 241.0 L330.0 233.5 " fill="none" stroke="#b4472e" stroke-width="2.4"/>
+<path d="M119.0 109.0 L123.5 123.0 L128.1 136.5 L132.7 149.4 L137.4 161.8 L142.0 173.6 L146.8 184.9 L151.6 195.6 L156.4 205.7 L161.3 215.3 L166.2 224.4 L171.1 232.9 L176.1 240.9 L181.2 248.3 L186.3 255.1 L191.4 261.4 L196.6 267.2 L201.8 272.4 L207.1 277.0 L212.4 281.1 L217.8 284.6 L223.1 287.6 L228.6 290.0 L234.1 291.9 L239.6 293.3 L245.2 294.0 L250.8 294.3 L256.4 293.9 L262.1 293.1 L267.9 291.6 L273.7 289.7 L279.5 287.1 L285.4 284.0 L291.3 280.4 L297.3 276.2 L303.3 271.5 L309.4 266.2 L315.4 260.3 L321.6 253.9 L327.8 247.0 L334.0 239.5 " fill="none" stroke="#b4472e" stroke-width="1" opacity="0.6"/>
+<polygon points="110,452 112,92 118,92 120,452" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="115" cy="92" r="4" fill="#fff" stroke="#1c1b19" stroke-width="1.4"/>
+<polygon points="325,452 327,222.5 333,222.5 335,452" fill="#a8a498" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="330" cy="222.5" r="4" fill="#fff" stroke="#1c1b19" stroke-width="1.4"/>
+<line x1="93" y1="92" x2="93" y2="452" stroke="#5f5b53" stroke-width="1"/><line x1="89" y1="92" x2="97" y2="92" stroke="#5f5b53"/><line x1="89" y1="452" x2="97" y2="452" stroke="#5f5b53"/>
+<line x1="352" y1="222.5" x2="352" y2="452" stroke="#5f5b53" stroke-width="1"/><line x1="348" y1="222.5" x2="356" y2="222.5" stroke="#5f5b53"/><line x1="348" y1="452" x2="356" y2="452" stroke="#5f5b53"/>
+<circle cx="145" cy="445.55" r="1.9" fill="#1c1b19"/><line x1="145" y1="446.85" x2="145" y2="449.5" stroke="#1c1b19" stroke-width="1.2"/><line x1="145" y1="449.5" x2="143.4" y2="452" stroke="#1c1b19"/><line x1="145" y1="449.5" x2="146.6" y2="452" stroke="#1c1b19"/>
+<line x1="145" y1="442.35" x2="167" y2="392" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="171" y="396" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="normal">Người cao 1,7 m</text>
+<text x="125" y="86" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="normal">Cột thép cao 80 m</text>
+<text transform="translate(89 272) " font-size="0"></text>
+<text x="330" y="210.5" font-size="11" fill="#1c1b19" text-anchor="middle" font-weight="normal">Cột thép cao 51 m</text>
+<line x1="213.75" y1="281.625" x2="223.75" y2="331.625" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="223.75" y="345.625" font-size="11" fill="#b4472e" text-anchor="middle" font-weight="600">Lưới cáp thép, tấm acrylic phủ trên</text>
+<text x="382" y="372" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="normal">Cáp neo</text>
+<line x1="380" y1="368" x2="369" y2="362" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="379" y="603" font-size="11" fill="#1c1b19" text-anchor="end" font-weight="normal">Khối bê tông neo</text>
+<text x="379" y="617" font-size="11" fill="#5f5b53" text-anchor="end" font-weight="normal">nặng tới 4.000 tấn</text>
+<text x="377" y="523.5" font-size="11" fill="#5f5b53" text-anchor="end" font-weight="normal">chôn sâu tới 30 m</text>
+<text x="62" y="468" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="normal">Mặt đất</text>
+<line x1="20" y1="647" x2="65" y2="647" stroke="#1c1b19" stroke-width="2"/><line x1="20" y1="642" x2="20" y2="652" stroke="#1c1b19"/><line x1="65" y1="642" x2="65" y2="652" stroke="#1c1b19"/>
+<text x="20" y="665" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="normal">0</text>
+<text x="65" y="665" font-size="11" fill="#1c1b19" text-anchor="middle" font-weight="normal">10 m</text>
+<rect x="450" y="115" width="290" height="290" fill="#e8f0f3" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="445" y1="96" x2="445" y2="414" stroke="#b4472e" stroke-width="2.2"/><line x1="431" y1="110" x2="749" y2="110" stroke="#b4472e" stroke-width="2.2"/>
+<line x1="520" y1="96" x2="520" y2="414" stroke="#b4472e" stroke-width="2.2"/><line x1="431" y1="185" x2="749" y2="185" stroke="#b4472e" stroke-width="2.2"/>
+<line x1="595" y1="96" x2="595" y2="414" stroke="#b4472e" stroke-width="2.2"/><line x1="431" y1="260" x2="749" y2="260" stroke="#b4472e" stroke-width="2.2"/>
+<line x1="670" y1="96" x2="670" y2="414" stroke="#b4472e" stroke-width="2.2"/><line x1="431" y1="335" x2="749" y2="335" stroke="#b4472e" stroke-width="2.2"/>
+<line x1="745" y1="96" x2="745" y2="414" stroke="#b4472e" stroke-width="2.2"/><line x1="431" y1="410" x2="749" y2="410" stroke="#b4472e" stroke-width="2.2"/>
+<circle cx="445" cy="110" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="445" cy="185" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="445" cy="260" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="445" cy="335" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="445" cy="410" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="520" cy="110" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="520" cy="185" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="520" cy="260" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="520" cy="335" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="520" cy="410" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="595" cy="110" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="595" cy="185" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="595" cy="260" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="595" cy="335" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="595" cy="410" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="670" cy="110" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="670" cy="185" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="670" cy="260" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="670" cy="335" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="670" cy="410" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="745" cy="110" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="745" cy="185" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="745" cy="260" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="745" cy="335" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="745" cy="410" r="3.2" fill="#fff" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="520" y1="82" x2="595" y2="82" stroke="#1c1b19" stroke-width="1.2"/><line x1="520" y1="77" x2="520" y2="87" stroke="#1c1b19"/><line x1="595" y1="77" x2="595" y2="87" stroke="#1c1b19"/>
+<text x="557.5" y="74" font-size="11" fill="#b4472e" text-anchor="middle" font-weight="600">Mắt lưới 75 cm</text>
+<line x1="450" y1="430" x2="740" y2="430" stroke="#1c1b19" stroke-width="1.2"/><line x1="450" y1="425" x2="450" y2="435" stroke="#1c1b19"/><line x1="740" y1="425" x2="740" y2="435" stroke="#1c1b19"/>
+<text x="595" y="447" font-size="11" fill="#1c1b19" text-anchor="middle" font-weight="normal">Tấm acrylic khoảng 2,9 × 2,9 m</text>
+<text x="595" y="462" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="normal">Dày 4 mm (ở tỉ lệ này chỉ 0,4 px)</text>
+<line x1="672" y1="107" x2="702" y2="82" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="745" y="76" font-size="11" fill="#1c1b19" text-anchor="end" font-weight="normal">Nút kẹp cáp</text>
+<line x1="445" y1="500" x2="545" y2="500" stroke="#1c1b19" stroke-width="2"/><line x1="445" y1="495" x2="445" y2="505" stroke="#1c1b19"/><line x1="545" y1="495" x2="545" y2="505" stroke="#1c1b19"/>
+<text x="445" y="518" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="normal">0</text>
+<text x="545" y="518" font-size="11" fill="#1c1b19" text-anchor="middle" font-weight="normal">1 m</text>
+<line x1="20" y1="684" x2="740" y2="684" stroke="#a8a498" stroke-width="0.8"/>
+<text x="20" y="701" font-size="11.5" fill="#1c1b19" text-anchor="start" font-weight="600">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+<text x="20" y="716" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="normal">Khoảng cách giữa các cột, độ võng của lưới và đường kính cột vẽ tượng trưng. Số đo: ingenieur.de, Olympiapark München, TensiNet.</text>
+</svg>

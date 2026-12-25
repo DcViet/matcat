@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" width="760" height="800" font-family="'Segoe UI', sans-serif" role="img" aria-label="Hai mặt bằng một tầng làm việc cùng cỡ 67 m nhân 45,5 m, và mặt cắt tòa Lloyd's cao 88 m">
+<defs><pattern id="ha" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1.5"/></pattern>
+<pattern id="gl" width="5" height="5" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="5" stroke="#cfd8dc" stroke-width="1"/></pattern>
+<linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#e6e4de"/><stop offset="0.5" stop-color="#fbfaf7"/><stop offset="1" stop-color="#c9c6bd"/></linearGradient></defs>
+<rect width="760" height="800" fill="#fff"/>
+<text x="184.70000000000002" y="34" font-size="14" fill="#1c1b19" font-weight="600" text-anchor="middle">Văn phòng thường: lõi kỹ thuật nằm giữa sàn</text>
+<rect x="44" y="96" width="281.40000000000003" height="191.1" fill="#faf9f6" stroke="#1c1b19" stroke-width="2"/>
+<rect x="151.10000000000002" y="145.35" width="67.2" height="92.4" fill="url(#ha)" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="184.70000000000002" y1="145.35" x2="184.70000000000002" y2="237.75" stroke="#1c1b19" stroke-width="1"/>
+<line x1="151.10000000000002" y1="191.55" x2="218.3" y2="191.55" stroke="#1c1b19" stroke-width="1"/>
+<text x="184.70000000000002" y="307.1" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="middle">lõi: thang, ống, WC</text>
+<line x1="184.70000000000002" y1="295.1" x2="184.70000000000002" y2="237.75" stroke="#a8a498" stroke-width="1"/>
+<text x="58" y="114" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">sàn dùng được</text>
+<text x="58" y="130" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">chỉ còn một vành quanh lõi</text>
+<text x="562.7" y="34" font-size="14" fill="#1c1b19" font-weight="600" text-anchor="middle">Lloyd's: lõi kỹ thuật dọn ra ngoài thành tháp</text>
+<rect x="457.108" y="62.4" width="33.6" height="33.6" fill="#b4472e" stroke="#b4472e" stroke-width="1"/>
+<rect x="614.6920000000001" y="62.4" width="33.6" height="33.6" fill="#b4472e" stroke="#b4472e" stroke-width="1"/>
+<rect x="457.108" y="287.1" width="33.6" height="33.6" fill="#b4472e" stroke="#b4472e" stroke-width="1"/>
+<rect x="614.6920000000001" y="287.1" width="33.6" height="33.6" fill="#b4472e" stroke="#b4472e" stroke-width="1"/>
+<rect x="378.4" y="174.75" width="33.6" height="33.6" fill="#b4472e" stroke="#b4472e" stroke-width="1"/>
+<rect x="693.4000000000001" y="174.75" width="33.6" height="33.6" fill="#b4472e" stroke="#b4472e" stroke-width="1"/>
+<rect x="412" y="96" width="281.40000000000003" height="191.1" fill="#fff" stroke="#1c1b19" stroke-width="2"/>
+<rect x="489.70000000000005" y="147.45" width="126" height="88.2" fill="url(#gl)" stroke="#1c1b19" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="552.7" y="195.55" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="middle">thông tầng</text>
+<text x="446" y="120" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">sàn làm việc</text>
+<text x="446" y="136" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">trống hai phía</text>
+<text x="500.708" y="83.2" font-size="12" fill="#b4472e" font-weight="600" text-anchor="start">tháp phục vụ</text>
+<line x1="496.708" y1="334.70000000000005" x2="496.708" y2="334.70000000000005" stroke="#a8a498" stroke-width="1"/>
+<line x1="472" y1="350.70000000000005" x2="517.36" y2="350.70000000000005" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="472" y1="346.70000000000005" x2="472" y2="354.70000000000005" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="517.36" y1="346.70000000000005" x2="517.36" y2="354.70000000000005" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="494.68" y="366.70000000000005" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="middle">10,8 m</text>
+<line x1="557.36" y1="350.70000000000005" x2="632.96" y2="350.70000000000005" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="557.36" y1="346.70000000000005" x2="557.36" y2="354.70000000000005" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="632.96" y1="346.70000000000005" x2="632.96" y2="354.70000000000005" stroke="#1c1b19" stroke-width="1.2"/>
+<text x="595.16" y="366.70000000000005" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="middle">18 m</text>
+<text x="462" y="354.70000000000005" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="end">lưới cột</text>
+<line x1="44" y1="333.1" x2="128" y2="333.1" stroke="#1c1b19" stroke-width="2"/>
+<line x1="44" y1="329.1" x2="44" y2="337.1" stroke="#1c1b19" stroke-width="2"/>
+<line x1="128" y1="329.1" x2="128" y2="337.1" stroke="#1c1b19" stroke-width="2"/>
+<text x="136" y="337.1" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="start">20 m</text>
+<text x="380" y="384" font-size="14" fill="#1c1b19" font-weight="600" text-anchor="middle">Mặt cắt dọc qua tòa nhà</text>
+<line x1="60" y1="690" x2="700" y2="690" stroke="#1c1b19" stroke-width="2"/>
+<rect x="235" y="426" width="201" height="264" fill="#fff" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="235" y1="671.1428571428571" x2="290.5" y2="671.1428571428571" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="671.1428571428571" x2="436" y2="671.1428571428571" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="652.2857142857143" x2="290.5" y2="652.2857142857143" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="652.2857142857143" x2="436" y2="652.2857142857143" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="633.4285714285714" x2="290.5" y2="633.4285714285714" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="633.4285714285714" x2="436" y2="633.4285714285714" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="614.5714285714286" x2="290.5" y2="614.5714285714286" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="614.5714285714286" x2="436" y2="614.5714285714286" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="595.7142857142858" x2="290.5" y2="595.7142857142858" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="595.7142857142858" x2="436" y2="595.7142857142858" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="576.8571428571429" x2="290.5" y2="576.8571428571429" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="576.8571428571429" x2="436" y2="576.8571428571429" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="558" x2="290.5" y2="558" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="558" x2="436" y2="558" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="539.1428571428571" x2="290.5" y2="539.1428571428571" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="539.1428571428571" x2="436" y2="539.1428571428571" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="520.2857142857142" x2="290.5" y2="520.2857142857142" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="520.2857142857142" x2="436" y2="520.2857142857142" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="501.42857142857144" x2="290.5" y2="501.42857142857144" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="501.42857142857144" x2="436" y2="501.42857142857144" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="482.57142857142856" x2="290.5" y2="482.57142857142856" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="482.57142857142856" x2="436" y2="482.57142857142856" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="463.7142857142857" x2="290.5" y2="463.7142857142857" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="463.7142857142857" x2="436" y2="463.7142857142857" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="235" y1="444.8571428571429" x2="290.5" y2="444.8571428571429" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="380.5" y1="444.8571428571429" x2="436" y2="444.8571428571429" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="241" y="414" width="40" height="12" fill="#e6e4de" stroke="#1c1b19" stroke-width="1"/>
+<rect x="390" y="414" width="40" height="12" fill="#e6e4de" stroke="#1c1b19" stroke-width="1"/>
+<rect x="290.5" y="510" width="90" height="180" fill="url(#gl)" stroke="none" stroke-width="0"/>
+<line x1="290.5" y1="524" x2="290.5" y2="690" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="380.5" y1="524" x2="380.5" y2="690" stroke="#1c1b19" stroke-width="1.5"/>
+<path d="M 290.5 524 Q 335.5 500 380.5 524" fill="#e3edf2" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="211" y="432" width="24" height="258" fill="url(#ha)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="204" y="676" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="657.1428571428571" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="638.2857142857143" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="619.4285714285714" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="600.5714285714286" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="581.7142857142858" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="562.8571428571429" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="544" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="525.1428571428571" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="506.2857142857142" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="487.42857142857144" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="468.57142857142856" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="449.7142857142857" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="204" y="430.8571428571429" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="195" y="446" width="7" height="244" fill="url(#gl)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="195.5" y="570" width="6" height="12" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<rect x="436" y="432" width="24" height="258" fill="url(#ha)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="460" y="676" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="657.1428571428571" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="638.2857142857143" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="619.4285714285714" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="600.5714285714286" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="581.7142857142858" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="562.8571428571429" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="544" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="525.1428571428571" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="506.2857142857142" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="487.42857142857144" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="468.57142857142856" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="449.7142857142857" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="460" y="430.8571428571429" width="7" height="9" rx="3" fill="url(#st)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="469" y="446" width="7" height="244" fill="url(#gl)" stroke="#5f5b53" stroke-width="1"/>
+<rect x="469.5" y="570" width="6" height="12" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<line x1="482" y1="436" x2="482" y2="690" stroke="#5f5b53" stroke-width="3"/>
+<line x1="488" y1="440" x2="488" y2="690" stroke="#a8a498" stroke-width="3"/>
+<circle cx="171" cy="685.9" r="1.4" fill="#1c1b19"/><line x1="171" y1="687.3" x2="171" y2="688" stroke="#1c1b19" stroke-width="1.4"/><line x1="171" y1="688" x2="169.6" y2="690" stroke="#1c1b19" stroke-width="1.2"/><line x1="171" y1="688" x2="172.4" y2="690" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="96" y1="426" x2="96" y2="690" stroke="#1c1b19" stroke-width="1"/>
+<line x1="91" y1="426" x2="101" y2="426" stroke="#1c1b19" stroke-width="1"/>
+<line x1="91" y1="690" x2="101" y2="690" stroke="#1c1b19" stroke-width="1"/>
+<text x="86" y="558" font-size="12" fill="#1c1b19" font-weight="600" text-anchor="end">88 m</text>
+<line x1="114" y1="510" x2="114" y2="690" stroke="#b4472e" stroke-width="1.5"/>
+<line x1="109" y1="510" x2="119" y2="510" stroke="#b4472e" stroke-width="1.5"/>
+<line x1="109" y1="690" x2="119" y2="690" stroke="#b4472e" stroke-width="1.5"/>
+<text x="124" y="600" font-size="12" fill="#b4472e" font-weight="600" text-anchor="start">60 m</text>
+<line x1="241" y1="414" x2="150" y2="402" stroke="#a8a498" stroke-width="1"/>
+<text x="146" y="405" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">mái cao 88 m</text>
+<text x="171" y="706" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="middle">người cao 1,7 m</text>
+<line x1="60" y1="724" x2="120" y2="724" stroke="#1c1b19" stroke-width="2"/>
+<line x1="60" y1="720" x2="60" y2="728" stroke="#1c1b19" stroke-width="2"/>
+<line x1="120" y1="720" x2="120" y2="728" stroke="#1c1b19" stroke-width="2"/>
+<text x="128" y="728" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="start">20 m</text>
+<line x1="474" y1="486" x2="506" y2="462" stroke="#a8a498" stroke-width="1"/>
+<text x="510" y="466" font-size="12" fill="#5f5b53" font-weight="500" text-anchor="start">thang máy kính</text>
+<text x="510" y="481" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">chạy ngoài tháp</text>
+<line x1="463" y1="529.1428571428571" x2="506" y2="522" stroke="#a8a498" stroke-width="1"/>
+<text x="510" y="526" font-size="12" fill="#5f5b53" font-weight="500" text-anchor="start">phòng vệ sinh tiền chế</text>
+<text x="510" y="541" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">bằng thép không gỉ, gắn vào tháp</text>
+<line x1="482" y1="616" x2="506" y2="592" stroke="#a8a498" stroke-width="1"/>
+<text x="510" y="596" font-size="12" fill="#5f5b53" font-weight="500" text-anchor="start">ống gió, ống nước</text>
+<text x="510" y="611" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="start">chạy dọc ngoài thân nhà</text>
+<text x="335.5" y="580" font-size="12" fill="#5f5b53" font-weight="500" text-anchor="middle">thông tầng</text>
+<text x="335.5" y="595" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="middle">cao 60 m</text>
+<text x="335.5" y="610" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="middle">mái vòm kính</text>
+<text x="262.75" y="650" font-size="12" fill="#5f5b53" font-weight="400" text-anchor="middle"></text>
+<text x="262.75" y="490" font-size="11" fill="#5f5b53" font-weight="400" text-anchor="middle"></text>
+<text x="375.5" y="404" font-size="12" fill="#b4472e" font-weight="600" text-anchor="middle">14 tầng, mỗi tầng chừa trống</text>
+<text x="380" y="746" font-size="12" fill="#1c1b19" font-weight="600" text-anchor="middle">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+<text x="380" y="760" font-size="10.5" fill="#5f5b53" font-weight="400" text-anchor="middle">Số đo thật: khối nhà 67 × 45,5 m và lưới cột 10,8 × 18 m (Historic England), cao 88 m, thông tầng 60</text>
+<text x="380" y="774" font-size="10.5" fill="#5f5b53" font-weight="400" text-anchor="middle">m (Wikipedia). Chỗ đặt tháp, ô thông tầng và lõi văn phòng thường chỉ minh họa. Các tầng chia đều</text>
+<text x="380" y="788" font-size="10.5" fill="#5f5b53" font-weight="400" text-anchor="middle">cho dễ nhìn.</text>
+</svg>

@@ -141,7 +141,7 @@ export default defineConfig({
       serialize(muc) {
         // Bài: ngày đăng của bài. Trang chủ và trang khu: ngày của bài mới nhất.
         const ngay = NGAY_BAI.get(muc.url) ?? NGAY_MOI_NHAT;
-        if (ngay) muc.lastmod = new Date(`${ngay}T00:00:00Z`).toISOString();
+        if (ngay) muc.lastmod = new Date(`${ngay.slice(0, 10)}T00:00:00Z`).toISOString();
         return muc;
       },
     }),

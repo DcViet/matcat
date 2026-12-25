@@ -1,0 +1,125 @@
+<svg viewBox="0 0 760 890" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', sans-serif" role="img">
+<rect width="760" height="890" fill="#fff"/>
+<text x="380.0" y="24" text-anchor="middle" font-size="15" font-weight="600" fill="#1c1b19">The room in the painting, at the true panel size of 82.2 × 60 cm</text>
+<defs><clipPath id="pn"><rect x="215" y="44" width="312.0" height="427.44000000000005"/></clipPath><clipPath id="gl"><circle cx="190" cy="700" r="74"/></clipPath><pattern id="pl" width="40" height="9" patternUnits="userSpaceOnUse"><rect width="40" height="9" fill="#dccfb8"/><path d="M0 8.5H40" stroke="#bfae92" stroke-width="1"/></pattern><pattern id="rb" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#d9aaa0"/><path d="M1 0V7" stroke="#c98d82" stroke-width="1.2"/></pattern></defs>
+<g clip-path="url(#pn)">
+<rect x="215" y="44" width="312.0" height="427.44000000000005" fill="#ebe5d8"/>
+<rect x="215" y="309.0128" width="312.0" height="162.42720000000003" fill="url(#pl)"/>
+<rect x="215" y="44" width="312.0" height="12.823200000000002" fill="#b9a587"/>
+<rect x="433.4" y="44" width="93.6" height="341.95200000000006" fill="url(#rb)" stroke="#a5776d" stroke-width="1"/>
+<rect x="433.4" y="257.72" width="93.6" height="128.232" fill="#cd9e93" stroke="#a5776d"/>
+<rect x="339.8" y="240.62240000000003" width="46.8" height="85.48800000000001" fill="#dcb2a8" stroke="#a5776d"/>
+<rect x="215.0" y="44" width="53.040000000000006" height="200.8968" fill="#cfd9dc" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="215.0" y="44" width="53.040000000000006" height="85.48800000000001" fill="#b9c6cc" stroke="#5f5b53"/>
+<circle cx="224.36" cy="56.8232" r="4.5" fill="#c8b27a"/>
+<circle cx="236.84" cy="56.8232" r="4.5" fill="#9fb7a0"/>
+<circle cx="249.32" cy="56.8232" r="4.5" fill="#c98d82"/>
+<circle cx="224.36" cy="86.744" r="4.5" fill="#c8b27a"/>
+<circle cx="236.84" cy="86.744" r="4.5" fill="#9fb7a0"/>
+<circle cx="249.32" cy="86.744" r="4.5" fill="#c98d82"/>
+<rect x="215.0" y="150.86" width="18.72" height="94.03680000000001" fill="#8c7a5e" stroke="#5f5b53"/>
+<path d="M215.0 240.62240000000003H268.04" stroke="#5f5b53" stroke-width="2"/>
+<rect x="215.0" y="266.2688" width="34.32" height="85.48800000000001" fill="#8c7a5e" stroke="#5f5b53"/>
+<circle cx="221.24" cy="264.13160000000005" r="4" fill="#d58a3a"/>
+<circle cx="230.6" cy="264.13160000000005" r="4" fill="#d58a3a"/>
+<circle cx="239.96" cy="264.13160000000005" r="4" fill="#d58a3a"/>
+<path d="M349.15999999999997 138.89168q10 -5 20 0t20 0t20 0t18 0" fill="none" stroke="#1c1b19" stroke-width="1.2"/>
+<path d="M375.68 56.8232V129.488" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="370.68" y="129.488" width="10" height="51.29280000000001" rx="3" fill="#b79a4a" stroke="#6b5a22"/>
+<path d="M375.68 163.6832C345.68 129.488 339.8 172.232 342.91999999999996 129.488 M375.68 163.6832C405.68 129.488 408.44000000000005 172.232 414.68 129.488" fill="none" stroke="#b79a4a" stroke-width="3"/>
+<rect x="339.91999999999996" y="120.9392" width="6" height="12.823200000000002" fill="#8e7a35"/>
+<rect x="408.56" y="120.9392" width="6" height="12.823200000000002" fill="#8e7a35"/>
+<rect x="355.52" y="120.9392" width="6" height="12.823200000000002" fill="#8e7a35"/>
+<rect x="391.4" y="120.9392" width="6" height="12.823200000000002" fill="#8e7a35"/>
+<rect x="340.91999999999996" y="97.43" width="4" height="23.509200000000003" fill="#f6f1e2" stroke="#5f5b53" stroke-width=".6"/>
+<path d="M342.91999999999996 84.60679999999999q-3.5 6 0 10q3.5 -4 0 -10z" fill="#b4472e"/>
+<path d="M277.4 172.232Q303.91999999999996 155.1344 333.56 172.232L366.32 377.4032L236.84 377.4032Z" fill="#6d5c70" stroke="#2f2831" stroke-width="1.2"/>
+<path d="M261.8 377.4032H358.52L339.8 403.0496H277.4Z" fill="#2a2a38"/>
+<circle cx="303.91999999999996" cy="148.7228" r="12.48" fill="#e5cdb8" stroke="#2f2831"/>
+<ellipse cx="303.91999999999996" cy="131.6252" rx="31.200000000000003" ry="5.98416" fill="#1c1b19"/>
+<rect x="283.64" y="105.97879999999999" width="40.56" height="25.646400000000003" rx="8" fill="#1c1b19"/>
+<path d="M339.8 214.97600000000003L395.96 229.9364" stroke="#e5cdb8" stroke-width="5" stroke-linecap="round"/>
+<path d="M411.56 202.1528Q433.4 185.0552 470.84 202.1528L489.56 309.0128L527.0 454.34240000000005L380.36 458.6168L395.96 309.0128Z" fill="#6f8f45" stroke="#33441e" stroke-width="1.2"/>
+<circle cx="433.4" cy="165.8204" r="10.920000000000002" fill="#eadbc8" stroke="#2f2831"/>
+<path d="M414.68 161.54600000000002Q433.4 138.0368 455.24 163.6832L464.6 210.7016L414.68 202.1528Z" fill="#f4f0e6" stroke="#8a8578"/>
+<path d="M458.36 202.1528L470.84 309.0128" stroke="#d9cfae" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="361.64" cy="405.1868" rx="20.28" ry="21.372000000000003" fill="#8a6a45" stroke="#4d3a22"/>
+<circle cx="383.48" cy="415.8728" r="9" fill="#8a6a45" stroke="#4d3a22"/>
+<path d="M218.12 411.5984l31.200000000000003 -8.548800000000002l-3.12 12.823200000000002z M221.24 441.51920000000007l24.96 2.1372000000000004l-9.36 12.823200000000002z" fill="#efe3cc" stroke="#6b5a40"/>
+<circle cx="373.496" cy="168.81248" r="26.0" fill="#5a4a3a" stroke="#1c1b19" stroke-width="1.2"/>
+<circle cx="373.496" cy="168.81248" r="18.2" fill="#9db0b8" stroke="#b4472e" stroke-width="2"/>
+</g>
+<rect x="215" y="44" width="312.0" height="427.44000000000005" fill="none" stroke="#1c1b19" stroke-width="2"/>
+<path d="M249.3 95.3L172 70" stroke="#a8a498" stroke-width=".9" fill="none"/><circle cx="249.3" cy="95.3" r="2.2" fill="#1c1b19"/>
+<circle cx="160" cy="70" r="9" fill="#fff" stroke="#1c1b19"/><text x="160" y="74" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">1</text>
+<text x="148" y="68" text-anchor="end" font-size="12.5" font-weight="600" fill="#1c1b19">Window on the left</text>
+<text x="148" y="83" text-anchor="end" font-size="11" fill="#5f5b53">coloured glass in the</text>
+<text x="148" y="96" text-anchor="end" font-size="11" fill="#5f5b53">top pane, oranges on sill</text>
+<path d="M342.9 116.7L172 150" stroke="#a8a498" stroke-width=".9" fill="none"/><circle cx="342.9" cy="116.7" r="2.2" fill="#1c1b19"/>
+<circle cx="160" cy="150" r="9" fill="#fff" stroke="#1c1b19"/><text x="160" y="154" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">2</text>
+<text x="148" y="148" text-anchor="end" font-size="12.5" font-weight="600" fill="#1c1b19">Chandelier</text>
+<text x="148" y="163" text-anchor="end" font-size="11" fill="#5f5b53">one candle burning</text>
+<text x="148" y="176" text-anchor="end" font-size="11" fill="#5f5b53">in daylight</text>
+<path d="M349.2 140.2L172 225" stroke="#a8a498" stroke-width=".9" fill="none"/><circle cx="349.2" cy="140.2" r="2.2" fill="#1c1b19"/>
+<circle cx="160" cy="225" r="9" fill="#fff" stroke="#1c1b19"/><text x="160" y="229" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">3</text>
+<text x="148" y="223" text-anchor="end" font-size="12.5" font-weight="600" fill="#1c1b19">Signature on the wall</text>
+<text x="148" y="238" text-anchor="end" font-size="11" fill="#5f5b53">“Jan van Eyck was</text>
+<text x="148" y="251" text-anchor="end" font-size="11" fill="#5f5b53">here, 1434”</text>
+<path d="M236.8 424.4L172 430" stroke="#a8a498" stroke-width=".9" fill="none"/><circle cx="236.8" cy="424.4" r="2.2" fill="#1c1b19"/>
+<circle cx="160" cy="430" r="9" fill="#fff" stroke="#1c1b19"/><text x="160" y="434" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">6</text>
+<text x="148" y="428" text-anchor="end" font-size="12.5" font-weight="600" fill="#1c1b19">Wooden clogs</text>
+<text x="148" y="443" text-anchor="end" font-size="11" fill="#5f5b53">placed at the lower</text>
+<text x="148" y="456" text-anchor="end" font-size="11" fill="#5f5b53">left of the panel</text>
+<path d="M399.5 160.8L549.0 120" stroke="#b4472e" stroke-width=".9" fill="none"/><circle cx="399.5" cy="160.8" r="2.2" fill="#1c1b19"/>
+<circle cx="557.0" cy="120" r="9" fill="#fff" stroke="#1c1b19"/><text x="557.0" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">4</text>
+<text x="573.0" y="118" font-size="12.5" font-weight="600" fill="#1c1b19">Convex mirror</text>
+<text x="573.0" y="133" font-size="11" fill="#5f5b53">frame of ten small</text>
+<text x="573.0" y="146" font-size="11" fill="#5f5b53">medallions</text>
+<path d="M489.6 236.3L549.0 265" stroke="#a8a498" stroke-width=".9" fill="none"/><circle cx="489.6" cy="236.3" r="2.2" fill="#1c1b19"/>
+<circle cx="557.0" cy="265" r="9" fill="#fff" stroke="#1c1b19"/><text x="557.0" y="269" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">5</text>
+<text x="573.0" y="263" font-size="12.5" font-weight="600" fill="#1c1b19">Bed with red cloth</text>
+<text x="573.0" y="278" font-size="11" fill="#5f5b53">the costliest item</text>
+<text x="573.0" y="291" font-size="11" fill="#5f5b53">in the room</text>
+<path d="M386.6 411.6L549.0 415" stroke="#a8a498" stroke-width=".9" fill="none"/><circle cx="386.6" cy="411.6" r="2.2" fill="#1c1b19"/>
+<circle cx="557.0" cy="415" r="9" fill="#fff" stroke="#1c1b19"/><text x="557.0" y="419" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">7</text>
+<text x="573.0" y="413" font-size="12.5" font-weight="600" fill="#1c1b19">Small dog</text>
+<text x="573.0" y="428" font-size="11" fill="#5f5b53">between the two figures</text>
+<path d="M215 493.44000000000005h52.0M215 488.44000000000005v10M267.0 488.44000000000005v10" stroke="#1c1b19" stroke-width="1.4" fill="none"/>
+<text x="277.0" y="497.44000000000005" font-size="11" fill="#5f5b53">10 cm on the panel</text>
+<path d="M346.496 183.81248L98 630M400.496 183.81248L282 630" stroke="#b4472e" stroke-width=".8" stroke-dasharray="3 3" fill="none" opacity=".0"/>
+<text x="190" y="575" text-anchor="middle" font-size="13" font-weight="600" fill="#1c1b19">The mirror, enlarged</text>
+<circle cx="190" cy="700" r="102" fill="#5a4a3a" stroke="#1c1b19" stroke-width="1.5"/>
+<circle cx="190.0" cy="610.0" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="242.9" cy="627.2" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="275.6" cy="672.2" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="275.6" cy="727.8" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="242.9" cy="772.8" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="190.0" cy="790.0" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="137.1" cy="772.8" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="104.4" cy="727.8" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="104.4" cy="672.2" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="137.1" cy="627.2" r="9" fill="#c8a85a" stroke="#2c2418"/>
+<circle cx="190" cy="700" r="78" fill="#2c2c40" stroke="#b4472e" stroke-width="3"/>
+<g clip-path="url(#gl)">
+<rect x="116" y="626" width="148" height="148" fill="#c9c3b2"/>
+<rect x="116" y="670" width="148" height="104" fill="#b59e7a"/>
+<rect x="118" y="660" width="30" height="60" fill="#e8eef0" stroke="#5f5b53"/><path d="M133 660v60M118 690h30" stroke="#5f5b53"/>
+<rect x="234" y="650" width="30" height="110" fill="#b9564a"/>
+<rect x="178" y="666" width="26" height="44" fill="#6c6a5e"/>
+<rect x="183" y="678" width="5" height="16" fill="#3d6aa3"/><rect x="193" y="678" width="5" height="16" fill="#b4472e"/>
+<path d="M152 774L160 696Q168 688 176 696L182 774Z" fill="#4a3d4d"/><circle cx="168" cy="686" r="6" fill="#1c1b19"/>
+<path d="M192 774L198 702Q212 694 224 702L236 774Z" fill="#5e8a40"/><circle cx="211" cy="697" r="5" fill="#ead9c4"/>
+</g>
+<circle cx="190" cy="700" r="78" fill="none" stroke="#b4472e" stroke-width="2.5"/>
+<path d="M138 685L318 620" stroke="#a8a498" stroke-width=".9"/><circle cx="138" cy="685" r="2.2" fill="#1c1b19"/>
+<text x="330" y="624" font-size="12.5" fill="#1c1b19"><tspan font-weight="600">Window</tspan><tspan fill="#5f5b53" font-size="11"> · seen at the left edge</tspan></text>
+<path d="M190 688L318 665" stroke="#a8a498" stroke-width=".9"/><circle cx="190" cy="688" r="2.2" fill="#1c1b19"/>
+<text x="330" y="669" font-size="12.5" fill="#1c1b19"><tspan font-weight="600">Two men in the doorway</tspan><tspan fill="#5f5b53" font-size="11"> · standing behind the viewer</tspan></text>
+<path d="M182 725L318 710" stroke="#a8a498" stroke-width=".9"/><circle cx="182" cy="725" r="2.2" fill="#1c1b19"/>
+<text x="330" y="714" font-size="12.5" fill="#1c1b19"><tspan font-weight="600">The couple from behind</tspan><tspan fill="#5f5b53" font-size="11"> · in the middle of the room</tspan></text>
+<path d="M248 710L318 755" stroke="#a8a498" stroke-width=".9"/><circle cx="248" cy="710" r="2.2" fill="#1c1b19"/>
+<text x="330" y="759" font-size="12.5" fill="#1c1b19"><tspan font-weight="600">Red bed</tspan><tspan fill="#5f5b53" font-size="11"> · at the right edge</tspan></text>
+<path d="M285 630L318 788" stroke="#a8a498" stroke-width=".9"/><circle cx="285" cy="630" r="2.2" fill="#1c1b19"/>
+<text x="330" y="792" font-size="11.5" font-weight="600" fill="#b4472e">Ten roundels around the frame</text>
+<text x="20" y="856" font-size="10.5" fill="#5f5b53">Panel size from the National Gallery, London (NG186). Positions measured on a photograph of the painting.</text><text x="20" y="870" font-size="10.5" fill="#5f5b53">The mirror is about 10 cm wide on the panel.</text>
+</svg>

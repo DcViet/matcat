@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 944.3000000000001" font-family="'Segoe UI', Arial, sans-serif">
+<defs><pattern id="ht" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#e6e2d8"/><line x1="0" y1="0" x2="0" y2="6" stroke="#5f5b53" stroke-width="1.1"/></pattern>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5f5b53"/></marker>
+<marker id="ac" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b4472e"/></marker></defs>
+<rect width="760" height="944.3000000000001" fill="#ffffff"/>
+<text x="380" y="32" font-size="16" fill="#1c1b19" font-weight="600" text-anchor="middle">Một hành lang, bốn bề rộng: ai tránh được ai</text>
+<text x="380" y="52" font-size="12" fill="#5f5b53" text-anchor="middle">Mặt bằng nhìn từ trên xuống. Nét đứt là lối đi mỗi người cần. Mọi hình cùng một tỉ lệ.</text>
+<rect x="170" y="74" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="164.1" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="87.6" width="323" height="76.5" fill="#f6f3ec"/>
+<line x1="148" y1="87.6" x2="148" y2="164.1" stroke="#5f5b53" stroke-width="1.3" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="142" y1="87.6" x2="170" y2="87.6" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="142" y1="164.1" x2="170" y2="164.1" stroke="#a8a498" stroke-width="0.8"/>
+<text x="136" y="133.85" font-size="24" fill="#1c1b19" font-weight="600" text-anchor="end">0,9 m</text>
+<rect x="197.63" y="87.17" width="89.25" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="216.75" y="97.8" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="216.75" y="148.8" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="223.55" y="105.45" width="37.4" height="40.8" rx="4" fill="#cfc9ba" stroke="#5f5b53"/><rect x="262.65" y="110.55" width="10.2" height="30.6" rx="2" fill="#cfc9ba" stroke="#5f5b53"/><ellipse cx="238.85" cy="125.85" rx="11.05" ry="22.1" fill="#5f5b53"/><circle cx="240.55" cy="125.85" r="7.65" fill="#1c1b19"/><line x1="297.5" y1="125.85" x2="327.25" y2="125.85" stroke="#b4472e" stroke-width="1.5" marker-end="url(#ac)"/><rect x="395.25" y="87.17" width="76.5" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="406.3" y="100.35" width="28.9" height="51" fill="#d9b48a" stroke="#1c1b19" stroke-width="1"/><line x1="433.5" y1="104.6" x2="420.75" y2="100.35" stroke="#5f5b53" stroke-width="3"/><line x1="433.5" y1="147.1" x2="420.75" y2="151.35" stroke="#5f5b53" stroke-width="3"/><ellipse cx="440.3" cy="125.85" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="438.6" cy="125.85" r="8.07" fill="#1c1b19"/><line x1="391" y1="125.85" x2="361.25" y2="125.85" stroke="#b4472e" stroke-width="1.5" marker-end="url(#ac)"/>
+<line x1="493" y1="87.6" x2="493" y2="164.1" stroke="#a8a498" stroke-dasharray="2 4"/>
+<text x="511" y="113.85" font-size="12" fill="#1c1b19">Chỉ lọt một xe lăn, hoặc một</text>
+<text x="511" y="129.85" font-size="12" fill="#1c1b19">người ôm thùng. Đi ngược chiều</text>
+<text x="511" y="145.85" font-size="12" fill="#1c1b19">thì một bên phải lùi ra.</text>
+<rect x="170" y="193.7" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="309.3" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="207.3" width="323" height="102" fill="#f6f3ec"/>
+<line x1="148" y1="207.3" x2="148" y2="309.3" stroke="#5f5b53" stroke-width="1.3" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="142" y1="207.3" x2="170" y2="207.3" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="142" y1="309.3" x2="170" y2="309.3" stroke="#a8a498" stroke-width="0.8"/>
+<text x="136" y="266.3" font-size="24" fill="#b4472e" font-weight="600" text-anchor="end">1,2 m</text>
+<rect x="284.75" y="209" width="25.5" height="49.3" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><ellipse cx="297.5" cy="233.65" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="299.2" cy="233.65" r="8.07" fill="#1c1b19"/><line x1="318.75" y1="233.65" x2="365.5" y2="233.65" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#ar)"/><rect x="352.75" y="258.3" width="25.5" height="49.3" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><ellipse cx="365.5" cy="282.95" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="363.8" cy="282.95" r="8.07" fill="#1c1b19"/><line x1="344.25" y1="282.95" x2="297.5" y2="282.95" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="493" y1="207.3" x2="493" y2="309.3" stroke="#a8a498" stroke-dasharray="2 4"/>
+<text x="511" y="238.3" font-size="12" fill="#1c1b19">Hai người tay không tránh nhau</text>
+<text x="511" y="254.3" font-size="12" fill="#1c1b19">được: 2 × 0,58 = 1,16 m, còn</text>
+<text x="511" y="270.3" font-size="12" fill="#1c1b19">4 cm giữa hai vai. Ôm đồ hay</text>
+<text x="511" y="286.3" font-size="12" fill="#1c1b19">mặc áo dày là hết chỗ.</text>
+<rect x="170" y="338.9" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="480" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="352.5" width="323" height="127.5" fill="#f6f3ec"/>
+<line x1="148" y1="352.5" x2="148" y2="480" stroke="#5f5b53" stroke-width="1.3" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="142" y1="352.5" x2="170" y2="352.5" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="142" y1="480" x2="170" y2="480" stroke="#a8a498" stroke-width="0.8"/>
+<text x="136" y="424.25" font-size="24" fill="#1c1b19" font-weight="600" text-anchor="end">1,5 m</text>
+<rect x="227.38" y="352.5" width="89.25" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="246.5" y="363.13" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="246.5" y="414.13" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="253.3" y="370.78" width="37.4" height="40.8" rx="4" fill="#cfc9ba" stroke="#5f5b53"/><rect x="292.4" y="375.88" width="10.2" height="30.6" rx="2" fill="#cfc9ba" stroke="#5f5b53"/><ellipse cx="268.6" cy="391.18" rx="11.05" ry="22.1" fill="#5f5b53"/><circle cx="270.3" cy="391.18" r="7.65" fill="#1c1b19"/><line x1="323" y1="391.18" x2="374" y2="391.18" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#ar)"/><rect x="369.75" y="430.7" width="25.5" height="49.3" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><ellipse cx="382.5" cy="455.35" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="380.8" cy="455.35" r="8.07" fill="#1c1b19"/><line x1="365.5" y1="455.35" x2="314.5" y2="455.35" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="493" y1="352.5" x2="493" y2="480" stroke="#a8a498" stroke-dasharray="2 4"/>
+<text x="511" y="404.25" font-size="12" fill="#1c1b19">Xe lăn tránh được người đi bộ</text>
+<text x="511" y="420.25" font-size="12" fill="#1c1b19">(cần 1,37 m). Hai xe lăn cần</text>
+<text x="511" y="436.25" font-size="12" fill="#1c1b19">1,52 m, còn thiếu 2 cm.</text>
+<rect x="170" y="509.6" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="676.2" width="323" height="13.6" fill="url(#ht)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="170" y="523.2" width="323" height="153" fill="#f6f3ec"/>
+<line x1="148" y1="523.2" x2="148" y2="676.2" stroke="#5f5b53" stroke-width="1.3" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="142" y1="523.2" x2="170" y2="523.2" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="142" y1="676.2" x2="170" y2="676.2" stroke="#a8a498" stroke-width="0.8"/>
+<text x="136" y="607.7" font-size="24" fill="#1c1b19" font-weight="600" text-anchor="end">1,8 m</text>
+<rect x="218.88" y="523.2" width="89.25" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="238" y="533.83" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="238" y="584.83" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="244.8" y="541.48" width="37.4" height="40.8" rx="4" fill="#cfc9ba" stroke="#5f5b53"/><rect x="283.9" y="546.58" width="10.2" height="30.6" rx="2" fill="#cfc9ba" stroke="#5f5b53"/><ellipse cx="260.1" cy="561.88" rx="11.05" ry="22.1" fill="#5f5b53"/><circle cx="261.8" cy="561.88" r="7.65" fill="#1c1b19"/><line x1="314.5" y1="561.88" x2="365.5" y2="561.88" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#ar)"/><rect x="361.25" y="598.85" width="76.5" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="372.3" y="612.03" width="28.9" height="51" fill="#d9b48a" stroke="#1c1b19" stroke-width="1"/><line x1="399.5" y1="616.28" x2="386.75" y2="612.03" stroke="#5f5b53" stroke-width="3"/><line x1="399.5" y1="658.78" x2="386.75" y2="663.03" stroke="#5f5b53" stroke-width="3"/><ellipse cx="406.3" cy="637.53" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="404.6" cy="637.53" r="8.07" fill="#1c1b19"/><line x1="365.5" y1="637.53" x2="318.75" y2="637.53" stroke="#5f5b53" stroke-width="1.5" marker-end="url(#ar)"/>
+<line x1="493" y1="523.2" x2="493" y2="676.2" stroke="#a8a498" stroke-dasharray="2 4"/>
+<text x="511" y="579.7" font-size="12" fill="#1c1b19">Xe lăn gặp người ôm thùng:</text>
+<text x="511" y="595.7" font-size="12" fill="#1c1b19">0,91 + 0,91 = 1,82 m, gần như</text>
+<text x="511" y="611.7" font-size="12" fill="#1c1b19">vừa khít. Metric Handbook chọn</text>
+<text x="511" y="627.7" font-size="12" fill="#1c1b19">1,8 m khi hai xe có thể gặp nhau.</text>
+<line x1="40" y1="711.8000000000001" x2="720" y2="711.8000000000001" stroke="#a8a498" stroke-width="0.8"/>
+<text x="40" y="733.8" font-size="13" fill="#1c1b19" font-weight="600">Cỡ người và đồ dùng trong hình</text>
+<rect x="52" y="747.8" width="44" height="144.5" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/>
+<circle cx="74" cy="758" r="8.07" fill="#1c1b19"/>
+<rect x="54.45" y="769.05" width="39.1" height="55.25" rx="8" fill="#5f5b53"/>
+<rect x="60.4" y="824.3" width="10.2" height="68" fill="#1c1b19"/><rect x="77.4" y="824.3" width="10.2" height="68" fill="#1c1b19"/>
+<line x1="108" y1="747.8" x2="108" y2="892.3" stroke="#5f5b53" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="116" y="824.05" font-size="12" fill="#1c1b19">người cao 1,7 m</text>
+<rect x="237.25" y="767.15" width="25.5" height="49.3" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><ellipse cx="250" cy="791.8" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="251.7" cy="791.8" r="8.07" fill="#1c1b19"/>
+<text x="250" y="843.8" font-size="12.5" fill="#1c1b19" font-weight="600" text-anchor="middle">Người đi bộ</text><text x="250" y="859.8" font-size="12" fill="#5f5b53" text-anchor="middle">vai 0,58 m</text>
+<rect x="345.38" y="753.13" width="89.25" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="364.5" y="763.75" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="364.5" y="814.75" width="51" height="5.1" rx="2" fill="#1c1b19"/><rect x="371.3" y="771.4" width="37.4" height="40.8" rx="4" fill="#cfc9ba" stroke="#5f5b53"/><rect x="410.4" y="776.5" width="10.2" height="30.6" rx="2" fill="#cfc9ba" stroke="#5f5b53"/><ellipse cx="386.6" cy="791.8" rx="11.05" ry="22.1" fill="#5f5b53"/><circle cx="388.3" cy="791.8" r="7.65" fill="#1c1b19"/>
+<text x="390" y="843.8" font-size="12.5" fill="#1c1b19" font-weight="600" text-anchor="middle">Xe lăn</text><text x="390" y="859.8" font-size="12" fill="#5f5b53" text-anchor="middle">lối đi cần 0,91 m</text>
+<rect x="501.75" y="753.13" width="76.5" height="77.35" fill="none" stroke="#a8a498" stroke-dasharray="3 3"/><rect x="538.3" y="766.3" width="28.9" height="51" fill="#d9b48a" stroke="#1c1b19" stroke-width="1"/><line x1="540" y1="770.55" x2="552.75" y2="766.3" stroke="#5f5b53" stroke-width="3"/><line x1="540" y1="813.05" x2="552.75" y2="817.3" stroke="#5f5b53" stroke-width="3"/><ellipse cx="533.2" cy="791.8" rx="12.75" ry="24.65" fill="#5f5b53"/><circle cx="534.9" cy="791.8" r="8.07" fill="#1c1b19"/>
+<text x="540" y="843.8" font-size="12.5" fill="#1c1b19" font-weight="600" text-anchor="middle">Ôm thùng</text><text x="540" y="859.8" font-size="12" fill="#5f5b53" text-anchor="middle">lối đi cần 0,91 m</text>
+<rect x="630" y="783.8000000000001" width="42.5" height="7" fill="#1c1b19"/><rect x="672.5" y="783.8000000000001" width="42.5" height="7" fill="#ffffff" stroke="#1c1b19"/>
+<text x="630" y="805.8" font-size="11" fill="#1c1b19">0</text><text x="715" y="805.8" font-size="11" fill="#1c1b19" text-anchor="middle">1 m</text><text x="630" y="821.8" font-size="11" fill="#5f5b53">thanh tỉ lệ 1 m</text>
+<text x="40" y="912.3" font-size="11.5" fill="#5f5b53">Số đo: Panero và Zelnik, Human Dimension and Interior Space (1979), tr. 264 đến 270; Adler, Metric Handbook</text>
+<text x="40" y="928.3" font-size="11.5" fill="#5f5b53">(1999), mục 4.01 đến 4.09. Vai 0,58 m là số đo người cao cỡ 95% của Panero, chưa tính áo dày.</text>
+</svg>

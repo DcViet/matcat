@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="640" fill="#ffffff"/>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Hai khu vườn của Monet ở Giverny, mặt bằng theo bố cục (không theo tỉ lệ)</text>
+<text x="30" y="68" font-size="12" font-weight="600" fill="#1c1b19">Clos Normand: vườn hoa</text>
+<text x="402" y="68" font-size="12" font-weight="600" fill="#1c1b19">Vườn nước (từ 1893)</text>
+<rect x="30" y="78" width="320" height="260" fill="#f1f2e8" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="402" y="78" width="328" height="260" fill="#eef1e6" stroke="#5f5b53" stroke-width="1.2"/>
+<rect x="350" y="78" width="52" height="260" fill="#e6e2d6"/>
+<line x1="376" y1="86" x2="376" y2="330" stroke="#a8a498" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="352" y="262" width="48" height="14" fill="#ffffff" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="330" y1="269" x2="352" y2="269" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="400" y1="269" x2="440" y2="269" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="176" y="78" width="28" height="216" fill="#e0d8c4"/>
+<rect x="44" y="92" width="56" height="48" fill="#e8c547" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="108" y="92" width="56" height="48" fill="#c0452f" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="44" y="150" width="56" height="48" fill="#7b5ea7" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="108" y="150" width="56" height="48" fill="#e29aa6" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="44" y="208" width="56" height="48" fill="#5b84b1" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="108" y="208" width="56" height="48" fill="#f4f1e6" stroke="#5f5b53" stroke-width="0.8"/>
+<path d="M172 112 Q190 86 208 112" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M172 148 Q190 122 208 148" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M172 184 Q190 158 208 184" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M172 220 Q190 194 208 220" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M172 256 Q190 230 208 256" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<circle cx="216.0" cy="267.5" r="4.2" fill="#c0452f" opacity="0.85"/>
+<circle cx="307.9" cy="191.9" r="4.3" fill="#d97b3a" opacity="0.85"/>
+<circle cx="311.1" cy="193.9" r="5.7" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="318.9" cy="135.2" r="4.5" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="304.0" cy="98.5" r="5.7" fill="#e29aa6" opacity="0.85"/>
+<circle cx="332.2" cy="245.4" r="3.5" fill="#5b84b1" opacity="0.85"/>
+<circle cx="332.3" cy="222.3" r="5.6" fill="#5b84b1" opacity="0.85"/>
+<circle cx="330.9" cy="265.1" r="4.5" fill="#7b5ea7" opacity="0.85"/>
+<circle cx="321.5" cy="152.8" r="3.6" fill="#7b5ea7" opacity="0.85"/>
+<circle cx="270.0" cy="145.5" r="6.7" fill="#5b84b1" opacity="0.85"/>
+<circle cx="307.9" cy="259.2" r="3.2" fill="#7b5ea7" opacity="0.85"/>
+<circle cx="286.6" cy="187.2" r="4.7" fill="#c0452f" opacity="0.85"/>
+<circle cx="330.5" cy="98.7" r="4.5" fill="#7b5ea7" opacity="0.85"/>
+<circle cx="299.7" cy="268.2" r="5.1" fill="#c0452f" opacity="0.85"/>
+<circle cx="267.1" cy="143.3" r="4.5" fill="#e29aa6" opacity="0.85"/>
+<circle cx="257.9" cy="191.7" r="5.5" fill="#c0452f" opacity="0.85"/>
+<circle cx="330.2" cy="177.3" r="6.5" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="295.9" cy="188.7" r="5.0" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="334.4" cy="165.4" r="5.8" fill="#7b5ea7" opacity="0.85"/>
+<circle cx="289.9" cy="156.4" r="4.3" fill="#e29aa6" opacity="0.85"/>
+<circle cx="316.1" cy="259.1" r="3.4" fill="#d97b3a" opacity="0.85"/>
+<circle cx="225.8" cy="167.3" r="3.6" fill="#e8c547" opacity="0.85"/>
+<circle cx="341.5" cy="130.9" r="5.5" fill="#c0452f" opacity="0.85"/>
+<circle cx="273.6" cy="203.6" r="3.6" fill="#8fae6a" opacity="0.85"/>
+<circle cx="327.5" cy="261.7" r="6.5" fill="#8fae6a" opacity="0.85"/>
+<circle cx="311.9" cy="141.7" r="3.0" fill="#c0452f" opacity="0.85"/>
+<circle cx="225.6" cy="88.3" r="5.5" fill="#c0452f" opacity="0.85"/>
+<circle cx="309.4" cy="183.4" r="5.8" fill="#c0452f" opacity="0.85"/>
+<circle cx="327.1" cy="133.9" r="4.5" fill="#8fae6a" opacity="0.85"/>
+<circle cx="230.9" cy="183.4" r="3.0" fill="#8fae6a" opacity="0.85"/>
+<circle cx="296.3" cy="267.8" r="3.1" fill="#8fae6a" opacity="0.85"/>
+<circle cx="239.7" cy="276.9" r="5.3" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="249.6" cy="131.4" r="3.8" fill="#5b84b1" opacity="0.85"/>
+<circle cx="222.6" cy="238.0" r="5.8" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="278.8" cy="94.4" r="3.4" fill="#8fae6a" opacity="0.85"/>
+<circle cx="232.5" cy="222.1" r="6.6" fill="#e8c547" opacity="0.85"/>
+<circle cx="327.3" cy="256.0" r="7.0" fill="#8fae6a" opacity="0.85"/>
+<circle cx="312.4" cy="169.8" r="4.0" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="327.2" cy="165.7" r="3.9" fill="#e29aa6" opacity="0.85"/>
+<circle cx="327.8" cy="197.0" r="4.4" fill="#5b84b1" opacity="0.85"/>
+<circle cx="308.6" cy="153.3" r="5.9" fill="#e29aa6" opacity="0.85"/>
+<circle cx="241.0" cy="148.8" r="6.9" fill="#8fae6a" opacity="0.85"/>
+<circle cx="295.7" cy="258.1" r="6.7" fill="#c0452f" opacity="0.85"/>
+<circle cx="297.3" cy="114.4" r="5.0" fill="#5b84b1" opacity="0.85"/>
+<circle cx="313.2" cy="272.4" r="4.9" fill="#c0452f" opacity="0.85"/>
+<circle cx="272.3" cy="120.4" r="5.7" fill="#5b84b1" opacity="0.85"/>
+<circle cx="286.8" cy="186.8" r="6.0" fill="#7b5ea7" opacity="0.85"/>
+<circle cx="310.6" cy="93.1" r="4.2" fill="#5b84b1" opacity="0.85"/>
+<circle cx="241.5" cy="229.0" r="4.2" fill="#c0452f" opacity="0.85"/>
+<circle cx="299.1" cy="171.7" r="3.3" fill="#d97b3a" opacity="0.85"/>
+<circle cx="319.7" cy="266.5" r="6.6" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="336.8" cy="92.9" r="6.0" fill="#5b84b1" opacity="0.85"/>
+<circle cx="307.2" cy="263.1" r="3.1" fill="#c0452f" opacity="0.85"/>
+<circle cx="226.1" cy="109.1" r="3.3" fill="#e8c547" opacity="0.85"/>
+<circle cx="292.2" cy="272.4" r="3.8" fill="#c0452f" opacity="0.85"/>
+<circle cx="241.5" cy="219.6" r="4.0" fill="#e29aa6" opacity="0.85"/>
+<circle cx="341.2" cy="170.4" r="5.7" fill="#d97b3a" opacity="0.85"/>
+<circle cx="266.0" cy="169.2" r="3.2" fill="#c0452f" opacity="0.85"/>
+<circle cx="317.8" cy="278.0" r="3.6" fill="#8fae6a" opacity="0.85"/>
+<circle cx="280.1" cy="111.8" r="3.8" fill="#5b84b1" opacity="0.85"/>
+<circle cx="237.5" cy="103.2" r="4.1" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="286.1" cy="181.7" r="7.0" fill="#e8c547" opacity="0.85"/>
+<circle cx="268.1" cy="149.3" r="3.0" fill="#e8c547" opacity="0.85"/>
+<circle cx="268.1" cy="105.8" r="3.9" fill="#8fae6a" opacity="0.85"/>
+<circle cx="314.0" cy="237.0" r="4.7" fill="#d97b3a" opacity="0.85"/>
+<circle cx="337.3" cy="244.2" r="5.6" fill="#5b84b1" opacity="0.85"/>
+<circle cx="259.9" cy="167.4" r="5.0" fill="#e29aa6" opacity="0.85"/>
+<circle cx="287.5" cy="228.7" r="5.7" fill="#f4f1e6" opacity="0.85"/>
+<circle cx="307.9" cy="260.5" r="6.4" fill="#8fae6a" opacity="0.85"/>
+<circle cx="271.2" cy="183.0" r="6.8" fill="#8fae6a" opacity="0.85"/>
+<circle cx="246" cy="112" r="17" fill="#f3d3d8" stroke="#5f5b53" stroke-width="1"/><circle cx="246" cy="112" r="2.5" fill="#5f5b53"/>
+<circle cx="312" cy="238" r="17" fill="#f3d3d8" stroke="#5f5b53" stroke-width="1"/><circle cx="312" cy="238" r="2.5" fill="#5f5b53"/>
+<rect x="96" y="296" width="190" height="34" fill="#d9c9b0" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="182" y="290" width="16" height="6" fill="#1c1b19"/>
+<path d="M452 214 C452 150 520 120 590 128 C660 136 700 170 694 224 C688 282 620 306 552 298 C490 290 452 262 452 214 Z" fill="#bcd3cb" stroke="#5f5b53" stroke-width="1.4"/>
+<path d="M730 262 C710 262 700 258 686 252" fill="none" stroke="#bcd3cb" stroke-width="7"/>
+<path d="M722 252 L732 262 L720 270" fill="none" stroke="#5f5b53" stroke-width="1.2"/>
+<ellipse cx="490" cy="170" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="492" cy="169" r="4" fill="#f8f4ea" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="520" cy="250" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="522" cy="249" r="4" fill="#f0b7c4" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="560" cy="168" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="562" cy="167" r="4" fill="#f8f4ea" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="612" cy="262" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="614" cy="261" r="4" fill="#b79ad6" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="650" cy="180" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="652" cy="179" r="4" fill="#f2d35b" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="470" cy="225" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="472" cy="224" r="4" fill="#f2d35b" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="670" cy="230" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="672" cy="229" r="4" fill="#b79ad6" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="584" cy="280" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="586" cy="279" r="4" fill="#b79ad6" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="505" cy="205" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="507" cy="204" r="4" fill="#f0b7c4" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="640" cy="140" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="642" cy="139" r="4" fill="#f0b7c4" stroke="#5f5b53" stroke-width="0.5"/>
+<ellipse cx="540" cy="135" rx="15" ry="9" fill="#7fa77a" opacity="0.9"/><circle cx="542" cy="134" r="4" fill="#b79ad6" stroke="#5f5b53" stroke-width="0.5"/>
+<rect x="486" y="195" width="150" height="24" fill="#6f9a6a" stroke="#1c1b19" stroke-width="1.4"/>
+<line x1="498" y1="195" x2="498" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="510" y1="195" x2="510" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="522" y1="195" x2="522" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="534" y1="195" x2="534" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="546" y1="195" x2="546" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="558" y1="195" x2="558" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="570" y1="195" x2="570" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="582" y1="195" x2="582" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="594" y1="195" x2="594" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="606" y1="195" x2="606" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="618" y1="195" x2="618" y2="219" stroke="#4f7a4c" stroke-width="1"/>
+<line x1="486" y1="199" x2="636" y2="199" stroke="#1c1b19" stroke-width="1"/><line x1="486" y1="215" x2="636" y2="215" stroke="#1c1b19" stroke-width="1"/>
+<circle cx="494" cy="197" r="3" fill="#8e6fb8"/><circle cx="500" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="508" cy="197" r="3" fill="#8e6fb8"/><circle cx="514" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="522" cy="197" r="3" fill="#8e6fb8"/><circle cx="528" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="536" cy="197" r="3" fill="#8e6fb8"/><circle cx="542" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="550" cy="197" r="3" fill="#8e6fb8"/><circle cx="556" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="564" cy="197" r="3" fill="#8e6fb8"/><circle cx="570" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="578" cy="197" r="3" fill="#8e6fb8"/><circle cx="584" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="592" cy="197" r="3" fill="#8e6fb8"/><circle cx="598" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="606" cy="197" r="3" fill="#8e6fb8"/><circle cx="612" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="620" cy="197" r="3" fill="#8e6fb8"/><circle cx="626" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="634" cy="197" r="3" fill="#8e6fb8"/><circle cx="640" cy="217" r="3" fill="#8e6fb8"/>
+<circle cx="706" cy="112" r="20" fill="#c3d3a6" stroke="#5f5b53" stroke-width="1"/>
+<line x1="688" y1="124" x2="688" y2="134" stroke="#8fae6a" stroke-width="1.4"/>
+<line x1="694" y1="124" x2="694" y2="136" stroke="#8fae6a" stroke-width="1.4"/>
+<line x1="700" y1="124" x2="700" y2="138" stroke="#8fae6a" stroke-width="1.4"/>
+<line x1="706" y1="124" x2="706" y2="140" stroke="#8fae6a" stroke-width="1.4"/>
+<line x1="712" y1="124" x2="712" y2="138" stroke="#8fae6a" stroke-width="1.4"/>
+<line x1="718" y1="124" x2="718" y2="136" stroke="#8fae6a" stroke-width="1.4"/>
+<line x1="724" y1="124" x2="724" y2="134" stroke="#8fae6a" stroke-width="1.4"/>
+<circle cx="190" cy="88" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="190" y="92" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">1</text>
+<circle cx="72" cy="116" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="72" y="120" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">2</text>
+<circle cx="282" cy="160" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="282" y="164" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">3</text>
+<circle cx="376" cy="269" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="376" y="273" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">4</text>
+<circle cx="716" cy="242" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="716" y="246" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">5</text>
+<circle cx="560" cy="176" r="9" fill="#ffffff" stroke="#b4472e" stroke-width="2"/><text x="560" y="180" text-anchor="middle" font-size="11" font-weight="600" fill="#b4472e">6</text>
+<circle cx="610" cy="240" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="610" y="244" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">7</text>
+<line x1="24" y1="358" x2="736" y2="358" stroke="#a8a498" stroke-width="0.8"/>
+<circle cx="33" cy="373" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="33" y="377" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">1</text>
+<text x="48" y="373" fill="#1c1b19" font-size="12">Cổng và lối giữa dẫn tới nhà</text>
+<text x="48" y="389" fill="#5f5b53" font-size="11.5">vòm kim loại thay hàng bách và vân sam</text>
+<circle cx="401" cy="373" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="401" y="377" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">2</text>
+<text x="416" y="373" fill="#1c1b19" font-size="12">Luống đơn sắc ở nửa trái</text>
+<text x="416" y="389" fill="#5f5b53" font-size="11.5">như những ô màu trên bảng pha</text>
+<circle cx="33" cy="417" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="33" y="421" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">3</text>
+<text x="48" y="417" fill="#1c1b19" font-size="12">Nửa phải trồng tự do, hoa phủ kín đất</text>
+<text x="48" y="433" fill="#5f5b53" font-size="11.5">anh đào Nhật và mơ thay cây táo</text>
+<circle cx="401" cy="417" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="401" y="421" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">4</text>
+<text x="416" y="417" fill="#1c1b19" font-size="12">Đường hầm dưới lối đi</text>
+<text x="416" y="433" fill="#5f5b53" font-size="11.5">nối vườn hoa với vườn nước</text>
+<circle cx="33" cy="461" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="33" y="465" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">5</text>
+<text x="48" y="461" fill="#1c1b19" font-size="12">Nước dẫn vào từ một nhánh sông Epte</text>
+<text x="48" y="477" fill="#5f5b53" font-size="11.5">dân làng phản đối, ba tháng mới được phép</text>
+<circle cx="401" cy="461" r="9" fill="#ffffff" stroke="#b4472e" stroke-width="2"/><text x="401" y="465" text-anchor="middle" font-size="11" font-weight="600" fill="#b4472e">6</text>
+<text x="416" y="461" fill="#1c1b19" font-size="12">Cầu vòm kiểu Nhật, tử đằng leo lan can</text>
+<text x="416" y="477" fill="#5f5b53" font-size="11.5">cây cầu của loạt tranh năm 1895, 1899, 1900</text>
+<circle cx="33" cy="505" r="9" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2"/><text x="33" y="509" text-anchor="middle" font-size="11" font-weight="600" fill="#1c1b19">7</text>
+<text x="48" y="505" fill="#1c1b19" font-size="12">Hồ súng lai của Latour-Marliac</text>
+<text x="48" y="521" fill="#5f5b53" font-size="11.5">màu vàng, hồng, trắng và tím</text>
+<line x1="40" y1="568" x2="720" y2="568" stroke="#5f5b53" stroke-width="1.4"/>
+<circle cx="70" cy="568" r="4.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="70" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1883</text>
+<text x="70" y="588" text-anchor="middle" font-size="11.5" fill="#5f5b53">thuê nhà</text>
+<circle cx="194" cy="568" r="4.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="194" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1890</text>
+<text x="194" y="588" text-anchor="middle" font-size="11.5" fill="#5f5b53">mua nhà</text>
+<circle cx="318" cy="568" r="6" fill="#b4472e" stroke="#b4472e" stroke-width="1.5"/>
+<text x="318" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1893</text>
+<text x="318" y="588" text-anchor="middle" font-size="11.5" fill="#5f5b53">mua đất, làm ao</text>
+<circle cx="442" cy="568" r="4.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="442" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1899–1900</text>
+<text x="442" y="588" text-anchor="middle" font-size="11.5" fill="#5f5b53">loạt tranh cầu</text>
+<circle cx="566" cy="568" r="4.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="566" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1926</text>
+<text x="566" y="588" text-anchor="middle" font-size="11.5" fill="#5f5b53">mất tại Giverny</text>
+<circle cx="690" cy="568" r="4.5" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="690" y="554" text-anchor="middle" font-size="12" font-weight="600" fill="#1c1b19">1927</text>
+<text x="690" y="588" text-anchor="middle" font-size="11.5" fill="#5f5b53">mở phòng Orangerie</text>
+<text x="24" y="616" font-size="11" fill="#5f5b53">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+<text x="24" y="630" font-size="11" fill="#5f5b53">Bố cục theo mô tả của Fondation Claude Monet và National Gallery, London; không theo tỉ lệ.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="'Segoe UI', system-ui, sans-serif">
+<rect width="760" height="640" fill="#fff"/>
+<defs>
+<pattern id="h1" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#5f5b53" stroke-width="1.2"/></pattern>
+<pattern id="h2" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5M0 0V5" stroke="#a8a498" stroke-width="0.7" fill="none"/></pattern>
+<pattern id="sand" width="9" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H9M4.5 0V6" stroke="#d6d1c4" stroke-width="1" fill="none"/></pattern>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#b4472e"/></marker>
+</defs>
+<text x="24" y="32" font-size="15" font-weight="600" fill="#1c1b19">Góc của chiếc nêm (nhìn từ trên xuống)</text>
+<text x="410" y="32" font-size="15" font-weight="600" fill="#1c1b19">Chiều cao (đúng tỉ lệ)</text>
+<line x1="392" y1="16" x2="392" y2="560" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="232" y="88" width="26" height="244" fill="url(#sand)" stroke="#1c1b19" stroke-width="1.2"/>
+<polygon points="318,210 64.4,117.4 64.4,302.6" fill="#fff" fill-opacity="1" stroke="none"/>
+<polygon points="318,210 64.4,117.4 64.4,302.6" fill="url(#h1)" stroke="#1c1b19" stroke-width="2" stroke-linejoin="round"/>
+<line x1="318" y1="210" x2="362" y2="210" stroke="#b4472e" stroke-width="2" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<text x="384" y="176" text-anchor="end" font-size="12" fill="#b4472e">hướng ra thành phố</text>
+<path d="M 259.8 188.7 A 62 62 0 0 0 259.8 231.3" fill="none" stroke="#b4472e" stroke-width="2"/>
+<rect x="190" y="198" width="56" height="24" fill="#fff"/><text x="196" y="216" font-size="16" font-weight="700" fill="#b4472e">40,1°</text>
+<polyline points="245,88 245,66 150,66" fill="none" stroke="#5f5b53" stroke-width="1"/>
+<text x="24" y="62" font-size="12" fill="#1c1b19">mặt tiền arsenal</text>
+<text x="24" y="77" font-size="11" fill="#5f5b53">đá sa thạch, 1873-1877</text>
+<polyline points="134,273 134,354.566813364851 150,354.566813364851" fill="none" stroke="#5f5b53" stroke-width="1"/>
+<text x="24" y="358.566813364851" font-size="12" fill="#1c1b19">nêm Libeskind</text>
+<text x="24" y="400" font-size="12" font-weight="600" fill="#1c1b19">So với góc vuông</text>
+<polyline points="70,434 70,530 166,530" fill="none" stroke="#1c1b19" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 70 510 H 90 V 530" fill="none" stroke="#5f5b53" stroke-width="1.2" transform="translate(0,0)"/>
+<path d="M 114 530 A 44 44 0 0 0 70 486" fill="none" stroke="#5f5b53" stroke-width="1.2"/>
+<text x="100" y="500" font-size="12" fill="#1c1b19">90°</text>
+<polyline points="293.43245448816947,468.2 220,530 316,530" fill="none" stroke="#1c1b19" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 274 530 A 54 54 0 0 0 261.3 495.2" fill="none" stroke="#b4472e" stroke-width="2"/>
+<text x="282" y="516" font-size="12" font-weight="600" fill="#b4472e">40,1°</text>
+<text x="24" y="552" font-size="11" fill="#5f5b53">chưa bằng một nửa góc vuông</text>
+<line x1="410" y1="520" x2="740" y2="520" stroke="#1c1b19" stroke-width="2"/>
+<rect x="410" y="520" width="330" height="10" fill="url(#h2)"/>
+<text x="414" y="546" font-size="11" fill="#5f5b53">mặt đất</text>
+<rect x="480" y="160" width="70" height="360" fill="url(#h1)" stroke="#1c1b19" stroke-width="2"/>
+<rect x="480" y="160" width="70" height="60" fill="#fff" stroke="#1c1b19" stroke-width="2"/>
+<path d="M 480 174 H 550 M 480 188 H 550 M 494 160 V 220 M 508 160 V 220 M 522 160 V 220 M 536 160 V 220" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="474" y1="220" x2="556" y2="220" stroke="#b4472e" stroke-width="3"/>
+<circle cx="446" cy="500.9" r="1.3" fill="#1c1b19"/><path d="M 446 504.9 L 446 510.8 M 446 510.8 L 443.552 520 M 446 510.8 L 448.448 520 M 442.7 507.4 L 446 504.9 L 449.3 507.4" stroke="#1c1b19" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="515" cy="200.9" r="1.3" fill="#b4472e"/><path d="M 515 204.9 L 515 210.8 M 515 210.8 L 512.552 220 M 515 210.8 L 517.448 220 M 511.7 207.4 L 515 204.9 L 518.3 207.4" stroke="#b4472e" stroke-width="1.4" fill="none" stroke-linecap="round"/><polyline points="550,160 590,160" fill="none" stroke="#5f5b53" stroke-width="1"/><text x="596" y="164" font-size="12" fill="#1c1b19">đỉnh nêm: 30 m (98 ft)</text>
+<polyline points="556,220 590,220" fill="none" stroke="#b4472e" stroke-width="1"/><text x="596" y="224" font-size="12" font-weight="600" fill="#b4472e">sàn ngắm: 25 m (82 ft)</text>
+<polyline points="523,174 590,186" fill="none" stroke="#5f5b53" stroke-width="1"/><text x="596" y="190" font-size="11" fill="#5f5b53">lưới nhôm, nhìn ra thành phố</text>
+<polyline points="521,216 590,244" fill="none" stroke="#5f5b53" stroke-width="1"/><text x="596" y="248" font-size="11" fill="#5f5b53">người cao 1,7 m</text>
+<text x="428" y="493.6" font-size="11" fill="#5f5b53" text-anchor="middle">1,7 m</text>
+<line x1="408" y1="160" x2="408" y2="520" stroke="#5f5b53" stroke-width="1"/><line x1="402" y1="160" x2="414" y2="160" stroke="#5f5b53"/><line x1="402" y1="520" x2="414" y2="520" stroke="#5f5b53"/>
+<text x="400" y="340" font-size="12" fill="#5f5b53" text-anchor="middle" transform="rotate(-90 400 340)">30 m</text>
+<rect x="410" y="572" width="90" height="6" fill="#1c1b19"/><rect x="455" y="572" width="45" height="6" fill="#fff" stroke="#1c1b19" stroke-width="1"/><text x="410" y="594" font-size="11" fill="#5f5b53">0</text><text x="504" y="594" font-size="11" fill="#5f5b53">10 m</text>
+<line x1="24" y1="580" x2="736" y2="580" stroke="#a8a498" stroke-width="1"/>
+<text x="24" y="600" font-size="12" fill="#1c1b19">Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+<text x="24" y="617" font-size="11" fill="#5f5b53">Góc 40,1° theo Bảo tàng Lịch sử Quân sự Dresden; chiều cao theo Studio Libeskind (feet quy ra mét). Mặt tiền ở hình</text>
+<text x="24" y="632" font-size="11" fill="#5f5b53">trái chỉ để minh họa, không theo số đo.</text>
+</svg>
