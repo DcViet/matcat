@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/v2.css';
 import { GOC, KHU, duong, duongNgon, moTaMeta } from '../lib/khu';
 import SITE from '../cauhinh-site.json';
+import QuangCao from '../components/QuangCao.astro';
 import { CHU, type Lang } from '../lib/i18n';
 import { CO_PORTFOLIO, HIEN_TREN_MENU } from '../lib/portfolio';
 
@@ -72,6 +73,7 @@ const khamPha: [string, string][] = [
 ];
 const cap = [
   ['/gioi-thieu/', '/about/'],
+  ['/chinh-sach-rieng-tu/', '/privacy/'],
   ['/cam-nang/', '/guides/'],
   ['/phong-thi-nghiem/cua-so-goc-nhin/', '/lab/window-view/'],
   ['/phong-thi-nghiem/', '/lab/'],
@@ -275,6 +277,7 @@ const coBanKia = kia !== null;
     </main>
 
     <footer class="chan-trang">
+      <QuangCao lang={lang} />
       <div class="khung">
         <div class="chan-chu">
           <p>{chu.chanTrang}</p>
@@ -284,6 +287,8 @@ const coBanKia = kia !== null;
             <a href={duongNgon(lang, lang === 'en' ? '/topics/' : '/chu-de/')}>{chu.chuDe}</a>
             <span aria-hidden="true">·</span>
             <a href={duongNgon(lang, lang === 'en' ? '/library/' : '/thu-vien/')}>{chu.thuVien}</a>
+            <span aria-hidden="true">·</span>
+            <a href={duongNgon(lang, lang === 'en' ? '/privacy/' : '/chinh-sach-rieng-tu/')}>{lang === 'en' ? 'Privacy' : 'Riêng tư'}</a>
             <span aria-hidden="true">·</span>
             <a href={`mailto:${SITE.email}`}>{chu.lienHe}: {SITE.email}</a>
           </p>

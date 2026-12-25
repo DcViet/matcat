@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import SITE from '../cauhinh-site.json';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const vi = lang === 'vi';
+---
+
+<Base
+  lang={lang}
+  title={vi ? 'Chính sách riêng tư' : 'Privacy policy'}
+  description={vi
+    ? 'Mặt Cắt thu thập gì khi bạn đọc, lưu gì trên máy bạn, và quảng cáo của Google hoạt động ra sao.'
+    : 'What Mặt Cắt collects when you read, what it stores on your device, and how Google ads work here.'}
+>
+  <article class="gioi-thieu rieng-tu">
+    {vi ? (
+      <div class="than-bai">
+        <h1>Chính sách riêng tư</h1>
+        <p>Cập nhật lần cuối: 25/12/2026.</p>
+        <h2>Ai điều hành trang</h2>
+        <p>Mặt Cắt (matcat.blog) do một người viết điều hành, ký tên The Fool. Mọi câu hỏi về dữ liệu, bạn gửi tới <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+        <h2>Trang không theo dõi bạn</h2>
+        <p>Trang không có tài khoản, không có bình luận và không dùng công cụ phân tích truy cập. Mặt Cắt không biết bạn là ai và đã đọc bài nào.</p>
+        <h2>Những gì lưu trên máy bạn</h2>
+        <p>Trình duyệt của bạn lưu vài lựa chọn nhỏ ngay trên máy: chế độ đọc ban đêm, cỡ chữ, việc bạn đã đóng lời chúc năm mới, và lựa chọn về cookie quảng cáo. Những lựa chọn này không được gửi đi đâu. Xóa dữ liệu trang trong trình duyệt là mất hết.</p>
+        <h2>Phông chữ của Google</h2>
+        <p>Trang tải phông chữ từ Google Fonts. Khi mở trang, trình duyệt của bạn gọi thẳng tới máy chủ của Google, nên Google nhận được địa chỉ IP của bạn.</p>
+        <h2>Đăng ký nhận bài</h2>
+        <p>Ô đăng ký mở thư gửi tới địa chỉ liên hệ của trang. Email của bạn chỉ dùng để gửi bài mới, và mình xóa khi bạn yêu cầu.</p>
+        <h2>Quảng cáo của Google</h2>
+        <p>Chân trang có thể hiện quảng cáo do Google AdSense cung cấp. Google và các đối tác của Google dùng cookie để chọn quảng cáo và đo số lần xem. Mã quảng cáo của Google chỉ được nạp sau khi bạn bấm "Đồng ý" ở hộp thông báo. Nếu bạn không đồng ý, trang không nạp mã quảng cáo nào. Bạn đổi ý bất cứ lúc nào bằng nút "Cài đặt cookie" ở chân trang. Xem cách Google dùng dữ liệu tại <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">policies.google.com/technologies/ads</a>.</p>
+        <h2>Liên kết ra ngoài</h2>
+        <p>Nút chia sẻ và liên kết video chỉ là đường dẫn. Mạng xã hội hay YouTube chỉ biết bạn khi bạn bấm vào và mở trang của họ.</p>
+        <h2>Quyền của bạn</h2>
+        <p>Bạn có thể hỏi mình đang giữ gì về bạn (chỉ có thể là email đăng ký nhận bài), xin sửa hoặc xin xóa, bằng cách gửi thư tới địa chỉ liên hệ ở trên.</p>
+      </div>
+    ) : (
+      <div class="than-bai">
+        <h1>Privacy policy</h1>
+        <p>Last updated: December 25, 2026.</p>
+        <h2>Who runs this site</h2>
+        <p>Mặt Cắt (matcat.blog) is run by one writer who signs as The Fool. Send any question about data to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+        <h2>The site does not track you</h2>
+        <p>There are no accounts, no comments and no traffic analytics. Mặt Cắt does not know who you are or which articles you read.</p>
+        <h2>What is stored on your device</h2>
+        <p>Your browser keeps a few small choices on your own device: night reading mode, text size, whether you closed the New Year greeting, and your advertising cookie choice. These are not sent anywhere. Clearing site data in your browser removes them.</p>
+        <h2>Google Fonts</h2>
+        <p>The site loads fonts from Google Fonts. When a page opens, your browser contacts Google's servers directly, so Google receives your IP address.</p>
+        <h2>Subscribing</h2>
+        <p>The sign-up box opens an email to the site's contact address. Your email is used only to send new articles, and I delete it when you ask.</p>
+        <h2>Google ads</h2>
+        <p>The footer may show ads served by Google AdSense. Google and its partners use cookies to choose ads and measure views. Google's ad code loads only after you press "Agree" in the notice. If you decline, no ad code is loaded at all. You can change your mind at any time with the "Cookie settings" button in the footer. See how Google uses data at <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">policies.google.com/technologies/ads</a>.</p>
+        <h2>Outside links</h2>
+        <p>Share buttons and video links are plain links. Social networks or YouTube only learn about you when you click through to their pages.</p>
+        <h2>Your rights</h2>
+        <p>You can ask what I hold about you (at most the email you subscribed with), and ask for a correction or deletion, by writing to the address above.</p>
+      </div>
+    )}
+  </article>
+</Base>

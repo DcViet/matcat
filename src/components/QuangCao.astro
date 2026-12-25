@@ -1,0 +1,77 @@
+---
+// Quảng cáo chân trang (Google AdSense). Chỉ hoạt động khi src/cauhinh-site.json có quangCao.adsenseClient và
+// quangCao.slot. Mã của Google chỉ được nạp sau khi người đọc bấm "Đồng ý"; lựa chọn lưu trong trình duyệt.
+import SITE from '../cauhinh-site.json';
+import { duongNgon } from '../lib/khu';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const qc = (SITE as { quangCao?: { adsenseClient?: string; slot?: string } }).quangCao ?? {};
+const client = qc.adsenseClient ?? '';
+const slot = qc.slot ?? '';
+const bat = Boolean(client && slot);
+const vi = lang === 'vi';
+const rieng = duongNgon(lang, vi ? '/chinh-sach-rieng-tu/' : '/privacy/');
+---
+
+{
+  bat && (
+    <>
+      <aside class="quang-cao" id="quang-cao" aria-label={vi ? 'Quảng cáo' : 'Advertisement'} hidden>
+        <p class="quang-cao-nhan">{vi ? 'Quảng cáo' : 'Advertisement'}</p>
+        <ins class="adsbygoogle" style="display:block" data-ad-client={client} data-ad-slot={slot} data-ad-format="auto" data-full-width-responsive="true" />
+      </aside>
+      <div class="ck-bang" id="ck-bang" role="dialog" aria-live="polite" aria-label={vi ? 'Cookie quảng cáo' : 'Advertising cookies'} hidden>
+        <p>
+          {vi
+            ? 'Trang có quảng cáo của Google. Quảng cáo dùng cookie để chọn nội dung và đếm lượt xem. Bạn đồng ý thì mình mới nạp quảng cáo; không đồng ý thì trang vẫn đọc bình thường.'
+            : 'This site shows Google ads. Ads use cookies to choose content and count views. Ads load only if you agree; if you decline, the site reads exactly the same.'}
+          <a href={rieng}>{vi ? 'Xem chính sách riêng tư' : 'Read the privacy policy'}</a>
+        </p>
+        <div class="ck-nut">
+          <button type="button" id="ck-dong-y">{vi ? 'Đồng ý' : 'Agree'}</button>
+          <button type="button" id="ck-tu-choi" class="phu">{vi ? 'Không, cảm ơn' : 'No, thanks'}</button>
+        </div>
+      </div>
+      <p class="ck-mo">
+        <button type="button" id="ck-mo">{vi ? 'Cài đặt cookie' : 'Cookie settings'}</button>
+      </p>
+      <script is:inline define:vars={{ client }}>
+        (function () {
+          var KEY = 'matcat:ck';
+          var qc = document.getElementById('quang-cao');
+          var bang = document.getElementById('ck-bang');
+          if (!qc || !bang) return;
+          function luu(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+          function doc() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+          function nap() {
+            if (window.__adsDaNap) return;
+            window.__adsDaNap = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.crossOrigin = 'anonymous';
+            s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
+            s.onload = function () {
+              qc.hidden = false;
+              try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+            };
+            document.head.appendChild(s);
+          }
+          function ap(v) {
+            if (v === 'dong-y') nap();
+            else qc.hidden = true;
+          }
+          var v = doc();
+          if (v) ap(v); else bang.hidden = false;
+          document.getElementById('ck-dong-y').addEventListener('click', function () { luu('dong-y'); bang.hidden = true; ap('dong-y'); });
+          document.getElementById('ck-tu-choi').addEventListener('click', function () { luu('tu-choi'); bang.hidden = true; ap('tu-choi'); });
+          document.getElementById('ck-mo').addEventListener('click', function () { bang.hidden = false; });
+        })();
+      </script>
+    </>
+  )
+}
