@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="'Segoe UI', sans-serif">
+<rect width="760" height="540" fill="#ffffff"/>
+<defs>
+<pattern id="cut" width="12" height="6" patternUnits="userSpaceOnUse"><rect width="12" height="6" fill="#6d4a3e"/><path d="M0 0.5H12M0 3.5H12M3 0V3M9 3V6" stroke="#d8c9b8" stroke-width="0.8"/></pattern>
+<pattern id="wall" width="16" height="8" patternUnits="userSpaceOnUse"><rect width="16" height="8" fill="#c9b5a6"/><path d="M0 0.6H16M0 4.6H16M4 0V4M12 4V8" stroke="#eee6da" stroke-width="1.1"/></pattern>
+<pattern id="floor" width="9" height="7" patternUnits="userSpaceOnUse"><rect width="9" height="7" fill="#8a6253"/><path d="M0.5 0V7M0 0.5H9" stroke="#d8c9b8" stroke-width="0.8"/></pattern>
+<linearGradient id="dim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1b19" stop-opacity="0.42"/><stop offset="1" stop-color="#1c1b19" stop-opacity="0.05"/></linearGradient>
+</defs>
+<text x="30.0" y="28.0" font-size="17" fill="#1c1b19" text-anchor="start" font-weight="600">Lòng nhà thờ St Petri, cắt từ tây sang đông</text>
+<polygon points="58.0,157.9 338.1,137.8 669.9,158.9 669.9,352.0 58.0,335.7" fill="url(#wall)" stroke="none" stroke-width="1.2" />
+<polygon points="58.0,157.9 338.1,137.8 669.9,158.9 669.9,352.0 58.0,335.7" fill="url(#dim)" stroke="none" stroke-width="1.2" />
+<polygon points="-1.3,335.7 58.0,335.7 669.9,352.0 711.0,352.0 711.0,382.6 -1.3,382.6" fill="#e3ded3" stroke="none" stroke-width="1.2" />
+<polygon points="33.1,335.7 58.0,335.7 669.9,352.0 695.7,352.0 695.7,361.6 669.9,361.6 58.0,345.3 33.1,345.3" fill="url(#floor)" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="58.0" y1="335.7" x2="669.9" y2="335.7" stroke="#ffffff" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="33.1,144.5 58.0,146.4 58.0,265.9 33.1,265.9" fill="url(#cut)" stroke="#1c1b19" stroke-width="1.2" />
+<polygon points="33.1,335.7 58.0,335.7 58.0,345.3 33.1,345.3" fill="url(#cut)" stroke="#1c1b19" stroke-width="1.2" />
+<rect x="41.7" y="265.9" width="6.7" height="69.8" fill="#3a2f29" stroke="#1c1b19" stroke-width="0.8" />
+<polygon points="669.9,145.5 695.7,144.5 695.7,361.6 669.9,361.6" fill="url(#cut)" stroke="#1c1b19" stroke-width="1.2" />
+<polygon points="33.1,144.5 338.1,122.5 695.7,144.5 695.7,158.9 669.9,158.9 338.1,137.8 58.0,157.9 33.1,158.9" fill="url(#cut)" stroke="#1c1b19" stroke-width="1.2" />
+<polyline points="31.2,142.6 338.1,120.6 697.7,142.6" fill="none" stroke="#4f7a6b" stroke-width="3"/>
+<polyline points="58.0,175.1 338.1,156.0 669.9,175.1" fill="none" stroke="#f3ede2" stroke-width="1.4"/>
+<rect x="259.7" y="143.6" width="10.5" height="43.0" fill="#9a4a2c" stroke="#1c1b19" stroke-width="1" />
+<rect x="390.7" y="143.6" width="10.5" height="43.0" fill="#9a4a2c" stroke="#1c1b19" stroke-width="1" />
+<rect x="255.0" y="186.6" width="150.1" height="14.3" fill="#9a4a2c" stroke="#1c1b19" stroke-width="1" />
+<rect x="328.6" y="200.9" width="17.2" height="145.3" fill="#9a4a2c" stroke="#1c1b19" stroke-width="1" />
+<line x1="333.4" y1="202.8" x2="333.4" y2="344.4" stroke="#d99a75" stroke-width="1.2"/>
+<line x1="364.0" y1="160.8" x2="364.0" y2="382.6" stroke="#1c1b19" stroke-width="1" stroke-dasharray="7 3 2 3"/>
+<rect x="156.5" y="168.4" width="84.1" height="23.9" fill="#2e2622" stroke="#1c1b19" stroke-width="1" />
+<rect x="124.9" y="219.1" width="12.4" height="10.5" fill="#2e2622" stroke="#1c1b19" stroke-width="1" />
+<rect x="182.3" y="265.9" width="11.5" height="9.6" fill="#2e2622" stroke="#1c1b19" stroke-width="1" />
+<rect x="534.2" y="194.2" width="35.4" height="35.4" fill="#fbf6e6" stroke="#1c1b19" stroke-width="1.4" />
+<polygon points="534.2,229.6 569.5,229.6 505.5,342.4 419.4,342.4" fill="#fbf6e6" opacity="0.16"/>
+<rect x="59.0" y="250.7" width="49.7" height="85.1" fill="#4a3b33" stroke="#1c1b19" stroke-width="1" />
+<polyline points="83.8,250.7 83.8,335.7" fill="none" stroke="#a8a498" stroke-width="0.8"/>
+<rect x="462.4" y="285.1" width="31.6" height="61.2" fill="url(#floor)" stroke="#1c1b19" stroke-width="1" />
+<rect x="519.8" y="316.6" width="66.9" height="9.6" fill="url(#cut)" stroke="#1c1b19" stroke-width="1" />
+<rect x="539.9" y="326.2" width="24.9" height="22.9" fill="url(#cut)" stroke="#1c1b19" stroke-width="1" />
+<polygon points="593.4,350.1 593.4,330.0 603.0,330.0 603.0,305.1 616.4,305.1 616.4,311.8 629.8,311.8 629.8,351.0" fill="url(#floor)" stroke="#1c1b19" stroke-width="1.2" />
+<rect x="656.5" y="325.2" width="13.4" height="26.8" fill="url(#cut)" stroke="#1c1b19" stroke-width="1" />
+<g fill="#1c1b19"><circle cx="237.8" cy="287.0" r="4.3"/><path d="M230.8 295.7 Q237.8 289.7 244.8 295.7 L245.3 314.5 L241.8 314.5 L241.8 340.5 L238.8 340.5 L237.8 317.4 L236.8 340.5 L233.8 340.5 L233.8 314.5 L230.3 314.5 Z"/></g>
+<g fill="#1c1b19"><circle cx="429.0" cy="292.1" r="4.3"/><path d="M422.0 300.8 Q429.0 294.8 436.0 300.8 L436.5 319.6 L433.0 319.6 L433.0 345.6 L430.0 345.6 L429.0 322.5 L428.0 345.6 L425.0 345.6 L425.0 319.6 L421.5 319.6 Z"/></g>
+<text x="249.8" y="315.7" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#ffffff" stroke-width="3" paint-order="stroke">người 1,7 m</text>
+<text x="27.1" y="285.1" font-size="13" fill="#5f5b53" text-anchor="end" >Tây</text>
+<text x="701.7" y="285.1" font-size="13" fill="#5f5b53" text-anchor="start" >Đông</text>
+<text x="30.0" y="62.0" font-size="13" fill="#1c1b19" text-anchor="start" >Vòm gạch xây trên dầm thép,</text>
+<text x="30.0" y="78.0" font-size="13" fill="#1c1b19" text-anchor="start" >phủ đồng bên ngoài</text>
+<polyline points="50.0,84.0 151.7,142.6" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="151.7" cy="142.6" r="2" fill="#5f5b53"/>
+<text x="330.0" y="62.0" font-size="13" fill="#1c1b19" text-anchor="start" >Thép gỉ hình chữ T</text>
+<text x="330.0" y="78.0" font-size="13" fill="#1c1b19" text-anchor="start" >nâng cả mái</text>
+<polyline points="350.0,84.0 319.0,189.5" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="319.0" cy="189.5" r="2" fill="#5f5b53"/>
+<text x="730.0" y="62.0" font-size="13" fill="#1c1b19" text-anchor="end" >Cửa sổ vuông đặt cao,</text>
+<text x="730.0" y="78.0" font-size="13" fill="#1c1b19" text-anchor="end" >rộng chừng 1 m</text>
+<polyline points="710.0,84.0 551.4,199.0" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="551.4" cy="199.0" r="2" fill="#5f5b53"/>
+<text x="30.0" y="404.0" font-size="13" fill="#1c1b19" text-anchor="start" >Sàn gạch dốc dần</text>
+<text x="30.0" y="420.0" font-size="13" fill="#1c1b19" text-anchor="start" >xuống phía bàn thờ</text>
+<polyline points="50.0,390.0 137.4,341.5" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="137.4" cy="341.5" r="2" fill="#5f5b53"/>
+<text x="300.0" y="404.0" font-size="13" fill="#1c1b19" text-anchor="start" >Cột đứng lệch</text>
+<text x="300.0" y="420.0" font-size="13" fill="#1c1b19" text-anchor="start" >khỏi trục giữa</text>
+<polyline points="320.0,390.0 337.2,328.1" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="337.2" cy="328.1" r="2" fill="#5f5b53"/>
+<text x="730.0" y="404.0" font-size="13" fill="#1c1b19" text-anchor="end" >Bàn thờ xây gạch,</text>
+<text x="730.0" y="420.0" font-size="13" fill="#1c1b19" text-anchor="end" >cùng loại với tường</text>
+<polyline points="710.0,390.0 551.4,332.9" fill="none" stroke="#5f5b53" stroke-width="0.8"/>
+<circle cx="551.4" cy="332.9" r="2" fill="#5f5b53"/>
+<polyline points="58.0,464.0 669.9,464.0" fill="none" stroke="#1c1b19" stroke-width="0.8"/>
+<polyline points="58.0,458.0 58.0,470.0" fill="none" stroke="#1c1b19" stroke-width="0.8"/>
+<polyline points="669.9,458.0 669.9,470.0" fill="none" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="298.0" y="457.0" width="132" height="14" fill="#fff"/>
+<text x="364.0" y="468.0" font-size="13" fill="#1c1b19" text-anchor="middle" >lòng nhà khoảng 18 m</text>
+<text x="63.7" y="239.2" font-size="12" fill="#1c1b19" text-anchor="start" stroke="#ffffff" stroke-width="3" paint-order="stroke">cao chừng 5 m</text>
+<text x="664.2" y="267.9" font-size="12" fill="#1c1b19" text-anchor="end" stroke="#ffffff" stroke-width="3" paint-order="stroke">chừng 6 m</text>
+<rect x="30.0" y="494.0" width="34.0" height="6" fill="#1c1b19" stroke="#1c1b19" stroke-width="1"/>
+<rect x="64.0" y="494.0" width="34.0" height="6" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<rect x="98.0" y="494.0" width="34.0" height="6" fill="#1c1b19" stroke="#1c1b19" stroke-width="1"/>
+<rect x="132.0" y="494.0" width="34.0" height="6" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<rect x="166.0" y="494.0" width="34.0" height="6" fill="#1c1b19" stroke="#1c1b19" stroke-width="1"/>
+<text x="30.0" y="514.0" font-size="11" fill="#1c1b19" text-anchor="start" >0</text>
+<text x="200.0" y="514.0" font-size="11" fill="#1c1b19" text-anchor="middle" >5 m</text>
+<text x="730.0" y="496.0" font-size="11" fill="#5f5b53" text-anchor="end" >Số đo: giáo xứ S:t Petri (18 × 18 m, cao 5 đến 6 m).</text>
+<text x="730.0" y="512.0" font-size="11" fill="#5f5b53" text-anchor="end" >Hình dáng dựa theo mặt cắt in trong P. Blundell Jones, arq, 2002.</text>
+<text x="380.0" y="528.0" font-size="12" fill="#5f5b53" text-anchor="middle" >Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.</text>
+</svg>

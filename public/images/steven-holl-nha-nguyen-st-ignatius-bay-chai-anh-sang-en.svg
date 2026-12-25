@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" font-family="'Segoe UI', sans-serif">
+<rect width="760" height="700" fill="#ffffff"/>
+<defs><radialGradient id="h" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f0c83c" stop-opacity="0.95"/><stop offset="1" stop-color="#f0c83c" stop-opacity="0"/></radialGradient>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b4472e"/></marker>
+<marker id="y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c99a12"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5f5b53"/></marker></defs>
+<text x="30" y="34" font-size="20" fill="#1c1b19" text-anchor="start" font-weight="600">How one bottle of light works</text>
+<text x="30" y="56" font-size="13.5" fill="#5f5b53" text-anchor="start" font-weight="400">The color is not in the big window. It hides on the back of a baffle</text>
+<path d="M290 110 L430 90 L430 420 L290 420 Z" fill="#f7f5ef"/>
+<ellipse cx="300" cy="192" rx="52" ry="68" fill="url(#h)"/>
+<ellipse cx="300" cy="348" rx="52" ry="62" fill="url(#h)"/>
+<ellipse cx="370" cy="108" rx="62" ry="30" fill="url(#h)"/>
+<path d="M270 420 L270 96 L450 70 L450 100 L430 103 L430 90 L290 110 L290 420 Z" fill="#d8d2c3" stroke="#1c1b19" stroke-width="1.4"/>
+<path d="M430 250 L450 250 L450 420 L430 420 Z" fill="#d8d2c3" stroke="#1c1b19" stroke-width="1.4"/>
+<rect x="434" y="103" width="12" height="147" fill="#cfe4e6" stroke="#1c1b19" stroke-width="1"/>
+<line x1="434" y1="152" x2="446" y2="152" stroke="#1c1b19"/><line x1="434" y1="201" x2="446" y2="201" stroke="#1c1b19"/>
+<line x1="344" y1="104" x2="358" y2="150" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="352" y="148" width="12" height="82" fill="#e9e5da" stroke="#1c1b19" stroke-width="1.2"/><rect x="364" y="148" width="6" height="82" fill="#f0c83c"/>
+<rect x="352" y="256" width="12" height="62" fill="#e9e5da" stroke="#1c1b19" stroke-width="1.2"/><rect x="364" y="256" width="6" height="62" fill="#f0c83c"/>
+<rect x="353" y="230" width="10" height="26" fill="#3f6fb5" stroke="#1c1b19" stroke-width="1"/>
+<path d="M520 100 L373 176" fill="none" stroke="#b4472e" stroke-width="1.8" marker-end="url(#a)"/><path d="M520 180 L373 290" fill="none" stroke="#b4472e" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M371 176 L388 98 L296 190" fill="none" stroke="#c99a12" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#y)"/><path d="M371 290 L429 318 L296 346" fill="none" stroke="#c99a12" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#y)"/>
+<path d="M508 168 L363 243" fill="none" stroke="#3f6fb5" stroke-width="2"/>
+<path d="M363 243 L352 250 L322 408" fill="none" stroke="#3f6fb5" stroke-width="2"/>
+<ellipse cx="320" cy="420" rx="26" ry="5" fill="#3f6fb5" opacity="0.8"/>
+<rect x="210" y="422" width="330" height="10" fill="#d8d2c3" stroke="#1c1b19" stroke-width="1"/>
+<g stroke="#1c1b19" stroke-width="5" fill="none" stroke-linecap="round"><path d="M398 362 L402 392 L380 394 L379 418"/></g><circle cx="397" cy="348" r="9" fill="#1c1b19"/>
+<path d="M392 397 H418 M414 397 V420 M394 397 V420" stroke="#5f5b53" stroke-width="3" fill="none"/>
+<path d="M391 343 L345 296" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 4" fill="none" marker-end="url(#m)"/>
+<text x="528" y="94" font-size="13.5" fill="#b4472e" text-anchor="start" font-weight="600">daylight</text>
+<text x="548" y="188" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="400">large window, clear glass</text>
+<polyline points="542,184 490,184 446,184" fill="none" stroke="#5f5b53" stroke-width="0.8"/><circle cx="446" cy="184" r="2.2" fill="#1c1b19"/>
+<text x="548" y="242" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="400">side facing the</text><text x="548" y="259" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="400">window, painted yellow</text>
+<polyline points="542,244 480,244 371,270" fill="none" stroke="#5f5b53" stroke-width="0.8"/><circle cx="371" cy="270" r="2.2" fill="#1c1b19"/>
+<text x="548" y="308" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="400">hanging baffle:</text><text x="548" y="325" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="400">people below do not</text><text x="548" y="342" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="400">see the source</text>
+<polyline points="542,312 470,312 362,310" fill="none" stroke="#5f5b53" stroke-width="0.8"/><circle cx="362" cy="310" r="2.2" fill="#1c1b19"/>
+<text x="196" y="160" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="400">blue lens:</text><text x="196" y="177" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="400">the complement</text>
+<polyline points="202,164 262,164 354,234" fill="none" stroke="#5f5b53" stroke-width="0.8"/><circle cx="354" cy="234" r="2.2" fill="#1c1b19"/>
+<text x="196" y="262" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="400">yellow light bounces</text><text x="196" y="279" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="400">back onto white walls</text>
+<polyline points="202,266 260,266 296,200" fill="none" stroke="#5f5b53" stroke-width="0.8"/><circle cx="296" cy="200" r="2.2" fill="#1c1b19"/>
+<text x="196" y="392" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="400">a blue patch</text><text x="196" y="409" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="400">falls straight down</text>
+<polyline points="202,402 250,420 298,420" fill="none" stroke="#5f5b53" stroke-width="0.8"/><circle cx="298" cy="420" r="2.2" fill="#1c1b19"/>
+<text x="400" y="454" font-size="13" fill="#1c1b19" text-anchor="middle" font-weight="400">a person in the chapel</text>
+<line x1="30" y1="478" x2="730" y2="478" stroke="#a8a498"/>
+<text x="30" y="510" font-size="16" fill="#1c1b19" text-anchor="start" font-weight="600">Five complementary pairs</text>
+<text x="730" y="510" font-size="12.5" fill="#5f5b53" text-anchor="end" font-weight="400">large field: halo · circle: lens</text>
+<rect x="30" y="530" width="132" height="92" fill="#f0c83c"/>
+<circle cx="96" cy="576" r="24" fill="#3f6fb5" stroke="#ffffff" stroke-width="3"/>
+<text x="96" y="644" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">Nave</text>
+<text x="96" y="661" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">east</text>
+<text x="96" y="684" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400">blue on yellow</text>
+<rect x="172" y="530" width="132" height="92" fill="#3f6fb5"/>
+<circle cx="238" cy="576" r="24" fill="#f0c83c" stroke="#ffffff" stroke-width="3"/>
+<text x="238" y="644" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">Nave</text>
+<text x="238" y="661" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">west</text>
+<text x="238" y="684" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400">yellow on blue</text>
+<rect x="314" y="530" width="132" height="92" fill="#4f9a62"/>
+<circle cx="380" cy="576" r="24" fill="#c4463a" stroke="#ffffff" stroke-width="3"/>
+<text x="380" y="644" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">Choir</text>
+<text x="380" y="684" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400">red on green</text>
+<rect x="456" y="530" width="132" height="92" fill="#e58a35"/>
+<circle cx="522" cy="576" r="24" fill="#7c5598" stroke="#ffffff" stroke-width="3"/>
+<text x="522" y="644" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">Blessed</text>
+<text x="522" y="661" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">Sacrament</text>
+<text x="522" y="684" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400">purple on orange</text>
+<rect x="598" y="530" width="132" height="92" fill="#7c5598"/>
+<circle cx="664" cy="576" r="24" fill="#e58a35" stroke="#ffffff" stroke-width="3"/>
+<text x="664" y="644" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="600">Reconciliation</text>
+<text x="664" y="684" font-size="12.5" fill="#5f5b53" text-anchor="middle" font-weight="400">orange on purple</text>
+</svg>

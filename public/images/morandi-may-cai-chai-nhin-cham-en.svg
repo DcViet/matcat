@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 596" font-family="'Segoe UI', sans-serif" role="img" aria-label="Three arrangements of a bottle, a box and a jug">
+<defs>
+<linearGradient id="chai" x1="0" x2="1"><stop offset="0" stop-color="#f7f3e8"/><stop offset=".55" stop-color="#e6dfcf"/><stop offset="1" stop-color="#b9b09c"/></linearGradient>
+<linearGradient id="hop" x1="0" x2="1"><stop offset="0" stop-color="#d9b98a"/><stop offset="1" stop-color="#a98457"/></linearGradient>
+<linearGradient id="ca" x1="0" x2="1"><stop offset="0" stop-color="#c9b5ab"/><stop offset=".5" stop-color="#b59c92"/><stop offset="1" stop-color="#83695f"/></linearGradient>
+<pattern id="van" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="7" stroke="#5f5b53" stroke-width=".6" opacity=".28"/></pattern>
+</defs>
+<rect width="760" height="596" fill="#fff"/>
+<text x="380" y="32" font-size="19" fill="#1c1b19" text-anchor="middle" font-weight="600">Same three objects, three arrangements</text>
+<text x="20" y="64" font-size="12" fill="#5f5b53" text-anchor="start">Seen from the side, as in a picture</text>
+<rect x="14" y="76" width="232" height="186" fill="#e9e3d6"/><rect x="14" y="262" width="232" height="34" fill="#cdbfa3"/>
+<rect x="14" y="262" width="232" height="34" fill="url(#van)"/><line x1="14" y1="262" x2="246" y2="262" stroke="#1c1b19" stroke-width="1.2"/>
+<g transform="translate(23.40,48.96) scale(0.82)">
+<ellipse cx="34" cy="272.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M-4,272.0 L-4,167.0 L52,167.0 L52,272.0 Z" fill="url(#hop)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/><line x1="36" y1="167.0" x2="36" y2="272.0" stroke="#1c1b19" stroke-width=".7" opacity=".5"/><rect x="36" y="168.0" width="15" height="103" fill="url(#van)"/>
+<ellipse cx="125" cy="272.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M85,272.0 L85,190.0 C85,166.0 106,164.0 106,146.0 L106,122.0 L103,122.0 L103,116.0 L127,116.0 L127,122.0 L124,122.0 L124,146.0 C124,164.0 145,166.0 145,190.0 L145,272.0 Z" fill="url(#chai)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<ellipse cx="216" cy="272.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M239,214.0 C268,214.0 266,254.0 236,252.0" fill="none" stroke="#1c1b19" stroke-width="7"/><path d="M239,214.0 C268,214.0 266,254.0 236,252.0" fill="none" stroke="#a88f85" stroke-width="4.4"/><path d="M171,200.0 L241,200.0 L238,264.0 Q237,272.0 228,272.0 L184,272.0 Q175,272.0 174,264.0 Z" fill="url(#ca)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/><ellipse cx="206" cy="200.0" rx="35" ry="4.5" fill="#8d746a" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+</g>
+<text x="130" y="326" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="600">Standing apart</text>
+<text x="130" y="345" font-size="12.5" fill="#5f5b53" text-anchor="middle">the eye counts them</text>
+<rect x="264" y="76" width="232" height="186" fill="#e9e3d6"/><rect x="264" y="262" width="232" height="34" fill="#cdbfa3"/>
+<rect x="264" y="262" width="232" height="34" fill="url(#van)"/><line x1="264" y1="262" x2="496" y2="262" stroke="#1c1b19" stroke-width="1.2"/>
+<g transform="translate(68.40,48.96) scale(0.82)">
+<ellipse cx="316" cy="272.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M278,272.0 L278,167.0 L334,167.0 L334,272.0 Z" fill="url(#hop)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/><line x1="318" y1="167.0" x2="318" y2="272.0" stroke="#1c1b19" stroke-width=".7" opacity=".5"/><rect x="318" y="168.0" width="15" height="103" fill="url(#van)"/>
+<ellipse cx="374" cy="272.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M334,272.0 L334,190.0 C334,166.0 355,164.0 355,146.0 L355,122.0 L352,122.0 L352,116.0 L376,116.0 L376,122.0 L373,122.0 L373,146.0 C373,164.0 394,166.0 394,190.0 L394,272.0 Z" fill="url(#chai)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<ellipse cx="439" cy="272.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M462,214.0 C491,214.0 489,254.0 459,252.0" fill="none" stroke="#1c1b19" stroke-width="7"/><path d="M462,214.0 C491,214.0 489,254.0 459,252.0" fill="none" stroke="#a88f85" stroke-width="4.4"/><path d="M394,200.0 L464,200.0 L461,264.0 Q460,272.0 451,272.0 L407,272.0 Q398,272.0 397,264.0 Z" fill="url(#ca)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/><ellipse cx="429" cy="200.0" rx="35" ry="4.5" fill="#8d746a" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M373,140 C373,164 394,166 394,190 L394,195 L464,195 L464,140 Z" fill="#b4472e" fill-opacity=".16" stroke="#b4472e" stroke-width="1.8" stroke-dasharray="6 4"/>
+</g>
+<line x1="410" y1="104" x2="414.44" y2="181.8" stroke="#b4472e" stroke-width=".9"/>
+<text x="380" y="98" font-size="12.5" fill="#b4472e" text-anchor="middle">gaps take shape too</text>
+<text x="380" y="326" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="600">Edges touching</text>
+<text x="380" y="345" font-size="12.5" fill="#5f5b53" text-anchor="middle">three become one shape</text>
+<rect x="514" y="76" width="232" height="186" fill="#e9e3d6"/><rect x="514" y="262" width="232" height="34" fill="#cdbfa3"/>
+<rect x="514" y="262" width="232" height="34" fill="url(#van)"/><line x1="514" y1="262" x2="746" y2="262" stroke="#1c1b19" stroke-width="1.2"/>
+<g transform="translate(113.40,48.96) scale(0.82)">
+<ellipse cx="632" cy="258.0" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M592,258.0 L592,176.0 C592,152.0 613,150.0 613,132.0 L613,108.0 L610,108.0 L610,102.0 L634,102.0 L634,108.0 L631,108.0 L631,132.0 C631,150.0 652,152.0 652,176.0 L652,258.0 Z" fill="url(#chai)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<ellipse cx="656" cy="273.12" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M618,273.12 L618,168.12 L674,168.12 L674,273.12 Z" fill="url(#hop)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/><line x1="658" y1="168.12" x2="658" y2="273.12" stroke="#1c1b19" stroke-width=".7" opacity=".5"/><rect x="658" y="169.12" width="15" height="103" fill="url(#van)"/>
+<ellipse cx="598" cy="284.88" rx="42" ry="5" fill="#1c1b19" opacity=".16"/>
+<path d="M621,226.88 C650,226.88 648,266.88 618,264.88" fill="none" stroke="#1c1b19" stroke-width="7"/><path d="M621,226.88 C650,226.88 648,266.88 618,264.88" fill="none" stroke="#a88f85" stroke-width="4.4"/><path d="M553,212.88 L623,212.88 L620,276.88 Q619,284.88 610,284.88 L566,284.88 Q557,284.88 556,276.88 Z" fill="url(#ca)" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/><ellipse cx="588" cy="212.88" rx="35" ry="4.5" fill="#8d746a" stroke="#1c1b19" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M652,258.0 L652,176.0 C652,170.0 650,167.0 648,164.0" fill="none" stroke="#b4472e" stroke-width="3" stroke-dasharray="5 4"/>
+</g>
+<line x1="648.86" y1="206.4" x2="698" y2="134" stroke="#b4472e" stroke-width=".9"/>
+<text x="706" y="128" font-size="12.5" fill="#b4472e" text-anchor="middle">hidden</text>
+<text x="630" y="326" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="600">Overlapping</text>
+<text x="630" y="345" font-size="12.5" fill="#5f5b53" text-anchor="middle">the eye stops to guess</text>
+<text x="20" y="378" font-size="12" fill="#5f5b53" text-anchor="start">Where they stand on the table, from above</text>
+<rect x="14" y="388" width="232" height="172" fill="#f4efe3" stroke="#a8a498"/>
+<g transform="translate(23.40,84.60) scale(0.82)">
+<rect x="-4" y="448" width="56" height="44" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="115" cy="470" r="30" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/><circle cx="115" cy="470" r="11" fill="none" stroke="#a8a498"/>
+<circle cx="206" cy="470" r="35" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M241,470 h20" stroke="#1c1b19" stroke-width="4" opacity=".6"/>
+</g>
+<text x="117.7" y="522" font-size="12" fill="#5f5b53" text-anchor="middle">bottle</text>
+<text x="43.08" y="522" font-size="12" fill="#5f5b53" text-anchor="middle">box</text>
+<text x="192.32" y="522" font-size="12" fill="#5f5b53" text-anchor="middle">jug</text>
+<path d="M130,582 v-12 m-5,5 l5,-6 l5,6" fill="none" stroke="#5f5b53"/>
+<text x="142" y="581" font-size="11.5" fill="#5f5b53" text-anchor="start">painter's side</text>
+<rect x="264" y="388" width="232" height="172" fill="#f4efe3" stroke="#a8a498"/>
+<g transform="translate(68.40,84.60) scale(0.82)">
+<rect x="278" y="448" width="56" height="44" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="364" cy="470" r="30" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/><circle cx="364" cy="470" r="11" fill="none" stroke="#a8a498"/>
+<circle cx="429" cy="470" r="35" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M464,470 h20" stroke="#1c1b19" stroke-width="4" opacity=".6"/>
+</g>
+<text x="366.88" y="522" font-size="12" fill="#5f5b53" text-anchor="middle">bottle</text>
+<text x="319.32" y="522" font-size="12" fill="#5f5b53" text-anchor="middle">box</text>
+<text x="420.18" y="522" font-size="12" fill="#5f5b53" text-anchor="middle">jug</text>
+<path d="M380,582 v-12 m-5,5 l5,-6 l5,6" fill="none" stroke="#5f5b53"/>
+<text x="392" y="581" font-size="11.5" fill="#5f5b53" text-anchor="start">painter's side</text>
+<rect x="514" y="388" width="232" height="172" fill="#f4efe3" stroke="#a8a498"/>
+<g transform="translate(113.40,84.60) scale(0.82)">
+<circle cx="622" cy="420" r="30" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/><circle cx="622" cy="420" r="11" fill="none" stroke="#a8a498"/>
+<rect x="618" y="452" width="56" height="44" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/>
+<circle cx="588" cy="516" r="35" fill="none" stroke="#1c1b19" stroke-width="1.3" stroke-dasharray="4 3"/><path d="M623,516 h20" stroke="#1c1b19" stroke-width="4" opacity=".6"/>
+</g>
+<line x1="598.84" y1="429.0" x2="579.84" y2="429.0" stroke="#a8a498"/>
+<text x="576.84" y="433.0" font-size="12" fill="#5f5b53" text-anchor="end">bottle</text>
+<line x1="666.08" y1="473.28" x2="685.08" y2="473.28" stroke="#a8a498"/>
+<text x="688.08" y="477.28" font-size="12" fill="#5f5b53" text-anchor="start">box</text>
+<line x1="566.86" y1="507.72" x2="547.86" y2="507.72" stroke="#a8a498"/>
+<text x="544.86" y="511.72" font-size="12" fill="#5f5b53" text-anchor="end">jug</text>
+<path d="M630,582 v-12 m-5,5 l5,-6 l5,6" fill="none" stroke="#5f5b53"/>
+<text x="642" y="581" font-size="11.5" fill="#5f5b53" text-anchor="start">painter's side</text>
+</svg>

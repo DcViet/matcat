@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 772" font-family="'Segoe UI', Arial, sans-serif" font-size="13">
+<rect width="760" height="772" fill="#ffffff"/>
+<text x="24" y="30" font-size="17" fill="#1c1b19" font-weight="600">One fish, four printing blocks</text>
+<text x="24" y="56" font-size="13.5" fill="#1c1b19" font-weight="600">One block per color, carved in mirror image</text>
+<text x="98.0" y="82" font-size="13" fill="#1c1b19" font-weight="600" text-anchor="middle">Red block</text>
+<rect x="24" y="92" width="148" height="166" rx="3" fill="#c49a6c"/>
+<path d="M26 100 C64 95 114 107 170 101" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 118 C64 113 114 125 170 119" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 136 C64 131 114 143 170 137" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 154 C64 149 114 161 170 155" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 172 C64 167 114 179 170 173" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 190 C64 185 114 197 170 191" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 208 C64 203 114 215 170 209" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 226 C64 221 114 233 170 227" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M26 244 C64 239 114 251 170 245" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<rect x="24" y="258" width="148" height="8" fill="#8d6840"/>
+<g transform="translate(168 100) scale(-1 1)"><g fill="#b4472e"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z"/><circle cx="12" cy="14" r="3.2"/><circle cx="128" cy="14" r="3.2"/></g></g>
+<text x="98.0" y="284" font-size="12" fill="#5f5b53" text-anchor="middle">two dots as guides</text>
+<text x="286.0" y="82" font-size="13" fill="#1c1b19" font-weight="600" text-anchor="middle">Green block</text>
+<rect x="212" y="92" width="148" height="166" rx="3" fill="#c49a6c"/>
+<path d="M214 100 C252 95 302 107 358 101" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 118 C252 113 302 125 358 119" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 136 C252 131 302 143 358 137" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 154 C252 149 302 161 358 155" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 172 C252 167 302 179 358 173" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 190 C252 185 302 197 358 191" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 208 C252 203 302 215 358 209" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 226 C252 221 302 233 358 227" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M214 244 C252 239 302 251 358 245" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<rect x="212" y="258" width="148" height="8" fill="#8d6840"/>
+<g transform="translate(356 100) scale(-1 1)"><g fill="#6f8a5a"><path d="M62 38 C72 20 92 22 108 32 C100 40 96 48 92 52 C82 43 74 39 62 38 Z"/><path d="M56 102 C52 116 56 128 70 130 C72 120 76 112 80 108 C72 108 64 106 56 102 Z"/><path d="M8 134 C22 124 34 124 46 134 C58 144 72 144 84 138 L86 146 C72 154 56 154 44 144 C32 136 22 136 10 144 Z"/></g></g>
+<text x="286.0" y="284" font-size="12" fill="#5f5b53" text-anchor="middle">set to the guides</text>
+<text x="474.0" y="82" font-size="13" fill="#1c1b19" font-weight="600" text-anchor="middle">Yellow block</text>
+<rect x="400" y="92" width="148" height="166" rx="3" fill="#c49a6c"/>
+<path d="M402 100 C440 95 490 107 546 101" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 118 C440 113 490 125 546 119" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 136 C440 131 490 143 546 137" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 154 C440 149 490 161 546 155" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 172 C440 167 490 179 546 173" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 190 C440 185 490 197 546 191" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 208 C440 203 490 215 546 209" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 226 C440 221 490 233 546 227" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M402 244 C440 239 490 251 546 245" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<rect x="400" y="258" width="148" height="8" fill="#8d6840"/>
+<g transform="translate(544 100) scale(-1 1)"><g fill="#d9a832"><path d="M58 57 C72 54 76 68 60 70 C66 64 64 60 58 57 Z"/><path d="M74 65 C88 62 92 76 76 78 C82 72 80 68 74 65 Z"/><path d="M56 75 C70 72 74 86 58 88 C64 82 62 78 56 75 Z"/><path d="M72 83 C86 80 90 94 74 96 C80 90 78 86 72 83 Z"/><path d="M87 81 C101 78 105 92 89 94 C95 88 93 84 87 81 Z"/><path d="M54 90 C68 87 72 101 56 103 C62 97 60 93 54 90 Z"/><circle cx="44" cy="62" r="9"/><path d="M110 114 C118 108 124 100 128 92 C128 110 122 122 108 130 Z"/></g></g>
+<text x="474.0" y="284" font-size="12" fill="#5f5b53" text-anchor="middle">set to the guides</text>
+<text x="662.0" y="82" font-size="13" fill="#b4472e" font-weight="600" text-anchor="middle">Black line block</text>
+<rect x="588" y="92" width="148" height="166" rx="3" fill="#c49a6c"/>
+<path d="M590 100 C628 95 678 107 734 101" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 118 C628 113 678 125 734 119" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 136 C628 131 678 143 734 137" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 154 C628 149 678 161 734 155" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 172 C628 167 678 179 734 173" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 190 C628 185 678 197 734 191" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 208 C628 203 678 215 734 209" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 226 C628 221 678 233 734 227" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<path d="M590 244 C628 239 678 251 734 245" fill="none" stroke="#8d6840" stroke-width="0.7" opacity="0.6"/>
+<rect x="588" y="258" width="148" height="8" fill="#8d6840"/>
+<g transform="translate(732 100) scale(-1 1)"><g fill="none" stroke="#1c1b19" stroke-linecap="round" stroke-linejoin="round"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z" stroke-width="3.6"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z" stroke-width="3.6"/><path d="M62 38 C72 20 92 22 108 32 C100 40 96 48 92 52 C82 43 74 39 62 38 Z" stroke-width="3.6"/><path d="M56 102 C52 116 56 128 70 130 C72 120 76 112 80 108 C72 108 64 106 56 102 Z" stroke-width="3.6"/><path d="M8 134 C22 124 34 124 46 134 C58 144 72 144 84 138 L86 146 C72 154 56 154 44 144 C32 136 22 136 10 144 Z" stroke-width="3.6"/><path d="M55 41 C66 56 66 80 52 99" stroke-width="3"/><path d="M58 57 C72 54 76 68 60 70" stroke-width="2"/><path d="M74 65 C88 62 92 76 76 78" stroke-width="2"/><path d="M56 75 C70 72 74 86 58 88" stroke-width="2"/><path d="M72 83 C86 80 90 94 74 96" stroke-width="2"/><path d="M87 81 C101 78 105 92 89 94" stroke-width="2"/><path d="M54 90 C68 87 72 101 56 103" stroke-width="2"/><path d="M70 36 L78 27" stroke-width="2"/><path d="M80 40 L91 28" stroke-width="2"/><path d="M90 46 L102 33" stroke-width="2"/><path d="M60 110 L63 124" stroke-width="2"/><path d="M68 110 L70 126" stroke-width="2"/><path d="M110 108 L128 88" stroke-width="2"/><path d="M108 116 L132 104" stroke-width="2"/><path d="M104 124 L126 122" stroke-width="2"/><path d="M98 130 L110 135" stroke-width="2"/><path d="M29 69 C34 72 40 73 46 71" stroke-width="2"/><path d="M28 64 C18 62 12 68 12 78" stroke-width="2"/><path d="M31 56 C22 48 14 48 9 54" stroke-width="2"/><circle cx="44" cy="58" r="8" stroke-width="2.6"/></g><circle cx="44" cy="58" r="3.6" fill="#1c1b19"/></g>
+<text x="662.0" y="284" font-size="12" fill="#5f5b53" text-anchor="middle">printed last</text>
+<text x="24" y="318" font-size="13.5" fill="#1c1b19" font-weight="600">The coated paper after each pass, left to dry before the next</text>
+<rect x="24" y="332" width="148" height="166" fill="#f4efe2" stroke="#a8a498" stroke-width="1"/>
+<g transform="translate(28 340)"><g fill="#b4472e"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z"/><circle cx="12" cy="14" r="3.2"/><circle cx="128" cy="14" r="3.2"/></g></g>
+<text x="98.0" y="518" font-size="12" fill="#5f5b53" text-anchor="middle">only the big masses</text>
+<path d="M180 415 h22" stroke="#1c1b19" stroke-width="1.4" fill="none"/><path d="M204 415 l-8 -5 v10 z" fill="#1c1b19"/>
+<rect x="212" y="332" width="148" height="166" fill="#f4efe2" stroke="#a8a498" stroke-width="1"/>
+<g transform="translate(216 340)"><g fill="#b4472e"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z"/><circle cx="12" cy="14" r="3.2"/><circle cx="128" cy="14" r="3.2"/></g><g fill="#6f8a5a"><path d="M62 38 C72 20 92 22 108 32 C100 40 96 48 92 52 C82 43 74 39 62 38 Z"/><path d="M56 102 C52 116 56 128 70 130 C72 120 76 112 80 108 C72 108 64 106 56 102 Z"/><path d="M8 134 C22 124 34 124 46 134 C58 144 72 144 84 138 L86 146 C72 154 56 154 44 144 C32 136 22 136 10 144 Z"/></g></g>
+<text x="286.0" y="518" font-size="12" fill="#5f5b53" text-anchor="middle">fins and water appear</text>
+<path d="M368 415 h22" stroke="#1c1b19" stroke-width="1.4" fill="none"/><path d="M392 415 l-8 -5 v10 z" fill="#1c1b19"/>
+<rect x="400" y="332" width="148" height="166" fill="#f4efe2" stroke="#a8a498" stroke-width="1"/>
+<g transform="translate(404 340)"><g fill="#b4472e"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z"/><circle cx="12" cy="14" r="3.2"/><circle cx="128" cy="14" r="3.2"/></g><g fill="#6f8a5a"><path d="M62 38 C72 20 92 22 108 32 C100 40 96 48 92 52 C82 43 74 39 62 38 Z"/><path d="M56 102 C52 116 56 128 70 130 C72 120 76 112 80 108 C72 108 64 106 56 102 Z"/><path d="M8 134 C22 124 34 124 46 134 C58 144 72 144 84 138 L86 146 C72 154 56 154 44 144 C32 136 22 136 10 144 Z"/></g><g fill="#d9a832"><path d="M58 57 C72 54 76 68 60 70 C66 64 64 60 58 57 Z"/><path d="M74 65 C88 62 92 76 76 78 C82 72 80 68 74 65 Z"/><path d="M56 75 C70 72 74 86 58 88 C64 82 62 78 56 75 Z"/><path d="M72 83 C86 80 90 94 74 96 C80 90 78 86 72 83 Z"/><path d="M87 81 C101 78 105 92 89 94 C95 88 93 84 87 81 Z"/><path d="M54 90 C68 87 72 101 56 103 C62 97 60 93 54 90 Z"/><circle cx="44" cy="62" r="9"/><path d="M110 114 C118 108 124 100 128 92 C128 110 122 122 108 130 Z"/></g></g>
+<text x="474.0" y="518" font-size="12" fill="#5f5b53" text-anchor="middle">scales and eye light up</text>
+<path d="M556 415 h22" stroke="#1c1b19" stroke-width="1.4" fill="none"/><path d="M580 415 l-8 -5 v10 z" fill="#1c1b19"/>
+<rect x="588" y="332" width="148" height="166" fill="#f4efe2" stroke="#a8a498" stroke-width="1"/>
+<g transform="translate(592 340)"><g transform="translate(1.6 -1.2)"><g fill="#b4472e"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z"/><circle cx="12" cy="14" r="3.2"/><circle cx="128" cy="14" r="3.2"/></g><g fill="#6f8a5a"><path d="M62 38 C72 20 92 22 108 32 C100 40 96 48 92 52 C82 43 74 39 62 38 Z"/><path d="M56 102 C52 116 56 128 70 130 C72 120 76 112 80 108 C72 108 64 106 56 102 Z"/><path d="M8 134 C22 124 34 124 46 134 C58 144 72 144 84 138 L86 146 C72 154 56 154 44 144 C32 136 22 136 10 144 Z"/></g><g fill="#d9a832"><path d="M58 57 C72 54 76 68 60 70 C66 64 64 60 58 57 Z"/><path d="M74 65 C88 62 92 76 76 78 C82 72 80 68 74 65 Z"/><path d="M56 75 C70 72 74 86 58 88 C64 82 62 78 56 75 Z"/><path d="M72 83 C86 80 90 94 74 96 C80 90 78 86 72 83 Z"/><path d="M87 81 C101 78 105 92 89 94 C95 88 93 84 87 81 Z"/><path d="M54 90 C68 87 72 101 56 103 C62 97 60 93 54 90 Z"/><circle cx="44" cy="62" r="9"/><path d="M110 114 C118 108 124 100 128 92 C128 110 122 122 108 130 Z"/></g></g><g fill="none" stroke="#1c1b19" stroke-linecap="round" stroke-linejoin="round"><path d="M28 62 C34 34 70 30 92 52 C108 68 112 88 106 106 C92 108 70 110 52 100 C34 90 24 76 28 62 Z" stroke-width="3.6"/><path d="M106 106 C120 100 132 86 134 68 C136 92 138 112 126 126 C118 136 104 140 90 138 C98 130 104 118 106 106 Z" stroke-width="3.6"/><path d="M62 38 C72 20 92 22 108 32 C100 40 96 48 92 52 C82 43 74 39 62 38 Z" stroke-width="3.6"/><path d="M56 102 C52 116 56 128 70 130 C72 120 76 112 80 108 C72 108 64 106 56 102 Z" stroke-width="3.6"/><path d="M8 134 C22 124 34 124 46 134 C58 144 72 144 84 138 L86 146 C72 154 56 154 44 144 C32 136 22 136 10 144 Z" stroke-width="3.6"/><path d="M55 41 C66 56 66 80 52 99" stroke-width="3"/><path d="M58 57 C72 54 76 68 60 70" stroke-width="2"/><path d="M74 65 C88 62 92 76 76 78" stroke-width="2"/><path d="M56 75 C70 72 74 86 58 88" stroke-width="2"/><path d="M72 83 C86 80 90 94 74 96" stroke-width="2"/><path d="M87 81 C101 78 105 92 89 94" stroke-width="2"/><path d="M54 90 C68 87 72 101 56 103" stroke-width="2"/><path d="M70 36 L78 27" stroke-width="2"/><path d="M80 40 L91 28" stroke-width="2"/><path d="M90 46 L102 33" stroke-width="2"/><path d="M60 110 L63 124" stroke-width="2"/><path d="M68 110 L70 126" stroke-width="2"/><path d="M110 108 L128 88" stroke-width="2"/><path d="M108 116 L132 104" stroke-width="2"/><path d="M104 124 L126 122" stroke-width="2"/><path d="M98 130 L110 135" stroke-width="2"/><path d="M29 69 C34 72 40 73 46 71" stroke-width="2"/><path d="M28 64 C18 62 12 68 12 78" stroke-width="2"/><path d="M31 56 C22 48 14 48 9 54" stroke-width="2"/><circle cx="44" cy="58" r="8" stroke-width="2.6"/></g><circle cx="44" cy="58" r="3.6" fill="#1c1b19"/></g>
+<text x="662.0" y="518" font-size="12" fill="#5f5b53" text-anchor="middle">the fish comes together</text>
+<line x1="24" y1="540" x2="736" y2="540" stroke="#a8a498" stroke-width="0.8"/>
+<text x="24" y="566" font-size="13.5" fill="#1c1b19" font-weight="600">One edge, enlarged: why a late line helps</text>
+<rect x="24" y="578" width="344" height="128" fill="#f4efe2" stroke="#a8a498"/>
+<path d="M50 678 C116 598 236 605 344 650 L344 704 L50 704 Z" fill="#b4472e"/><path d="M48 672 C114 590 234 596 344 640" fill="none" stroke="#1c1b19" stroke-width="15" stroke-linecap="round"/>
+<text x="196" y="726" font-size="13" fill="#1c1b19" font-weight="600" text-anchor="middle">Color first, line last</text>
+<text x="196" y="746" font-size="12" fill="#5f5b53" text-anchor="middle">black sits over the edge and pulls the shape in</text>
+<rect x="392" y="578" width="344" height="128" fill="#f4efe2" stroke="#a8a498"/>
+<path d="M416 672 C482 590 602 596 712 640" fill="none" stroke="#1c1b19" stroke-width="15" stroke-linecap="round"/><path d="M418 667 C484 587 604 594 712 639 L712 704 L418 704 Z" fill="#b4472e" opacity="0.86"/>
+<text x="564" y="726" font-size="13" fill="#1c1b19" font-weight="600" text-anchor="middle">Suppose it went the other way</text>
+<text x="564" y="746" font-size="12" fill="#5f5b53" text-anchor="middle">color covers part of the line, which turns muddy</text>
+<text x="24" y="766" font-size="11" fill="#5f5b53">The fish and its three colors are an example. Black printed last follows the 2025 UNESCO record; color order varies by account.</text>
+</svg>

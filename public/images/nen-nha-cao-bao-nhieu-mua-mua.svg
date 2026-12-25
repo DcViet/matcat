@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 827" width="760" height="827" font-family="'Segoe UI', sans-serif" role="img" aria-label="Hai mặt cắt cùng tỉ lệ: nền cao hơn vỉa hè 0,15 m và 0,45 m, so với mức đường ngập sâu 0,2 m và 0,6 m">
+<defs><pattern id="soil" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#ece9e1"/><line x1="0" y1="0" x2="0" y2="9" stroke="#a8a498" stroke-width="1"/></pattern><pattern id="con" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#cfccc2"/><circle cx="2" cy="3" r="1.2" fill="#5f5b53"/><circle cx="7" cy="8" r="0.9" fill="#5f5b53"/></pattern></defs>
+<rect width="760" height="827" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="19" fill="#1c1b19" text-anchor="start" font-weight="600">Cùng một trận ngập, hai độ cao nền</text>
+<text x="20.0" y="64.0" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Nền cao hơn vỉa hè 0,15 m</text>
+<text x="20.0" y="83.0" font-size="13" fill="#5f5b53" text-anchor="start">đường dốc trong nhà dài 1,2 m</text>
+<path d="M20.0,309.0 L128.0,309.0 L128.0,295.5 L263.0,295.5 L371.0,282.0 L740.0,282.0 L740.0,367.5 L20.0,367.5 Z" fill="url(#soil)"/>
+<rect x="20.0" y="291.0" width="108.0" height="18.0" fill="#a8a498" fill-opacity="0.6"/>
+<path d="M20.0,291.0 L20.0,255.0 L740.0,255.0 L740.0,282.0 L371.0,282.0 L263.0,295.5 L128.0,295.5 L128.0,291.0 Z" fill="#b4472e" fill-opacity="0.13"/>
+<line x1="20.0" y1="255.0" x2="740.0" y2="255.0" stroke="#b4472e" stroke-width="1.8" stroke-dasharray="7 4"/>
+<line x1="20.0" y1="291.0" x2="128.0" y2="291.0" stroke="#5f5b53" stroke-width="1.4"/>
+<rect x="20.0" y="309.0" width="108.0" height="9.0" fill="#55524b"/>
+<rect x="128.0" y="295.5" width="135.0" height="8.1" fill="url(#con)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="126.0" y="295.5" width="12.6" height="27.0" fill="#5f5b53"/>
+<path d="M263.0,295.5 L371.0,282.0 L740.0,282.0 L740.0,291.9 L371.0,291.9 L263.0,305.4 Z" fill="url(#con)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="263.0" y="70.5" width="477.0" height="11.7" fill="url(#con)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="730.1" y="82.2" width="9.9" height="199.8" fill="#8c887d" stroke="#1c1b19" stroke-width="1"/>
+<line x1="263.0" y1="96.0" x2="263.0" y2="367.5" stroke="#5f5b53" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="269.0" y="106.0" font-size="12" fill="#5f5b53" text-anchor="start">Ranh đất</text>
+<path d="M690.5,282.0 L690.5,307.2 L263.0,333.3 L123.5,349.5" fill="none" stroke="#1c1b19" stroke-width="5"/>
+<path d="M690.5,282.0 L690.5,307.2 L263.0,333.3 L123.5,349.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+<circle cx="111.8" cy="349.5" r="13.5" fill="#ffffff" stroke="#1c1b19" stroke-width="2.5"/>
+<line x1="681.5" y1="282.0" x2="699.5" y2="282.0" stroke="#1c1b19" stroke-width="3"/>
+<text x="111.8" y="383.5" font-size="12" fill="#5f5b53" text-anchor="middle">cống</text>
+<line x1="111.8" y1="363.0" x2="111.8" y2="370.5" stroke="#5f5b53" stroke-width="0.8"/>
+<line x1="690.5" y1="307.2" x2="690.5" y2="370.5" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="690.5" y="383.5" font-size="12" fill="#5f5b53" text-anchor="middle">phễu thu sàn</text>
+<line x1="317.0" y1="340.0" x2="425.0" y2="333.4" stroke="#b4472e" stroke-width="2"/>
+<line x1="425.0" y1="333.4" x2="416.8" y2="339.1" stroke="#b4472e" stroke-width="2"/>
+<line x1="425.0" y1="333.4" x2="416.1" y2="328.8" stroke="#b4472e" stroke-width="2"/>
+<text x="381.0" y="383.5" font-size="12" fill="#b4472e" text-anchor="middle">nước cống dội ngược</text>
+<line x1="381.0" y1="341.1" x2="381.0" y2="370.5" stroke="#b4472e" stroke-width="0.8"/>
+<g fill="#5f5b53" stroke="none"><circle cx="177.5" cy="153.3" r="10.8"/><path d="M158.6,169.5 Q177.5,162.3 196.4,169.5 L194.6,223.5 L189.2,223.5 L190.1,295.5 L179.3,295.5 L177.5,230.7 L175.7,295.5 L164.9,295.5 L165.8,223.5 L160.4,223.5 Z"/></g>
+<g transform="translate(515.0,282.0) rotate(0.00)" stroke="#1c1b19" fill="none" stroke-width="2">
+<circle cx="-55.4" cy="-26.1" r="24.6" stroke-width="4"/><circle cx="-55.4" cy="-26.1" r="3" fill="#1c1b19"/>
+<circle cx="55.4" cy="-26.1" r="24.6" stroke-width="4"/><circle cx="55.4" cy="-26.1" r="3" fill="#1c1b19"/>
+<path d="M-55.4,-26.1 L-16.2,-55.8 L19.8,-32.4 L37.8,-70.2" />
+<path d="M55.4,-26.1 L34.2,-88.2 L21.6,-95.4" />
+<path d="M-72.0,-64.8 Q-45.0,-75.6 4.5,-64.8 L-10.8,-49.5 L-59.4,-54.0 Z" fill="#cfccc2"/>
+<path d="M19.8,-32.4 L43.2,-45.0 L41.4,-84.6 L30.6,-81.0 Z" fill="#cfccc2"/>
+</g>
+<text x="20.0" y="333.0" font-size="12" fill="#1c1b19" text-anchor="start">Lòng đường</text>
+<text x="201.5" y="318.6" font-size="12" fill="#1c1b19" text-anchor="middle">Vỉa hè ±0,00</text>
+<text x="20.0" y="248.0" font-size="12" fill="#b4472e" text-anchor="start">đường ngập 0,6 m</text>
+<text x="20.0" y="286.0" font-size="12" fill="#5f5b53" text-anchor="start">đường ngập 0,2 m</text>
+<line x1="748.0" y1="295.5" x2="748.0" y2="282.0" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="744.0" y1="295.5" x2="752.0" y2="295.5" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="744.0" y1="282.0" x2="752.0" y2="282.0" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="263.0" y1="295.5" x2="748.0" y2="295.5" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="2 3"/>
+<text x="724.1" y="276.0" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="600">+0,15</text>
+<text x="717.5" y="151.5" font-size="13" fill="#b4472e" text-anchor="end" font-weight="600">nước trong nhà sâu 0,30 m</text>
+<line x1="686.0" y1="157.5" x2="686.0" y2="252.0" stroke="#b4472e" stroke-width="0.9"/>
+<text x="20.0" y="419.5" font-size="15" fill="#1c1b19" text-anchor="start" font-weight="600">Nền cao hơn vỉa hè 0,45 m</text>
+<text x="20.0" y="438.5" font-size="13" fill="#5f5b53" text-anchor="start">đường dốc trong nhà dài 3,6 m</text>
+<path d="M20.0,664.5 L128.0,664.5 L128.0,651.0 L263.0,651.0 L587.0,610.5 L740.0,610.5 L740.0,723.0 L20.0,723.0 Z" fill="url(#soil)"/>
+<rect x="20.0" y="646.5" width="108.0" height="18.0" fill="#a8a498" fill-opacity="0.6"/>
+<path d="M20.0,646.5 L20.0,610.5 L587.0,610.5 L263.0,651.0 L128.0,651.0 L128.0,646.5 Z" fill="#b4472e" fill-opacity="0.13"/>
+<line x1="20.0" y1="610.5" x2="587.0" y2="610.5" stroke="#b4472e" stroke-width="1.8" stroke-dasharray="7 4"/>
+<line x1="20.0" y1="646.5" x2="128.0" y2="646.5" stroke="#5f5b53" stroke-width="1.4"/>
+<rect x="20.0" y="664.5" width="108.0" height="9.0" fill="#55524b"/>
+<rect x="128.0" y="651.0" width="135.0" height="8.1" fill="url(#con)" stroke="#1c1b19" stroke-width="1"/>
+<rect x="126.0" y="651.0" width="12.6" height="27.0" fill="#5f5b53"/>
+<path d="M263.0,651.0 L587.0,610.5 L740.0,610.5 L740.0,620.4 L587.0,620.4 L263.0,660.9 Z" fill="url(#con)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="263.0" y="426.0" width="477.0" height="11.7" fill="url(#con)" stroke="#1c1b19" stroke-width="1.3"/>
+<rect x="730.1" y="437.7" width="9.9" height="172.8" fill="#8c887d" stroke="#1c1b19" stroke-width="1"/>
+<line x1="263.0" y1="451.5" x2="263.0" y2="723.0" stroke="#5f5b53" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="269.0" y="461.5" font-size="12" fill="#5f5b53" text-anchor="start">Ranh đất</text>
+<path d="M690.5,610.5 L690.5,635.7 L263.0,688.8 L123.5,705.0" fill="none" stroke="#1c1b19" stroke-width="5"/>
+<path d="M690.5,610.5 L690.5,635.7 L263.0,688.8 L123.5,705.0" fill="none" stroke="#ffffff" stroke-width="2"/>
+<circle cx="111.8" cy="705.0" r="13.5" fill="#ffffff" stroke="#1c1b19" stroke-width="2.5"/>
+<line x1="681.5" y1="610.5" x2="699.5" y2="610.5" stroke="#1c1b19" stroke-width="3"/>
+<text x="111.8" y="739.0" font-size="12" fill="#5f5b53" text-anchor="middle">cống</text>
+<line x1="111.8" y1="718.5" x2="111.8" y2="726.0" stroke="#5f5b53" stroke-width="0.8"/>
+<line x1="690.5" y1="635.7" x2="690.5" y2="726.0" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="690.5" y="739.0" font-size="12" fill="#5f5b53" text-anchor="middle">phễu thu sàn</text>
+<path d="M221.5,683.5 L221.5,701.5 L241.5,683.5 L241.5,701.5 Z" fill="#b4472e" stroke="#1c1b19" stroke-width="1"/>
+<line x1="231.5" y1="701.5" x2="231.5" y2="726.0" stroke="#5f5b53" stroke-width="0.8"/>
+<text x="231.5" y="739.0" font-size="12" fill="#b4472e" text-anchor="middle">van một chiều</text>
+<g fill="#5f5b53" stroke="none"><circle cx="177.5" cy="508.8" r="10.8"/><path d="M158.6,525.0 Q177.5,517.8 196.4,525.0 L194.6,579.0 L189.2,579.0 L190.1,651.0 L179.3,651.0 L177.5,586.2 L175.7,651.0 L164.9,651.0 L165.8,579.0 L160.4,579.0 Z"/></g>
+<g transform="translate(452.0,627.4) rotate(-7.13)" stroke="#1c1b19" fill="none" stroke-width="2">
+<circle cx="-55.4" cy="-26.1" r="24.6" stroke-width="4"/><circle cx="-55.4" cy="-26.1" r="3" fill="#1c1b19"/>
+<circle cx="55.4" cy="-26.1" r="24.6" stroke-width="4"/><circle cx="55.4" cy="-26.1" r="3" fill="#1c1b19"/>
+<path d="M-55.4,-26.1 L-16.2,-55.8 L19.8,-32.4 L37.8,-70.2" />
+<path d="M55.4,-26.1 L34.2,-88.2 L21.6,-95.4" />
+<path d="M-72.0,-64.8 Q-45.0,-75.6 4.5,-64.8 L-10.8,-49.5 L-59.4,-54.0 Z" fill="#cfccc2"/>
+<path d="M19.8,-32.4 L43.2,-45.0 L41.4,-84.6 L30.6,-81.0 Z" fill="#cfccc2"/>
+</g>
+<text x="20.0" y="688.5" font-size="12" fill="#1c1b19" text-anchor="start">Lòng đường</text>
+<text x="201.5" y="674.1" font-size="12" fill="#1c1b19" text-anchor="middle">Vỉa hè ±0,00</text>
+<text x="20.0" y="603.5" font-size="12" fill="#b4472e" text-anchor="start">đường ngập 0,6 m</text>
+<text x="20.0" y="641.5" font-size="12" fill="#5f5b53" text-anchor="start">đường ngập 0,2 m</text>
+<line x1="748.0" y1="651.0" x2="748.0" y2="610.5" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="744.0" y1="651.0" x2="752.0" y2="651.0" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="744.0" y1="610.5" x2="752.0" y2="610.5" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="263.0" y1="651.0" x2="748.0" y2="651.0" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="2 3"/>
+<text x="724.1" y="604.5" font-size="13" fill="#1c1b19" text-anchor="end" font-weight="600">+0,45</text>
+<text x="717.5" y="511.5" font-size="13" fill="#b4472e" text-anchor="end" font-weight="600">nước vừa chạm mặt nền</text>
+<line x1="659.0" y1="517.5" x2="659.0" y2="607.5" stroke="#b4472e" stroke-width="0.9"/>
+<line x1="20.0" y1="769.0" x2="110.0" y2="769.0" stroke="#1c1b19" stroke-width="2"/>
+<line x1="20.0" y1="764.0" x2="20.0" y2="774.0" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="65.0" y1="764.0" x2="65.0" y2="774.0" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="110.0" y1="764.0" x2="110.0" y2="774.0" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="120.0" y="773.0" font-size="12" fill="#1c1b19" text-anchor="start">1 m</text>
+<text x="160.0" y="773.0" font-size="12" fill="#5f5b53" text-anchor="start">·  Người cao 1,7 m</text>
+<text x="20.0" y="795.0" font-size="12" fill="#5f5b53" text-anchor="start">Mặt cắt một nhà phố giả định, vẽ đúng tỉ lệ. Bó vỉa giả định cao 0,15 m; đường ống và lớp đất chỉ để minh họa.</text>
+<text x="20.0" y="813.0" font-size="12" fill="#5f5b53" text-anchor="start">Mức 0,15 m: TCVN 9411:2012. Đường dốc 1:8: Ching và Binggeli (2012). Ngập 0,2 đến 0,6 m: Hà Nội, 30/9/2025.</text>
+</svg>
