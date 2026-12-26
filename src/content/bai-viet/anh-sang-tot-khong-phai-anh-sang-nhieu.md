@@ -50,7 +50,7 @@ Gordon viết cho khí hậu ôn đới ở Mỹ. Ở vùng nhiệt đới, che 
 
 Từ đó Kahn đặt một bức tường cách cửa sổ vài bước và đục những ô lớn để không mất tầm nhìn. Mặt tường hứng nắng nên làm giảm độ tương phản. Ông thử bằng mô hình, dùng bóng đèn 500 W. Điểm yếu cũng được ghi lại: bức tường rời rất tốn kém, và chính Kahn thấy các ô mở có thể làm nhỏ hơn.
 
-![So sánh khi chỉ có ô cửa sổ và khi có bức tường rời hứng nắng đứng phía trước: cái nhìn từ trong phòng và hình vẽ nhìn từ bên hông](/images/anh-sang-tuong-chan-choi-kahn.svg)
+![So sánh khi chỉ có ô cửa sổ và khi có bức tường rời hứng nắng đứng phía trước: hình khối căn phòng nhìn từ ngoài và cái nhìn từ trong phòng ra](/images/anh-sang-tuong-chan-choi-kahn.svg)
 
 ## Một ô tròn trên đỉnh
 

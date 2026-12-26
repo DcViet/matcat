@@ -52,7 +52,7 @@ Gordon wrote for the temperate climate of the United States. In the tropics, sha
 
 From this, Kahn placed a wall a few steps in front of the window and cut large openings in it so the view would not be lost. The face of the wall takes the sun and so reduces contrast. He tested it with a model, using a 500 W bulb. The weaknesses were also recorded: a separate wall is expensive, and Kahn himself thought the openings could be smaller.
 
-![A window alone compared with a free-standing sunlit wall in front of it: the view from inside and a side view](/images/anh-sang-tuong-chan-choi-kahn-en.svg)
+![A window alone compared with a free-standing sunlit wall in front of it: the room as a volume from outside and the view from inside](/images/anh-sang-tuong-chan-choi-kahn-en.svg)
 
 ## A round opening at the top
 
