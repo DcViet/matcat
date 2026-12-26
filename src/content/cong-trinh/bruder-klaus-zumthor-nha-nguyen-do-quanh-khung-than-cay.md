@@ -70,6 +70,4 @@ Nếu bạn đã đọc bài về [nhà tắm Vals](/cong-trinh/nha-tam-vals-zum
 
 Lần tới nhìn một bức tường bê tông, bạn thử cúi xuống tìm vân ngang của nó. Mỗi vân là một ngày công, và đôi khi đứng sau đó là cả một ngôi làng.
 
-- Ảnh bìa: Hausleiten, [ảnh gốc trên Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapel_in_the_fields.jpg), giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Ảnh được thu nhỏ so với bản gốc.
-
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

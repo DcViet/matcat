@@ -29,7 +29,7 @@ In *Japanese Gardens* (Taschen, 2003), Günter Nitschke divides the history of t
 
 This site already has two pieces on later Japanese gardens. In [Ryoan-ji: Three Ways to Read a Gravel Courtyard](/en/nghe-thuat/ryoan-ji-ba-cach-doc/), the viewer sits still on a veranda. In [Roji: The Path to the Tea House](/en/nghe-thuat/roji-loi-di-den-nha-tra/), you walk step by step on stones. The Heian garden came before both, and it chose a third way: it put the viewer in a boat.
 
-One thing to know before reading on. Almost no Heian garden survives in its original form. What we know today was pieced together by later generations from picture scrolls, texts, and excavations. The picture at the top of this piece is a section of one such scroll, which I picked on Wikimedia Commons, not from the book: courtiers sit along a veranda, and on the pond below are two boats carrying musicians.
+One thing to know before reading on. Almost no Heian garden survives in its original form. What we know today was pieced together by later generations from picture scrolls, texts, and excavations. The picture at the top of this piece is a section of one such scroll: courtiers sit along a veranda, and on the pond below are two boats carrying musicians.
 
 ## The Shinden House Facing the Pond
 

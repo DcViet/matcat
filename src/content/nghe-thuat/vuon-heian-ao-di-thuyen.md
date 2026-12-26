@@ -28,7 +28,7 @@ Trong *Japanese Gardens* (Taschen, 2003), Günter Nitschke chia lịch sử vư�
 
 Trang này đã có hai bài về vườn Nhật đời sau. Ở [Ryōan-ji](/nghe-thuat/ryoan-ji-ba-cach-doc/), người xem ngồi yên ở hiên. Ở [roji](/nghe-thuat/roji-loi-di-den-nha-tra/), người ta đi bộ từng bước trên đá. Vườn Heian có trước cả hai, và nó chọn cách thứ ba: cho người ngắm xuống thuyền.
 
-Có một điều nên biết trước khi đọc tiếp. Gần như không còn khu vườn Heian nào nguyên vẹn. Những gì ta biết hôm nay là do người sau dựng lại từ tranh cuộn, văn bản và các đợt khai quật. Bức tranh ở đầu bài là một đoạn tranh cuộn như thế, mình chọn trên Wikimedia Commons chứ không lấy từ sách: các vị quan ngồi dọc hiên, dưới ao có hai chiếc thuyền chở nhạc công.
+Có một điều nên biết trước khi đọc tiếp. Gần như không còn khu vườn Heian nào nguyên vẹn. Những gì ta biết hôm nay là do người sau dựng lại từ tranh cuộn, văn bản và các đợt khai quật. Bức tranh ở đầu bài là một đoạn tranh cuộn như thế: các vị quan ngồi dọc hiên, dưới ao có hai chiếc thuyền chở nhạc công.
 
 ## Ngôi nhà shinden nhìn ra ao
 

@@ -64,6 +64,4 @@ If you read about [the Vals baths](/en/cong-trinh/nha-tam-vals-zumthor/), you wi
 
 Next time you look at a concrete wall, bend down and find its horizontal lines. Each is a day of work, and sometimes behind it stands a whole village.
 
-- Cover photo: Hausleiten, [original on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chapel_in_the_fields.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image is scaled down from the original.
-
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

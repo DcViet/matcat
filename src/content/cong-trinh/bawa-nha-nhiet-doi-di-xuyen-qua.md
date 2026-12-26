@@ -35,7 +35,7 @@ Lunuganga là khu nhà vườn của chính Bawa. Jazeel theo chân hai thực t
 
 Ở hiên có một băng ghế bê tông gắn vào tường. Ngay sau lưng ghế là cửa sổ, và Bawa cố ý không lắp kính cho khung dưới của nó, để gió luồn quanh lưng, cổ và đầu người ngồi. Hồ bơi làm kiểu tràn bờ, cho mắt đi tiếp ra mặt hồ, mặt biển. Về phía nam, tầm nhìn dừng ở một ngọn tháp thờ màu trắng trên quả đồi xa. Ở quãng giữa, ông đặt một chiếc chum Trung Hoa dưới gốc cây moonamal, để trong cảnh có "bàn tay con người". Còn ở ngôi nhà trên đồi Cinnamon Hill, mở ra đồng và rừng, một thực tập sinh ngủ lại ngoài hiên kể rằng đêm ấy mình thấy "vô hạn".
 
-Những chi tiết này đều dành cho một người đang ngồi, đang bơi, đang nhìn. Ảnh bìa, theo chú thích trên Wikimedia Commons, chụp mặt sau ngôi nhà chính ở Lunuganga: mái ngói thấp, hiên rộng, cột trắng, một chiếc chum sẫm màu cạnh bậc hiên.
+Những chi tiết này đều dành cho một người đang ngồi, đang bơi, đang nhìn. Ảnh bìa chụp mặt sau ngôi nhà chính ở Lunuganga: mái ngói thấp, hiên rộng, cột trắng, một chiếc chum sẫm màu cạnh bậc hiên.
 
 ## Mở ngôi nhà thuộc địa ra
 

@@ -109,7 +109,6 @@ I like Zumthor, so I owe it to you to be clear about where to be careful.
 - Zumthor, P. (2006). *Atmospheres: Architectural Environments, Surrounding Objects*. Birkhäuser. Talk given on June 1, 2003.
 - Stec, B. (2004). Conversation with Peter Zumthor in Haldenstein. *Casabella*, no. 719.
 - "Therme Vals," Wikipedia (en.wikipedia.org/wiki/Therme_Vals), and "The Vals thermal baths by Peter Zumthor," Domus (2023), used for the route, materials, and light.
-- Cover photo: Felipe Camus, [original on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Felipe_camus_-_6892635292.jpg), licensed [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The image was scaled down from the original.
 
 **Want to keep this building in your hands?** It is card 14 of [Architecture in Cards](https://practicelab.gumroad.com/l/azzvsb): twenty buildings, each with a drawing, one big idea and one question about your own home. You can also [try 5 cards for free](https://practicelab.gumroad.com/l/mmtbse).
 

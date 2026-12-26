@@ -35,7 +35,7 @@ Lunuganga is Bawa's own country estate. Jazeel followed two interns there, and w
 
 On the veranda there is a concrete bench built into the wall. Right behind the bench is a window, and Bawa deliberately left its lower frame unglazed, so air can move around the back, neck, and head of whoever sits there. The pool is an infinity pool, so the eye carries on to the lake and the sea. To the south, the view ends at a white stupa on a distant hill. In the middle ground, he placed a Chinese jar under a moonamal tree, so that the scene would hold "the hand of man." And at the house on Cinnamon Hill, which opens to fields and forest, an intern who slept on the veranda said the night felt "infinite."
 
-Every one of these details is for a person sitting, swimming, looking. The cover photo, according to its caption on Wikimedia Commons, shows the back of the main house at Lunuganga: a low tiled roof, a wide veranda, white columns, a dark jar beside the veranda steps.
+Every one of these details is for a person sitting, swimming, looking. The cover photo shows the back of the main house at Lunuganga: a low tiled roof, a wide veranda, white columns, a dark jar beside the veranda steps.
 
 ## Opening Out the Colonial House
 

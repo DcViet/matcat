@@ -55,7 +55,7 @@ Hàn (tr. 86–102) còn nêu một điều hợp với kiểu vườn này: ng�
 
 Một cách vẽ khác cũng đến từ đây. Sách của Hàn in hình Repton vẽ phong cảnh "trước và sau" khi cải tạo, cùng một góc nhìn, hai lần vẽ. Mình đã kể về cách vẽ này ở bài [Central Park: một bức tranh phong cảnh để người ta đi vào](/nghe-thuat/central-park-buc-tranh-de-di-vao/), nơi hai ông Olmsted và Vaux mang lối làm vườn ấy sang New York.
 
-Vài cái tên làm vườn nổi tiếng: Capability Brown ở Blenheim và Stowe, Henry Hoare ở Stourhead. Ảnh bìa chụp một cây cầu đá và ngôi đền nhỏ bên hồ ở Stourhead, theo tên tệp trên Wikimedia Commons. Khu vườn này do Henry Hoare II dựng từ năm 1741, kéo dài chừng ba mươi năm, với kiến trúc sư Henry Flitcroft thiết kế nhiều công trình trong vườn, trong đó có cây cầu đá năm nhịp xây năm 1762 (theo National Trust). Mình chỉ tả điều nhìn thấy trong ảnh: phía sau cây cầu, ngôi đền hiện ra nhỏ xíu, nằm lọt giữa sườn đồi.
+Vài cái tên làm vườn nổi tiếng: Capability Brown ở Blenheim và Stowe, Henry Hoare ở Stourhead. Ảnh bìa chụp một cây cầu đá và ngôi đền nhỏ bên hồ ở Stourhead. Khu vườn này do Henry Hoare II dựng từ năm 1741, kéo dài chừng ba mươi năm, với kiến trúc sư Henry Flitcroft thiết kế nhiều công trình trong vườn, trong đó có cây cầu đá năm nhịp xây năm 1762 (theo National Trust). Mình chỉ tả điều nhìn thấy trong ảnh: phía sau cây cầu, ngôi đền hiện ra nhỏ xíu, nằm lọt giữa sườn đồi.
 
 ## Cảnh "tự nhiên" vẫn do tay người
 

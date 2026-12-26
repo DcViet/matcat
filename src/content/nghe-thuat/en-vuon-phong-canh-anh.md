@@ -56,7 +56,7 @@ Han (pp. 86–102) makes one more point that suits this kind of garden: people s
 
 Another way of drawing comes from here too. Han's book prints Repton's "before and after" views of a landscape being remade, the same viewpoint drawn twice. I told that story in [Central Park: A Landscape Painting You Can Walk Into](/en/nghe-thuat/central-park-buc-tranh-de-di-vao/), where Olmsted and Vaux carried this way of making gardens to New York.
 
-A few famous garden makers: Capability Brown at Blenheim and Stowe, Henry Hoare at Stourhead. The cover photo shows a stone bridge and a small temple by the lake at Stourhead, going by the file name on Wikimedia Commons. Henry Hoare II began the garden in 1741 and worked on it for about thirty years, with the architect Henry Flitcroft designing many of its buildings, including the five-arched stone bridge of 1762 (according to the National Trust). I only describe what I can see in the photo: behind the bridge, the temple looks tiny, set into the hillside.
+A few famous garden makers: Capability Brown at Blenheim and Stowe, Henry Hoare at Stourhead. The cover photo shows a stone bridge and a small temple by the lake at Stourhead. Henry Hoare II began the garden in 1741 and worked on it for about thirty years, with the architect Henry Flitcroft designing many of its buildings, including the five-arched stone bridge of 1762 (according to the National Trust). I only describe what I can see in the photo: behind the bridge, the temple looks tiny, set into the hillside.
 
 ## A "Natural" Scene, Still Made by Hand
 

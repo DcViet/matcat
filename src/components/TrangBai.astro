@@ -8,6 +8,7 @@ import BanLuan from './BanLuan.astro';
 import DangKyTin from './DangKyTin.astro';
 import { baiLienQuan, cacThe, coBanDich, duong, duongNgon, ngayThang, phutDoc, slugThe, tatCaBai, timKhu } from '../lib/khu';
 import { anhBia } from '../lib/anh';
+import { gonGhiCong } from '../lib/ghi-cong';
 import { cacCamNang } from '../lib/cam-nang';
 import MO_HINH from '../data/mo-hinh.json';
 import { CHU, type Lang } from '../lib/i18n';
@@ -152,7 +153,7 @@ const thongTinBai = JSON.stringify({ u: duongMinh, t: d.title, k: khu.ten[lang] 
       bia && (
         <figure class="bai2-bia">
           <img class="phong-duoc" src={bia.src} srcset={bia.srcset} sizes={bia.srcset ? '(max-width: 1040px) 100vw, 1000px' : undefined} data-goc={duong(d.cover)} alt={d.coverAlt || d.title} width={kichThuoc.width} height={kichThuoc.height} fetchpriority="high" decoding="async" />
-          {d.coverCredit && <figcaption>{chu.anh} {d.coverCredit}</figcaption>}
+          {d.coverCredit && gonGhiCong(d.coverCredit) && <figcaption>{chu.anh} {gonGhiCong(d.coverCredit)}</figcaption>}
         </figure>
       )
     }
