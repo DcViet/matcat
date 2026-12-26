@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 716" font-family="'Segoe UI', Arial, sans-serif">
+<defs>
+<pattern id="wall" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ece9df"/><line x1="0" y1="0" x2="0" y2="7" stroke="#a8a498" stroke-width="1"/></pattern>
+<pattern id="slab" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#d9d5c8"/><path d="M0 6 L6 0" stroke="#5f5b53" stroke-width="0.8"/><path d="M0 0 L6 6" stroke="#5f5b53" stroke-width="0.8"/></pattern>
+<pattern id="floorg" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="5" height="5" fill="#e6e2d6"/><line x1="0" y1="0" x2="0" y2="5" stroke="#a8a498" stroke-width="0.8"/></pattern>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#f4e2a8" stop-opacity="0.85"/><stop offset="1" stop-color="#f4e2a8" stop-opacity="0.45"/></linearGradient>
+</defs>
+<rect width="760" height="716" fill="#ffffff"/>
+<text x="24" y="28" font-size="15.5" fill="#1c1b19" text-anchor="start" font-weight="600">Nắng thấp chiều muộn quét vào chân tranh: mặt cắt một căn phòng giả định</text>
+<rect x="112" y="114.99999999999997" width="461" height="14" fill="url(#slab)" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="112" y="372" width="461" height="14" fill="url(#slab)" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="114" y="128.99999999999997" width="26" height="54.00000000000003" fill="url(#wall)" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="114" y="291" width="26" height="81" fill="url(#wall)" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="123" y="183" width="8" height="108" fill="#e6eef0" stroke="#5f5b53" stroke-width="1.2"/>
+<line x1="127.0" y1="183.0" x2="127.0" y2="291.0" stroke="#5f5b53" stroke-width="1"/>
+<rect x="545" y="128.99999999999997" width="26" height="243.00000000000003" fill="url(#wall)" stroke="#1c1b19" stroke-width="1.6"/>
+<polygon points="98,177.1 140,183 545,239.9 545,347.9 140,291 98,285.1" fill="url(#beam)"/>
+<line x1="98.0" y1="177.1" x2="545.0" y2="239.9" stroke="#5f5b53" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="98.0" y1="285.1" x2="545.0" y2="347.9" stroke="#5f5b53" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="104.0" y1="204.9" x2="542.0" y2="266.5" stroke="#d1b866" stroke-width="1.1"/>
+<path d="M211 218.04326677619133 L220 221.24326677619132 L210.5 224.64326677619133" fill="none" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="104.0" y1="231.9" x2="542.0" y2="293.5" stroke="#d1b866" stroke-width="1.1"/>
+<path d="M211 245.04326677619133 L220 248.24326677619132 L210.5 251.64326677619133" fill="none" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="104.0" y1="258.9" x2="542.0" y2="320.5" stroke="#d1b866" stroke-width="1.1"/>
+<path d="M211 272.04326677619133 L220 275.2432667761913 L210.5 278.6432667761913" fill="none" stroke="#b79a3c" stroke-width="1.2"/>
+<circle cx="56" cy="227.09728494249958" r="9" fill="#f4e2a8" stroke="#b79a3c" stroke-width="1.4"/>
+<line x1="68.0" y1="227.1" x2="73.0" y2="227.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="64.5" y1="235.6" x2="68.0" y2="239.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="56.0" y1="239.1" x2="56.0" y2="244.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="47.5" y1="235.6" x2="44.0" y2="239.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="44.0" y1="227.1" x2="39.0" y2="227.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="47.5" y1="218.6" x2="44.0" y2="215.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="56.0" y1="215.1" x2="56.0" y2="210.1" stroke="#b79a3c" stroke-width="1.2"/>
+<line x1="64.5" y1="218.6" x2="68.0" y2="215.1" stroke="#b79a3c" stroke-width="1.2"/>
+<text x="16" y="187.09728494249958" font-size="11.5" fill="#5f5b53" text-anchor="start">nắng chiều</text>
+<text x="16" y="201.09728494249958" font-size="11.5" fill="#5f5b53" text-anchor="start">thấp 8°</text>
+<line x1="140.0" y1="291.0" x2="186.8" y2="372.0" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="140.0" y1="183.0" x2="249.1" y2="372.0" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="186.7653718043597" y="369" width="62.35382907247961" height="3" fill="#d9b94a"/>
+<text x="263.1192008768393" y="364" font-size="11.5" fill="#5f5b53" text-anchor="start">nắng cao 60° rơi sát cửa sổ</text>
+<rect x="540" y="239.91903805446853" width="5" height="108.00000000000003" fill="#d9b94a"/>
+<rect x="535" y="214.5" width="10" height="54" fill="#fff" stroke="#1c1b19" stroke-width="1.6"/>
+<rect x="535" y="239.91903805446853" width="10" height="28.58096194553147" fill="#b4472e" stroke="#1c1b19" stroke-width="1.2"/>
+<g fill="#d3cfc3" stroke="#5f5b53" stroke-width="1.3" stroke-linejoin="round">
+<circle cx="480" cy="230" r="11"/>
+<path d="M467 245 Q480 240 493 245 L495 286.5 L465 286.5 Z"/>
+<path d="M467 286.5 L468 372 L478 372 L480 301.8 L482 372 L492 372 L493 286.5 Z"/>
+<path d="M467 249 L461 282 L466 282 L471 253" />
+<path d="M493 249 L499 282 L494 282 L489 253" /></g>
+<text x="480" y="207" font-size="11.5" fill="#5f5b53" text-anchor="middle">người cao 1,7 m</text>
+<line x1="140.0" y1="402.0" x2="545.0" y2="402.0" stroke="#1c1b19" stroke-width="1"/>
+<line x1="140.0" y1="397.0" x2="140.0" y2="407.0" stroke="#1c1b19" stroke-width="1"/>
+<line x1="545.0" y1="397.0" x2="545.0" y2="407.0" stroke="#1c1b19" stroke-width="1"/>
+<text x="342.5" y="418" font-size="12" fill="#1c1b19" text-anchor="middle">sâu 4,5 m</text>
+<line x1="140.0" y1="438.0" x2="230.0" y2="438.0" stroke="#1c1b19" stroke-width="3"/>
+<line x1="140.0" y1="432.0" x2="140.0" y2="444.0" stroke="#1c1b19" stroke-width="1.6"/>
+<line x1="230.0" y1="432.0" x2="230.0" y2="444.0" stroke="#1c1b19" stroke-width="1.6"/>
+<text x="238" y="442" font-size="12" fill="#1c1b19" text-anchor="start">1 m</text>
+<line x1="585.0" y1="129.0" x2="585.0" y2="372.0" stroke="#5f5b53" stroke-width="1"/>
+<line x1="580.0" y1="129.0" x2="590.0" y2="129.0" stroke="#5f5b53" stroke-width="1"/>
+<line x1="580.0" y1="372.0" x2="590.0" y2="372.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="593" y="140.99999999999997" font-size="11.5" fill="#5f5b53" text-anchor="start">trần 2,7 m</text>
+<line x1="142.0" y1="183.0" x2="156.0" y2="161.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="158" y="159" font-size="11.5" fill="#5f5b53" text-anchor="start">đỉnh cửa sổ 2,1 m</text>
+<line x1="112.0" y1="295.0" x2="84.0" y2="317.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="24" y="325" font-size="11.5" fill="#5f5b53" text-anchor="start">ngưỡng cửa</text>
+<text x="24" y="339" font-size="11.5" fill="#5f5b53" text-anchor="start">0,9 m</text>
+<line x1="535.0" y1="214.5" x2="597.0" y2="200.5" stroke="#5f5b53" stroke-width="1"/>
+<text x="601" y="202.5" font-size="12" fill="#1c1b19" text-anchor="start">tranh cao 0,60 m</text>
+<text x="601" y="218.5" font-size="12" fill="#1c1b19" text-anchor="start">tâm tranh ở 1,45 m</text>
+<line x1="545.0" y1="254.2" x2="597.0" y2="276.2" stroke="#b4472e" stroke-width="1.3"/>
+<text x="601" y="284.20951902723425" font-size="12.5" fill="#b4472e" text-anchor="start" font-weight="600">nắng rọi vào 0,32 m</text>
+<text x="601" y="300.20951902723425" font-size="12.5" fill="#b4472e" text-anchor="start" font-weight="600">dưới cùng của bức tranh</text>
+<text x="601" y="316.20951902723425" font-size="11.5" fill="#5f5b53" text-anchor="start">(hơn một nửa chiều cao)</text>
+<text x="601" y="387.91903805446856" font-size="11.5" fill="#5f5b53" text-anchor="start">vệt nắng trên tường</text>
+<text x="601" y="402.91903805446856" font-size="11.5" fill="#5f5b53" text-anchor="start">từ 0,27 đến 1,47 m</text>
+<line x1="571.0" y1="341.9" x2="597.0" y2="383.9" stroke="#a8a498" stroke-width="1"/>
+<line x1="24.0" y1="448.0" x2="736.0" y2="448.0" stroke="#a8a498" stroke-width="1"/>
+<text x="24" y="470" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">Ánh sáng nào cũng có thể làm phai tranh, nhưng liều chênh nhau hàng nghìn lần (lux, thang logarit)</text>
+<text x="290" y="509" font-size="12" fill="#1c1b19" text-anchor="end">mức tối đa cho giấy, ảnh in, vải</text>
+<rect x="300" y="492" width="76.2" height="24" fill="#5f5b53"/>
+<text x="384.1877304726261" y="509" font-size="12.5" fill="#1c1b19" text-anchor="start" font-weight="600">50</text>
+<text x="290" y="543" font-size="12" fill="#1c1b19" text-anchor="end">mức tối đa cho tranh sơn dầu</text>
+<rect x="300" y="526" width="141.8" height="24" fill="#5f5b53"/>
+<text x="449.8122695273739" y="543" font-size="12.5" fill="#1c1b19" text-anchor="start" font-weight="600">200</text>
+<text x="290" y="577" font-size="12" fill="#1c1b19" text-anchor="end">văn phòng thông thường</text>
+<rect x="300" y="560" width="185.2" height="24" fill="#5f5b53"/>
+<text x="493.1877304726261" y="577" font-size="12.5" fill="#1c1b19" text-anchor="start" font-weight="600">500</text>
+<text x="290" y="611" font-size="12" fill="#1c1b19" text-anchor="end">ánh ngày ngoài trời, trung bình</text>
+<rect x="300" y="594" width="379.0" height="24" fill="#b4472e"/>
+<text x="687.0062167644433" y="611" font-size="12.5" fill="#1c1b19" text-anchor="start" font-weight="600">30.000</text>
+<text x="290" y="645" font-size="12" fill="#1c1b19" text-anchor="end">nắng trưa rọi thẳng</text>
+<rect x="300" y="628" width="436.0" height="24" fill="#b4472e"/>
+<text x="728" y="645" font-size="12.5" fill="#fff" text-anchor="end" font-weight="600">100.000</text>
+<line x1="300.0" y1="486.0" x2="300.0" y2="656.0" stroke="#1c1b19" stroke-width="1"/>
+<text x="24" y="684" font-size="11.5" fill="#5f5b53" text-anchor="start">Vẽ theo tỉ lệ 1 m = 90 px, căn phòng giả định: sâu 4,5 m, trần 2,7 m, cửa sổ từ 0,9 đến 2,1 m. Góc nắng 8° và 60° chọn để minh họa;</text>
+<text x="24" y="700" font-size="11.5" fill="#5f5b53" text-anchor="start">cửa sổ hướng nào và nắng thấp đến đâu còn tùy mùa, vĩ độ của nhà bạn. Số lux: Bertron, Schwarz, Frey (2006, tr. 124) và Viện Bảo tồn Canada.</text>
+</svg>

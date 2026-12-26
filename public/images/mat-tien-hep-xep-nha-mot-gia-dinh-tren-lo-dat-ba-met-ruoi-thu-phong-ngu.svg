@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 515" font-family="'Segoe UI', Arial, sans-serif">
+<defs><pattern id="wall" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#5f5b53"/><line x1="0" y1="0" x2="0" y2="6" stroke="#1c1b19" stroke-width="2.2"/></pattern><pattern id="wood" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#faf8f3"/><line x1="0" y1="3.5" x2="7" y2="3.5" stroke="#e4e0d4" stroke-width="0.7"/></pattern><pattern id="tile" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f1eee6"/><path d="M0 0H8V8" fill="none" stroke="#d9d4c5" stroke-width="0.6"/></pattern><pattern id="void" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cfc9b8" stroke-width="1"/></pattern><pattern id="short" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="5" stroke="#b4472e" stroke-width="1"/></pattern><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8z" fill="#1c1b19"/></marker></defs>
+<rect width="760" height="515" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" fill="#1c1b19" text-anchor="start" font-weight="600" >Thử xếp một phòng ngủ trên bề ngang 3,1 m</text>
+<text x="24" y="50" font-size="12" fill="#5f5b53" text-anchor="start" font-weight="400" >Cùng một căn phòng 3,1 × 3,3 m, hai cách bày giường và tủ</text>
+<rect x="78" y="128" width="217" height="231" fill="url(#wood)" stroke="none" stroke-width="1" />
+<rect x="64" y="114" width="245" height="14" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="64" y="128" width="14" height="238" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="295" y="128" width="14" height="238" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="78" y="359" width="157.5" height="7" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="291.5" y="359" width="3.5" height="7" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="134" y="114" width="105" height="14" fill="#ffffff" stroke="#1c1b19" stroke-width="0.9" />
+<line x1="134" y1="121" x2="239" y2="121" stroke="#1c1b19" stroke-width="0.6" />
+<line x1="291.5" y1="359" x2="291.5" y2="303" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M 291.5 303 A 56 56 0 0 0 235.5 359" fill="none" stroke="#5f5b53" stroke-width="0.7" stroke-dasharray="2 2"/>
+<rect x="106" y="128" width="105" height="140" fill="#efece4" stroke="#1c1b19" stroke-width="1.2" />
+<line x1="106" y1="191" x2="211" y2="191" stroke="#a8a498" stroke-width="0.8" />
+<rect x="114.4" y="133.6" width="40.6" height="23.8" fill="#ffffff" stroke="#1c1b19" stroke-width="0.8" rx="3"/>
+<rect x="162" y="133.6" width="40.6" height="23.8" fill="#ffffff" stroke="#1c1b19" stroke-width="0.8" rx="3"/>
+<text x="158.5" y="233" font-size="10" fill="#5f5b53" text-anchor="middle" font-weight="400" >1,5 × 2,0</text>
+<rect x="78" y="317" width="154" height="42" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2" />
+<line x1="116.5" y1="317" x2="116.5" y2="359" stroke="#a8a498" stroke-width="0.8" />
+<line x1="155" y1="317" x2="155" y2="359" stroke="#a8a498" stroke-width="0.8" />
+<line x1="193.5" y1="317" x2="193.5" y2="359" stroke="#a8a498" stroke-width="0.8" />
+<text x="155" y="340.8" font-size="9.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >tủ cửa trượt, sâu 0,6</text>
+<ellipse cx="158.5" cy="292.5" rx="15.8" ry="9.1" fill="#5f5b53" fill-opacity="0.85" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="158.5" cy="292.5" r="6.3" fill="#d9d4c5" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="92" y="198" font-size="9.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >0,40</text>
+<line x1="211" y1="198" x2="295" y2="198" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="211" y1="194" x2="211" y2="202" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="295" y1="194" x2="295" y2="202" stroke="#5f5b53" stroke-width="0.8" />
+<text x="253" y="194" font-size="10" fill="#5f5b53" text-anchor="middle" font-weight="400" >1,20</text>
+<line x1="218" y1="268" x2="218" y2="317" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="214" y1="268" x2="222" y2="268" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="214" y1="317" x2="222" y2="317" stroke="#5f5b53" stroke-width="0.8" />
+<text x="213" y="296.5" font-size="10.5" fill="#5f5b53" text-anchor="end" font-weight="400" ></text>
+<text x="222.9" y="296" font-size="10" fill="#5f5b53" text-anchor="start" font-weight="400" >0,70</text>
+<text x="158.5" y="262" font-size="9" fill="#1c1b19" text-anchor="middle" font-weight="400" ></text>
+<line x1="78" y1="102" x2="295" y2="102" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="78" y1="98" x2="78" y2="106" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="295" y1="98" x2="295" y2="106" stroke="#5f5b53" stroke-width="0.8" />
+<text x="186.5" y="98" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="400" >3,1 m</text>
+<line x1="52" y1="128" x2="52" y2="359" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="48" y1="128" x2="56" y2="128" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="48" y1="359" x2="56" y2="359" stroke="#5f5b53" stroke-width="0.8" />
+<text x="47" y="247.5" font-size="11" fill="#5f5b53" text-anchor="end" font-weight="400" >3,3 m</text>
+<rect x="368" y="128" width="217" height="231" fill="url(#wood)" stroke="none" stroke-width="1" />
+<rect x="354" y="114" width="245" height="14" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="354" y="128" width="14" height="238" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="585" y="128" width="14" height="238" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="368" y="359" width="157.5" height="7" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="581.5" y="359" width="3.5" height="7" fill="url(#wall)" stroke="#1c1b19" stroke-width="0.8"/>
+<rect x="424" y="114" width="105" height="14" fill="#ffffff" stroke="#1c1b19" stroke-width="0.9" />
+<line x1="424" y1="121" x2="529" y2="121" stroke="#1c1b19" stroke-width="0.6" />
+<line x1="581.5" y1="359" x2="581.5" y2="303" stroke="#1c1b19" stroke-width="1.6"/>
+<path d="M 581.5 303 A 56 56 0 0 0 525.5 359" fill="none" stroke="#5f5b53" stroke-width="0.7" stroke-dasharray="2 2"/>
+<rect x="459" y="128" width="105" height="140" fill="#efece4" stroke="#1c1b19" stroke-width="1.2" />
+<line x1="459" y1="191" x2="564" y2="191" stroke="#a8a498" stroke-width="0.8" />
+<rect x="467.4" y="133.6" width="40.6" height="23.8" fill="#ffffff" stroke="#1c1b19" stroke-width="0.8" rx="3"/>
+<rect x="515" y="133.6" width="40.6" height="23.8" fill="#ffffff" stroke="#1c1b19" stroke-width="0.8" rx="3"/>
+<text x="511.5" y="233" font-size="10" fill="#5f5b53" text-anchor="middle" font-weight="400" >1,5 × 2,0</text>
+<rect x="368" y="128" width="42" height="175" fill="#ffffff" stroke="#1c1b19" stroke-width="1.2" />
+<text x="389" y="215.5" font-size="9.5" fill="#5f5b53" text-anchor="middle" font-weight="400" transform="rotate(-90 392 215.5)">tủ sâu 0,6</text>
+<ellipse cx="434.5" cy="212" rx="9.1" ry="15.8" fill="#5f5b53" fill-opacity="0.85" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="434.5" cy="212" r="6.3" fill="#d9d4c5" stroke="#1c1b19" stroke-width="0.8"/>
+<line x1="410" y1="285.5" x2="459" y2="285.5" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="410" y1="281.5" x2="410" y2="289.5" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="459" y1="281.5" x2="459" y2="289.5" stroke="#5f5b53" stroke-width="0.8" />
+<text x="434.5" y="281.5" font-size="10" fill="#5f5b53" text-anchor="middle" font-weight="400" >0,70</text>
+<rect x="564" y="128" width="21" height="140" fill="url(#short)" stroke="#b4472e" stroke-width="1.1" stroke-dasharray="3 2"/>
+<text x="574.5" y="282" font-size="10.5" fill="#b4472e" text-anchor="middle" font-weight="600" >0,30</text>
+<rect x="413.5" y="303" width="108.5" height="49" fill="none" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="467.4" y="331" font-size="9.5" fill="#a8a498" text-anchor="middle" font-weight="400" >dư chiều sâu</text>
+<line x1="368" y1="102" x2="585" y2="102" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="368" y1="98" x2="368" y2="106" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="585" y1="98" x2="585" y2="106" stroke="#5f5b53" stroke-width="0.8" />
+<text x="476.5" y="98" font-size="11" fill="#5f5b53" text-anchor="middle" font-weight="400" >3,1 m</text>
+<line x1="342" y1="128" x2="342" y2="359" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="338" y1="128" x2="346" y2="128" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="338" y1="359" x2="346" y2="359" stroke="#5f5b53" stroke-width="0.8" />
+<text x="337" y="247.5" font-size="11" fill="#5f5b53" text-anchor="end" font-weight="400" >3,3 m</text>
+<text x="64" y="395" font-size="12" fill="#1c1b19" text-anchor="start" font-weight="600" >A. Giường nằm dọc, tủ ở cuối giường</text>
+<text x="64" y="413" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400" >Ngang: 0,40 + 1,50 + 1,20 = 3,10 m, đủ chỗ</text>
+<text x="64" y="429" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400" >Dọc: 2,00 + 0,70 + 0,60 = 3,30 m, vừa khít</text>
+<text x="354" y="395" font-size="12" fill="#1c1b19" text-anchor="start" font-weight="600" >B. Tủ dọc theo tường, giường đứng cạnh tủ</text>
+<text x="354" y="413" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400" >Ngang: 0,60 + 0,70 + 1,50 + 0,40 = 3,20 m</text>
+<text x="354" y="429" font-size="11" fill="#b4472e" text-anchor="start" font-weight="600" >Thiếu 0,10 m: lối bên kia giường chỉ còn 0,30 m</text>
+<circle cx="664" cy="247" r="7" fill="none" stroke="#1c1b19" stroke-width="1.6"/>
+<line x1="664" y1="254" x2="664" y2="292.5" stroke="#1c1b19" stroke-width="3.2" />
+<line x1="651.4" y1="261" x2="676.6" y2="261" stroke="#1c1b19" stroke-width="3" />
+<line x1="651.4" y1="261" x2="650" y2="299.5" stroke="#1c1b19" stroke-width="2.4" />
+<line x1="676.6" y1="261" x2="678" y2="299.5" stroke="#1c1b19" stroke-width="2.4" />
+<line x1="664" y1="292.5" x2="657.7" y2="359" stroke="#1c1b19" stroke-width="3" />
+<line x1="664" y1="292.5" x2="670.3" y2="359" stroke="#1c1b19" stroke-width="3" />
+<line x1="690.6" y1="240" x2="690.6" y2="359" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="685" y1="240" x2="696.2" y2="240" stroke="#a8a498" stroke-width="0.8" />
+<text x="694" y="244" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" >người</text>
+<text x="694" y="257" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" >cao 1,7 m</text>
+<line x1="624" y1="359" x2="734" y2="359" stroke="#1c1b19" stroke-width="1" />
+<text x="624" y="156" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" >Người nhìn từ trên</text>
+<ellipse cx="636" cy="176" rx="15.8" ry="9.1" fill="#5f5b53" fill-opacity="0.85" stroke="#1c1b19" stroke-width="0.8"/>
+<circle cx="636" cy="176" r="6.3" fill="#d9d4c5" stroke="#1c1b19" stroke-width="0.8"/>
+<text x="656" y="180" font-size="10" fill="#5f5b53" text-anchor="start" font-weight="400" >vai rộng 0,45</text>
+<line x1="602" y1="411" x2="742" y2="411" stroke="#1c1b19" stroke-width="2" />
+<line x1="602" y1="407" x2="602" y2="415" stroke="#1c1b19" stroke-width="1" />
+<line x1="637" y1="407" x2="637" y2="415" stroke="#1c1b19" stroke-width="1" />
+<line x1="672" y1="407" x2="672" y2="415" stroke="#1c1b19" stroke-width="1" />
+<line x1="707" y1="407" x2="707" y2="415" stroke="#1c1b19" stroke-width="1" />
+<line x1="742" y1="407" x2="742" y2="415" stroke="#1c1b19" stroke-width="1" />
+<rect x="602" y="409.5" width="70" height="3" fill="#1c1b19"/>
+<text x="602" y="429" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >0</text>
+<text x="672" y="429" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >1</text>
+<text x="742" y="429" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400" >2 m</text>
+<text x="24" y="470" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" >Số đo lấy từ Metric Handbook (Adler biên tập, ấn bản 2, 1999), chương 33 do Ian Chown viết: giường đôi 2,0 × 1,5 m; chừa 0,40 m hai bên và</text>
+<text x="24" y="485" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" >0,45 m cuối giường; chừa 0,70 m trước tủ khi bên cạnh là đồ thấp như giường. Tường mỗi bên dày 0,2 m và tủ sâu 0,6 m là số mình giả sử.</text>
+<text x="24" y="500" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" >Hình vẽ đúng tỉ lệ (thanh tỉ lệ bên phải). Phòng ngủ minh họa, không phải bản vẽ thực tế của công trình.</text>
+</svg>

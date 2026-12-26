@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1095" font-family="'Segoe UI', system-ui, sans-serif">
+<rect width="760" height="1095" fill="#fff"/>
+<defs>
+<pattern id="conc" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#e6e2d8"/>
+<circle cx="1.5" cy="2" r=".7" fill="#a8a498"/><circle cx="6" cy="1" r=".5" fill="#5f5b53" opacity=".6"/><circle cx="4" cy="5.5" r=".8" fill="#a8a498"/><circle cx="8" cy="7" r=".5" fill="#5f5b53" opacity=".6"/><circle cx="1" cy="8" r=".5" fill="#a8a498"/>
+<path d="M0 4.5 L2.2 4.2 M5.5 8.5 L8 8.2" stroke="#a8a498" stroke-width=".6"/></pattern>
+<pattern id="poche" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#cfcabd"/>
+<circle cx="1.5" cy="1.5" r=".7" fill="#5f5b53" opacity=".7"/><circle cx="5" cy="4.5" r=".7" fill="#5f5b53" opacity=".7"/><circle cx="2.5" cy="6" r=".5" fill="#a8a498"/></pattern>
+<marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker>
+</defs>
+<text x="24" y="30" font-size="14" fill="#1c1b19" text-anchor="start" font-weight="600">1. Plan of the chapel, seen from above (north is up)</text>
+<polyline points="169.8,274.8 167.2,264.7 165.2,254.8 163.9,245.1 163.2,235.7 163.2,226.5 163.8,217.6 165.0,208.9 166.9,200.5 169.4,192.3 172.6,184.4 176.4,176.7 180.8,169.2" fill="none" stroke="#1c1b19" stroke-width="9.9" stroke-linejoin="round"/>
+<polyline points="169.8,274.8 167.2,264.7 165.2,254.8 163.9,245.1 163.2,235.7 163.2,226.5 163.8,217.6 165.0,208.9 166.9,200.5 169.4,192.3 172.6,184.4 176.4,176.7 180.8,169.2" fill="none" stroke="#cfcabd" stroke-width="6.9" stroke-linejoin="round"/>
+<polyline points="180.8,169.2 186.4,167.3 191.9,165.5 197.5,163.7 203.2,162.0 208.8,160.4 214.4,158.8 220.1,157.3 225.8,155.9 231.5,154.5 237.2,153.2 242.9,151.9 248.6,150.8 254.4,149.6 260.2,148.6 266.0,147.6 271.8,146.7 277.6,145.8 283.5,145.0 289.3,144.3 295.2,143.6 301.1,143.0 307.0,142.5 312.9,142.0 318.9,141.6 324.8,141.3 330.8,141.0 336.8,140.8 342.8,140.6 348.8,140.5 354.9,140.5 360.9,140.6 367.0,140.7 373.1,140.9 379.2,141.1 385.3,141.4 391.5,141.8 397.6,142.2 403.8,142.7 410.0,143.3 416.2,143.9 422.4,144.6 428.7,145.3 434.9,146.2 441.2,147.1 447.5,148.0 453.8,149.0 460.1,150.1 466.4,151.2 472.8,152.5 479.2,153.7 485.6,155.1 492.0,156.5 498.4,157.9 504.8,159.5 511.3,161.1 517.8,162.7 524.2,164.5 530.7,166.2 537.3,168.1 543.8,170.0 550.4,172.0 556.9,174.1 563.5,176.2 570.1,178.4 576.7,180.6 583.4,182.9 590.0,185.3 596.7,187.7 603.4,190.2 610.1,192.8 616.8,195.4 623.5,198.1 630.3,200.9 637.0,203.7 643.8,206.6 650.6,209.5 657.4,212.6 664.3,215.6 671.1,218.8 678.0,222.0" fill="none" stroke="#1c1b19" stroke-width="9.9" stroke-linejoin="round"/>
+<polyline points="180.8,169.2 186.4,167.3 191.9,165.5 197.5,163.7 203.2,162.0 208.8,160.4 214.4,158.8 220.1,157.3 225.8,155.9 231.5,154.5 237.2,153.2 242.9,151.9 248.6,150.8 254.4,149.6 260.2,148.6 266.0,147.6 271.8,146.7 277.6,145.8 283.5,145.0 289.3,144.3 295.2,143.6 301.1,143.0 307.0,142.5 312.9,142.0 318.9,141.6 324.8,141.3 330.8,141.0 336.8,140.8 342.8,140.6 348.8,140.5 354.9,140.5 360.9,140.6 367.0,140.7 373.1,140.9 379.2,141.1 385.3,141.4 391.5,141.8 397.6,142.2 403.8,142.7 410.0,143.3 416.2,143.9 422.4,144.6 428.7,145.3 434.9,146.2 441.2,147.1 447.5,148.0 453.8,149.0 460.1,150.1 466.4,151.2 472.8,152.5 479.2,153.7 485.6,155.1 492.0,156.5 498.4,157.9 504.8,159.5 511.3,161.1 517.8,162.7 524.2,164.5 530.7,166.2 537.3,168.1 543.8,170.0 550.4,172.0 556.9,174.1 563.5,176.2 570.1,178.4 576.7,180.6 583.4,182.9 590.0,185.3 596.7,187.7 603.4,190.2 610.1,192.8 616.8,195.4 623.5,198.1 630.3,200.9 637.0,203.7 643.8,206.6 650.6,209.5 657.4,212.6 664.3,215.6 671.1,218.8 678.0,222.0" fill="none" stroke="#cfcabd" stroke-width="6.9" stroke-linejoin="round"/>
+<polyline points="678.0,222.0 686.8,274.8" fill="none" stroke="#1c1b19" stroke-width="9.9" stroke-linejoin="round"/>
+<polyline points="678.0,222.0 686.8,274.8" fill="none" stroke="#cfcabd" stroke-width="6.9" stroke-linejoin="round"/>
+<circle cx="229.2" cy="217.6" r="37.4" fill="#fff" stroke="#1c1b19" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="229.2" cy="217.6" r="20.6" fill="#e6e2d8" stroke="#a8a498" stroke-width="1"/>
+<circle cx="418.4" cy="147.2" r="34.1" fill="#fff" stroke="#1c1b19" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="418.4" cy="147.2" r="18.8" fill="#e6e2d8" stroke="#a8a498" stroke-width="1"/>
+<circle cx="616.4" cy="186.8" r="41.8" fill="#fff" stroke="#1c1b19" stroke-width="2" stroke-dasharray="6 3"/>
+<circle cx="616.4" cy="186.8" r="23.0" fill="#e6e2d8" stroke="#a8a498" stroke-width="1"/>
+<polygon points="152.2,398.0 158.7,398.5 165.3,398.9 171.9,399.3 178.4,399.6 185.0,399.8 191.5,400.1 198.1,400.2 204.7,400.3 211.2,400.4 217.8,400.4 224.4,400.4 231.0,400.3 237.6,400.1 244.2,399.9 250.8,399.7 257.4,399.4 264.0,399.1 270.6,398.7 277.2,398.2 283.8,397.7 290.4,397.2 297.0,396.6 303.6,395.9 310.3,395.2 316.9,394.5 323.5,393.7 330.2,392.8 336.8,391.9 343.5,391.0 350.1,390.0 356.7,388.9 363.4,387.8 370.1,386.6 376.7,385.4 383.4,384.2 390.0,382.9 396.7,381.5 403.4,380.1 410.1,378.6 416.8,377.1 423.4,375.5 430.1,373.9 436.8,372.3 443.5,370.5 450.2,368.8 456.9,366.9 463.6,365.1 470.3,363.2 477.0,361.2 483.7,359.2 490.5,357.1 497.2,355.0 503.9,352.8 510.6,350.6 517.4,348.3 524.1,345.9 530.8,343.6 537.6,341.1 544.3,338.7 551.1,336.1 557.8,333.5 564.6,330.9 571.4,328.2 578.1,325.5 584.9,322.7 591.7,319.9 598.4,317.0 605.2,314.0 612.0,311.0 618.8,308.0 625.6,304.9 632.3,301.8 639.1,298.6 645.9,295.3 652.7,292.0 659.5,288.7 666.4,285.3 673.2,281.8 680.0,278.3 686.8,274.8 686.8,274.8 679.8,277.9 672.7,280.9 665.6,283.8 658.5,286.6 651.4,289.3 644.3,291.9 637.2,294.5 630.1,297.0 623.0,299.4 616.0,301.8 608.9,304.1 601.8,306.3 594.8,308.5 587.7,310.6 580.7,312.6 573.7,314.6 566.7,316.5 559.7,318.4 552.7,320.2 545.7,321.9 538.7,323.6 531.8,325.2 524.9,326.8 517.9,328.3 511.0,329.7 504.1,331.1 497.2,332.4 490.4,333.7 483.5,334.9 476.7,336.0 469.9,337.1 463.1,338.1 456.3,339.1 449.5,340.0 442.7,340.8 436.0,341.6 429.3,342.4 422.5,343.1 415.9,343.7 409.2,344.3 402.5,344.8 395.9,345.2 389.3,345.6 382.7,346.0 376.1,346.3 369.5,346.5 363.0,346.7 356.4,346.8 349.9,346.9 343.4,346.9 336.9,346.9 330.5,346.8 324.1,346.6 317.6,346.4 311.2,346.2 304.9,345.9 298.5,345.5 292.2,345.1 285.9,344.7 279.6,344.2 273.3,343.6 267.0,343.0 260.8,342.3 254.6,341.6 248.4,340.8 242.2,340.0 236.0,339.2 229.9,338.2 223.8,337.3 217.7,336.3 211.6,335.2 205.6,334.1 199.5,332.9 193.5,331.7 187.5,330.4 181.5,329.1 175.6,327.8 169.6,326.4 163.7,324.9 157.8,323.4" fill="url(#poche)" stroke="#1c1b19" stroke-width="2" stroke-linejoin="round" />
+<polygon points="174.0,399.4 182.8,399.8 195.8,329.8 167.3,328.5" fill="#fff" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round" />
+<polygon points="210.2,400.4 220.1,400.4 236.2,335.9 194.4,335.8" fill="#fff" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round" />
+<polygon points="253.0,399.6 261.8,399.2 269.9,340.9 239.2,342.3" fill="#fff" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round" />
+<polygon points="297.4,396.6 307.2,395.6 313.7,343.8 280.8,347.1" fill="#fff" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round" />
+<polygon points="343.6,390.9 351.2,389.8 352.8,345.1 328.9,348.7" fill="#fff" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round" />
+<polygon points="392.2,382.4 398.6,381.1 396.6,343.9 379.3,347.5" fill="#fff" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round" />
+<line x1="124.0" y1="299.0" x2="166.0" y2="299.0" stroke="#1c1b19" stroke-width="1.6" marker-end="url(#mg)"/>
+<rect x="156.7" y="319.8" width="212.7" height="84.9" fill="none" stroke="#5f5b53" stroke-width="1.3" stroke-dasharray="5 3"/>
+<rect x="630.7" y="240.7" width="24.2" height="19.8" fill="#1c1b19"/>
+<line x1="205.2" y1="446.4" x2="216.2" y2="406.4" stroke="#b4472e" stroke-width="2.6" stroke-dasharray="8 4" marker-end="url(#ma)"/>
+<line x1="292.3" y1="442.1" x2="303.3" y2="402.1" stroke="#b4472e" stroke-width="2.6" stroke-dasharray="8 4" marker-end="url(#ma)"/>
+<line x1="385.4" y1="427.8" x2="396.4" y2="387.8" stroke="#b4472e" stroke-width="2.6" stroke-dasharray="8 4" marker-end="url(#ma)"/>
+<circle cx="229.2" cy="217.6" r="4" fill="none" stroke="#b4472e" stroke-width="1.6"/><circle cx="229.2" cy="217.6" r="1.4" fill="#b4472e"/>
+<circle cx="418.4" cy="147.2" r="4" fill="none" stroke="#b4472e" stroke-width="1.6"/><circle cx="418.4" cy="147.2" r="1.4" fill="#b4472e"/>
+<circle cx="616.4" cy="186.8" r="4" fill="none" stroke="#b4472e" stroke-width="1.6"/><circle cx="616.4" cy="186.8" r="1.4" fill="#b4472e"/>
+<text x="425" y="62" font-size="13" fill="#1c1b19" text-anchor="middle">Three light towers rise above the roof</text>
+<text x="425" y="78" font-size="13" fill="#5f5b53" text-anchor="middle">(positions approximate)</text>
+<line x1="425.0" y1="86.0" x2="418.4" y2="113.1" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="418.4" cy="113.1" r="2.5" fill="#5f5b53"/>
+<line x1="385.0" y1="84.0" x2="255.4" y2="191.4" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="255.4" cy="191.4" r="2.5" fill="#5f5b53"/>
+<line x1="465.0" y1="84.0" x2="587.1" y2="157.5" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="587.1" cy="157.5" r="2.5" fill="#5f5b53"/>
+<text x="24" y="285.0" font-size="13" fill="#1c1b19" text-anchor="start">Entrance at the west end</text>
+<line x1="60.0" y1="291.0" x2="124.0" y2="299.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="736" y="330" font-size="13" fill="#1c1b19" text-anchor="end">Altar</text>
+<line x1="700.0" y1="322.0" x2="656.9" y2="252.6" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="656.9" cy="252.6" r="2.5" fill="#5f5b53"/>
+<text x="736" y="470" font-size="13" fill="#1c1b19" text-anchor="end">South wall thickens toward the west</text>
+<text x="736" y="486" font-size="13" fill="#5f5b53" text-anchor="end">from a point to about 3 m</text>
+<line x1="640.0" y1="458.0" x2="545.7" y2="338.2" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="545.7" cy="338.2" r="2.5" fill="#5f5b53"/>
+<text x="24" y="470" font-size="13" fill="#1c1b19" text-anchor="start">Small openings splaying inward</text>
+<text x="24" y="486" font-size="13" fill="#5f5b53" text-anchor="start">(number and sizes illustrative)</text>
+<line x1="110.0" y1="460.0" x2="257.4" y2="397.4" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="257.4" cy="397.4" r="2.5" fill="#5f5b53"/>
+<text x="411.3836" y="421.76752000000005" font-size="13" fill="#b4472e" text-anchor="start">sun from the south</text>
+<text x="369.4" y="311.78992842781025" font-size="12" fill="#5f5b53" text-anchor="end">enlarged in frame 2</text>
+<line x1="24.0" y1="76.0" x2="244.0" y2="76.0" stroke="#1c1b19" stroke-width="3"/>
+<line x1="24.0" y1="70.0" x2="24.0" y2="82.0" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="244.0" y1="70.0" x2="244.0" y2="82.0" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="252.0" y="80" font-size="13" fill="#5f5b53" text-anchor="start">10 m</text>
+<circle cx="294.0" cy="47.6" r="3" fill="#1c1b19"/><path d="M294.0 50.6 L294.0 67.8 M290.0 82.0 L294.0 67.8 L298.0 82.0 M290.0 55.1 L298.0 55.1" stroke="#1c1b19" stroke-width="1.6" fill="none"/>
+<text x="294.0" y="98" font-size="12" fill="#5f5b53" text-anchor="middle">person 1.7 m</text>
+<text x="24" y="518.0" font-size="14" fill="#1c1b19" text-anchor="start" font-weight="600">2. Cross section through the south wall, enlarged</text>
+<line x1="156.7" y1="404.7" x2="248.0" y2="526.0" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="369.4" y1="404.7" x2="716.0" y2="526.0" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<polygon points="317.0,830.0 389.0,830.0 422.4,925.0 306.4,925.0" fill="#6f8796" opacity=".13"/>
+<ellipse cx="364.4" cy="933.0" rx="58.0" ry="9" fill="#6f8796" opacity=".16"/>
+<polygon points="314.0,650.0 332.0,650.0 337.4,677.0 319.4,677.0" fill="#f1d68a" opacity=".7"/>
+<polygon points="319.4,677.0 337.4,677.0 387.0,925.0 369.0,925.0" fill="#6f8796" opacity=".5"/>
+<line x1="306.4" y1="612.0" x2="314.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="315.4" y1="612.0" x2="323.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="324.4" y1="612.0" x2="332.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<ellipse cx="378.0" cy="933.0" rx="18.0" ry="7" fill="#6f8796" opacity=".85"/>
+<polygon points="416.0,830.0 518.0,830.0 551.4,925.0 405.4,925.0" fill="#b4472e" opacity=".13"/>
+<ellipse cx="478.4" cy="933.0" rx="73.0" ry="9" fill="#b4472e" opacity=".16"/>
+<polygon points="417.5,650.0 444.5,650.0 463.1,743.0 436.1,743.0" fill="#f1d68a" opacity=".7"/>
+<polygon points="436.1,743.0 463.1,743.0 499.5,925.0 472.5,925.0" fill="#b4472e" opacity=".5"/>
+<line x1="409.9" y1="612.0" x2="417.5" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="423.4" y1="612.0" x2="431.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="436.9" y1="612.0" x2="444.5" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<ellipse cx="486.0" cy="933.0" rx="22.5" ry="7" fill="#b4472e" opacity=".85"/>
+<polygon points="567.5,830.0 630.5,830.0 663.9,925.0 556.9,925.0" fill="#c9a24a" opacity=".13"/>
+<ellipse cx="610.4" cy="933.0" rx="53.5" ry="9" fill="#c9a24a" opacity=".16"/>
+<polygon points="560.0,650.0 578.0,650.0 606.2,791.0 588.2,791.0" fill="#f1d68a" opacity=".7"/>
+<polygon points="588.2,791.0 606.2,791.0 633.0,925.0 615.0,925.0" fill="#c9a24a" opacity=".5"/>
+<line x1="552.4" y1="612.0" x2="560.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="561.4" y1="612.0" x2="569.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="570.4" y1="612.0" x2="578.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<ellipse cx="624.0" cy="933.0" rx="18.0" ry="7" fill="#c9a24a" opacity=".85"/>
+<polygon points="626.0,830.0 704.0,830.0 737.4,925.0 615.4,925.0" fill="#7d8f6c" opacity=".13"/>
+<ellipse cx="676.4" cy="933.0" rx="61.0" ry="9" fill="#7d8f6c" opacity=".16"/>
+<polygon points="635.0,650.0 665.0,650.0 677.0,710.0 647.0,710.0" fill="#f1d68a" opacity=".7"/>
+<polygon points="647.0,710.0 677.0,710.0 720.0,925.0 690.0,925.0" fill="#7d8f6c" opacity=".5"/>
+<line x1="627.4" y1="612.0" x2="635.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="642.4" y1="612.0" x2="650.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="657.4" y1="612.0" x2="665.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<ellipse cx="705.0" cy="933.0" rx="24.0" ry="7" fill="#7d8f6c" opacity=".85"/>
+<path d="M248.0 650.0 H716.0 V830.0 H248.0 Z M314.0 650.0 L332.0 650.0 L389.0 830.0 L317.0 830.0 Z M417.5 650.0 L444.5 650.0 L518.0 830.0 L416.0 830.0 Z M560.0 650.0 L578.0 650.0 L630.5 830.0 L567.5 830.0 Z M635.0 650.0 L665.0 650.0 L704.0 830.0 L626.0 830.0 Z " fill="url(#conc)" stroke="#1c1b19" stroke-width="2.2" fill-rule="evenodd" stroke-linejoin="round"/>
+<line x1="332.0" y1="650.0" x2="340.6" y2="677.0" stroke="#f1d68a" stroke-width="3.5"/>
+<line x1="340.6" y1="677.0" x2="389.0" y2="830.0" stroke="#6f8796" stroke-width="3.5" opacity=".85"/>
+<line x1="317.0" y1="830.0" x2="314.4" y2="677.0" stroke="#6f8796" stroke-width="2" opacity=".5"/>
+<line x1="314.4" y1="677.0" x2="340.6" y2="677.0" stroke="#6f8796" stroke-width="6"/>
+<line x1="314.4" y1="677.0" x2="340.6" y2="677.0" stroke="#fff" stroke-width="1.1" opacity=".7"/>
+<line x1="313.0" y1="835.0" x2="393.0" y2="835.0" stroke="#6f8796" stroke-width="5" opacity=".8"/>
+<line x1="444.5" y1="650.0" x2="482.5" y2="743.0" stroke="#f1d68a" stroke-width="3.5"/>
+<line x1="482.5" y1="743.0" x2="518.0" y2="830.0" stroke="#b4472e" stroke-width="3.5" opacity=".85"/>
+<line x1="416.0" y1="830.0" x2="416.7" y2="743.0" stroke="#b4472e" stroke-width="2" opacity=".5"/>
+<line x1="416.7" y1="743.0" x2="482.5" y2="743.0" stroke="#b4472e" stroke-width="6"/>
+<line x1="416.7" y1="743.0" x2="482.5" y2="743.0" stroke="#fff" stroke-width="1.1" opacity=".7"/>
+<line x1="412.0" y1="835.0" x2="522.0" y2="835.0" stroke="#b4472e" stroke-width="5" opacity=".8"/>
+<line x1="578.0" y1="650.0" x2="619.1" y2="791.0" stroke="#f1d68a" stroke-width="3.5"/>
+<line x1="619.1" y1="791.0" x2="630.5" y2="830.0" stroke="#c9a24a" stroke-width="3.5" opacity=".85"/>
+<line x1="567.5" y1="830.0" x2="565.9" y2="791.0" stroke="#c9a24a" stroke-width="2" opacity=".5"/>
+<line x1="565.9" y1="791.0" x2="619.1" y2="791.0" stroke="#c9a24a" stroke-width="6"/>
+<line x1="565.9" y1="791.0" x2="619.1" y2="791.0" stroke="#fff" stroke-width="1.1" opacity=".7"/>
+<line x1="563.5" y1="835.0" x2="634.5" y2="835.0" stroke="#c9a24a" stroke-width="5" opacity=".8"/>
+<line x1="665.0" y1="650.0" x2="678.0" y2="710.0" stroke="#f1d68a" stroke-width="3.5"/>
+<line x1="678.0" y1="710.0" x2="704.0" y2="830.0" stroke="#7d8f6c" stroke-width="3.5" opacity=".85"/>
+<line x1="626.0" y1="830.0" x2="632.0" y2="710.0" stroke="#7d8f6c" stroke-width="2" opacity=".5"/>
+<line x1="632.0" y1="710.0" x2="678.0" y2="710.0" stroke="#7d8f6c" stroke-width="6"/>
+<line x1="632.0" y1="710.0" x2="678.0" y2="710.0" stroke="#fff" stroke-width="1.1" opacity=".7"/>
+<line x1="622.0" y1="835.0" x2="708.0" y2="835.0" stroke="#7d8f6c" stroke-width="5" opacity=".8"/>
+<line x1="248.0" y1="943.0" x2="716.0" y2="943.0" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="40" y="650.0" width="30" height="15.0" fill="url(#poche)" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="190.0" y="650.0" width="30" height="15.0" fill="url(#poche)" stroke="#1c1b19" stroke-width="1.5"/>
+<polygon points="70,665.0 190.0,665.0 242.0,925.0 122.0,925.0" fill="#f1d68a" opacity=".6"/>
+<line x1="70" y1="657.5" x2="190.0" y2="657.5" stroke="#6f8796" stroke-width="3"/>
+<line x1="66.4" y1="612.0" x2="74.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="122.4" y1="612.0" x2="130.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<line x1="178.4" y1="612.0" x2="186.0" y2="650.0" stroke="#d9b24a" stroke-width="1.3"/>
+<ellipse cx="182.0" cy="933.0" rx="64.0" ry="7" fill="#d9b24a" opacity=".7"/>
+<text x="24" y="975.0" font-size="13" fill="#1c1b19" text-anchor="start">thin wall, large window</text>
+<text x="24" y="991.0" font-size="13" fill="#5f5b53" text-anchor="start">light travels straight</text>
+<line x1="730.0" y1="650.0" x2="730.0" y2="830.0" stroke="#5f5b53" stroke-width="1"/>
+<line x1="726.0" y1="650.0" x2="734.0" y2="650.0" stroke="#5f5b53" stroke-width="1"/>
+<line x1="726.0" y1="830.0" x2="734.0" y2="830.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="748.0" y="744.0" font-size="13" fill="#5f5b53" text-anchor="middle" transform="rotate(-90 748.0 744.0)">about 3 m</text>
+<text x="24" y="638.0" font-size="12" fill="#5f5b53" text-anchor="start">outside</text>
+<text x="24" y="598.0" font-size="12.5" fill="#b4472e" text-anchor="start">sun from the south</text>
+<text x="24" y="903.0" font-size="12" fill="#5f5b53" text-anchor="start">inside the room</text>
+<text x="323.0" y="554.0" font-size="12.5" fill="#1c1b19" text-anchor="middle">glass near the outer face</text>
+<polyline points="323.0,560.0 323.0,649.0 327.5,677.0" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="327.5" cy="677.0" r="2.5" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<text x="431.0" y="578.0" font-size="12.5" fill="#1c1b19" text-anchor="middle">glass at mid depth</text>
+<polyline points="431.0,584.0 431.0,649.0 449.6,743.0" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="449.6" cy="743.0" r="2.5" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<text x="569.0" y="554.0" font-size="12.5" fill="#1c1b19" text-anchor="middle">glass set deeper</text>
+<polyline points="569.0,560.0 569.0,649.0 592.5,791.0" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="592.5" cy="791.0" r="2.5" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<text x="736" y="578.0" font-size="12.5" fill="#1c1b19" text-anchor="end">glass at another depth</text>
+<polyline points="650.0,584.0 650.0,649.0 655.0,710.0" fill="none" stroke="#5f5b53" stroke-width="0.9"/>
+<circle cx="655.0" cy="710.0" r="2.5" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<text x="24" y="554.0" font-size="12" fill="#5f5b53" text-anchor="start"></text>
+<ellipse cx="704.0" cy="928.0" rx="13.5" ry="7.5" fill="#1c1b19"/><circle cx="704.0" cy="928.0" r="5" fill="#fff" stroke="#1c1b19" stroke-width="1.3"/>
+<text x="736" y="961.0" font-size="12" fill="#5f5b53" text-anchor="end">standing person (seen from above, 0.45 m shoulders)</text>
+<line x1="704.0" y1="951.0" x2="704.0" y2="937.0" stroke="#5f5b53" stroke-width="1"/>
+<text x="256.0" y="975.0" font-size="13" fill="#1c1b19" text-anchor="start">colored patches on floor and wall base</text>
+<line x1="308.0" y1="962.0" x2="486.0" y2="939.0" stroke="#5f5b53" stroke-width="1"/>
+<circle cx="486.0" cy="939.0" r="2.5" fill="#5f5b53"/>
+<line x1="596.0" y1="993.0" x2="716.0" y2="993.0" stroke="#1c1b19" stroke-width="3"/>
+<line x1="596.0" y1="987.0" x2="596.0" y2="999.0" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="716.0" y1="987.0" x2="716.0" y2="999.0" stroke="#1c1b19" stroke-width="1.5"/>
+<text x="588.0" y="998.0" font-size="13" fill="#5f5b53" text-anchor="end">2 m</text>
+<line x1="24" y1="1021.0" x2="736" y2="1021.0" stroke="#a8a498" stroke-width="0.8"/>
+<text x="380" y="1037.0" font-size="13" fill="#5f5b53" text-anchor="middle">Illustrative drawing, not an actual drawing of the building.</text>
+<text x="380" y="1055.0" font-size="12.5" fill="#5f5b53" text-anchor="middle">Chapel about 25 × 13 m per published sources; outline, three towers and openings in the plan are approximate.</text>
+<text x="380" y="1073.0" font-size="12.5" fill="#5f5b53" text-anchor="middle">South wall about 3 m thick at its west end (sources give 3 to 3.7 m). Opening sizes and depths in frame 2 are illustrative.</text>
+</svg>
