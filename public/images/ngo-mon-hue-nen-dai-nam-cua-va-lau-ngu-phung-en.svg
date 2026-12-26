@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 690" font-family="'Segoe UI', sans-serif"><rect width="760" height="690" fill="#fff"/><defs><pattern id="br" width="8" height="5" patternUnits="userSpaceOnUse"><rect width="8" height="5" fill="#e6dfd3"/><path d="M0 4.5H8M4 0V4.5M0 0V0" stroke="#c9bfae" stroke-width="0.6" fill="none"/></pattern>
+<pattern id="st" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#d6d9d4"/><path d="M0 6L6 0" stroke="#b7bcb5" stroke-width="0.6"/></pattern>
+<pattern id="ho" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#e0b84a"/><path d="M0 4H4" stroke="#c49a2c" stroke-width="0.7"/></pattern>
+<pattern id="th" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#6f8a78"/><path d="M0 4H4" stroke="#587061" stroke-width="0.7"/></pattern>
+<marker id="ar" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="context-stroke"/></marker></defs>
+<text x="380" y="26" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="600" >Meridian Gate: one high platform, five doors, one for each rank</text>
+<text x="90" y="52" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="600" >ELEVATION seen from the south, outside the Imperial City</text>
+<line x1="60.0" y1="262.0" x2="700.0" y2="262.0" stroke="#1c1b19" stroke-width="1" />
+<rect x="90.0" y="223.9" width="440.0" height="38.1" fill="url(#br)" stroke="#1c1b19" stroke-width="1"/>
+<line x1="135.7" y1="223.9" x2="135.7" y2="262.0" stroke="#a8a498" stroke-width="0.7" />
+<line x1="484.3" y1="223.9" x2="484.3" y2="262.0" stroke="#a8a498" stroke-width="0.7" />
+<rect x="255.0" y="223.9" width="109.9" height="38.1" fill="url(#st)" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="296.7" y="223.9" width="26.5" height="38.1" fill="#2b2925" stroke="#1c1b19" stroke-width="1"/>
+<rect x="262.7" y="226.4" width="20.4" height="35.6" fill="#2b2925" stroke="#1c1b19" stroke-width="1"/>
+<rect x="337.0" y="226.4" width="20.4" height="35.6" fill="#2b2925" stroke="#1c1b19" stroke-width="1"/>
+<path d="M185.6 262 V250.4 A10.2 10.2 0 0 1 205.9 250.4 V262 Z" fill="#2b2925" stroke="#1c1b19" stroke-width="1"/>
+<path d="M414.1 262 V250.4 A10.2 10.2 0 0 1 434.4 250.4 V262 Z" fill="#2b2925" stroke="#1c1b19" stroke-width="1"/>
+<line x1="296.7" y1="268.0" x2="323.3" y2="268.0" stroke="#b4472e" stroke-width="2.5" />
+<line x1="90.0" y1="219.9" x2="530.0" y2="219.9" stroke="#5f5b53" stroke-width="0.8" />
+<line x1="90.0" y1="223.9" x2="90.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="98.8" y1="223.9" x2="98.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="107.6" y1="223.9" x2="107.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="116.4" y1="223.9" x2="116.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="125.2" y1="223.9" x2="125.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="134.0" y1="223.9" x2="134.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="142.8" y1="223.9" x2="142.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="151.6" y1="223.9" x2="151.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="160.4" y1="223.9" x2="160.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="169.2" y1="223.9" x2="169.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="178.0" y1="223.9" x2="178.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="186.8" y1="223.9" x2="186.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="195.6" y1="223.9" x2="195.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="204.4" y1="223.9" x2="204.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="213.2" y1="223.9" x2="213.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="222.0" y1="223.9" x2="222.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="230.8" y1="223.9" x2="230.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="239.6" y1="223.9" x2="239.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="248.4" y1="223.9" x2="248.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="257.2" y1="223.9" x2="257.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="266.0" y1="223.9" x2="266.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="274.8" y1="223.9" x2="274.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="283.6" y1="223.9" x2="283.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="292.4" y1="223.9" x2="292.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="301.2" y1="223.9" x2="301.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="310.0" y1="223.9" x2="310.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="318.8" y1="223.9" x2="318.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="327.6" y1="223.9" x2="327.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="336.4" y1="223.9" x2="336.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="345.2" y1="223.9" x2="345.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="354.0" y1="223.9" x2="354.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="362.8" y1="223.9" x2="362.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="371.6" y1="223.9" x2="371.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="380.4" y1="223.9" x2="380.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="389.2" y1="223.9" x2="389.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="398.0" y1="223.9" x2="398.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="406.8" y1="223.9" x2="406.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="415.6" y1="223.9" x2="415.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="424.4" y1="223.9" x2="424.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="433.2" y1="223.9" x2="433.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="442.0" y1="223.9" x2="442.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="450.8" y1="223.9" x2="450.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="459.6" y1="223.9" x2="459.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="468.4" y1="223.9" x2="468.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="477.2" y1="223.9" x2="477.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="486.0" y1="223.9" x2="486.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="494.8" y1="223.9" x2="494.8" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="503.6" y1="223.9" x2="503.6" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="512.4" y1="223.9" x2="512.4" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="521.2" y1="223.9" x2="521.2" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<line x1="530.0" y1="223.9" x2="530.0" y2="219.9" stroke="#5f5b53" stroke-width="0.5" />
+<rect x="93.8" y="215.2" width="432.4" height="8.7" fill="#cfc7b8" stroke="#1c1b19" stroke-width="0.8"/>
+<line x1="101.4" y1="215.2" x2="101.4" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="122.3" y1="215.2" x2="122.3" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="143.1" y1="215.2" x2="143.1" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="164.0" y1="215.2" x2="164.0" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="184.9" y1="215.2" x2="184.9" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="205.7" y1="215.2" x2="205.7" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="226.6" y1="215.2" x2="226.6" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="247.4" y1="215.2" x2="247.4" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="268.3" y1="215.2" x2="268.3" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="289.1" y1="215.2" x2="289.1" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="310.0" y1="215.2" x2="310.0" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="330.9" y1="215.2" x2="330.9" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="351.7" y1="215.2" x2="351.7" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="372.6" y1="215.2" x2="372.6" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="393.4" y1="215.2" x2="393.4" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="414.3" y1="215.2" x2="414.3" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="435.1" y1="215.2" x2="435.1" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="456.0" y1="215.2" x2="456.0" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="476.9" y1="215.2" x2="476.9" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="497.7" y1="215.2" x2="497.7" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="518.6" y1="215.2" x2="518.6" y2="191.9" stroke="#7a3f2b" stroke-width="1.3" />
+<line x1="101.4" y1="208.4" x2="518.6" y2="208.4" stroke="#7a3f2b" stroke-width="0.8" />
+<polygon points="87.7,193.5 532.3,193.5 522.4,180.5 97.6,180.5" fill="url(#th)" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<rect x="101.4" y="170.6" width="83.8" height="9.9" fill="#a24f36" stroke="#1c1b19" stroke-width="0.8"/>
+<polygon points="95.3,170.6 191.3,170.6 176.1,159.9 110.6,159.9" fill="url(#th)" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<rect x="434.8" y="170.6" width="83.8" height="9.9" fill="#a24f36" stroke="#1c1b19" stroke-width="0.8"/>
+<polygon points="428.7,170.6 524.7,170.6 509.4,159.9 443.9,159.9" fill="url(#th)" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="222.4,193.5 397.6,193.5 378.5,180.5 241.5,180.5" fill="url(#ho)" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<rect x="249.1" y="166.8" width="121.9" height="13.7" fill="#a24f36" stroke="#1c1b19" stroke-width="0.8"/>
+<polygon points="230.0,166.8 390.0,166.8 363.3,150.0 256.7,150.0" fill="url(#ho)" stroke="#1c1b19" stroke-width="1" stroke-linejoin="round"/>
+<rect x="49.0" y="249.1" width="6.0" height="7.9" fill="#5f5b53" stroke="none" stroke-width="1"/>
+<circle cx="52" cy="251.6" r="3" fill="#5f5b53"/>
+<line x1="552.0" y1="262.0" x2="552.0" y2="147.8" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="547.0" y1="147.8" x2="557.0" y2="147.8" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="547.0" y1="262.0" x2="557.0" y2="262.0" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="547.0" y1="223.9" x2="557.0" y2="223.9" stroke="#1c1b19" stroke-width="0.8" />
+<text x="562" y="245.95897524666782" font-size="10" fill="#1c1b19" text-anchor="start"  >Platform nearly 5 m</text>
+<line x1="526.2" y1="219.0" x2="554.0" y2="213.3" stroke="#a8a498" stroke-width="0.7" />
+<text x="560" y="216.25497663146962" font-size="10" fill="#1c1b19" text-anchor="start"  >Pavilion base 1.14 m</text>
+<line x1="514.8" y1="185.8" x2="554.0" y2="188.9" stroke="#a8a498" stroke-width="0.7" />
+<text x="560" y="185.88246494720443" font-size="10" fill="#1c1b19" text-anchor="start"  >Ngu Phung pavilion,</text>
+<text x="560" y="197.88246494720443" font-size="10" fill="#1c1b19" text-anchor="start"  >100 ironwood columns</text>
+<text x="560" y="151.75385148000692" font-size="10" fill="#1c1b19" text-anchor="start"  >Overall height</text>
+<text x="560" y="163.75385148000692" font-size="10" fill="#1c1b19" text-anchor="start"  >under 15 m</text>
+<line x1="310.0" y1="150.0" x2="310.0" y2="139.8" stroke="#a8a498" stroke-width="0.6" />
+<text x="316" y="135.75385148000692" font-size="10" fill="#5f5b53" text-anchor="start"  >Centre: yellow glazed tiles</text>
+<line x1="128.1" y1="159.9" x2="128.1" y2="139.8" stroke="#a8a498" stroke-width="0.6" />
+<text x="90" y="135.75385148000692" font-size="10" fill="#5f5b53" text-anchor="start"  >Other eight: green glazed</text>
+<line x1="90.0" y1="284.0" x2="166.2" y2="284.0" stroke="#1c1b19" stroke-width="1.5" />
+<line x1="90.0" y1="281.0" x2="90.0" y2="287.0" stroke="#1c1b19" stroke-width="1" />
+<line x1="166.2" y1="281.0" x2="166.2" y2="287.0" stroke="#1c1b19" stroke-width="1" />
+<text x="174.16409901332872" y="287" font-size="10" fill="#1c1b19" text-anchor="start"  >10 m</text>
+<text x="52" y="276" font-size="9" fill="#5f5b53" text-anchor="middle"  >Person 1.7 m</text>
+<text x="90" y="318" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="600" >U-shaped PLAN, open to the outside</text>
+<polygon points="90.0,352.0 530.0,352.0 530.0,558.1 476.7,558.1 476.7,412.9 143.3,412.9 143.3,558.1 90.0,558.1" fill="url(#br)" stroke="#1c1b19" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="255.0" y="352.0" width="109.9" height="60.9" fill="url(#st)" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="296.7" y="351.5" width="26.5" height="61.9" fill="#fff" stroke="#b4472e" stroke-width="1.5"/>
+<rect x="262.7" y="351.5" width="20.4" height="61.9" fill="#fff" stroke="#5f5b53" stroke-width="1.5"/>
+<rect x="337.0" y="351.5" width="20.4" height="61.9" fill="#fff" stroke="#5f5b53" stroke-width="1.5"/>
+<rect x="185.6" y="351.5" width="20.4" height="61.9" fill="#fff" stroke="#a8a498" stroke-width="1.5"/>
+<rect x="414.1" y="351.5" width="20.4" height="61.9" fill="#fff" stroke="#a8a498" stroke-width="1.5"/>
+<line x1="310.0" y1="472.9" x2="310.0" y2="355.0" stroke="#b4472e" stroke-width="2.4" />
+<polygon points="306,362 314,362 310,353" fill="#b4472e"/>
+<line x1="272.9" y1="472.9" x2="272.9" y2="355.0" stroke="#5f5b53" stroke-width="1.6" />
+<polygon points="268.85000865501127,362 276.85000865501127,362 272.85000865501127,353" fill="#5f5b53"/>
+<line x1="347.1" y1="472.9" x2="347.1" y2="355.0" stroke="#5f5b53" stroke-width="1.6" />
+<polygon points="343.14999134498873,362 351.14999134498873,362 347.14999134498873,353" fill="#5f5b53"/>
+<line x1="195.8" y1="472.9" x2="195.8" y2="355.0" stroke="#a8a498" stroke-width="1.6" />
+<polygon points="191.75385148000692,362 199.75385148000692,362 195.75385148000692,353" fill="#a8a498"/>
+<line x1="424.2" y1="472.9" x2="424.2" y2="355.0" stroke="#a8a498" stroke-width="1.6" />
+<polygon points="420.2461485199931,362 428.2461485199931,362 424.2461485199931,353" fill="#a8a498"/>
+<text x="310" y="342" font-size="9.5" fill="#5f5b53" text-anchor="middle"  >inside the Imperial City (north)</text>
+<text x="310" y="486.931279210663" font-size="9.5" fill="#5f5b53" text-anchor="middle"  >outside (south)</text>
+<line x1="90.0" y1="572.1" x2="530.0" y2="572.1" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="90.0" y1="568.1" x2="90.0" y2="576.1" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="530.0" y1="568.1" x2="530.0" y2="576.1" stroke="#1c1b19" stroke-width="0.8" />
+<text x="310" y="586.1000519300675" font-size="10" fill="#1c1b19" text-anchor="middle"  >U base 57.77 m long</text>
+<line x1="76.0" y1="352.0" x2="76.0" y2="558.1" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="72.0" y1="352.0" x2="80.0" y2="352.0" stroke="#1c1b19" stroke-width="0.8" />
+<line x1="72.0" y1="558.1" x2="80.0" y2="558.1" stroke="#1c1b19" stroke-width="0.8" />
+<text transform="translate(70,455.05002596503374) rotate(-90)" font-size="10" fill="#1c1b19" text-anchor="middle">Wing 27.06 m long</text>
+<line x1="556.0" y1="382.0" x2="574.0" y2="382.0" stroke="#b4472e" stroke-width="2.6" />
+<text x="580" y="385" font-size="10" fill="#1c1b19" text-anchor="start"  >Ngo Mon door: the king only</text>
+<line x1="556.0" y1="408.0" x2="574.0" y2="408.0" stroke="#5f5b53" stroke-width="1.8" />
+<text x="580" y="411" font-size="10" fill="#1c1b19" text-anchor="start"  >Ta Giap, Huu Giap: civil and</text>
+<text x="580" y="423" font-size="10" fill="#1c1b19" text-anchor="start"  >military officials</text>
+<line x1="556.0" y1="446.0" x2="574.0" y2="446.0" stroke="#a8a498" stroke-width="1.8" />
+<text x="580" y="449" font-size="10" fill="#1c1b19" text-anchor="start"  >Ta Dich, Huu Dich: soldiers,</text>
+<text x="580" y="461" font-size="10" fill="#1c1b19" text-anchor="start"  >elephants, horses at</text>
+<text x="580" y="473" font-size="10" fill="#1c1b19" text-anchor="start"  >ceremonies</text>
+<line x1="60.0" y1="596.1" x2="700.0" y2="596.1" stroke="#a8a498" stroke-width="0.5" />
+<text x="60" y="610.1000519300675" font-size="10" fill="#5f5b53" text-anchor="start"  >Illustrative drawing, not an actual drawing of the building.</text>
+<text x="60" y="625.1000519300675" font-size="10" fill="#5f5b53" text-anchor="start"  >Sources: platform and pavilion from the Hue City Party Committee (VOV, 2015) and Vietnamese Wikipedia;</text>
+<text x="60" y="638.1000519300675" font-size="10" fill="#5f5b53" text-anchor="start"  >doors converted at 1 thuoc = 0.4245 m from the Hoi dien su le.</text>
+<text x="60" y="653.1000519300675" font-size="10" fill="#5f5b53" text-anchor="start"  >Side-door positions, pavilion outline and wall thickness are illustrative; door heights follow the Hoi</text>
+<text x="60" y="666.1000519300675" font-size="10" fill="#5f5b53" text-anchor="start"  >dien ratios, centre door equal to the platform.</text></svg>
