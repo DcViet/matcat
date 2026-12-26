@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="'Segoe UI', Arial, sans-serif" font-size="11"><rect width="760" height="520" fill="#ffffff"/><defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern><pattern id="g" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#a8a498" stroke-width="0.8"/></pattern></defs>
+<text x="24" y="28" font-size="15" font-weight="600" fill="#1c1b19">A 1.0 m overhang against midday sun and wind-driven rain</text>
+<text x="24" y="58" font-size="12" font-weight="600" fill="#5f5b53">Midday sun, south-facing facade in Hanoi (21.0° N)</text>
+<line x1="24" y1="400" x2="374" y2="400" stroke="#1c1b19" stroke-width="2"/><rect x="24" y="400" width="350" height="12" fill="url(#g)"/>
+<rect x="154" y="169" width="14" height="63" fill="url(#h)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="154" y="337" width="14" height="63" fill="url(#h)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="159.5" y="232" width="3" height="105" fill="#e7e3d8" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="154" y="160.6" width="84" height="8.4" fill="url(#h)" stroke="#1c1b19" stroke-width="1.2"/>
+<g stroke="#1c1b19" stroke-width="1.3" fill="#e7e3d8" stroke-linejoin="round"><circle cx="349" cy="290" r="8"/><path d="M338 305 Q338 301 345 301 L353 301 Q360 301 360 305 L358 351 L340 351 Z"/><path d="M340 351 L341 400 L348 400 L349 355 L350 400 L357 400 L358 351 Z"/></g>
+<text x="349" y="428" text-anchor="middle" fill="#5f5b53">Person 1.7 m</text>
+<line x1="24" y1="428" x2="94" y2="428" stroke="#1c1b19" stroke-width="2"/><line x1="24" y1="423" x2="24" y2="433" stroke="#1c1b19"/><line x1="94" y1="423" x2="94" y2="433" stroke="#1c1b19"/><text x="100" y="432" fill="#5f5b53">1 m</text>
+<line x1="268.32525876779783" y1="90" x2="168" y2="351.356234528566" stroke="#5f5b53" stroke-width="1.4" stroke-dasharray="5 3"/>
+<circle cx="238" cy="169" r="2.6" fill="#5f5b53"/>
+<line x1="173" y1="169" x2="173" y2="351.356234528566" stroke="#5f5b53" stroke-width="3"/>
+<text x="254.32525876779783" y="94" text-anchor="end" fill="#5f5b53" font-weight="600">21 Mar, 21 Sep · altitude 69.0°</text>
+<text x="254.32525876779783" y="107" text-anchor="end" fill="#5f5b53">shadow covers whole window</text>
+<line x1="295.7770686928213" y1="110" x2="168" y2="240.4816464981573" stroke="#b4472e" stroke-width="1.4" stroke-dasharray="0"/>
+<circle cx="238" cy="169" r="2.6" fill="#b4472e"/>
+<line x1="173" y1="169" x2="173" y2="240.4816464981573" stroke="#b4472e" stroke-width="3"/>
+<text x="301.7770686928213" y="114" text-anchor="start" fill="#b4472e" font-weight="600">21 Dec · altitude 45.6°</text>
+<text x="301.7770686928213" y="127" text-anchor="start" fill="#b4472e">shadow drops 1.02 m</text>
+<line x1="161" y1="288" x2="146" y2="288" stroke="#a8a498"/><text x="142" y="292" text-anchor="end" fill="#5f5b53">Window, 0.9 to 2.4 m</text>
+<text x="392" y="58" font-size="12" font-weight="600" fill="#5f5b53">Rain falling at a slant toward the wall, fall speed 6.5 m/s</text>
+<line x1="392" y1="400" x2="742" y2="400" stroke="#1c1b19" stroke-width="2"/><rect x="392" y="400" width="350" height="12" fill="url(#g)"/>
+<rect x="522" y="169" width="14" height="63" fill="url(#h)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="522" y="337" width="14" height="63" fill="url(#h)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="527.5" y="232" width="3" height="105" fill="#e7e3d8" stroke="#5f5b53" stroke-width="0.8"/>
+<rect x="522" y="160.6" width="84" height="8.4" fill="url(#h)" stroke="#1c1b19" stroke-width="1.2"/>
+<g stroke="#1c1b19" stroke-width="1.3" fill="#e7e3d8" stroke-linejoin="round"><circle cx="717" cy="290" r="8"/><path d="M706 305 Q706 301 713 301 L721 301 Q728 301 728 305 L726 351 L708 351 Z"/><path d="M708 351 L709 400 L716 400 L717 355 L718 400 L725 400 L726 351 Z"/></g>
+<text x="717" y="428" text-anchor="middle" fill="#5f5b53">Person 1.7 m</text>
+<line x1="392" y1="428" x2="462" y2="428" stroke="#1c1b19" stroke-width="2"/><line x1="392" y1="423" x2="392" y2="433" stroke="#1c1b19"/><line x1="462" y1="423" x2="462" y2="433" stroke="#1c1b19"/><text x="468" y="432" fill="#5f5b53">1 m</text>
+<line x1="746.296115413079" y1="88" x2="536" y2="209.4145188432738" stroke="#5f5b53" stroke-width="1.4" stroke-dasharray="2 4"/>
+<line x1="541" y1="169" x2="541" y2="209.4145188432738" stroke="#5f5b53" stroke-width="3"/>
+<text x="750.296115413079" y="84" text-anchor="end" fill="#5f5b53" font-weight="400">60° · wind about 11 m/s · down 0.58 m</text>
+<line x1="663" y1="112" x2="536" y2="239" stroke="#b4472e" stroke-width="1.4" stroke-dasharray="2 4"/>
+<line x1="541" y1="169" x2="541" y2="239" stroke="#b4472e" stroke-width="3"/>
+<text x="657" y="108" text-anchor="end" fill="#b4472e" font-weight="600">45° · wind about 6.5 m/s · down 1.00 m</text>
+<line x1="625.0525588832577" y1="136" x2="536" y2="290.24355652982143" stroke="#5f5b53" stroke-width="1.4" stroke-dasharray="2 4"/>
+<line x1="541" y1="169" x2="541" y2="290.24355652982143" stroke="#5f5b53" stroke-width="3"/>
+<text x="619.0525588832577" y="132" text-anchor="end" fill="#5f5b53" font-weight="400">30° · wind about 3.8 m/s · down 1.73 m</text>
+<circle cx="606" cy="169" r="2.6" fill="#1c1b19"/>
+<line x1="529" y1="288" x2="514" y2="288" stroke="#a8a498"/><text x="510" y="292" text-anchor="end" fill="#5f5b53">Window, 0.9 to 2.4 m</text>
+<text x="24" y="472" font-size="10.5" fill="#5f5b53">Wall 3.3 m high, overhang 1.0 m deep, window from 0.9 to 2.4 m. Scale 70 px per metre.</text>
+<text x="24" y="487" font-size="10.5" fill="#5f5b53">Sun angle: 90° minus |latitude minus declination|; rain: tan of the angle = wind speed divided by 6.5 m/s.</text>
+</svg>

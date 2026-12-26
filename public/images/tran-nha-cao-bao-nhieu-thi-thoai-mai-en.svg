@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="570" fill="#ffffff"/>
+<defs><pattern id="cc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#a8a498" stroke-width="1"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5f5b53"/></marker><marker id="arA" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b4472e"/></marker></defs>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Four minimum ceiling heights, next to a 1.7 m person</text>
+<line x1="52" y1="385" x2="52" y2="85" stroke="#5f5b53" stroke-width="1"/>
+<line x1="46" y1="385" x2="52" y2="385" stroke="#5f5b53" stroke-width="1"/><text x="43" y="389" text-anchor="end" font-size="11" fill="#5f5b53">0.0</text><line x1="49" y1="335" x2="52" y2="335" stroke="#5f5b53" stroke-width="1"/><line x1="46" y1="285" x2="52" y2="285" stroke="#5f5b53" stroke-width="1"/><text x="43" y="289" text-anchor="end" font-size="11" fill="#5f5b53">1.0</text><line x1="49" y1="235" x2="52" y2="235" stroke="#5f5b53" stroke-width="1"/><line x1="46" y1="185" x2="52" y2="185" stroke="#5f5b53" stroke-width="1"/><text x="43" y="189" text-anchor="end" font-size="11" fill="#5f5b53">2.0</text><line x1="49" y1="135" x2="52" y2="135" stroke="#5f5b53" stroke-width="1"/><line x1="46" y1="85" x2="52" y2="85" stroke="#5f5b53" stroke-width="1"/><text x="43" y="89" text-anchor="end" font-size="11" fill="#5f5b53">3.0</text>
+<text x="44" y="71" text-anchor="end" font-size="11" fill="#5f5b53">m</text>
+<rect x="74" y="155.00000000000003" width="150" height="229.99999999999997" fill="#f4f2ec"/>
+<rect x="68" y="141.00000000000003" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="68" y="385" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="68" y1="385" x2="230" y2="385" stroke="#1c1b19" stroke-width="2"/>
+<line x1="68" y1="155.00000000000003" x2="230" y2="155.00000000000003" stroke="#1c1b19" stroke-width="2"/>
+<g stroke="#1c1b19" stroke-width="1.4" fill="#e7e3d8" stroke-linejoin="round">
+<circle cx="100" cy="226" r="11"/>
+<path d="M83 243 Q83 239 91 239 L109 239 Q117 239 117 243 L115 300 L85 300 Z"/>
+<path d="M86 300 L87 385 L98 385 L100 306 L102 385 L113 385 L114 300 Z"/>
+</g>
+<line x1="130" y1="216" x2="130" y2="154.00000000000003" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="114" y1="215" x2="134" y2="215" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="137" y="183" font-size="11" fill="#5f5b53">0.6 m</text><text x="137" y="196" font-size="11" fill="#5f5b53">overhead</text>
+<text x="122" y="315" font-size="11" fill="#5f5b53">1.7 m person</text>
+<text x="149" y="425" text-anchor="middle" font-size="22" font-weight="700" fill="#1c1b19">2.3 m</text>
+<text x="149" y="445" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1b19">Kitchen, bathroom</text>
+<text x="149" y="461" text-anchor="middle" font-size="10.5" fill="#5f5b53">QCVN 04:2021, item 2.2.10,</text>
+<text x="149" y="475" text-anchor="middle" font-size="10.5" fill="#5f5b53">minimum</text>
+<rect x="240" y="125" width="150" height="260" fill="#f4f2ec"/>
+<rect x="234" y="111" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="234" y="385" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="234" y1="385" x2="396" y2="385" stroke="#1c1b19" stroke-width="2"/>
+<line x1="234" y1="125" x2="396" y2="125" stroke="#1c1b19" stroke-width="2"/>
+<g stroke="#1c1b19" stroke-width="1.4" fill="#e7e3d8" stroke-linejoin="round">
+<circle cx="266" cy="226" r="11"/>
+<path d="M249 243 Q249 239 257 239 L275 239 Q283 239 283 243 L281 300 L251 300 Z"/>
+<path d="M252 300 L253 385 L264 385 L266 306 L268 385 L279 385 L280 300 Z"/>
+</g>
+<line x1="296" y1="216" x2="296" y2="124" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="280" y1="215" x2="300" y2="215" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="303" y="168" font-size="11" fill="#5f5b53">0.9 m</text><text x="303" y="181" font-size="11" fill="#5f5b53">overhead</text>
+<text x="315" y="425" text-anchor="middle" font-size="22" font-weight="700" fill="#1c1b19">2.6 m</text>
+<text x="315" y="445" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1b19">Living room, bedroom</text>
+<text x="315" y="461" text-anchor="middle" font-size="10.5" fill="#5f5b53">QCVN 04:2021, item 2.2.10,</text>
+<text x="315" y="475" text-anchor="middle" font-size="10.5" fill="#5f5b53">minimum</text>
+<rect x="406" y="115" width="150" height="270" fill="#f4f2ec"/>
+<rect x="400" y="101" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="400" y="385" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="400" y1="385" x2="562" y2="385" stroke="#1c1b19" stroke-width="2"/>
+<line x1="400" y1="115" x2="562" y2="115" stroke="#1c1b19" stroke-width="2"/>
+<g stroke="#1c1b19" stroke-width="1.4" fill="#e7e3d8" stroke-linejoin="round">
+<circle cx="432" cy="226" r="11"/>
+<path d="M415 243 Q415 239 423 239 L441 239 Q449 239 449 243 L447 300 L417 300 Z"/>
+<path d="M418 300 L419 385 L430 385 L432 306 L434 385 L445 385 L446 300 Z"/>
+</g>
+<line x1="462" y1="216" x2="462" y2="114" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="446" y1="215" x2="466" y2="215" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="469" y="163" font-size="11" fill="#5f5b53">1.0 m</text><text x="469" y="176" font-size="11" fill="#5f5b53">overhead</text>
+<text x="481" y="425" text-anchor="middle" font-size="22" font-weight="700" fill="#1c1b19">2.7 m</text>
+<text x="481" y="445" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1b19">Living room, bedroom</text>
+<text x="481" y="461" text-anchor="middle" font-size="10.5" fill="#5f5b53">TCVN 4451:2012, item 6.7,</text>
+<text x="481" y="475" text-anchor="middle" font-size="10.5" fill="#5f5b53">minimum</text>
+<rect x="572" y="85" width="150" height="300" fill="#f4f2ec"/>
+<rect x="566" y="71" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<rect x="566" y="385" width="162" height="14" fill="url(#cc)" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="566" y1="385" x2="728" y2="385" stroke="#1c1b19" stroke-width="2"/>
+<line x1="566" y1="85" x2="728" y2="85" stroke="#1c1b19" stroke-width="2"/>
+<g stroke="#1c1b19" stroke-width="1.4" fill="#e7e3d8" stroke-linejoin="round">
+<circle cx="598" cy="226" r="11"/>
+<path d="M581 243 Q581 239 589 239 L607 239 Q615 239 615 243 L613 300 L583 300 Z"/>
+<path d="M584 300 L585 385 L596 385 L598 306 L600 385 L611 385 L612 300 Z"/>
+</g>
+<line x1="628" y1="216" x2="628" y2="84" stroke="#5f5b53" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<line x1="612" y1="215" x2="632" y2="215" stroke="#a8a498" stroke-width="0.8" stroke-dasharray="3 2"/>
+<text x="623" y="178.00000000000003" text-anchor="end" font-size="11" fill="#5f5b53">1.3 m</text><text x="623" y="191.00000000000003" text-anchor="end" font-size="11" fill="#5f5b53">overhead</text>
+<g stroke="#b4472e" stroke-width="1.6" fill="none" stroke-linecap="round"><line x1="676" y1="85" x2="676" y2="128"/><rect x="667" y="121" width="18" height="10" rx="3" fill="#ffffff"/><path d="M626 135 Q651 129 668 131"/><path d="M726 135 Q701 129 684 131"/></g>
+<line x1="574" y1="145" x2="720" y2="145" stroke="#b4472e" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="718" y="159" text-anchor="end" font-size="11" fill="#b4472e">Raised hand 2.4 m</text>
+<text x="668" y="105" text-anchor="end" font-size="11" fill="#b4472e">Blades 2.5 m</text><text x="668" y="117" text-anchor="end" font-size="11" fill="#b4472e">above floor</text>
+<text x="647" y="425" text-anchor="middle" font-size="22" font-weight="700" fill="#b4472e">3.0 m</text>
+<text x="647" y="445" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1c1b19">Room with ceiling fan</text>
+<text x="647" y="461" text-anchor="middle" font-size="10.5" fill="#5f5b53">Metric Handbook, item 8.01,</text>
+<text x="647" y="475" text-anchor="middle" font-size="10.5" fill="#5f5b53">minimum</text>
+<line x1="24" y1="508" x2="124" y2="508" stroke="#1c1b19" stroke-width="2"/><line x1="24" y1="504" x2="24" y2="512" stroke="#1c1b19" stroke-width="1.4"/><line x1="74" y1="504" x2="74" y2="512" stroke="#1c1b19" stroke-width="1.4"/><line x1="124" y1="504" x2="124" y2="512" stroke="#1c1b19" stroke-width="1.4"/><text x="132" y="512" font-size="11" fill="#5f5b53">Scale bar: 0, 0.5, 1 m</text>
+<text x="24" y="536" font-size="10.5" fill="#5f5b53">Clear height is measured from finished floor to finished ceiling. Slab thickness is drawn for illustration.</text>
+<text x="24" y="552" font-size="10.5" fill="#5f5b53">Figures: QCVN 04:2021/BXD (apartment buildings), TCVN 4451:2012 (housing), Adler (ed.), Metric Handbook, 2nd ed., 1999.</text>
+</svg>

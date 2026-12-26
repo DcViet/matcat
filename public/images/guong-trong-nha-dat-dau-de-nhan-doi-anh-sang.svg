@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" width="760" height="700">
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#d8d3c6" stroke-width="1.4"/></pattern></defs>
+<rect x="0" y="0" width="760" height="700" fill="#fff" stroke="none" stroke-width="1" />
+<text x="380" y="30" font-family="'Segoe UI',sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle" font-weight="600">Gương nằm ở đâu thì ánh sáng đi theo ở đó</text>
+<text x="22" y="64" font-family="'Segoe UI',sans-serif" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">A. Gương đối diện cửa sổ</text>
+<text x="396" y="64" font-family="'Segoe UI',sans-serif" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">B. Gương ở tường bên, gần cửa sổ</text>
+<rect x="22" y="90" width="350" height="196" fill="#f6f3ec" stroke="none" stroke-width="1" />
+<rect x="260" y="90" width="112" height="196" fill="url(#hatch)" opacity="0.8"/>
+<rect x="13.6" y="81.6" width="366.8" height="8.4" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="13.6" y="286" width="366.8" height="8.4" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="372" y="90" width="8.4" height="196" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="13.6" y="90" width="8.4" height="52.5" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="13.6" y="226.5" width="8.4" height="59.5" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="13.6" y="142.5" width="8.4" height="84" fill="#fff" stroke="#1c1b19" stroke-width="1" />
+<line x1="17.8" y1="142.5" x2="17.8" y2="226.5" stroke="#a8a498" stroke-width="1.2" />
+<rect x="369" y="125" width="6" height="112" fill="#cfd9dc" stroke="#1c1b19" stroke-width="1" />
+<line x1="22" y1="160" x2="351.3" y2="90" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="186.7,125 182.2,128.2 181.3,123.8" fill="#a8a498"/>
+<line x1="22" y1="170.5" x2="372" y2="139.9" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="197,155.2 192.2,157.9 191.8,153.4" fill="#a8a498"/>
+<line x1="372" y1="139.9" x2="22" y2="109.3" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="162,121.5 168.2,119.3 167.7,124.7" fill="#b4472e"/>
+<line x1="22" y1="181" x2="372" y2="193.2" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="197,187.1 191.9,189.2 192.1,184.7" fill="#a8a498"/>
+<line x1="372" y1="193.2" x2="22" y2="205.4" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="162,200.6 167.9,197.6 168.1,203" fill="#b4472e"/>
+<line x1="22" y1="191.5" x2="372" y2="246.9" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="197,219.2 191.7,220.7 192.4,216.2" fill="#a8a498"/>
+<line x1="22" y1="202" x2="314.9" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="168.5,244 163,244.8 164.3,240.5" fill="#a8a498"/>
+<rect x="176" y="226.5" width="133" height="56" fill="#e6e1d5" stroke="#5f5b53" stroke-width="1" />
+<ellipse cx="113" cy="233.5" rx="16.1" ry="9.1" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<circle cx="113" cy="233.5" r="6.7" fill="#1c1b19"/>
+<rect x="396" y="90" width="350" height="196" fill="#f6f3ec" stroke="none" stroke-width="1" />
+<rect x="627" y="90" width="119" height="196" fill="url(#hatch)" opacity="0.8"/>
+<rect x="387.6" y="81.6" width="366.8" height="8.4" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="387.6" y="286" width="366.8" height="8.4" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="746" y="90" width="8.4" height="196" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="387.6" y="90" width="8.4" height="52.5" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="387.6" y="226.5" width="8.4" height="59.5" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="387.6" y="142.5" width="8.4" height="84" fill="#fff" stroke="#1c1b19" stroke-width="1" />
+<line x1="391.8" y1="142.5" x2="391.8" y2="226.5" stroke="#a8a498" stroke-width="1.2" />
+<rect x="438" y="283" width="84" height="6" fill="#cfd9dc" stroke="#1c1b19" stroke-width="1" />
+<line x1="396" y1="146" x2="476.8" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="436.4,216 432,212.8 435.9,210.5" fill="#a8a498"/>
+<line x1="476.8" y1="286" x2="590" y2="90" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="544.7,168.4 544.1,174.9 539.4,172.2" fill="#b4472e"/>
+<line x1="582" y1="92" x2="598" y2="92" stroke="#b4472e" stroke-width="3" />
+<line x1="396" y1="158.6" x2="469.6" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="432.8,222.3 428.3,219.1 432.2,216.8" fill="#a8a498"/>
+<line x1="469.6" y1="286" x2="582.7" y2="90" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="537.5,168.4 536.8,174.9 532.1,172.2" fill="#b4472e"/>
+<line x1="574.7" y1="92" x2="590.7" y2="92" stroke="#b4472e" stroke-width="3" />
+<line x1="396" y1="171.2" x2="462.3" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="429.1,228.6 424.7,225.4 428.6,223.1" fill="#a8a498"/>
+<line x1="462.3" y1="286" x2="575.4" y2="90" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="530.2,168.4 529.5,174.9 524.8,172.2" fill="#b4472e"/>
+<line x1="567.4" y1="92" x2="583.4" y2="92" stroke="#b4472e" stroke-width="3" />
+<line x1="396" y1="183.8" x2="455" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="425.5,234.9 421.1,231.7 425,229.4" fill="#a8a498"/>
+<line x1="455" y1="286" x2="568.2" y2="90" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="522.9,168.4 522.2,174.9 517.6,172.2" fill="#b4472e"/>
+<line x1="560.2" y1="92" x2="576.2" y2="92" stroke="#b4472e" stroke-width="3" />
+<line x1="396" y1="196.4" x2="447.7" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="421.9,241.2 417.4,238 421.3,235.7" fill="#a8a498"/>
+<line x1="447.7" y1="286" x2="560.9" y2="90" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="515.6,168.4 515,174.9 510.3,172.2" fill="#b4472e"/>
+<line x1="552.9" y1="92" x2="568.9" y2="92" stroke="#b4472e" stroke-width="3" />
+<line x1="396" y1="209" x2="440.5" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="418.2,247.5 413.8,244.3 417.7,242" fill="#a8a498"/>
+<line x1="440.5" y1="286" x2="553.6" y2="90" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="508.4,168.4 507.7,174.9 503,172.2" fill="#b4472e"/>
+<line x1="545.6" y1="92" x2="561.6" y2="92" stroke="#b4472e" stroke-width="3" />
+<line x1="396" y1="221.6" x2="433.2" y2="286" stroke="#a8a498" stroke-width="1.1" />
+<polygon points="414.6,253.8 410.1,250.6 414,248.3" fill="#a8a498"/>
+<rect x="606" y="93.5" width="133" height="56" fill="#e6e1d5" stroke="#5f5b53" stroke-width="1" />
+<ellipse cx="536" cy="167" rx="16.1" ry="9.1" fill="#fff" stroke="#1c1b19" stroke-width="1"/>
+<circle cx="536" cy="167" r="6.7" fill="#1c1b19"/>
+<text x="30" y="125" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">cửa sổ</text>
+<text x="404" y="125" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">cửa sổ</text>
+<text x="364" y="251" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="end" font-weight="400">gương</text>
+<text x="264" y="121.5" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" font-style="italic">góc sâu, ít sáng</text>
+<text x="480" y="308" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">gương</text>
+<text x="631" y="258" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400" font-style="italic">góc sâu, ít sáng</text>
+<text x="22" y="308" font-family="'Segoe UI',sans-serif" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400">Tia đi thẳng ra cửa: phần lớn ánh sáng quay lại hướng cửa sổ.</text>
+<text x="22" y="323" font-family="'Segoe UI',sans-serif" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400">Hình ảnh bầu trời hiện trong gương, căn phòng như dài thêm.</text>
+<text x="396" y="323" font-family="'Segoe UI',sans-serif" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400">Tia xiên bị hắt vào tường đối diện, sáng lên góc sâu.</text>
+<line x1="640" y1="346" x2="710" y2="346" stroke="#1c1b19" stroke-width="2" />
+<line x1="640" y1="342" x2="640" y2="350" stroke="#1c1b19" stroke-width="1.2" />
+<line x1="710" y1="342" x2="710" y2="350" stroke="#1c1b19" stroke-width="1.2" />
+<text x="718" y="350" font-family="'Segoe UI',sans-serif" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="400">1 m</text>
+<text x="22" y="350" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#a8a498" text-anchor="start" font-weight="400">Mặt bằng phòng 2,8 × 5,0 m. Tia vẽ theo định luật phản xạ: góc tới bằng góc phản xạ.</text>
+<text x="48" y="372" font-family="'Segoe UI',sans-serif" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">C. Treo đúng: tâm gương cao 1,5 m</text>
+<text x="428" y="372" font-family="'Segoe UI',sans-serif" font-size="13" fill="#1c1b19" text-anchor="start" font-weight="600">D. Treo quá cao: mắt chỉ thấy tường</text>
+<rect x="60" y="418" width="196" height="182" fill="#faf8f3" stroke="none" stroke-width="1" />
+<rect x="50.2" y="410" width="9.8" height="190" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="50.2" y="410" width="205.8" height="8" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="50.2" y="600" width="205.8" height="7" fill="#1c1b19" stroke="none" stroke-width="1" />
+<line x1="60" y1="418" x2="256" y2="418" stroke="#1c1b19" stroke-width="1" />
+<rect x="60" y="540.5" width="29.4" height="3.5" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="61.4" y="544" width="3.5" height="56" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="84.5" y="544" width="3.5" height="56" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="60" y="456.5" width="6" height="77" fill="#cfd9dc" stroke="#1c1b19" stroke-width="1" />
+<rect x="127.2" y="540.5" width="12.6" height="59.5" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="125.1" y="498.5" width="16.8" height="43.4" rx="5" fill="#1c1b19"/>
+<circle cx="133.5" cy="488.7" r="7.7" fill="#1c1b19"/>
+<line x1="136.3" y1="496.4" x2="133.5" y2="498.5" stroke="#1c1b19" stroke-width="1" />
+<line x1="125.8" y1="489.4" x2="66" y2="495" stroke="#a8a498" stroke-width="1.2" />
+<polygon points="95.6,492.5 100.4,489.8 100.8,494.3" fill="#a8a498"/>
+<line x1="66" y1="495" x2="128.5" y2="500.3" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="128.5,500.3 122.3,502.5 122.8,497.1" fill="#b4472e"/>
+<text x="164.3" y="468.4" font-family="'Segoe UI',sans-serif" font-size="11" fill="#b4472e" text-anchor="start" font-weight="600">thấy mặt mình</text>
+<circle cx="125.8" cy="489.4" r="2.2" fill="#fff"/>
+<rect x="440" y="418" width="196" height="182" fill="#faf8f3" stroke="none" stroke-width="1" />
+<rect x="430.2" y="410" width="9.8" height="190" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="430.2" y="410" width="205.8" height="8" fill="#1c1b19" stroke="none" stroke-width="1" />
+<rect x="430.2" y="600" width="205.8" height="7" fill="#1c1b19" stroke="none" stroke-width="1" />
+<line x1="440" y1="418" x2="636" y2="418" stroke="#1c1b19" stroke-width="1" />
+<rect x="440" y="540.5" width="29.4" height="3.5" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="441.4" y="544" width="3.5" height="56" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="464.5" y="544" width="3.5" height="56" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="440" y="421.5" width="6" height="56" fill="#cfd9dc" stroke="#1c1b19" stroke-width="1" />
+<rect x="507.2" y="540.5" width="12.6" height="59.5" fill="#5f5b53" stroke="none" stroke-width="1" />
+<rect x="505.1" y="498.5" width="16.8" height="43.4" rx="5" fill="#1c1b19"/>
+<circle cx="513.5" cy="488.7" r="7.7" fill="#1c1b19"/>
+<line x1="516.3" y1="496.4" x2="513.5" y2="498.5" stroke="#1c1b19" stroke-width="1" />
+<line x1="505.8" y1="489.4" x2="446" y2="489.4" stroke="#a8a498" stroke-width="1.2" stroke-dasharray="4 3" />
+<polygon points="456,489.4 461,487.1 461,491.6" fill="#a8a498"/>
+<text x="540.8" y="518.8" font-family="'Segoe UI',sans-serif" font-size="11" fill="#5f5b53" text-anchor="start" font-weight="400">mắt nhìn vào tường trống</text>
+<line x1="505.8" y1="489.4" x2="446" y2="477.5" stroke="#a8a498" stroke-width="1.1" />
+<line x1="446" y1="477.5" x2="547.7" y2="457.3" stroke="#b4472e" stroke-width="1.4" />
+<polygon points="547.7,457.3 542.3,461.1 541.2,455.8" fill="#b4472e"/>
+<text x="526.8" y="441.9" font-family="'Segoe UI',sans-serif" font-size="11" fill="#b4472e" text-anchor="start" font-weight="600">chỉ ngắm được lên trần</text>
+<circle cx="505.8" cy="489.4" r="2.2" fill="#fff"/>
+<line x1="262" y1="600" x2="262" y2="418" stroke="#a8a498" stroke-width="0.8" />
+<line x1="258" y1="540.5" x2="266" y2="540.5" stroke="#a8a498" stroke-width="1" />
+<text x="270" y="544" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">0,85</text>
+<line x1="258" y1="533.5" x2="266" y2="533.5" stroke="#a8a498" stroke-width="1" />
+<text x="270" y="537" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">0,95</text>
+<line x1="258" y1="495" x2="266" y2="495" stroke="#b4472e" stroke-width="1" />
+<text x="270" y="498.5" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#b4472e" text-anchor="start" font-weight="600">1,50</text>
+<line x1="258" y1="456.5" x2="266" y2="456.5" stroke="#a8a498" stroke-width="1" />
+<text x="270" y="460" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">2,05</text>
+<line x1="258" y1="418" x2="266" y2="418" stroke="#a8a498" stroke-width="1" />
+<text x="270" y="421.5" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">2,60</text>
+<line x1="642" y1="600" x2="642" y2="418" stroke="#a8a498" stroke-width="0.8" />
+<line x1="638" y1="540.5" x2="646" y2="540.5" stroke="#a8a498" stroke-width="1" />
+<text x="650" y="544" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">0,85</text>
+<line x1="638" y1="489.4" x2="646" y2="489.4" stroke="#a8a498" stroke-width="1" />
+<text x="650" y="492.9" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">1,58</text>
+<line x1="638" y1="477.5" x2="646" y2="477.5" stroke="#b4472e" stroke-width="1" />
+<text x="650" y="481" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#b4472e" text-anchor="start" font-weight="600">1,75</text>
+<line x1="638" y1="421.5" x2="646" y2="421.5" stroke="#a8a498" stroke-width="1" />
+<text x="650" y="425" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">2,55</text>
+<line x1="638" y1="418" x2="646" y2="418" stroke="#a8a498" stroke-width="1" />
+<text x="650" y="421.5" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400"></text>
+<text x="52" y="622" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">bàn console 0,85 m</text>
+<text x="133.5" y="638" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">người cao 1,7 m</text>
+<text x="513.5" y="638" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="middle" font-weight="400">người cao 1,7 m</text>
+<text x="64" y="404" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">trần 2,6 m</text>
+<text x="70" y="450.5" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#5f5b53" text-anchor="start" font-weight="400">gương</text>
+<line x1="60" y1="664" x2="130" y2="664" stroke="#1c1b19" stroke-width="2" />
+<line x1="60" y1="660" x2="60" y2="668" stroke="#1c1b19" stroke-width="1.2" />
+<line x1="130" y1="660" x2="130" y2="668" stroke="#1c1b19" stroke-width="1.2" />
+<text x="138" y="668" font-family="'Segoe UI',sans-serif" font-size="11" fill="#1c1b19" text-anchor="start" font-weight="400">1 m</text>
+<text x="180" y="668" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#a8a498" text-anchor="start" font-weight="400">Mặt cắt đứng, cùng tỉ lệ 70 px = 1 m.</text>
+</svg>

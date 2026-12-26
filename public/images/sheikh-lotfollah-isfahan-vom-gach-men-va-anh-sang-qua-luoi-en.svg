@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+<rect width="760" height="700" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1c1b19">Sheikh Lotfollah plan drawn to scale: the domed chamber turned 45 degrees from the square</text>
+<rect x="40" y="100" width="102" height="210" fill="#f1ede3" stroke="#a8a498" stroke-width="1"/>
+<text x="71" y="240" text-anchor="middle" fill="#5f5b53" font-size="12">Naqsh-e</text>
+<text x="71" y="256" text-anchor="middle" fill="#5f5b53" font-size="12">Jahan</text>
+<text x="71" y="272" text-anchor="middle" fill="#5f5b53" font-size="12">Square</text>
+<text x="71" y="288" text-anchor="middle" fill="#5f5b53" font-size="10.5">(north-south)</text>
+<rect x="150" y="100" width="308" height="210" fill="#3b3934"/>
+<polyline points="150,159.5 205,159.5 230.22739905109458,184.72739905109458" fill="none" stroke="#f1ede3" stroke-width="15.400000000000002" stroke-linejoin="miter"/>
+<polygon points="304.0,111.0 398.0,205.0 304.0,299.0 210.0,205.0" fill="#f1ede3" stroke="#1c1b19" stroke-width="1"/>
+<polygon points="250.9773990510946,246.02260094890542 262.9773990510946,258.0226009489054 257.9773990510946,263.0226009489054 245.9773990510946,251.02260094890542" fill="#3b3934" opacity="0"/>
+<circle cx="257.0" cy="252.0" r="4" fill="#b4472e"/>
+<g stroke="#1c1b19" stroke-width="1"><line x1="298" y1="205" x2="310" y2="205"/><line x1="304" y1="199" x2="304" y2="211"/></g>
+<text x="302" y="177" text-anchor="middle" fill="#1c1b19" font-size="12.5" font-weight="600">domed chamber</text>
+<text x="302" y="192" text-anchor="middle" fill="#1c1b19" font-size="12.5" >19 m per side</text>
+<text x="160" y="124" fill="#f1ede3" font-size="11.5">Bent</text>
+<text x="160" y="138" fill="#f1ede3" font-size="11.5">passage</text>
+<line x1="110" y1="159.5" x2="150" y2="159.5" stroke="#5f5b53" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="136" y1="159.5" x2="136" y2="205" stroke="#5f5b53" stroke-width="1"/>
+<line x1="132" y1="159.5" x2="140" y2="159.5" stroke="#5f5b53"/><line x1="132" y1="205" x2="140" y2="205" stroke="#5f5b53"/>
+<line x1="110" y1="205" x2="304" y2="205" stroke="#a8a498" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="304" y1="205" x2="186.9773990510946" y2="322.0226009489054" stroke="#b4472e" stroke-width="2"/>
+<polygon points="186.9773990510946,322.0226009489054 197.9773990510946,319.0226009489054 189.9773990510946,311.0226009489054" fill="#b4472e" transform="rotate(0)"/>
+<path d="M 252,205 A 52,52 0 0 0 267.2,241.8" fill="none" stroke="#b4472e" stroke-width="1.5"/>
+<text x="254" y="219" fill="#b4472e" font-size="13" font-weight="600">45°</text>
+<text x="182.9773990510946" y="340.0226009489054" text-anchor="end" fill="#b4472e" font-size="12.5" font-weight="600">direction of Mecca (qibla)</text>
+<text x="182.9773990510946" y="355.0226009489054" text-anchor="end" fill="#b4472e" font-size="12">to the southwest</text>
+<text x="244.9773990510946" y="272.0226009489054" text-anchor="end" fill="#1c1b19" font-size="11" opacity="0">mihrab</text>
+<line x1="260.9773990510946" y1="256.0226009489054" x2="296.9773990510946" y2="332" stroke="#a8a498" stroke-width="1"/>
+<text x="300.9773990510946" y="337" fill="#1c1b19" font-size="12">mihrab</text>
+<text x="128" y="180.25" text-anchor="end" fill="#1c1b19" font-size="11">dome 6.5 m off</text>
+<text x="128" y="193.25" text-anchor="end" fill="#1c1b19" font-size="11">the gate axis</text>
+<g stroke="#5f5b53" stroke-width="1"><line x1="150" y1="86" x2="458" y2="86"/><line x1="150" y1="82" x2="150" y2="90"/><line x1="458" y1="82" x2="458" y2="90"/></g>
+<text x="304" y="80" text-anchor="middle" fill="#1c1b19" font-size="12">44 m</text>
+<g stroke="#5f5b53" stroke-width="1"><line x1="472" y1="100" x2="472" y2="310"/><line x1="468" y1="100" x2="476" y2="100"/><line x1="468" y1="310" x2="476" y2="310"/></g>
+<text x="480" y="209" fill="#1c1b19" font-size="12">30 m</text>
+<g stroke="#f1ede3" stroke-width="1"><line x1="314" y1="100.95479810218917" x2="408.04520189781084" y2="195"/></g>
+<text transform="translate(370.0226009489054,156.97739905109458) rotate(45)" text-anchor="middle" fill="#f1ede3" font-size="11.5">19 m</text>
+<g stroke="#1c1b19" stroke-width="2"><line x1="348" y1="366" x2="418" y2="366"/></g>
+<g stroke="#1c1b19" stroke-width="1"><line x1="348" y1="362" x2="348" y2="370"/><line x1="418" y1="362" x2="418" y2="370"/></g>
+<text x="383" y="383" text-anchor="middle" fill="#1c1b19" font-size="12">10 m</text>
+<g fill="#1c1b19"><circle cx="458" cy="355.70000000000005" r="1.7"/><rect x="456.5" y="357.5" width="3" height="8.5" rx="1"/></g>
+<text x="468" y="370" fill="#1c1b19" font-size="12">1.7 m person</text>
+<text x="24" y="406" fill="#5f5b53" font-size="11"></text>
+<line x1="24" y1="406" x2="736" y2="406" stroke="#a8a498" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="24" y="428" font-size="14" font-weight="600" fill="#1c1b19">From square to circle through four squinches</text>
+<rect x="62" y="462" width="96" height="96" fill="#f1ede3" stroke="#1c1b19" stroke-width="1.5"/>
+<rect x="242" y="462" width="96" height="96" fill="none" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 3"/>
+<polygon points="260.2,462.0 319.8,462.0 338.0,480.2 338.0,539.8 319.8,558.0 260.2,558.0 242.0,539.8 242.0,480.2" fill="#f1ede3" stroke="#1c1b19" stroke-width="1.5"/>
+<polygon points="242.0,480.2 242.0,462.0 260.2,462.0" fill="#b4472e" opacity="0.85"/>
+<polygon points="338.0,480.2 338.0,462.0 319.8,462.0" fill="#b4472e" opacity="0.85"/>
+<polygon points="338.0,539.8 338.0,558.0 319.8,558.0" fill="#b4472e" opacity="0.85"/>
+<polygon points="242.0,539.8 242.0,558.0 260.2,558.0" fill="#b4472e" opacity="0.85"/>
+<polygon points="440.2,462.0 499.8,462.0 518.0,480.2 518.0,539.8 499.8,558.0 440.2,558.0 422.0,539.8 422.0,480.2" fill="none" stroke="#a8a498" stroke-width="1" stroke-dasharray="3 3"/>
+<polygon points="517.1,519.4 509.9,536.7 496.7,549.9 479.4,557.1 460.6,557.1 443.3,549.9 430.1,536.7 422.9,519.4 422.9,500.6 430.1,483.3 443.3,470.1 460.6,462.9 479.4,462.9 496.7,470.1 509.9,483.3 517.1,500.6" fill="#f1ede3" stroke="#1c1b19" stroke-width="1.5"/>
+<line x1="470" y1="510" x2="517.1" y2="519.4" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="509.9" y2="536.7" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="496.7" y2="549.9" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="479.4" y2="557.1" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="460.6" y2="557.1" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="443.3" y2="549.9" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="430.1" y2="536.7" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="422.9" y2="519.4" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="422.9" y2="500.6" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="430.1" y2="483.3" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="443.3" y2="470.1" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="460.6" y2="462.9" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="479.4" y2="462.9" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="496.7" y2="470.1" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="509.9" y2="483.3" stroke="#a8a498" stroke-width="0.8"/>
+<line x1="470" y1="510" x2="517.1" y2="500.6" stroke="#a8a498" stroke-width="0.8"/>
+<circle cx="650" cy="510" r="48" fill="#f1ede3" stroke="#1c1b19" stroke-width="1.5"/>
+<circle cx="650" cy="510" r="26.400000000000002" fill="none" stroke="#a8a498" stroke-width="1"/>
+<line x1="689.0" y1="510.0" x2="697.0" y2="510.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="686.0" y1="524.9" x2="693.4" y2="528.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="677.6" y1="537.6" x2="683.2" y2="543.2" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="664.9" y1="546.0" x2="668.0" y2="553.4" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="650.0" y1="549.0" x2="650.0" y2="557.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="635.1" y1="546.0" x2="632.0" y2="553.4" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="622.4" y1="537.6" x2="616.8" y2="543.2" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="614.0" y1="524.9" x2="606.6" y2="528.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="611.0" y1="510.0" x2="603.0" y2="510.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="614.0" y1="495.1" x2="606.6" y2="492.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="622.4" y1="482.4" x2="616.8" y2="476.8" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="635.1" y1="474.0" x2="632.0" y2="466.6" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="650.0" y1="471.0" x2="650.0" y2="463.0" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="664.9" y1="474.0" x2="668.0" y2="466.6" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="677.6" y1="482.4" x2="683.2" y2="476.8" stroke="#b4472e" stroke-width="3.2"/>
+<line x1="686.0" y1="495.1" x2="693.4" y2="492.0" stroke="#b4472e" stroke-width="3.2"/>
+<path d="M 186,510 L 208,510 M 200,504 L 208,510 L 200,516" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<path d="M 366,510 L 388,510 M 380,504 L 388,510 L 380,516" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<path d="M 546,510 L 568,510 M 560,504 L 568,510 L 560,516" fill="none" stroke="#5f5b53" stroke-width="1.5"/>
+<text x="110" y="582" text-anchor="middle" fill="#1c1b19" font-size="12" font-weight="600">Square chamber</text>
+<text x="110" y="597" text-anchor="middle" fill="#1c1b19" font-size="12" >4 sides</text>
+<text x="290" y="582" text-anchor="middle" fill="#1c1b19" font-size="12" font-weight="600">Four squinches cut</text>
+<text x="290" y="597" text-anchor="middle" fill="#1c1b19" font-size="12" >the corners: 8 sides</text>
+<text x="470" y="582" text-anchor="middle" fill="#1c1b19" font-size="12" font-weight="600">16 kite-shaped</text>
+<text x="470" y="597" text-anchor="middle" fill="#1c1b19" font-size="12" >panels carry the drum</text>
+<text x="650" y="582" text-anchor="middle" fill="#1c1b19" font-size="12" font-weight="600">Drum with 16 bays,</text>
+<text x="650" y="597" text-anchor="middle" fill="#1c1b19" font-size="12" >then the round dome</text>
+<text x="24" y="632" fill="#5f5b53" font-size="11">The four shapes above are an idea diagram of the transition, not to scale.</text>
+<text x="24" y="656" fill="#5f5b53" font-size="11">Illustrative drawing, not an actual drawing of the building. Dimensions: 44 x 30 m mass, 19 m chamber, dome 6.5 m off</text>
+<text x="24" y="671" fill="#5f5b53" font-size="11">the gate axis (Blake; Brend 1991, via the Wikipedia article on the mosque); the passage is simplified.</text>
+</svg>
