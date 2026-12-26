@@ -8,7 +8,7 @@ architect: "Frank Lloyd Wright"
 location: "Fifth Avenue, Manhattan, New York, USA"
 year: "Commissioned 1943, construction began 1956, opened 1959"
 cover: "/images/guggenheim-new-york-wright-doc-xoay-di-tu-tren-xuong-klack-proimos.jpg"
-coverAlt: "Two photos side by side: on the left, the outside of the Guggenheim Museum, stacked round white concrete bands growing smaller toward the top among tall New York buildings; on the right, the inside rotunda seen from below, white ramp rings curling upward under a glass dome."
+coverAlt: "Two photos side by side: on the left, the outside of the Guggenheim Museum, stacked round white concrete bands that grow wider toward the top, among tall New York buildings; on the right, the rotunda inside, white ramp rings curling upward above the visitors."
 coverCredit: "Gunnar Klack (left, CC BY-SA 4.0) and Alex Proimos (right, CC BY 2.0), combined, under CC BY-SA 4.0, via Wikimedia Commons"
 tags: ["Frank Lloyd Wright", "Guggenheim", "museum", "circulation", "spiral ramp", "daylight"]
 ---

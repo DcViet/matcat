@@ -7,7 +7,7 @@ architect: "Frank Lloyd Wright"
 location: "Đại lộ số 5, Manhattan, New York, Mỹ"
 year: "Giao việc 1943, khởi công 1956, khai trương 1959"
 cover: "/images/guggenheim-new-york-wright-doc-xoay-di-tu-tren-xuong-klack-proimos.jpg"
-coverAlt: "Hai ảnh ghép cạnh nhau: bên trái là mặt ngoài bảo tàng Guggenheim, những vành bê tông trắng tròn xếp chồng, nhỏ dần về phía trên, đứng giữa các tòa nhà cao ở phố New York; bên phải là sảnh bên trong nhìn lên, các vòng dốc trắng cuộn lên cao dưới vòm kính."
+coverAlt: "Hai ảnh ghép cạnh nhau: bên trái là mặt ngoài bảo tàng Guggenheim, những vành bê tông trắng tròn xếp chồng, càng lên cao càng rộng, đứng giữa các tòa nhà cao ở phố New York; bên phải là sảnh bên trong, các vòng dốc trắng cuộn lên cao phía trên khách tham quan."
 coverCredit: "Gunnar Klack (ảnh trái, CC BY-SA 4.0) và Alex Proimos (ảnh phải, CC BY 2.0), ghép lại, theo CC BY-SA 4.0, qua Wikimedia Commons"
 tags: ["Frank Lloyd Wright", "Guggenheim", "bảo tàng", "lối đi", "dốc xoắn", "ánh sáng tự nhiên"]
 ---
