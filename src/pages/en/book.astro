@@ -1,0 +1,108 @@
+---
+// English page for the book. Content comes from src/data/sach-en.json.
+// Bản Việt ở src/pages/sach.astro; hai trang ghép cặp qua bảng `cap` trong Base.astro.
+import Base from '../../layouts/Base.astro';
+import DangKyTin from '../../components/DangKyTin.astro';
+import { duong } from '../../lib/khu';
+import SITE from '../../cauhinh-site.json';
+import SACH from '../../data/sach-en.json';
+
+const dangBan = Boolean(SACH.gia && SACH.muaUrl);
+const goc = Astro.site!.href.replace(/\/$/, '');
+const moTa = 'A workbook that helps you understand what kind of home your family really needs, before you meet an architect and before you build.';
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Book',
+    name: SACH.ten,
+    alternativeHeadline: SACH.phuDe,
+    author: { '@type': 'Person', name: SACH.tacGia },
+    inLanguage: 'en',
+    bookFormat: 'https://schema.org/EBook',
+    numberOfPages: SACH.soTrang,
+    image: goc + duong(SACH.bia),
+    url: goc + duong('/en/book/'),
+  },
+];
+---
+
+<Base lang="en" title={SACH.ten} description={moTa} image={SACH.bia} imageAlt={`Cover of ${SACH.ten}`} schema={schema}>
+  <article class="sach">
+    <header class="sach-dau">
+      <img src={duong(SACH.bia)} alt={`Cover of ${SACH.ten}`} width="600" height="849" decoding="async" />
+      <div>
+        <p class="sach-nhan">A book from Mặt Cắt</p>
+        <h1>{SACH.ten}</h1>
+        <p class="sach-phu">{SACH.phuDe}</p>
+        <p class="sach-tt">{SACH.tacGia} · {SACH.soTrang} pages · {SACH.dinhDang}</p>
+        {dangBan ? (
+          <p class="sach-mua">
+            <a class="nut-mua" href={SACH.muaUrl} rel="noopener">Buy the book</a>
+            <span class="sach-gia">{SACH.gia}</span>
+          </p>
+        ) : (
+          <p class="sach-sap">Coming soon</p>
+        )}
+      </div>
+    </header>
+
+    <div class="than-bai">
+      <p>Most people start building a house with the question "how many floors, how many rooms, what style". This book asks you to start somewhere else: with the people who will live there.</p>
+      <p>The book follows the five steps of design thinking. You observe how your family lives, name your real needs, write them into a clear design brief, and only then choose an architect, read the drawings, try the design out before building, and follow the house onto the building site. Every chapter has an exercise you can do at home, together with your family.</p>
+      <p>It is written for homeowners, not for people in the trade. You do not need to know how to draw. You only need to take an honest look at how your family lives now.</p>
+
+      <h2>Who it is for</h2>
+      <ul>
+        <li>Families about to build a new house or renovate one.</li>
+        <li>People who have the land and the budget but do not yet know what to tell the architect.</li>
+        <li>People who have built once and do not want to repeat the same regrets.</li>
+      </ul>
+
+      <h2>Thirteen chapters</h2>
+      <ol class="sach-chuong">
+        {SACH.chuong.map((c) => <li>{c}</li>)}
+      </ol>
+
+      <h2>Also in the book</h2>
+      <ul>
+        <li>Nineteen fill-in forms, from a seven-day diary and a design brief to acceptance inspection milestones and a house care schedule.</li>
+        <li>A glossary of terms you will hear from architects and contractors.</li>
+        <li>A list of the books and legal documents the book refers to.</li>
+      </ul>
+
+      <h2>What the book does not do</h2>
+      <p>It does not replace advice from an architect, an engineer or a lawyer, and it gives no construction prices. This edition is translated from Vietnamese, and its legal sections refer to Vietnamese law in force in December 2026. Rules differ from country to country and change over time, so check the rules where you build.</p>
+
+      {dangBan ? (
+        <p class="sach-mua cuoi">
+          <a class="nut-mua" href={SACH.muaUrl} rel="noopener">Buy the book</a>
+          <span class="sach-gia">{SACH.gia}</span>
+        </p>
+      ) : (
+        <p>The English edition is in its final checks. To hear when it is out, write to me: <a href={`mailto:${SITE.email}?subject=${encodeURIComponent('Tell me when the book is out')}`}>{SITE.email}</a>.</p>
+      )}
+    </div>
+    <DangKyTin lang="en" />
+  </article>
+</Base>
+
+<style>
+  .sach { max-width: 760px; margin: 0 auto; }
+  .sach-dau { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 36px; align-items: center; margin-bottom: 40px; }
+  .sach-dau img { width: 100%; height: auto; display: block; box-shadow: 0 10px 28px rgba(28, 27, 25, 0.22); }
+  .sach-nhan { font-family: var(--chu-de); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--do-gach); margin: 0 0 10px; }
+  .sach-dau h1 { font-size: clamp(30px, 4.6vw, 42px); line-height: 1.15; margin: 0 0 10px; }
+  .sach-phu { font-style: italic; color: var(--muc-nhat); margin: 0 0 14px; font-size: 19px; }
+  .sach-tt { font-family: var(--chu-de); font-size: 14px; color: var(--muc-nhat); margin: 0 0 22px; }
+  .sach-sap { display: inline-block; font-family: var(--chu-de); font-size: 14px; font-weight: 600; border: 1px solid var(--net); padding: 8px 16px; margin: 0; }
+  .sach-mua { display: flex; align-items: center; gap: 16px; margin: 0; }
+  .sach-mua.cuoi { margin-top: 32px; }
+  .nut-mua { font-family: var(--chu-de); font-weight: 600; background: var(--muc); color: var(--giay); padding: 12px 26px; text-decoration: none; }
+  .nut-mua:hover { background: var(--do-gach); }
+  .sach-gia { font-family: var(--chu-de); font-weight: 600; font-size: 18px; }
+  .sach-chuong { padding-left: 1.4em; }
+  @media (max-width: 640px) {
+    .sach-dau { grid-template-columns: 1fr; gap: 24px; }
+    .sach-dau img { max-width: 220px; }
+  }
+</style>

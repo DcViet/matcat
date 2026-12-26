@@ -73,6 +73,7 @@ const khamPha: [string, string][] = [
 ];
 const cap = [
   ['/gioi-thieu/', '/about/'],
+  ['/sach/', '/book/'],
   ['/chinh-sach-rieng-tu/', '/privacy/'],
   ['/cam-nang/', '/guides/'],
   ['/phong-thi-nghiem/cua-so-goc-nhin/', '/lab/window-view/'],
@@ -235,9 +236,12 @@ const coBanKia = kia !== null;
             </ul>
           </details>
           {
-            lang === 'vi' && (
-              <a href={duong('/sach/')} aria-current={phan.startsWith('/sach') ? 'page' : undefined}>
-                Sách
+            (
+              <a
+                href={duongNgon(lang, lang === 'en' ? '/book/' : '/sach/')}
+                aria-current={phan.startsWith('/sach') || phan.startsWith('/book') ? 'page' : undefined}
+              >
+                {lang === 'en' ? 'Book' : 'Sách'}
               </a>
             )
           }

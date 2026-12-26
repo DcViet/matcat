@@ -1,0 +1,26 @@
+{
+  "_ghiChu": "Trang /en/book/, bản tiếng Anh của cuốn sách. Cùng quy tắc với sach.json: 'gia' hoặc 'muaUrl' trống thì trang ghi 'Coming soon' và không hiện nút mua.",
+  "ten": "Designing a Home Around Its People",
+  "phuDe": "A design thinking handbook for homeowners",
+  "tacGia": "The Fool",
+  "soTrang": 94,
+  "dinhDang": "PDF, A4",
+  "bia": "/images/book-designing-a-home-around-its-people.webp",
+  "gia": "14 USD",
+  "muaUrl": "https://practicelab.gumroad.com/l/hiijoyv",
+  "chuong": [
+    "What the house you live in is telling you",
+    "Listening to each person at home",
+    "Habits and the next twenty years",
+    "Wants and real needs",
+    "The house manifesto",
+    "The land, the money and the limits",
+    "Inspiration with intent, and the design brief",
+    "Choosing and working with an architect",
+    "Reading drawings and choosing an option",
+    "Living in it before you build",
+    "The technical side a homeowner needs to understand",
+    "From drawings to the building site",
+    "After you move in"
+  ]
+}
