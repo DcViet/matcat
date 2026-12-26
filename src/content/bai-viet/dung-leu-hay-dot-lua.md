@@ -38,7 +38,11 @@ Cũng ở chương 2, Banham chia ba chế độ.
 
 Theo sách, thứ quyết định nên theo chế độ chọn lọc (khí hậu ẩm) hay bảo tồn (khí hậu khô) là độ ẩm, chứ không phải vĩ độ hay nhiệt độ. Còn khi ẩm vượt quá mức, các cách tiền kỹ thuật không đủ nữa, và chỉ năng lượng mới xử lý được: đó là chỗ chế độ tái sinh vào cuộc. Ẩm quá thì cách nào cũng thua, nên người giàu bỏ đi, như người Anh ở Ấn Độ lên Simla.
 
+![Mặt cắt ba kiểu nhà theo Banham: tường dày giữ nhiệt ở xứ nóng khô, nhà sàn mái lớn đón gió ở xứ nóng ẩm, và phòng kín chạy máy điều hòa](/images/dung-leu-ba-cach-song-cung-khi-hau.svg)
+
 Ching (*Building Construction Illustrated*, 2008, mục 11.03–11.05) giải thích vì sao ẩm khó đến vậy. Bốn yếu tố cùng tác động: nhiệt độ khí, độ ẩm, nhiệt bức xạ từ bề mặt quanh người, và gió. Độ ẩm càng cao thì nhiệt độ khí càng phải thấp mới dễ chịu; gió giúp thoát nhiệt nhiều nhất khi nóng ẩm. Nhưng nên nhớ: vùng tiện nghi của Ching dựa trên khảo sát người Mỹ và Canada.
+
+![Người ngồi trong phòng mái tôn chịu bốn yếu tố: nhiệt bức xạ, nhiệt độ không khí, độ ẩm và gió](/images/dung-leu-bon-yeu-to-nong-am.svg)
 
 ## Máy điều hòa cửa sổ
 

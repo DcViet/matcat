@@ -34,6 +34,8 @@ Gordon also analyzes a restaurant: the table that is the focus is bright, the ot
 
 Rasmussen observes that merely moving a window from the middle of a wall to the corner changes the character of a room completely. A window beside a side wall lets light run along the wall, and if the reveal is cut at an angle, it becomes a reflector. He also points out a familiar mistake in classrooms: a row of main windows facing a row of high windows, so the seats along the wall end up dark.
 
+![Two plans of one room: a centred window leaves the corners beside it dim, a window against the side wall lights that whole wall](/images/anh-sang-cua-giua-hay-sat-goc-en.svg)
+
 A 17th-century Dutch house was narrow and deep because land was hard to come by, and received light only from the front and the back, so the window was divided into separate parts: a fixed pane of glass above, a shutter below. In good weather you open the lower shutter for the view. In bad weather the upper pane still gives enough light. In [Vermeer](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/)'s paintings, a long window runs along the left wall with a white wall behind it, and we sense the whole room through light reflected onto objects.
 
 I think our narrow, deep Vietnamese townhouses face exactly the same problem as the Dutch house. Pulling the lower half of the curtain and leaving the upper half open for light works the same way.
@@ -42,11 +44,15 @@ I think our narrow, deep Vietnamese townhouses face exactly the same problem as 
 
 Gordon gives three compact points (ch. 5, pp. 51–62). One: the higher the window, the deeper the light reaches and the less glare it causes. Two: a beveled or rounded edge on the opening creates a zone of intermediate brightness between the bright pane and the wall next to it. Three: the usable depth of a room is about twice the height of the window head.
 
+![Two sections of a room 6 m deep: a 2.1 m window head lights about 4.2 m, a 2.7 m head about 5.4 m](/images/anh-sang-cua-cao-sang-sau-en.svg)
+
 ## When the sun is too harsh
 
 Gordon wrote for the temperate climate of the United States. In the tropics, shading has to come before admitting light. [Louis Kahn](/en/cong-trinh/kimbell-kahn/) met exactly this problem when designing the American Consulate in Luanda, Angola (1959–62, not built). In the essay "Discussion in Kahn's Office" (1961, beginning on p. 97 of *Essential Texts*), he noticed that a dark window surrounding a bright pane causes glare, and that wooden louvers or screens only add "glare points" against a dark background. The local people, for their part, work with their backs to the sun and take their light from the surface of the wall.
 
 From this, Kahn placed a wall a few steps in front of the window and cut large openings in it so the view would not be lost. The face of the wall takes the sun and so reduces contrast. He tested it with a model, using a 500 W bulb. The weaknesses were also recorded: a separate wall is expensive, and Kahn himself thought the openings could be smaller.
+
+![A window alone compared with a free-standing sunlit wall in front of it: the view from inside and a side view](/images/anh-sang-tuong-chan-choi-kahn-en.svg)
 
 ## A round opening at the top
 

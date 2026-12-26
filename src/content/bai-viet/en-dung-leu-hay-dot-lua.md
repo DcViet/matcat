@@ -39,7 +39,11 @@ Also in chapter 2, Banham divides things into three modes.
 
 According to the book, what decides between the selective mode (humid climates) and the conservative mode (dry climates) is humidity, not latitude or temperature. When humidity goes beyond a certain level, pre-technological methods are no longer enough, and only energy can handle it. That is where the regenerative mode comes in. When it is too humid, every method loses, so the wealthy leave, like the British in India going up to Simla.
 
+![Sections of three kinds of house after Banham: thick heat-storing walls in a dry climate, a raised house with a big roof in a humid one, and a sealed room running an air conditioner](/images/dung-leu-ba-cach-song-cung-khi-hau-en.svg)
+
 Ching (*Building Construction Illustrated*, 2008, sections 11.03 to 11.05) explains why humidity is so hard. Four factors act together: air temperature, humidity, radiant heat from the surfaces around the body, and air movement. The higher the humidity, the lower the air temperature must be to feel comfortable, and air movement helps shed the most heat when it is hot and humid. But remember that Ching's comfort zone is based on surveys of Americans and Canadians.
+
+![A person sitting under a tin roof, affected by radiant heat, air temperature, humidity and air movement](/images/dung-leu-bon-yeu-to-nong-am-en.svg)
 
 ## The window air conditioner
 

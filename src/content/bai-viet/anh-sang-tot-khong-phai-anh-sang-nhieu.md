@@ -32,6 +32,8 @@ Gordon còn phân tích cả một nhà hàng: bàn nào là tiêu điểm thì 
 
 Rasmussen nhận xét: chỉ cần dời cửa sổ từ giữa tường ra sát góc là tính cách căn phòng đổi hẳn. Cửa sát tường bên cho ánh sáng chạy dọc theo mặt tường, và nếu thành cửa khoét xiên thì nó trở thành tấm phản xạ. Ông cũng chỉ ra một lỗi quen thuộc ở lớp học: một dãy cửa chính đối diện một dãy cửa cao, nên chỗ ngồi sát tường bị tối.
 
+![Hai mặt bằng cùng một phòng: cửa sổ nằm giữa tường để hai góc cạnh cửa còn tối, cửa sổ sát tường bên làm sáng cả mảng tường ấy](/images/anh-sang-cua-giua-hay-sat-goc.svg)
+
 Nhà Hà Lan thế kỷ 17 hẹp và sâu vì đất khó, chỉ nhận sáng từ trước và từ sau, nên cửa sổ được chia thành những phần riêng: ô kính cố định ở trên, cánh chớp ở dưới. Nắng đẹp thì mở cánh dưới để lấy tầm nhìn. Trời xấu thì ô trên vẫn đủ sáng. Trong tranh [Vermeer](/nghe-thuat/vermeer-cua-chop-va-anh-sang/), cửa sổ dài chạy sát bức tường bên trái, tường trắng ở phía sau, và ta cảm nhận cả căn phòng qua ánh sáng phản xạ lên đồ vật.
 
 Mình thấy nhà phố hẹp và sâu của ta cũng gặp đúng bài toán của nhà Hà Lan; đó là liên tưởng của mình, không phải của Rasmussen. Chuyện kéo rèm nửa dưới, chừa nửa trên để lấy sáng, cũng là so sánh của mình.
@@ -40,11 +42,15 @@ Mình thấy nhà phố hẹp và sâu của ta cũng gặp đúng bài toán c�
 
 Gordon đưa ra ba ý gọn (ch. 5, tr. 51–62). Một: cửa càng cao thì ánh sáng vào càng sâu và càng ít chói. Hai: mép cửa vát hoặc bo tròn tạo ra một vùng sáng trung gian giữa ô cửa sáng chói và mặt tường kề bên. Ba: độ sâu dùng được của căn phòng vào khoảng hai lần chiều cao đầu cửa.
 
+![Hai mặt cắt cùng một căn phòng sâu 6 m: đầu cửa cao 2,1 m cho vùng đủ sáng khoảng 4,2 m, đầu cửa cao 2,7 m cho khoảng 5,4 m](/images/anh-sang-cua-cao-sang-sau.svg)
+
 ## Khi nắng quá gắt
 
 Gordon viết cho khí hậu ôn đới ở Mỹ. Ở vùng nhiệt đới, che nắng phải đi trước lấy sáng. [Louis Kahn](/cong-trinh/kimbell-kahn/) đã gặp đúng bài toán ấy khi thiết kế Lãnh sự quán Mỹ ở Luanda, Angola (1959–62, không xây). Trong bài "Discussion in Kahn's Office" (1961, bắt đầu tr. 97 của *Essential Texts*), ông nhận thấy ô cửa sổ tối bao quanh khung sáng thì gây chói, còn lam gỗ hay lưới chỉ thêm những "điểm chói" trên nền tối. Người địa phương thì làm việc quay lưng ra phía nắng, lấy sáng từ mặt tường.
 
 Từ đó Kahn đặt một bức tường cách cửa sổ vài bước và đục những ô lớn để không mất tầm nhìn. Mặt tường hứng nắng nên làm giảm độ tương phản. Ông thử bằng mô hình, dùng bóng đèn 500 W. Điểm yếu cũng được ghi lại: bức tường rời rất tốn kém, và chính Kahn thấy các ô mở có thể làm nhỏ hơn.
+
+![So sánh khi chỉ có ô cửa sổ và khi có bức tường rời hứng nắng đứng phía trước: cái nhìn từ trong phòng và hình vẽ nhìn từ bên hông](/images/anh-sang-tuong-chan-choi-kahn.svg)
 
 ## Một ô tròn trên đỉnh
 
