@@ -24,6 +24,13 @@ In many new homes, the thing people praise for being neat is a flat white ceilin
 
 I want to put the two side by side. Taste differs on which looks better, but every household eventually has to deal with where the pipes run and how to reach them when they fail.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=SrghwNxsbS4" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-pompidou-phoi-ong-hay-giau-ong.jpg" alt="A metro-map film about the Centre Pompidou: the building that wears its pipes on the outside" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## The first side: the Pompidou puts its pipes outside
 
 In 1971 the architects Renzo Piano and Richard Rogers won the competition to design the Pompidou Center, and the building opened in 1977. It is about 166 m long, 60 m wide and some 42 m high. Steel trusses span 48 m across it, so the floors need no columns in the middle.

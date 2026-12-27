@@ -23,6 +23,13 @@ tags: ["Gothic", "Chartres", "trụ bay", "vòm nhọn", "kết cấu", "kính m
 
 Câu trả lời nằm ở chỗ sức nặng được dẫn đi đâu. Người thợ Gothic không làm cho đá nhẹ đi. Họ sắp đặt để đá đẩy vào đúng vài điểm, rồi đứng chờ ở những điểm ấy.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=z_G6e-fDS4w" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-nha-tho-gothic-tuong-gan-nhu-toan-kinh.jpg" alt="Phim vẽ kiểu kính màu về nhà thờ Chartres: vòm nhọn, sườn đá và cuốn bay giúp bức tường mở thành kính" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một ngôi nhà thờ dựng lại sau đám cháy
 
 Đêm 10 tháng 6 năm 1194, nhà thờ cũ ở Chartres cháy lớn, chỉ còn lại hầm mộ, hai tòa tháp và mặt tiền phía tây. Việc dựng lại bắt đầu ngay, đến khoảng năm 1220 thì phần mái đã che xong, và tháng 10 năm 1260 nhà thờ được cung hiến trước mặt vua Louis IX. Người chủ trì thiết kế không được ghi lại tên chắc chắn.

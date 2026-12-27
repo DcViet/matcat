@@ -24,6 +24,13 @@ The Water Temple begins with a very ordinary path. You enter the temple grounds 
 
 Nothing odd so far. The oddness begins where the dirt path ends.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=obR8F6o5eCc" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-chua-nuoc-ando-di-xuong-qua-ao-sen.jpg" alt="A woodblock-print film about Tadao Ando's Water Temple: a stair going down through a lotus pond" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## The first wall
 
 Ahead of you, a concrete wall rises out of a field of white gravel. According to documents on the building, it stands about 3 meters high and leaves a single opening. You can't see the temple or any water yet, only a gray plane dotted with small, evenly spaced bolt holes, as in the cover photo.

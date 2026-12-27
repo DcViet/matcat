@@ -17,6 +17,13 @@ At Chartres Cathedral, the wall is hardly what keeps the stone vault up there. T
 
 The answer lies in where the weight is sent. Gothic builders did not make stone any lighter. They arranged for it to push against a few chosen points, and then they stood waiting at those points.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=z_G6e-fDS4w" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-nha-tho-gothic-tuong-gan-nhu-toan-kinh.jpg" alt="A stained-glass film about Chartres Cathedral: pointed arches, ribs and flying buttresses that let the walls open into glass" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A cathedral rebuilt after a fire
 
 On the night of June 10, 1194, a great fire destroyed the old cathedral at Chartres, sparing little beyond the crypt, the two towers and the west front. Rebuilding began at once. By about 1220 the roof was on, and in October 1260 the cathedral was consecrated in the presence of King Louis IX. The name of the master who designed it is not securely recorded.

@@ -24,6 +24,13 @@ Giả sử bạn thuê một căn phòng đơn. Ban ngày bạn gập tấm bìn
 
 Năm 1924, ở Utrecht, một kiến trúc sư người Hà Lan đã làm điều đó với cả một tầng nhà, bằng những vách gỗ chạy trên ray. Ngôi nhà ấy mang tên người ở lẫn người vẽ: nhà Rietveld-Schröder.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=CwRBZAzH3eg" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-rietveld-schroder-nha-co-tuong-di-dong.jpg" alt="Phim đồ họa kiểu Thụy Sĩ về nhà Rietveld Schröder: những vách trượt chia một phòng lớn thành nhiều phòng" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một người thợ mộc và một bà góa ba con
 
 Gerrit Rietveld (1888–1964) học nghề làm đồ gỗ trước khi thành kiến trúc sư, và ngôi nhà này nhìn ra ngay cái gốc ấy. Thân chủ là bà Truus Schröder-Schräder, vừa góa chồng, nuôi ba đứa con. Bà muốn một ngôi nhà ít tường nhất có thể, và muốn bên trong thông với bên ngoài. Theo Wikipedia, Rietveld phác một phương án đầu và bà gạt đi. Sau đó hai người ngồi cạnh nhau làm tiếp phương án cuối.

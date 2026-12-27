@@ -23,6 +23,13 @@ Trong nhiều ngôi nhà mới, thứ được khen gọn gàng nhất thường
 
 Mình muốn đặt hai cách ấy cạnh nhau. Chuyện đẹp xấu thì mỗi người một ý, còn chuyện đường ống đi đâu và hỏng thì sửa lối nào, nhà ai rồi cũng gặp.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=SrghwNxsbS4" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-pompidou-phoi-ong-hay-giau-ong.jpg" alt="Phim vẽ kiểu bản đồ tàu điện về Trung tâm Pompidou: tòa nhà đưa đường ống ra mặt ngoài" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Bên thứ nhất: Pompidou đưa ống ra ngoài
 
 Năm 1971, hai kiến trúc sư Renzo Piano và Richard Rogers thắng cuộc thi thiết kế Trung tâm Pompidou, và công trình mở cửa năm 1977. Tòa nhà dài khoảng 166 m, rộng 60 m, cao chừng 42 m. Giàn thép bắc suốt 48 m bề ngang, nên bên trong không cần cột đỡ giữa sàn.

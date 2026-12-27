@@ -23,6 +23,13 @@ Chùa Nước bắt đầu bằng một lối đi rất quen. Bạn bước vào
 
 Đến đây thì chưa có gì lạ. Cái lạ bắt đầu từ chỗ con đường đất chấm dứt.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=obR8F6o5eCc" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-chua-nuoc-ando-di-xuong-qua-ao-sen.jpg" alt="Phim vẽ kiểu tranh khắc gỗ Nhật về Chùa Nước của Tadao Ando: bậc thang đi xuống giữa ao sen" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Bức tường đầu tiên
 
 Trước mặt bạn là một bức tường bê tông nhô lên từ sân sỏi trắng. Theo các tài liệu về công trình, tường cao khoảng 3 mét và chỉ chừa một lối mở. Bạn chưa thấy chùa, chưa thấy nước, chỉ thấy một mặt phẳng xám với những lỗ bu-lông nhỏ đều đặn, như trong ảnh đầu bài.

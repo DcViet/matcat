@@ -25,6 +25,13 @@ Say you rent a single room. By day you fold a screen against the wall, and the r
 
 In 1924, in Utrecht, a Dutch architect did the same thing to an entire floor of a house, with wooden panels running on tracks. The house carries the names of the woman who lived in it and the man who drew it: the Rietveld-Schröder House.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=CwRBZAzH3eg" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-rietveld-schroder-nha-co-tuong-di-dong.jpg" alt="A Swiss-style graphic film about the Rietveld Schröder House: sliding panels that turn one large room into several" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A Cabinetmaker and a Widow with Three Children
 
 Gerrit Rietveld (1888–1964) trained as a furniture maker before he became an architect, and the house shows that origin at once. The client was Truus Schröder-Schräder, recently widowed and raising three children. She wanted a house with as few walls as possible, and an inside that connected to the outside. According to Wikipedia, Rietveld sketched a first scheme and she turned it down. After that the two of them sat side by side and worked out the final one.
