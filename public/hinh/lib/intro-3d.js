@@ -145,11 +145,11 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
   vanNuoc.repeat.set(56, 24);
   const NUOC_THUONG = -6.4;
   const NUOC_LU = -2.59;
-  const nuoc = new T.Mesh(new T.PlaneGeometry(X1 - X0, 292), chat('#ffffff', { map: vanNuoc, transparent: true, opacity: 0.93 }));
+  // mép nước đúng chỗ đất cắt mực nước: kéo dài vào dưới bãi thì mặt cắt lộ một đường kẻ
+  const V_MEP = -25.9;
+  const nuoc = new T.Mesh(new T.PlaneGeometry(X1 - X0, 302 + V_MEP), chat('#ffffff', { map: vanNuoc, transparent: true, opacity: 0.93 }));
   nuoc.rotation.x = -Math.PI / 2;
-  nuoc.position.set((X0 + X1) / 2, NUOC_THUONG, 57.5);
-  // mặt nước bắt đầu từ v = -10 trở ra phía sông, khi lũ dâng thì phủ bãi
-  nuoc.position.z = 10 + 292 / 2;
+  nuoc.position.set((X0 + X1) / 2, NUOC_THUONG, (302 - V_MEP) / 2);
   canh.add(nuoc);
 
   // ---------- cây cỏ ----------
@@ -854,9 +854,9 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
   bongTuyet.visible = false;
   canh.add(bongTuyet);
   // mặt hồ đóng băng và người trượt băng trước hiên
-  const bang = new T.Mesh(new T.PlaneGeometry(X1 - X0, 292), chat('#a9cbe0', { transparent: true, opacity: 0, emissive: '#22323e' }));
+  const bang = new T.Mesh(new T.PlaneGeometry(X1 - X0, 302 + V_MEP), chat('#a9cbe0', { transparent: true, opacity: 0, emissive: '#22323e' }));
   bang.rotation.x = -Math.PI / 2;
-  bang.position.set((X0 + X1) / 2, NUOC_THUONG + 0.04, 156);
+  bang.position.set((X0 + X1) / 2, NUOC_THUONG + 0.04, (302 - V_MEP) / 2);
   bang.visible = false;
   canh.add(bang);
   const truotBang = [[6, -34, 5, 0.5], [18, -44, 8, -0.35], [31, -33, 4, 0.7], [40, -52, 9, 0.3], [52, -38, 6, -0.55], [64, -46, 7, 0.45], [-12, -40, 6, 0.4], [24, -60, 10, -0.28], [78, -34, 5, -0.6], [-34, -50, 8, 0.33]].map(([u, v, r, w], k) => ({
