@@ -1,0 +1,401 @@
+---
+// Màn mở đầu trang chủ: cuộn để dựng một ngôi nhà ven sông (mặt đứng → mặt bằng → phối cảnh),
+// rồi điều khiển một nhân vật đi dạo, xẻ mặt cắt ngay chỗ đang đứng và đọc các bảng bài viết dựng trong nhà.
+// Màn chờ có nút "Vào"; chỉ tự mở ở lần ghé đầu tiên, nút "Đi dạo công trình" mở lại bất cứ lúc nào.
+// Phần 3D (three.js r170 và mô hình) chỉ tải khi màn này được mở: public/hinh/lib/intro-3d.js.
+import { anhBia } from '../lib/anh';
+import { duong, duongNgon, KHU, tatCaBai } from '../lib/khu';
+import type { Lang } from '../lib/i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+
+// bảng bài viết trong nhà: hai bài mới nhất có ảnh của mỗi khu, xen kẽ giữa các khu
+const tatCa = await tatCaBai(lang);
+const theoKhu = KHU.map((k) => tatCa.filter((b) => b.khu === k.slug && b.data.cover).slice(0, 2).map((b) => {
+  const anh = anhBia(b.data.cover!);
+  return { t: b.data.title, k: k.ten[lang], u: duongNgon(lang, `/${b.khu}/${b.slug}/`), a: anh.srcset?.split(' ')[0] ?? anh.src };
+}));
+const baiTrienLam = [0, 1].flatMap((i) => theoKhu.map((ds) => ds[i])).filter(Boolean);
+
+const L = {
+  vi: {
+    ten: 'Đi dạo một vòng trước khi đọc Mặt Cắt',
+    phu: 'Đi một vòng, xẻ một mặt cắt, rồi vào đọc.',
+    cat: '✂ Mặt cắt',
+    boCat: '← Đi tiếp',
+    docBai: 'Đọc bài →',
+    nhan: ['Sông', 'Bãi sông', 'Đường đê', 'Trong nhà', 'Đường', 'Vườn liễu'],
+    vao: 'Vào',
+    boQua: 'Bỏ qua',
+    doc: 'Vào đọc',
+    tuyet: '❄ Ngày tuyết',
+    he: '☀ Ngày hè',
+    goiCuon: 'Cuộn xuống ↓',
+    goiVuot: 'Vuốt lên ↑',
+    goiPhim: 'Đi: phím mũi tên hoặc WASD · Nhìn quanh: kéo chuột · Đến chỗ nào: bấm vào đó',
+    goiCham: 'Chạm xuống đất để đi tới · Kéo để nhìn quanh',
+    can: 'Cần điều khiển',
+    hong: 'Máy này chưa dựng được hình 3D.',
+  },
+  en: {
+    ten: 'Take a walk before reading Mặt Cắt',
+    phu: 'Walk around, cut a section, then read.',
+    cat: '✂ Section',
+    boCat: '← Keep walking',
+    docBai: 'Read →',
+    nhan: ['River', 'Floodplain', 'Dyke path', 'Indoors', 'Road', 'Willow garden'],
+    vao: 'Enter',
+    boQua: 'Skip',
+    doc: 'Start reading',
+    tuyet: '❄ Snow day',
+    he: '☀ Summer day',
+    goiCuon: 'Scroll down ↓',
+    goiVuot: 'Swipe up ↑',
+    goiPhim: 'Walk: arrow keys or WASD · Look: drag · Go somewhere: click it',
+    goiCham: 'Tap the ground to walk there · Drag to look around',
+    can: 'Joystick',
+    hong: 'This device could not draw the 3D scene.',
+  },
+}[lang];
+---
+
+<div class="ov" id="cau-chuyen" role="dialog" aria-modal="true" aria-label={L.ten} data-lib={duong('/hinh/lib/')} data-hong={L.hong} data-bai={JSON.stringify(baiTrienLam)} hidden>
+  <p class="ov-sau" aria-hidden="true">MẶT CẮT</p>
+  <canvas class="ov-3d" tabindex="-1" aria-label={L.ten}></canvas>
+
+  <div class="ov-cho">
+    <p class="ov-ten">Mặt Cắt</p>
+    <p class="ov-phu">{L.phu}</p>
+    <button type="button" class="ov-vao" disabled>
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" /><circle class="ov-vong" cx="60" cy="60" r="54" pathLength="100" /></svg>
+      <span data-so>0%</span>
+      <span data-vao hidden>{L.vao}</span>
+    </button>
+  </div>
+
+  <div class="ov-di" hidden>
+    <div class="ov-tien" aria-hidden="true"><i></i></div>
+    <div class="ov-nut">
+      <button type="button" class="ov-cat" aria-pressed="false" data-cat={L.cat} data-bo={L.boCat}>{L.cat}</button>
+      <button type="button" class="ov-mua" aria-pressed="false" data-tuyet={L.tuyet} data-he={L.he}>{L.tuyet}</button>
+    </div>
+    <div class="ov-nhan" aria-hidden="true">{L.nhan.map((n) => <span hidden>{n}</span>)}</div>
+    <a class="ov-bai" href="#" hidden><small></small><strong></strong><span>{L.docBai}</span></a>
+    <p class="ov-goi ov-goi-cuon"><span class="ov-phim">{L.goiCuon}</span><span class="ov-cham">{L.goiVuot}</span></p>
+    <p class="ov-goi ov-goi-di"><span class="ov-phim">{L.goiPhim}</span><span class="ov-cham">{L.goiCham}</span></p>
+    <div class="ov-can" role="group" aria-label={L.can}><i></i></div>
+  </div>
+
+  <button type="button" class="ov-bo" data-bo={L.boQua} data-doc={L.doc}>{L.boQua}</button>
+</div>
+
+<script is:inline>
+  (function () {
+    var goc = document.getElementById('cau-chuyen');
+    if (!goc) return;
+    var tim = function (s) { return goc.querySelector(s); };
+    var cho = tim('.ov-cho'), lop = tim('.ov-di'), canvas = tim('.ov-3d'), goi = tim('.ov-goi-di');
+    var goiCuon = tim('.ov-goi-cuon'), sau = tim('.ov-sau'), thanh = tim('.ov-tien i');
+    var daDi = false; // đã cuộn hết, đang đi dạo
+    var mua = tim('.ov-mua'), coTuyet = false;
+    var datMua = function (bat) {
+      coTuyet = bat;
+      mua.textContent = bat ? mua.dataset.he : mua.dataset.tuyet;
+      mua.setAttribute('aria-pressed', String(bat));
+      if (may) may.tuyet(bat);
+    };
+    mua.addEventListener('click', function () { datMua(!coTuyet); canvas.focus({ preventScroll: true }); });
+    var nutCat = tim('.ov-cat'), dangCat = false, theBai = tim('.ov-bai'), baiHien = -1;
+    var cacNhan = goc.querySelectorAll('.ov-nhan span'), bai = JSON.parse(goc.dataset.bai || '[]');
+    var datCat = function (bat) {
+      dangCat = bat;
+      phim = {};
+      nutCat.textContent = bat ? nutCat.dataset.bo : nutCat.dataset.cat;
+      nutCat.setAttribute('aria-pressed', String(bat));
+      lop.classList.toggle('co-cat', bat);
+      if (may) may.cat(bat);
+    };
+    nutCat.addEventListener('click', function () { datCat(!dangCat); canvas.focus({ preventScroll: true }); });
+    var datBai = function (i) {
+      if (i === baiHien) return;
+      baiHien = i;
+      theBai.hidden = i < 0;
+      lop.classList.toggle('co-bai', i >= 0);
+      if (i < 0) return;
+      theBai.href = bai[i].u;
+      theBai.querySelector('small').textContent = bai[i].k;
+      theBai.querySelector('strong').textContent = bai[i].t;
+    };
+    var vao = tim('.ov-vao'), vong = tim('.ov-vong'), so = tim('[data-so]'), chuVao = tim('[data-vao]');
+    var bo = tim('.ov-bo'), can = tim('.ov-can'), num = can.querySelector('i');
+    var it = matchMedia('(prefers-reduced-motion: reduce)');
+    var may = null, taiXong = null, khungHinh = 0, truoc = 0, dangDi = false, traLai = null;
+    var phim = {}, gatX = 0, gatY = 0;
+
+    var tienDo = function (p) {
+      so.textContent = p + '%';
+      vong.style.strokeDashoffset = String(100 - p);
+      if (p >= 100) { so.hidden = true; chuVao.hidden = false; vao.disabled = false; vao.focus(); }
+    };
+    var tai = function () {
+      if (taiXong) return;
+      tienDo(10);
+      var lib = goc.dataset.lib;
+      taiXong = import(lib + 'intro-3d.js')
+        .then(function (m) { tienDo(30); return m.dung(canvas, lib, tienDo, JSON.parse(goc.dataset.bai || '[]')); })
+        .then(function (m) { may = m; if (!goc.hidden) chay(); })
+        .catch(function (e) {
+          console.warn(e);
+          cho.querySelector('.ov-phu').textContent = goc.dataset.hong;
+          vao.hidden = true;
+        });
+    };
+
+    var lenh = function () {
+      if (!daDi) return null;
+      var toi = (phim.KeyW || phim.ArrowUp ? 1 : 0) - (phim.KeyS || phim.ArrowDown ? 1 : 0) - gatY;
+      var ngang = (phim.KeyD || phim.ArrowRight ? 1 : 0) - (phim.KeyA || phim.ArrowLeft ? 1 : 0) + gatX;
+      if (toi || ngang) goi.classList.add('tat');
+      return { toi: toi, ngang: ngang, chay: !!(phim.ShiftLeft || phim.ShiftRight) || Math.hypot(gatX, gatY) > 0.95 };
+    };
+    // chữ lớn phía sau, thanh tiến độ, và đổi từ đoạn cuộn sang đoạn đi
+    var capNhat = function (kq) {
+      var p = kq.p;
+      daDi = kq.di;
+      lop.classList.toggle('dang-di', daDi);
+      thanh.style.transform = 'scaleX(' + p + ')';
+      goiCuon.classList.toggle('tat', p > 0.12);
+      sau.style.transform = 'translate(-50%, -50%) translateX(' + (0.3 - p) * 16 + 'vw)';
+      sau.style.opacity = String(Math.max(0, Math.min(1, (0.86 - p) / 0.08)));
+      sau.style.color = p > 0.6 ? '#343741' : '#e4d8c1';
+      sau.classList.toggle('tren', kq.cat > 0);
+      if (kq.cat > 0) {
+        sau.style.transform = 'translate(-50%, -50%)';
+        sau.style.opacity = String(kq.cat);
+        sau.style.color = coTuyet ? '#c3ced9' : '#bbd9e4';
+      }
+      datBai(typeof kq.bai === 'number' ? kq.bai : -1);
+      cacNhan.forEach(function (n, i) {
+        var cho_ = kq.nhan && kq.nhan[i];
+        var thay = !!cho_ && cho_[0] > 0.04 && cho_[0] < 0.96;
+        n.hidden = !thay;
+        if (thay) { n.style.left = cho_[0] * 100 + '%'; n.style.top = cho_[1] * 100 + '%'; }
+      });
+    };
+    var chay = function () {
+      cancelAnimationFrame(khungHinh);
+      truoc = performance.now();
+      var vong_ = function (bayGio) {
+        var dt = Math.min(0.05, (bayGio - truoc) / 1000);
+        truoc = bayGio;
+        var kq = may.ve(dt, lenh());
+        capNhat(kq);
+        khungHinh = requestAnimationFrame(vong_);
+      };
+      khungHinh = requestAnimationFrame(vong_);
+    };
+
+    var ngoai = function () {
+      return [].filter.call(document.body.children, function (e) { return e !== goc && e.tagName !== 'SCRIPT' && e.tagName !== 'STYLE'; });
+    };
+    var mo = function () {
+      if (!goc.hidden) return;
+      traLai = document.activeElement;
+      document.body.appendChild(goc);
+      goc.hidden = false;
+      goc.classList.remove('dong');
+      ngoai().forEach(function (e) { e.inert = true; });
+      document.documentElement.style.overflow = 'hidden';
+      try { localStorage.setItem('matcat:cau-chuyen', '1'); } catch (x) {}
+      dangDi = false;
+      phim = {};
+      cho.hidden = false;
+      lop.hidden = true;
+      goi.classList.remove('tat');
+      daDi = false;
+      datMua(false);
+      datCat(false);
+      datBai(-1);
+      cacNhan.forEach(function (n) { n.hidden = true; });
+      lop.classList.remove('dang-di');
+      sau.style.opacity = '0';
+      goc.style.backgroundColor = '';
+      bo.textContent = bo.dataset.bo;
+      if (may) { may.lai(); may.khung(); chay(); vao.focus(); }
+      else tai();
+    };
+    var dong = function () {
+      if (goc.hidden) return;
+      goc.classList.add('dong');
+      ngoai().forEach(function (e) { e.inert = false; });
+      document.documentElement.style.overflow = '';
+      setTimeout(function () {
+        goc.hidden = true;
+        dangDi = false;
+        cancelAnimationFrame(khungHinh);
+      }, it.matches ? 0 : 550);
+      if (traLai && traLai.focus) traLai.focus({ preventScroll: true });
+    };
+
+    vao.addEventListener('click', function () {
+      cho.hidden = true;
+      lop.hidden = false;
+      dangDi = true;
+      bo.textContent = bo.dataset.doc;
+      may.vao(it.matches);
+      canvas.focus({ preventScroll: true });
+    });
+    bo.addEventListener('click', dong);
+
+    goc.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { if (dangCat) datCat(false); else dong(); return; }
+      if (e.key === 'Enter' && baiHien >= 0 && e.target === canvas) { location.href = theBai.href; return; }
+      if (!dangDi) return;
+      if (!daDi) {
+        var buoc = { ArrowDown: 1, PageDown: 1, Space: 1, ArrowRight: 1, ArrowUp: -1, PageUp: -1, ArrowLeft: -1 }[e.code];
+        if (buoc && !(e.code === 'Space' && e.target.tagName === 'BUTTON')) { may.cuon(buoc * 0.07); e.preventDefault(); }
+      } else if (/^(Key[WASD]|Arrow|Shift)/.test(e.code)) { phim[e.code] = true; e.preventDefault(); }
+    });
+    addEventListener('keyup', function (e) { delete phim[e.code]; });
+    addEventListener('blur', function () { phim = {}; });
+
+    // kéo để nhìn quanh, chạm một cái để đi tới, hai ngón để lại gần hay ra xa
+    var ngon = new Map(), dau = null, khoang = 0;
+    canvas.addEventListener('pointerdown', function (e) {
+      canvas.setPointerCapture(e.pointerId);
+      ngon.set(e.pointerId, [e.clientX, e.clientY]);
+      dau = ngon.size === 1 ? { x: e.clientX, y: e.clientY, t: performance.now() } : null;
+      khoang = 0;
+    });
+    canvas.addEventListener('pointermove', function (e) {
+      var cu = ngon.get(e.pointerId);
+      if (!cu || !may || !dangDi) return;
+      var moi = [e.clientX, e.clientY];
+      ngon.set(e.pointerId, moi);
+      if (!daDi) { may.cuon((cu[1] - moi[1]) / (innerHeight * 2.4)); return; }
+      if (ngon.size === 1) may.xoay((moi[0] - cu[0]) * 0.006, (moi[1] - cu[1]) * 0.004);
+      else {
+        var p = Array.from(ngon.values());
+        var d = Math.hypot(p[0][0] - p[1][0], p[0][1] - p[1][1]);
+        if (khoang) may.gan(khoang / d);
+        khoang = d;
+      }
+    });
+    var tha = function (e) {
+      ngon.delete(e.pointerId);
+      khoang = 0;
+      if (e.type === 'pointerup' && dau && may && daDi && Math.hypot(e.clientX - dau.x, e.clientY - dau.y) < 8 && performance.now() - dau.t < 450) {
+        var r = canvas.getBoundingClientRect();
+        may.bam(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+        goi.classList.add('tat');
+      }
+      dau = null;
+    };
+    canvas.addEventListener('pointerup', tha);
+    canvas.addEventListener('pointercancel', tha);
+    canvas.addEventListener('wheel', function (e) {
+      e.preventDefault();
+      if (!may || !dangDi) return;
+      var d = e.deltaY * (e.deltaMode === 1 ? 32 : 1);
+      if (daDi) may.gan(Math.exp(d * 0.0012));
+      else may.cuon(Math.max(-0.05, Math.min(0.05, d / 3200)));
+    }, { passive: false });
+
+    // cần điều khiển cho màn cảm ứng
+    var ngonCan = null;
+    var gat = function (e) {
+      var r = can.getBoundingClientRect();
+      var x = (e.clientX - r.left - r.width / 2) / (r.width / 2), y = (e.clientY - r.top - r.height / 2) / (r.height / 2);
+      var d = Math.max(1, Math.hypot(x, y));
+      gatX = x / d;
+      gatY = y / d;
+      num.style.transform = 'translate(' + gatX * 30 + 'px,' + gatY * 30 + 'px)';
+    };
+    var buong = function () { ngonCan = null; gatX = gatY = 0; num.style.transform = ''; };
+    can.addEventListener('pointerdown', function (e) { ngonCan = e.pointerId; can.setPointerCapture(e.pointerId); gat(e); });
+    can.addEventListener('pointermove', function (e) { if (e.pointerId === ngonCan) gat(e); });
+    can.addEventListener('pointerup', buong);
+    can.addEventListener('pointercancel', buong);
+    addEventListener('resize', function () { if (may && !goc.hidden) may.khung(); });
+
+    var moNgay = /[?&]intro=1/.test(location.search);
+    var daXem = false;
+    try { daXem = localStorage.getItem('matcat:cau-chuyen') === '1'; } catch (x) { daXem = true; }
+    var khoiDong = function () {
+      document.querySelectorAll('[data-mo-chuyen]').forEach(function (n) { n.hidden = false; n.addEventListener('click', mo); });
+      if (moNgay || (!daXem && !location.hash && !it.matches)) mo();
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', khoiDong);
+    else khoiDong();
+  })();
+</script>
+
+<style is:global>
+  .ov[hidden], .ov [hidden] { display: none !important; }
+  .ov { position: fixed; inset: 0; z-index: 1000; background: #f7f4ee; color: #1c1b19; font-family: var(--chu-de); transition: opacity 0.5s ease, transform 0.55s ease; user-select: none; -webkit-user-select: none; }
+  .ov.dong { opacity: 0; transform: translateY(-3%); pointer-events: none; }
+  .ov .ov-sau { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); margin: 0; font-weight: 800; font-size: 17vw; line-height: 1; letter-spacing: 0.02em; white-space: nowrap; color: #e4d8c1; opacity: 0; pointer-events: none; transition: color 0.5s ease; }
+  @media (orientation: portrait) { .ov .ov-sau { top: 54%; } }
+  .ov-tien { position: absolute; left: 16px; right: 16px; bottom: calc(8px + env(safe-area-inset-bottom)); height: 3px; background: rgba(128, 122, 112, 0.3); }
+  .ov-tien i { display: block; height: 100%; background: #b4472e; transform: scaleX(0); transform-origin: left; }
+  .ov-di.dang-di .ov-tien, .ov-di.dang-di .ov-goi-cuon, .ov-di:not(.dang-di) .ov-goi-di, .ov-di:not(.dang-di) .ov-can, .ov-di:not(.dang-di) .ov-nut { display: none; }
+  .ov-nut { position: absolute; top: calc(14px + env(safe-area-inset-top)); left: 14px; right: 110px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .ov-nut button { padding: 9px 16px; border-radius: 999px; border: 1.5px solid #1c1b19; background: rgba(255, 253, 248, 0.95); color: #1c1b19; font-size: 14px; font-weight: 600; pointer-events: auto; }
+  .ov-nut button[aria-pressed='true'] { background: #35566e; border-color: #35566e; color: #fff; }
+  .ov .ov-sau.tren { top: 37%; font-size: 18vw; }
+  .ov-di.co-bai .ov-goi-di, .ov-di.co-cat .ov-goi-di, .ov-di.co-cat .ov-can { display: none; }
+  .ov-nhan span { position: absolute; transform: translate(-50%, -50%); color: #f4ead8; font-size: clamp(11px, 1.3vw, 15px); font-weight: 600; white-space: nowrap; }
+  .ov-bai { position: absolute; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); transform: translateX(-50%); width: min(420px, calc(100% - 32px)); display: flex; flex-direction: column; gap: 4px; padding: 12px 18px; border-radius: 14px; border: 1.5px solid #1c1b19; background: rgba(255, 253, 248, 0.97); color: #1c1b19; text-decoration: none; pointer-events: auto; }
+  .ov-bai small { color: #b4472e; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .ov-bai strong { font-size: 15.5px; line-height: 1.35; }
+  .ov-bai span { font-size: 13.5px; font-weight: 600; color: #b4472e; }
+  .ov .ov-goi.ov-goi-cuon { transition: opacity 0.3s ease; }
+  @media (pointer: coarse) { .ov .ov-goi.ov-goi-cuon { bottom: calc(28px + env(safe-area-inset-bottom)); } }
+  .ov-3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; outline: none; }
+  .ov-3d:active { cursor: grabbing; }
+  .ov p { margin: 0; }
+  .ov button { font-family: var(--chu-de); cursor: pointer; }
+
+  .ov-cho { position: absolute; inset: 0; background: #f7f4ee; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; }
+  .ov .ov-ten { font-weight: 700; letter-spacing: 0.04em; color: #8a4526; font-size: clamp(46px, 12vw, 128px); line-height: 1; }
+  .ov .ov-phu { font-size: clamp(14px, 2vw, 18px); color: #b4472e; font-weight: 600; max-width: 30em; }
+  .ov-vao { position: relative; width: 128px; height: 128px; margin-top: 30px; border: 0; background: transparent; color: #b4472e; font-size: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  .ov-vao svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+  .ov-vao circle { fill: none; stroke: #e3d8c6; stroke-width: 4; }
+  .ov-vao .ov-vong { stroke: #8a4526; stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset 0.3s; }
+  .ov-vao span { position: relative; }
+  .ov-vao:not(:disabled):hover circle:first-child { fill: #f0e6d3; }
+
+  .ov-di { position: absolute; inset: 0; pointer-events: none; }
+  .ov .ov-goi { position: absolute; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 9px 18px; border-radius: 999px; background: rgba(255, 253, 248, 0.92); font-size: 13.5px; text-align: center; transition: opacity 0.8s ease 2.5s; }
+  .ov .ov-goi.tat { opacity: 0; }
+  .ov-cham { display: none; }
+  .ov-can { display: none; position: absolute; left: 22px; bottom: calc(26px + env(safe-area-inset-bottom)); width: 112px; height: 112px; border-radius: 50%; border: 1.5px solid rgba(28, 27, 25, 0.5); background: rgba(255, 253, 248, 0.55); pointer-events: auto; touch-action: none; }
+  .ov-can i { position: absolute; left: 32px; top: 32px; width: 46px; height: 46px; border-radius: 50%; background: #b4472e; }
+  .ov-bo { position: absolute; top: calc(14px + env(safe-area-inset-top)); right: 14px; padding: 9px 18px; border-radius: 999px; border: 1.5px solid #1c1b19; background: rgba(255, 253, 248, 0.95); color: #1c1b19; font-size: 14px; font-weight: 600; }
+
+  @media (pointer: coarse) {
+    .ov-phim { display: none; }
+    .ov-cham { display: inline; }
+    .ov-can { display: block; }
+    .ov .ov-goi.ov-goi-di { bottom: calc(158px + env(safe-area-inset-bottom)); }
+    .ov-bai { bottom: calc(152px + env(safe-area-inset-bottom)); }
+  }
+
+  .xem-chuyen { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--muc); background: transparent; color: var(--muc); font: 600 14px var(--chu-de); cursor: pointer; }
+  .xem-chuyen[hidden] { display: none; }
+  .xem-chuyen:hover { border-color: var(--do-gach); color: var(--do-gach); }
+
+  @media (max-height: 520px) {
+    .ov-vao { margin-top: 8px; }
+    .ov-can { width: 92px; height: 92px; }
+    .ov-can i { left: 22px; top: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ov { transition: none; }
+  }
+</style>

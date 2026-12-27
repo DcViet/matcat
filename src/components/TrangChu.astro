@@ -6,6 +6,7 @@ import AnhBai from './AnhBai.astro';
 import DanhSachBai from './DanhSachBai.astro';
 import HinhMatCat from './HinhMatCat.astro';
 import DangKyTin from './DangKyTin.astro';
+import CauChuyen3D from './CauChuyen3D.astro';
 import TheCamNang from './TheCamNang.astro';
 import TheMoHinh from './TheMoHinh.astro';
 import NOI_BAT from '../data/noi-bat.json';
@@ -70,9 +71,12 @@ const json = duong(lang === 'en' ? '/en/search.json' : '/tim-kiem.json');
     <div>
       <h1>{chu.heroTruoc}<em>{chu.heroNhan}</em>{chu.heroSau}</h1>
       <p>{chu.heroMoTa}</p>
+      <button type="button" class="xem-chuyen" data-mo-chuyen hidden><span aria-hidden="true">▶</span> {lang === 'vi' ? 'Đi dạo công trình' : 'Walk the pavilion'}</button>
     </div>
     <HinhMatCat lang={lang} />
   </section>
+
+  <CauChuyen3D lang={lang} />
 
   <section id="bat-dau" aria-labelledby="bat-dau-td">
     <div class="de-muc-khu"><h2 id="bat-dau-td">{chu.banMuonGi}</h2></div>
