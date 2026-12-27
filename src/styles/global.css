@@ -264,7 +264,28 @@ h3 {
 }
 
 .hinh-mat-cat .cat-qua {
-  fill: var(--muc);
+  fill: var(--giay);
+}
+
+/* Phần bị cắt: gạch chéo và viền đậm như vẽ tay */
+.hinh-mat-cat .gach-cat,
+.hinh-mat-cat .vien-cat {
+  fill: none;
+  stroke: var(--muc);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hinh-mat-cat .gach-cat {
+  stroke-width: 0.8;
+}
+
+.hinh-mat-cat .vien-cat {
+  stroke-width: 1.5;
+}
+
+.hinh-mat-cat .nguoi-den {
+  color: var(--muc);
 }
 
 .hinh-mat-cat .diem-do {
@@ -281,20 +302,19 @@ h3 {
 }
 
 .hinh-mat-cat text {
-  font-family: var(--chu-de);
-  font-size: 9px;
+  font-family: 'Patrick Hand', var(--chu-de);
+  font-size: 11.5px;
   fill: var(--muc-nhat);
   stroke: none;
 }
 
 .hinh-mat-cat .ten-hinh text {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-size: 13px;
+  letter-spacing: 0.1em;
   fill: var(--do-gach);
 }
 
-.hinh-mat-cat .ten-hinh line {
+.hinh-mat-cat .ten-hinh path {
   stroke: var(--do-gach);
   stroke-width: 1.5;
 }

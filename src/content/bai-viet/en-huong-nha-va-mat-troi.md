@@ -5,9 +5,9 @@ metaDescription: "A 3D model at the latitude of Hanoi and Ho Chi Minh City shows
 date: 2026-12-05
 draft: false
 lang: "en"
-cover: "/images/huong-nha-stilfehler.png"
-coverAlt: "A black line drawing of an oval loop with arrows showing the sun's path around a house with a blue roof, the letters N, E, S, and W marking the four directions, and a yellow sun on the loop."
-coverCredit: "Stilfehler, Sun Path in Architecture, CC BY-SA 4.0, via Wikimedia Commons"
+cover: "/images/huong-nha-quy-dao-en.jpg"
+coverAlt: "Hand-drawn diagram of a house inside a compass in Hanoi with two sun paths: in June the sun climbs almost straight overhead, in December it stays low to the south."
+coverCredit: "Diagram: Mặt Cắt"
 tags: ["house orientation", "sun", "sun path", "shading", "tropical climate", "3D model"]
 ---
 <!--

@@ -10,7 +10,7 @@
 :root[data-theme="dark"]{--bg:#1b1a18;--ink:#ece8df;--muted:#a9a498;--line:#6b675d;--accent:#e08a6f;--panel:#262420;color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,Arial,sans-serif;padding:14px 16px 16px}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 "Patrick Hand","Segoe UI",system-ui,sans-serif;padding:14px 16px 16px}
 h2{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 8px;letter-spacing:.02em}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .step{font:inherit;text-align:left;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:62px}
@@ -59,6 +59,40 @@ button.b{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);borde
  .tr .a2::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}
  .steps{grid-template-columns:repeat(2,1fr)}
 }
+</style>
+<link rel="stylesheet" href="lib/net-tay.css">
+<style>
+/* kiểu vẽ tay: nét mực hơi méo, gạch bóng, chữ Patrick Hand */
+body{font-size:16px;line-height:1.45}
+h2{font-size:16px;font-weight:400}
+.step{border:1.6px solid var(--ink);border-radius:255px 14px 225px 14px/14px 225px 14px 255px;padding:8px 14px}
+.step:nth-of-type(2n){border-radius:14px 225px 14px 255px/255px 14px 225px 14px}
+.step .n{font-size:14px}
+.step .t{font-weight:400;font-size:17px}
+.step[aria-pressed=true]{border-color:var(--accent);border-width:2.4px;background:repeating-linear-gradient(48deg,transparent 0 5px,rgba(180,71,46,.15) 5px 6.4px),var(--bg)}
+.step[aria-pressed=true] .n{font-weight:400}
+.step.past{border-style:dashed}
+.bars{height:58px;border-bottom:2px solid var(--ink);border-radius:50%/0 0 2px 1px}
+.bars i{opacity:1;background:repeating-linear-gradient(48deg,transparent 0 4px,var(--line) 4px 5.4px);border:1.5px solid var(--ink);border-bottom:0;border-radius:6px 9px 0 0/9px 5px 0 0}
+.bars i:nth-child(2n){border-radius:9px 5px 0 0/5px 9px 0 0;transform:rotate(-.6deg);transform-origin:bottom}
+.bars i:nth-child(2n+1){transform:rotate(.5deg);transform-origin:bottom}
+.bars i.on{background:repeating-linear-gradient(48deg,rgba(180,71,46,.22) 0 2.5px,var(--accent) 2.5px 5px);border-color:var(--accent)}
+.cl{font-size:14px}
+.panel{background:var(--bg);border:1.6px solid var(--ink);border-radius:22px 9px 26px 11px/11px 24px 9px 26px;padding:14px 16px}
+.panel::before{content:none}
+.panel h3{font-size:21px;font-weight:400}
+.k{font-size:14px;font-weight:400;color:var(--accent)}
+.v{font-size:16px}
+.sum h4{font-size:17px;font-weight:400}
+.tb{border:1.5px solid var(--ink);border-radius:14px 6px 16px 7px/7px 15px 6px 16px}
+.tr{border-top:1.2px solid var(--line)}
+.th{font-size:14px;font-weight:400}
+.tr .topic{font-weight:400;font-size:16px}
+.tr .q,textarea{font-size:15px}
+textarea{border:1.3px solid var(--line);border-radius:12px 5px 14px 6px/6px 13px 5px 14px}
+button.b{font-size:15.5px;border:1.6px solid var(--ink);border-radius:255px 14px 225px 14px/14px 225px 14px 255px;padding:4px 13px}
+.msg,.note{font-size:14px}
+@media (max-width:760px){.tr .a1::before,.tr .a2::before{font-size:14px;font-weight:400}}
 </style>
 </head>
 <body>

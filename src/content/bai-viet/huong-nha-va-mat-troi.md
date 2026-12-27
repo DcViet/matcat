@@ -5,9 +5,9 @@ seoTitle: "Hướng nhà và đường đi của mặt trời theo giờ, theo m
 metaDescription: "Kéo giờ và tháng trên mô hình ba chiều ở Hà Nội và TP.HCM: 15:00 tháng 6, cửa sổ mặt tây vẫn nhận tới 85% nắng trực tiếp dù mái đua 1,2 m."
 date: 2026-12-05
 draft: false
-cover: "/images/huong-nha-stilfehler.png"
-coverAlt: "Hình vẽ nét đen một đường vòng bầu dục có mũi tên chỉ đường đi của mặt trời quanh một ngôi nhà mái xanh, các chữ N, E, S, W đánh dấu bốn hướng, mặt trời vàng nằm trên đường vòng."
-coverCredit: "Stilfehler, Sun Path in Architecture, CC BY-SA 4.0, qua Wikimedia Commons"
+cover: "/images/huong-nha-quy-dao.jpg"
+coverAlt: "Sơ đồ vẽ tay một ngôi nhà giữa la bàn ở Hà Nội với hai đường đi của mặt trời: tháng 6 lên gần thẳng đỉnh đầu, tháng 12 đi thấp ở phía nam."
+coverCredit: "Sơ đồ: Mặt Cắt"
 tags: ["hướng nhà", "mặt trời", "quỹ đạo mặt trời", "che nắng", "khí hậu nhiệt đới", "mô hình 3D"]
 ---
 <!--

@@ -18,7 +18,7 @@
   color-scheme: dark;
 }
 
-:root[data-dem] .hinh-mat-cat .cat-qua { fill: var(--muc); }
+:root[data-dem] .hinh-mat-cat .cat-qua { fill: var(--giay); }
 :root[data-dem] .nguoi-viet img,
 :root[data-dem] .gt-dau img,
 :root[data-dem] .loi-vao img,
@@ -105,7 +105,7 @@ section[id] { scroll-margin-top: 16px; }
 .diem-chu-thich .diem { cursor: pointer; }
 .diem-chu-thich .vung { fill: transparent; }
 .diem-chu-thich .nut { fill: var(--giay); stroke: var(--do-gach); stroke-width: 1.2; }
-.hinh-mat-cat .diem-chu-thich text { fill: var(--do-gach); font-size: 9px; font-weight: 700; }
+.hinh-mat-cat .diem-chu-thich text { fill: var(--do-gach); font-size: 11.5px; }
 .diem-chu-thich .diem:hover .nut,
 .diem-chu-thich .diem:focus-visible .nut { fill: var(--do-gach); }
 .hinh-mat-cat .diem-chu-thich .diem:hover text,
@@ -114,7 +114,7 @@ section[id] { scroll-margin-top: 16px; }
 .hinh-mat-cat[data-dang] .tia-nang path { stroke-width: 2.4; }
 .hinh-mat-cat[data-dang='tam'] .tam-phan-xa { stroke: var(--do-gach); stroke-width: 3; }
 .hinh-mat-cat[data-dang='tam'] .tam-phan-xa path { stroke: var(--do-gach); }
-.hinh-mat-cat[data-dang='vom'] .cat-qua > path:nth-child(-n + 2) { fill: var(--do-gach); }
+.hinh-mat-cat[data-dang='vom'] .cat-qua > path:nth-child(-n + 2) { fill: var(--do-gach); fill-opacity: 0.45; }
 
 /* ---------- Bắt đầu từ đây ---------- */
 .loi-vao {
