@@ -62,7 +62,7 @@ At this scale a 1.7 meter person is only a small dot beside the plinth. And only
 
 One detail keeps me thinking. Right across the Yamuna, facing the tomb, lies a square garden about 300 meters on a side, called Mehtab Bagh, the "Moonlight Garden". It lines up with the Taj Mahal's axis, and on its south side an octagonal pool sits exactly where it would reflect the tomb across the river.
 
-Some scholars read the two gardens as one scheme. If you count the Moonlight Garden, the tomb sits at the exact centre of a much larger plan, with the real river standing in for one of the four canals. The Archaeological Survey of India has also suggested that the river was folded into the design as one of the "rivers of paradise". That is a reading, with no firm conclusion. But if it holds, the tomb was never pushed to the edge. The centre was simply moved beyond the reach of the eye.
+Some scholars read the two gardens as one scheme. If you count the Moonlight Garden, the tomb stands between two gardens in a much larger plan, with the real river running through it. The Archaeological Survey of India has also suggested that the river was folded into the design as one of the "rivers of paradise". That is a reading, with no firm conclusion. But if it holds, the tomb was never pushed to the edge. The other half of the garden simply lies across the river, beyond the reach of the eye.
 
 The Moonlight Garden was later damaged by floods and by people taking soil from it, and by the 1990s it was little more than a mound of sand. In 1994 the Survey excavated about 90,000 cubic meters of earth and later restored it.
 

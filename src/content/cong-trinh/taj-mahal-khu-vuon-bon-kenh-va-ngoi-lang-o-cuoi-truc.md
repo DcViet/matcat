@@ -61,7 +61,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Có một chi tiết làm mình nghĩ mãi. Ngay bên kia sông Yamuna, đối diện lăng, có một khu vườn vuông khoảng 300 mét mỗi cạnh, gọi là Mehtab Bagh, nghĩa là "vườn Trăng". Nó nằm thẳng hàng với trục của Taj Mahal, và ở phía nam có một ao tám cạnh nằm đúng chỗ để soi ngôi lăng bên kia sông.
 
-Một số học giả đọc hai khu vườn này như một thể thống nhất. Nếu tính cả vườn Trăng, thì ngôi lăng lại nằm đúng tâm của một mặt bằng lớn, chỉ có điều dòng sông thật đã thay vào chỗ của một trong bốn kênh nước. Cục Khảo cổ Ấn Độ cũng đưa ra giả thuyết rằng con sông được đưa vào thiết kế như một trong những "dòng sông của thiên đường". Đó là một cách đọc, chưa có kết luận dứt khoát. Nhưng nếu đúng, thì lăng chưa bao giờ bị đẩy ra rìa. Người ta chỉ dời cái tâm đi xa hơn tầm mắt thôi.
+Một số học giả đọc hai khu vườn này như một thể thống nhất. Nếu tính cả vườn Trăng, thì ngôi lăng lại nằm giữa hai khu vườn trong một mặt bằng lớn hơn nhiều, với dòng sông thật chảy ngang qua. Cục Khảo cổ Ấn Độ cũng đưa ra giả thuyết rằng con sông được đưa vào thiết kế như một trong những "dòng sông của thiên đường". Đó là một cách đọc, chưa có kết luận dứt khoát. Nhưng nếu đúng, thì lăng chưa bao giờ bị đẩy ra rìa. Chỉ là nửa còn lại của khu vườn nằm bên kia sông, xa hơn tầm mắt thôi.
 
 Vườn Trăng sau này bị lũ và người lấy đất làm hỏng, đến thập niên 1990 gần như chỉ còn một gò cát. Cục Khảo cổ Ấn Độ đào lên khoảng 90.000 mét khối đất năm 1994 rồi phục dựng.
 
