@@ -11,7 +11,8 @@ const fmt=n=>lang==='vi'?String(n).replace('.',','):String(n);
 const colors=()=>({ink:css('--ink'),mut:css('--muted'),lin:css('--line'),acc:css('--accent'),bg:css('--bg')});
 
 function View(cv,o){
- this.cv=cv;this.ctx=cv.getContext('2d');
+ this.cv=cv;this.ctx=g.NetTay.boc(cv.getContext('2d'));
+ g.addEventListener('nettay-font',()=>this.size());
  this.yaw=o.yaw==null?-0.6:o.yaw;this.pitch=o.pitch==null?0.45:o.pitch;
  this.center=o.center||[0,0,0];this.span=o.span||[20,14];
  this.home={yaw:this.yaw,pitch:this.pitch};this.q=[];this.W=0;this.H=0;this.dpr=1;this.sc=1;
@@ -78,11 +79,11 @@ View.prototype._box=function(x0,y0,z0,x1,y1,z1,o){
 };
 View.prototype.flush=function(){this.q.sort((a,b)=>a.d-b.d);this.q.forEach(i=>i.f());this.q=[]};
 View.prototype.person=function(x,z,h,label){
- const C=this.C,ctx=this.ctx,b=this.P(x,0,z),t=this.P(x,h,z),n=this.P(x,h*.88,z),hr=Math.max(2.5,.1*this.sc);
- ctx.strokeStyle=C.ink;ctx.lineWidth=Math.max(2,.12*this.sc);ctx.lineCap='round';
- ctx.beginPath();ctx.moveTo(b[0],b[1]);ctx.lineTo(n[0],n[1]);ctx.stroke();ctx.lineCap='butt';
- ctx.beginPath();ctx.arc(t[0],t[1]-hr*.4,hr,0,7);ctx.fillStyle=C.ink;ctx.fill();
- if(label)this.text(label,b[0]+8,b[1]-2,C.ink,'left',12,600);
+ const C=this.C,ctx=this.ctx,b=this.P(x,0,z),t=this.P(x,h,z),cao=b[1]-t[1];
+ /* nhìn gần thẳng từ trên xuống thì người chỉ còn vai và đầu */
+ if(cao<.4*h*this.sc)g.NetTay.nguoiTren(ctx,b[0],b[1],this.sc,C.ink);
+ else g.NetTay.nguoi(ctx,b[0],b[1],Math.max(14,cao),C.ink);
+ if(label)this.text(label,b[0]+Math.max(8,.09*cao),b[1]-2,C.ink,'left',12,600);
 };
 View.prototype.scalebar=function(x,z,len,label){
  const C=this.C,a=this.P(x,0,z),b=this.P(x+len,0,z),c=this.ctx;

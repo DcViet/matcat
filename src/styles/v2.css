@@ -428,19 +428,32 @@ section[id] { scroll-margin-top: 16px; }
 .tv-ds li.trong { padding: 12px 0; }
 
 /* ---------- Mô hình Cửa sổ và góc nhìn ---------- */
-.mh-cua-so svg { display: block; width: 100%; height: auto; background: #f7f4ee; border: 1px solid #1c1b19; }
-.mh-cua-so text.mh-chu { font-family: var(--chu-de); font-size: 13px; fill: #1c1b19; }
-.mh-dat { stroke: #1c1b19; stroke-width: 3; fill: none; }
-.mh-tuong { fill: #1c1b19; }
-.mh-kinh { stroke: #1c1b19; stroke-width: 1; fill: none; opacity: 0.5; }
-.mh-truong { fill: #b4472e; opacity: 0.09; }
-.mh-tia { stroke: #b4472e; stroke-width: 1.6; fill: none; stroke-dasharray: 7 5; }
-.mh-cay { stroke: #5f5b53; stroke-width: 3; }
-.mh-tan { fill: none; stroke: #5f5b53; stroke-width: 1.4; }
-.mh-cay-do { stroke: #b4472e; stroke-width: 4; }
-.mh-tan-do { fill: rgba(180, 71, 46, 0.28); stroke: #b4472e; stroke-width: 2; }
-.mh-nguoi { fill: none; stroke: #1c1b19; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.mh-kt { stroke: #5f5b53; stroke-width: 1; fill: none; }
+/* Phòng thí nghiệm vẽ tay: chữ Patrick Hand, nét mực, gạch bóng */
+@font-face { font-family: 'Patrick Hand'; src: url('/hinh/lib/PatrickHand.woff2') format('woff2'); font-display: swap; }
+.mh-cua-so svg { display: block; width: 100%; height: auto; background: #fbfaf7; color: #1c1b19; }
+.mh-cua-so svg path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.mh-cua-so svg .mh-nguoi path[fill='currentColor'] { fill: currentColor; }
+.mh-cua-so svg .mh-nguoi path[stroke='currentColor'] { stroke: currentColor; }
+.mh-cua-so svg .mh-nguoi ellipse { fill: currentColor; }
+.mh-cua-so text.mh-chu { font-family: 'Patrick Hand', var(--chu-de); font-size: 16px; fill: #1c1b19; }
+.mh-cua-so svg .mh-dat { stroke: #1c1b19; stroke-width: 2.2; }
+.mh-cua-so svg .mh-soi { stroke: #5f5b53; stroke-width: 1; }
+.mh-cua-so svg .mh-tuong { stroke: #1c1b19; stroke-width: 1.8; }
+.mh-cua-so svg .mh-tuong-gach { stroke: #1c1b19; stroke-width: 1; }
+.mh-cua-so svg .mh-ghe { stroke: #1c1b19; stroke-width: 2.2; }
+.mh-cua-so svg .mh-kinh { stroke: #4a83a0; stroke-width: 1.1; }
+.mh-cua-so svg path.mh-truong { fill: #b4472e; opacity: 0.05; }
+.mh-cua-so svg .mh-gach-do { stroke: #b4472e; stroke-width: 0.9; opacity: 0.22; }
+.mh-cua-so svg .mh-tia { stroke: #b4472e; stroke-width: 1.6; stroke-dasharray: 8 6; }
+.mh-cua-so svg path.mh-la { fill: #a3a688; opacity: 0.5; }
+.mh-cua-so svg .mh-cay { stroke: #1c1b19; stroke-width: 1.5; }
+.mh-cua-so svg .mh-canh, .mh-cua-so svg .mh-tan { stroke: #1c1b19; stroke-width: 1.2; }
+.mh-cua-so svg path.mh-la-do { fill: #b4472e; opacity: 0.34; }
+.mh-cua-so svg .mh-cay-do { stroke: #b4472e; stroke-width: 2.4; }
+.mh-cua-so svg .mh-canh-do, .mh-cua-so svg .mh-tan-do { stroke: #b4472e; stroke-width: 2; }
+.mh-cua-so svg .mh-kt { stroke: #5f5b53; stroke-width: 1; }
+.mh-cua-so svg .mh-gach { stroke: #1c1b19; stroke-width: 1.5; }
+.mh-cua-so svg path.mh-coc { fill: #1c1b19; }
 .mh-so { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-bottom: 1px solid var(--net); }
 .mh-so div { padding: 12px 12px 12px 0; }
 .mh-so dt { font-family: var(--chu-de); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muc-nhat); }
@@ -457,7 +470,7 @@ section[id] { scroll-margin-top: 16px; }
   .mh-thanh { grid-template-columns: 1fr; }
   .mh-so { grid-template-columns: 1fr; }
   .mh-so div { padding: 8px 0; }
-  .mh-cua-so text.mh-chu { font-size: 19px; }
+  .mh-cua-so text.mh-chu { font-size: 23px; }
 }
 
 @media print {
@@ -499,3 +512,23 @@ body:has(.pf-nav) .dau-trang { position: static; }
   .xoe > .the-cam-nang { transition: none; }
 }
 @media print { .hieu-ung.cho-hien { opacity: 1; translate: none; } .xoe-nut { display: none; } }
+
+/* Ô điều khiển và thẻ của Phòng thí nghiệm, cùng kiểu vẽ tay */
+.mh-thanh, .mh-so dt, .mh-so dd { font-family: 'Patrick Hand', var(--chu-de); }
+.mh-thanh { font-size: 17px; }
+.mh-so dt { font-size: 14px; }
+.mh-so dd { font-weight: 400; font-size: 25px; }
+.mh-thanh legend { font-weight: 400; }
+.mh-thanh input[type='radio'] { accent-color: var(--do-gach); }
+.mh-thanh input[type='range'] { -webkit-appearance: none; appearance: none; background: transparent; height: 24px; }
+.mh-thanh input[type='range']::-webkit-slider-runnable-track { height: 5px; border: 1.4px solid currentColor; border-radius: 255px 8px 225px 8px / 8px 225px 8px 255px; }
+.mh-thanh input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -8px; border: 1.8px solid currentColor; background: var(--do-gach); border-radius: 47% 53% 50% 50% / 52% 48% 52% 48%; }
+.mh-thanh input[type='range']::-moz-range-track { height: 4px; border: 1.4px solid currentColor; border-radius: 8px; }
+.mh-thanh input[type='range']::-moz-range-thumb { width: 14px; height: 14px; border: 1.8px solid currentColor; background: var(--do-gach); border-radius: 50%; }
+.mh-thanh button { font-family: inherit; border: 1.6px solid currentColor; border-radius: 255px 14px 225px 14px / 14px 225px 14px 255px; }
+.ds-mo-hinh .the-mo-hinh { position: relative; border: 0; padding: 18px 18px 16px; }
+.ds-mo-hinh .the-mo-hinh::before, .ds-mo-hinh .the-mo-hinh::after { content: ''; position: absolute; inset: 2px; border: 1.6px solid currentColor; border-radius: 255px 12px 225px 14px / 12px 225px 14px 255px; opacity: 0.8; pointer-events: none; }
+.ds-mo-hinh .the-mo-hinh::after { inset: 4px 1px 1px 4px; border-width: 1px; border-radius: 14px 225px 12px 255px / 255px 14px 225px 12px; opacity: 0.35; }
+.ds-mo-hinh .the-mo-hinh h3, .ds-mo-hinh .the-mo-hinh .dem { font-family: 'Patrick Hand', var(--chu-de); font-weight: 400; }
+.ds-mo-hinh .the-mo-hinh h3 { font-size: 23px; }
+.ds-mo-hinh .the-mo-hinh .dem { font-size: 17px; }

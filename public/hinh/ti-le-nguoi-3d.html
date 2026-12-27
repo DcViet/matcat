@@ -7,6 +7,7 @@
 <meta name="description" content="Mô hình ba chiều một căn phòng đúng tỉ lệ: đổi người từ bé năm tuổi đến người cao 1,9 m hoặc ngồi xe lăn để xem cửa, mặt bếp, cầu thang và trần chỗ nào vừa, chỗ nào chật.">
 <link rel="canonical" href="https://matcat.blog/hinh/ti-le-nguoi-3d.html">
 <link rel="stylesheet" href="lib/mc3d.css">
+<link rel="stylesheet" href="lib/net-tay.css">
 </head>
 <body>
 <div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
@@ -23,6 +24,7 @@
 if(new URLSearchParams(location.search).get("lang")==="en"){document.getElementById("ve-bai-a").href="/en/bai-viet/ti-le-co-the-nguoi-trong-nha/";document.getElementById("ve-bai-a").textContent="Read the article: Who Does the House Fit?";document.getElementById("ve-bai-g").href="/en/";}
 if(new URLSearchParams(location.search).get("lang")==="en")document.title="Human scale in 3D: doors, kitchens, stairs and ceilings · Mặt Cắt";})();
 </script>
+<script src="lib/net-tay.js"></script>
 <script src="lib/mc3d.js"></script>
 <script>
 (()=>{
@@ -141,31 +143,8 @@ function draw(){
  readout();
 }
 function figure(x,z,by){
- const H=S.H,P=(dx,y)=>v.P(x+dx,by+y,z),ctx=v.ctx,C=v.C,sc=v.sc;
- const L=(a,b,w,col)=>{const p=P(a[0],a[1]),q=P(b[0],b[1]);ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.strokeStyle=col||C.ink;ctx.lineWidth=w;ctx.lineCap='round';ctx.stroke();ctx.lineCap='butt'};
- const lw=Math.max(2,.045*sc),thin=Math.max(1.6,.03*sc);
- const head=(cy,r)=>{const p=P(0,cy);ctx.beginPath();ctx.arc(p[0],p[1],Math.max(3,r*sc),0,7);ctx.fillStyle=C.bg;ctx.fill();ctx.strokeStyle=C.ink;ctx.lineWidth=thin;ctx.stroke()};
- if(!S.chair){
-  const sh=K.shoulder*H,hip=K.hip*H,el=K.elbow*H,kn=K.knee*H,sw=K.sw*H/2;
-  ctx.globalAlpha=.1;ctx.fillStyle=C.ink;ctx.beginPath();[[-sw,sh],[sw,sh],[sw*.75,hip],[-sw*.75,hip]].forEach((a,i)=>{const p=P(a[0],a[1]);i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])});ctx.fill();ctx.globalAlpha=1;
-  L([-sw*.75,hip],[sw*.75,hip],thin);L([-sw,sh],[sw,sh],thin);L([-sw,sh],[-sw*.75,hip],thin);L([sw,sh],[sw*.75,hip],thin);
-  L([-.4*sw,hip],[-.5*sw,0],lw);L([.4*sw,hip],[.5*sw,0],lw);
-  L([0,sh],[0,K.eye*H-.02*H],thin);
-  head(H-.065*H,.062*H);
-  const raise=S.focus==='ceil'||S.focus==='kit';
-  L([-sw,sh],[-sw-.02*H,el],thin);L([-sw-.02*H,el],[-sw-.03*H,K.knee*H+.09*H],thin);
-  if(raise){L([sw,sh],[sw+.05*H,sh+K.arm*H],thin);}
-  else{L([sw,sh],[sw+.02*H,el],thin);L([sw+.02*H,el],[sw+.03*H,K.knee*H+.09*H],thin)}
- }else{
-  const seat=.48,hip=seat+.02,sh=hip+(K.shoulder-K.hip)*H,top=hip+(1-K.hip)*H,sw=K.sw*H/2;
-  // bánh xe và ghế
-  L([-CH_W/2,0],[-CH_W/2,.62],Math.max(3,.05*sc));L([CH_W/2,0],[CH_W/2,.62],Math.max(3,.05*sc));
-  L([-.24,seat],[.24,seat],lw);L([-.22,seat],[-.22,.1],thin);L([.22,seat],[.22,.1],thin);
-  ctx.globalAlpha=.1;ctx.fillStyle=C.ink;ctx.beginPath();[[-sw,sh],[sw,sh],[sw*.75,hip],[-sw*.75,hip]].forEach((a,i)=>{const p=P(a[0],a[1]);i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])});ctx.fill();ctx.globalAlpha=1;
-  L([-sw,sh],[sw,sh],thin);L([-sw,sh],[-sw*.75,hip],thin);L([sw,sh],[sw*.75,hip],thin);L([-sw*.75,hip],[sw*.75,hip],thin);
-  head(top-.065*H,.062*H);
-  L([-sw,sh],[-sw-.03,hip+.1*H],thin);L([sw,sh],[sw+.03,hip+.1*H],thin);
- }
+ const H=S.H,at=(dx,y)=>v.P(x+dx,by+y,z);
+ NetTay.nguoiTruoc(v.ctx,at,{H,K,sc:v.sc,mau:v.C.ink,ghe:S.chair,rongGhe:S.chair?CH_W:0,voi:S.focus==='ceil'||S.focus==='kit'});
 }
 function guides(x,z,by){
  const C=v.C,H=S.H,f=S.focus,ac=C.acc;

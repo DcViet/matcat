@@ -27,6 +27,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 .read b{color:var(--accent)}
 @media (max-width:560px){input[type=range]{width:120px}}
 </style>
+<link rel="stylesheet" href="lib/net-tay.css">
 </head>
 <body>
 <div class="stage"><canvas id="c" role="img" tabindex="0"></canvas><div class="hint" id="hint"></div></div>
@@ -40,6 +41,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
   <div class="row" id="toggles"></div>
   <div class="read" id="read" aria-live="polite"></div>
 </div>
+<script src="lib/net-tay.js"></script>
 <script>
 (()=>{
 const qs=new URLSearchParams(location.search);
@@ -84,7 +86,8 @@ const outer=(th,f)=>{const r=(R+thick(th));const rr=r*Math.cos(th),yy=R+r*Math.s
 // ---- trạng thái
 const S={yaw:-0.6,pitch:0.45,sphere:true,cut:false,el:72,az:0};
 const HOME={yaw:-0.6,pitch:0.45};
-const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const cv=document.getElementById('c'),ctx=NetTay.boc(cv.getContext('2d'));
+addEventListener('nettay-font',()=>size());
 cv.setAttribute('aria-label',T.aria);
 document.getElementById('hint').textContent=T.hint;
 let W=0,H=0,dpr=1,sc=1;
@@ -206,10 +209,8 @@ function draw(){
 
  // người 1,7 m
  {
-  const bx=-4,bz=8,base=P(bx,0,bz),top=P(bx,1.7,bz),neck=P(bx,1.5,bz),hr=Math.max(2.5,.12*sc);
-  ctx.strokeStyle=ink;ctx.lineWidth=Math.max(2,.14*sc);ctx.lineCap='round';
-  ctx.beginPath();ctx.moveTo(base[0],base[1]);ctx.lineTo(neck[0],neck[1]);ctx.stroke();ctx.lineCap='butt';
-  ctx.beginPath();ctx.arc(top[0],top[1]-hr*.4,hr,0,7);ctx.fillStyle=ink;ctx.fill();
+  const bx=-4,bz=8,base=P(bx,0,bz),top=P(bx,1.7,bz),cao=base[1]-top[1];
+  if(cao<.4*1.7*sc)NetTay.nguoiTren(ctx,base[0],base[1],sc,ink);else NetTay.nguoi(ctx,base[0],base[1],Math.max(14,cao),ink);
   text(T.person,base[0]+8,base[1]-2,ink,'left',12,600);
  }
 

@@ -99,6 +99,8 @@ const thanh = [
 <script>
   import { ghiSuKien } from '../scripts/do-luong';
   import { tinhGocNhin } from '../scripts/goc-nhin';
+  import { DUNG, NGOI } from '../scripts/nguoi-ve';
+  import { boNet } from '../scripts/net-tay-svg';
 
   document.querySelectorAll<HTMLElement>('.mh-cua-so').forEach((khung) => {
     const svg = khung.querySelector<SVGSVGElement>('[data-ve]')!;
@@ -144,39 +146,66 @@ const thanh = [
       const ketDuoi = duoi < 0 ? { x: X((d + xa) * (e / (e - duoi))), y: Y(0) } : { x: xCay, y: Y(duoi) };
       const ketTren = { x: xCay, y: Y(tren) };
 
-      const nguoiSvg = (() => {
-        const x = X(0) - 6;
-        const r = 0.11 * k * (H / 1.7);
-        const yMat = Y(e);
-        const vai = Y(e - 0.16 * H);
-        const hong = ngoi ? Y(0.5) : Y(0.48 * H);
-        const chan = ngoi
-          ? `M${x} ${hong}h${0.24 * H * k}V${Y(0)}M${x - 4} ${Y(0.45)}h${0.3 * H * k}M${x - 4} ${Y(0.45)}V${Y(0)}M${x - 4} ${Y(0.45)}V${Y(0.95)}`
-          : `M${x} ${hong}L${x - 0.08 * H * k} ${Y(0)}M${x} ${hong}L${x + 0.08 * H * k} ${Y(0)}`;
-        return `<g class="mh-nguoi"><circle cx="${x}" cy="${yMat}" r="${r.toFixed(1)}"/><path d="M${x} ${yMat + r}V${hong}${chan}M${x} ${vai}l${0.13 * H * k} ${0.09 * H * k}"/></g>`;
+      const t = boNet(7);
+      const chieuCao = e / (ngoi ? 1.212 : 0.946);
+      const hinhNguoi = (() => {
+        if (!ngoi) return `<g class="mh-nguoi" transform="translate(${X(0) - 0.035 * chieuCao * k} ${Y(0)}) scale(${(H * k) / 1000})">${DUNG}</g>`;
+        const x = X(0) + 0.02 * k;
+        const tl = (chieuCao * k) / 1000; // đầu ngang tầm mắt tính được
+        const gheY = Y(0.43 * chieuCao);
+        return (
+          t.ke(x - 0.24 * k, gheY, x + 0.2 * k, gheY, 'mh-ghe') +
+          t.ke(x - 0.2 * k, gheY, x - 0.23 * k, Y(0), 'mh-ghe') +
+          t.ke(x + 0.16 * k, gheY, x + 0.19 * k, Y(0), 'mh-ghe') +
+          t.ke(x - 0.21 * k, gheY, x - 0.3 * k, Y(0.95 * chieuCao), 'mh-ghe') +
+          `<g class="mh-nguoi" transform="translate(${x} ${Y(0)}) scale(${tl})">${NGOI}</g>`
+        );
       })();
 
       const tanR = Math.min(cay * 0.32, 1.6);
       const tanY = cay - tanR;
-      const cayNet = `M${xCay} ${Y(0)}V${Y(tanY)}`;
-      const thay = kq.phan > 0 ? `<g clip-path="url(#mh-thay)"><path class="mh-cay-do" d="${cayNet}"/><circle class="mh-tan-do" cx="${xCay}" cy="${Y(tanY)}" r="${(tanR * k).toFixed(1)}"/></g>` : '';
+      const R = tanR * k;
+      // Cây vẽ tay: mảng lá lệch khỏi nét, đỉnh tán vẫn đúng chiều cao cây. Vẽ hai lần: nét chì và phần nhìn thấy tô đỏ.
+      const cayTay = (duoiClass: string) => {
+        const c = boNet(23);
+        return (
+          c.mang(xCay + R * 0.14, Y(tanY) + R * 0.1, R * 0.86, `mh-la${duoiClass}`) +
+          c.vong(xCay, Y(tanY), R, `mh-tan${duoiClass}`) +
+          c.ke(xCay - 2, Y(0), xCay, Y(tanY), `mh-cay${duoiClass}`) +
+          c.ke(xCay + 2, Y(0), xCay + 1, Y(tanY * 0.92), `mh-cay${duoiClass}`) +
+          c.ke(xCay, Y(tanY - tanR * 0.45), xCay - R * 0.55, Y(tanY + tanR * 0.15), `mh-canh${duoiClass}`) +
+          c.ke(xCay, Y(tanY - tanR * 0.15), xCay + R * 0.5, Y(tanY + tanR * 0.45), `mh-canh${duoiClass}`) +
+          c.ke(xCay, Y(tanY), xCay - R * 0.2, Y(tanY + tanR * 0.7), `mh-canh${duoiClass}`)
+        );
+      };
+      const thay = kq.phan > 0 ? `<g clip-path="url(#mh-thay)">${cayTay('-do')}</g>` : '';
       const kichThuoc = (x1: number, x2: number, y: number, chu: string) =>
-        `<path class="mh-kt" d="M${x1} ${y}H${x2}M${x1} ${y - 5}v10M${x2} ${y - 5}v10"/><text class="mh-chu" x="${(x1 + x2) / 2}" y="${y - 6}" text-anchor="middle">${chu}</text>`;
+        t.ke(x1 - 5, y, x2 + 5, y, 'mh-kt') +
+        [x1, x2].map((x) => t.ke(x, y - 8, x, y + 6, 'mh-kt') + t.ke(x - 4, y + 4, x + 4, y - 4, 'mh-gach')).join('') +
+        `<text class="mh-chu" x="${(x1 + x2) / 2}" y="${y - 6}" text-anchor="middle">${chu}</text>`;
       const coc = (x: number, y: number, chu: string, neo = 'end') =>
-        `<path class="mh-kt" d="M${x - 4} ${y - 7}h8l-4 7z"/><text class="mh-chu" x="${neo === 'end' ? x - 7 : x + 7}" y="${y - 3}" text-anchor="${neo}">${chu}</text>`;
+        t.kin(`M${x - 5} ${y - 7}L${x + 5} ${y - 8}L${x} ${y}Z`, 'mh-coc') +
+        `<text class="mh-chu" x="${neo === 'end' ? x - 9 : x + 9}" y="${y - 3}" text-anchor="${neo}">${chu}</text>`;
+      const tuong = (y1: number, y2: number) => (y2 - y1 > 1 ? t.tuong(xCua - 5, y1, 10, y2 - y1) : '');
+
+      const truong = `M${X(0)} ${Y(e)}L${ketTren.x} ${ketTren.y}L${xCay} ${ketDuoi.y > Y(0) ? Y(0) : ketDuoi.y}L${ketDuoi.x} ${ketDuoi.y}Z`;
 
       svg.innerHTML = `
-        <defs><clipPath id="mh-thay"><rect x="0" y="${cat(Y(kq.toi))}" width="760" height="${Math.max(0, cat(Y(kq.tu)) - cat(Y(kq.toi)))}"/></clipPath></defs>
-        <path class="mh-truong" d="M${X(0)} ${Y(e)}L${ketTren.x} ${ketTren.y}L${xCay} ${ketDuoi.y > Y(0) ? Y(0) : ketDuoi.y}L${ketDuoi.x} ${ketDuoi.y}Z"/>
-        <path class="mh-dat" d="M16 ${Y(0)}H744"/>
-        <path class="mh-cay" d="${cayNet}"/><circle class="mh-tan" cx="${xCay}" cy="${Y(tanY)}" r="${(tanR * k).toFixed(1)}"/>
+        <defs>
+          <clipPath id="mh-thay"><rect x="0" y="${cat(Y(kq.toi))}" width="760" height="${Math.max(0, cat(Y(kq.tu)) - cat(Y(kq.toi)))}"/></clipPath>
+          <clipPath id="mh-vung"><path d="${truong}"/></clipPath>
+        </defs>
+        <path class="mh-truong" d="${truong}"/>
+        <g clip-path="url(#mh-vung)">${t.gach(0, 0, 760, 420, 11, 'mh-gach-do')}</g>
+        ${t.dat(14, 746, Y(0))}
+        ${cayTay('')}
         ${thay}
-        <rect class="mh-tuong" x="${xCua - 4}" y="${Y(bau)}" width="8" height="${Math.max(0, Y(0) - Y(bau))}"/>
-        <rect class="mh-tuong" x="${xCua - 4}" y="${Y(caoM - 0.2)}" width="8" height="${Math.max(0, Y(dau) - Y(caoM - 0.2))}"/>
-        <path class="mh-kinh" d="M${xCua} ${Y(dau)}V${Y(bau)}"/>
-        <path class="mh-tia" d="M${X(0)} ${Y(e)}L${ketTren.x} ${ketTren.y}M${X(0)} ${Y(e)}L${ketDuoi.x} ${ketDuoi.y}"/>
-        ${nguoiSvg}
-        ${coc(X(0) - 30, Y(e), `+${so(e)}`)}<text class="mh-chu" x="${X(0) - 37}" y="${Y(e) - 24}" text-anchor="end">${khung.dataset.mat}</text>
+        ${tuong(Y(bau), Y(0))}
+        ${tuong(Y(caoM - 0.2), Y(dau))}
+        ${t.ke(xCua - 1.5, Y(dau), xCua - 1.5, Y(bau), 'mh-kinh')}${t.ke(xCua + 2, Y(dau), xCua + 2, Y(bau), 'mh-kinh')}
+        ${t.ke(X(0), Y(e), ketTren.x, ketTren.y, 'mh-tia')}${t.ke(X(0), Y(e), ketDuoi.x, ketDuoi.y, 'mh-tia')}
+        ${hinhNguoi}
+        ${coc(X(0) - 36, Y(e), `+${so(e)}`)}<text class="mh-chu" x="${X(0) - 43}" y="${Y(e) - 24}" text-anchor="end">${khung.dataset.mat}</text>
         ${coc(xCua + 30, Y(bau), `+${so(bau)}`, 'start')}
         ${coc(xCua + 30, Y(dau), `+${so(dau)}`, 'start')}
         ${coc(xCay + 26, Y(cay), `+${so(cay)}`, 'start')}
@@ -185,7 +214,7 @@ const thanh = [
       `;
     };
 
-    let batDau = false;
+  let batDau = false;
     let doi = 0;
     let xong = false;
     form.addEventListener('input', () => {
