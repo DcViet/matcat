@@ -319,30 +319,31 @@ h3 {
   stroke-width: 1.5;
 }
 
-/* Hình tự vẽ ra khi trang mở: phần bị cắt hiện trước, nét mảnh theo sau. */
+/* Hình tự dựng khi trang mở, theo thứ tự khai bằng --tre trên từng lớp. Chỉ đổi độ mờ:
+   hiệu ứng có transform sẽ đè lên thuộc tính transform của hình người. */
 @media (prefers-reduced-motion: no-preference) {
-  .hinh-mat-cat .cat-qua > * {
-    animation: hien-len 0.5s ease-out both;
+  .hinh-mat-cat .len {
+    animation: hien-len 0.45s ease-out var(--tre) both;
   }
 
-  .hinh-mat-cat .cat-qua > :nth-child(n + 3) {
-    animation-delay: 0.12s;
-  }
-
-  .hinh-mat-cat .cat-qua > :nth-child(n + 6) {
-    animation-delay: 0.24s;
-  }
-
-  .hinh-mat-cat > .net-manh,
-  .hinh-mat-cat > g:not(.cat-qua) {
-    animation: hien-len 0.6s ease-out 0.45s both;
+  .hinh-mat-cat .ve-nang {
+    stroke-dasharray: 1;
+    animation: ve-nang 1.3s linear 1.45s both;
   }
 }
 
 @keyframes hien-len {
   from {
     opacity: 0;
-    transform: translateY(6px);
+  }
+}
+
+@keyframes ve-nang {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
   }
 }
 

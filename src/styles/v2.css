@@ -114,7 +114,7 @@ section[id] { scroll-margin-top: 16px; }
 .hinh-mat-cat[data-dang] .tia-nang path { stroke-width: 2.4; }
 .hinh-mat-cat[data-dang='tam'] .tam-phan-xa { stroke: var(--do-gach); stroke-width: 3; }
 .hinh-mat-cat[data-dang='tam'] .tam-phan-xa path { stroke: var(--do-gach); }
-.hinh-mat-cat[data-dang='vom'] .cat-qua > path:nth-child(-n + 2) { fill: var(--do-gach); fill-opacity: 0.45; }
+.hinh-mat-cat[data-dang='vom'] .than-vom { fill: var(--do-gach); fill-opacity: 0.45; }
 
 /* ---------- Bắt đầu từ đây ---------- */
 .loi-vao {

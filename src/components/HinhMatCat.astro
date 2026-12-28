@@ -179,61 +179,89 @@ const cat: D[][] = [
 const san: D[] = chuNhat(-MANG, 0, RONG + MANG, -0.55);
 const loSan: D[][] = Array.from({ length: 8 }, (_, i) => chuNhat(-MANG + 0.45 + i * 1.28, -0.16, -MANG + 1.35 + i * 1.28, -0.4));
 const dSan = [san, ...loSan].map(kin).join('');
-const vienCat = [...cat, san, ...loSan].map((ds) => `<path class="vien-cat" d="${run([...ds, ds[0]], 0.45)}"/>`).join('');
+const vien = (ds: D[][]) => ds.map((d) => `<path class="vien-cat" d="${run([...d, d[0]], 0.45)}"/>`).join('');
+const catVom = cat.slice(0, 4);
+const catTuong = cat.slice(4);
 const gachCat = b.gach(0, 0, 420, 310, 3.6, 'gach-cat');
+const tia: D[][] = [
+  [g(GIUA - 0.05, CAO + 1.05), g(...cham(-1)), g(...tren(GIUA - 2.1)), g(0.12, 1.75)],
+  [g(GIUA + 0.3, CAO + 1.05), g(...cham(1)), g(...tren(GIUA + 2.1)), g(RONG - 1.5, 0)],
+];
+const tiaNang = tia.map((ds) => run(ds, 0.4));
+// mỗi số hiện đúng lúc nắng đi tới chỗ đó (giây)
+const treSo = [1.55, 1.85, 2.2, 2.7];
 const dinhVong = (x: number, y: number, r: number) => b.vong(x, y, r, 'nut');
 
 ---
 
 <figure class="khung-mat-cat">
 <svg class="hinh-mat-cat" viewBox="0 0 420 310" role="group" aria-label={nhan.aria}>
-  <!-- Phần bị cắt qua: hai nửa vỏ vòm, gờ khe sáng, máng bằng hai bên, tường ngăn, sàn -->
+  <!-- Thứ tự dựng khi trang mở: sàn, tường và máng, vòm, tấm phản xạ, người và tranh, nắng, rồi chữ -->
+  <mask id="mc-nang" maskUnits="userSpaceOnUse" x="0" y="0" width="420" height="310">
+    {tiaNang.map((d) => <path class="ve-nang" d={d} pathLength="1" fill="none" stroke="#fff" stroke-width="8" />)}
+  </mask>
+
   <clipPath id="mc-cat">
     {cat.map((ds) => <path d={kin(ds)} />)}
     <path clip-rule="evenodd" d={dSan} />
   </clipPath>
+
+  <!-- Phần bị cắt qua: sàn, máng bằng hai bên, tường ngăn, hai nửa vỏ vòm, gờ khe sáng -->
   <g class="cat-qua">
-    {cat.map((ds) => <path d={kin(ds)} />)}
-    <path fill-rule="evenodd" d={dSan} />
-    <g clip-path="url(#mc-cat)" set:html={gachCat} />
-    <g set:html={vienCat} />
+    <g class="len" style="--tre:0s">
+      <path fill-rule="evenodd" d={dSan} />
+      <g set:html={vien([san, ...loSan])} />
+    </g>
+    <g class="len" style="--tre:.25s">
+      {catTuong.map((ds) => <path d={kin(ds)} />)}
+      <g set:html={vien(catTuong)} />
+    </g>
+    <g class="len" style="--tre:.55s">
+      {catVom.map((ds, i) => <path class={i < 2 ? 'than-vom' : undefined} d={kin(ds)} />)}
+      <g set:html={vien(catVom)} />
+    </g>
+    <g class="len" style="--tre:.8s" clip-path="url(#mc-cat)" set:html={gachCat} />
   </g>
 
-  <!-- Kính: vòm nhỏ trên khe và dải kính giữa tường với máng -->
-  <path class="net-manh" fill="none" d={`M${p(GIUA - KHE / 2 - 0.05, hKhe + 0.34)}Q${p(GIUA, hKhe + 0.82)} ${p(GIUA + KHE / 2 + 0.05, hKhe + 0.34)}`} />
-  <path class="net-manh" fill="none" d={run([g(-0.12, CHAN - 0.55), g(-0.12, CHAN - 0.85)])} />
+  <!-- Dải kính giữa tường với máng, cột góc và hộp kỹ thuật -->
+  <g class="len" style="--tre:.4s">
+    <path class="net-manh" fill="none" d={run([g(-0.12, CHAN - 0.55), g(-0.12, CHAN - 0.85)])} />
+    <path class="net-manh net-xa" fill="none" d={run([g(RONG - COT, 0), g(RONG - COT, CHAN - 0.55), g(RONG - 0.05, CHAN - 0.55)])} />
+    <g class="net-manh" fill="none">
+      <path d={run([g(RONG + 0.5, CHAN - 0.25), g(RONG + 0.5, CHAN - 0.8), g(RONG + 1.6, CHAN - 0.8), g(RONG + 1.6, CHAN - 0.25)])} />
+      <path d={run([g(RONG + 0.5, CHAN - 0.25), g(RONG + 1.6, CHAN - 0.8)])} />
+      <path d={run([g(RONG + 0.5, CHAN - 0.8), g(RONG + 1.6, CHAN - 0.25)])} />
+    </g>
+  </g>
 
-  <!-- Nhìn thấy phía sau: đường vòm đầu hồi và cột góc -->
-  <path class="net-manh net-xa" fill="none" d={run(doan(0.35, 2 * Math.PI - 0.35).map((t) => g(uT(t), hT(t) - 0.28)), 0.8)} />
-  <path class="net-manh net-xa" fill="none" d={run([g(RONG - COT, 0), g(RONG - COT, CHAN - 0.55), g(RONG - 0.05, CHAN - 0.55)])} />
-
-  <!-- Hộp kỹ thuật dưới máng -->
-  <g class="net-manh" fill="none">
-    <path d={run([g(RONG + 0.5, CHAN - 0.25), g(RONG + 0.5, CHAN - 0.8), g(RONG + 1.6, CHAN - 0.8), g(RONG + 1.6, CHAN - 0.25)])} />
-    <path d={run([g(RONG + 0.5, CHAN - 0.25), g(RONG + 1.6, CHAN - 0.8)])} />
-    <path d={run([g(RONG + 0.5, CHAN - 0.8), g(RONG + 1.6, CHAN - 0.25)])} />
+  <!-- Vòm kính nhỏ trên khe và đường vòm đầu hồi phía xa -->
+  <g class="len" style="--tre:.65s">
+    <path class="net-manh" fill="none" d={`M${p(GIUA - KHE / 2 - 0.05, hKhe + 0.34)}Q${p(GIUA, hKhe + 0.82)} ${p(GIUA + KHE / 2 + 0.05, hKhe + 0.34)}`} />
+    <path class="net-manh net-xa" fill="none" d={run(doan(0.35, 2 * Math.PI - 0.35).map((t) => g(uT(t), hT(t) - 0.28)), 0.8)} />
   </g>
 
   <!-- Tấm phản xạ -->
-  <g class="net-manh tam-phan-xa" fill="none">
-    <path d={canh(-1)} />
-    <path d={canh(1)} />
+  <g class="len" style="--tre:.95s">
+    <g class="net-manh tam-phan-xa" fill="none">
+      <path d={canh(-1)} />
+      <path d={canh(1)} />
+    </g>
   </g>
 
-  <!-- Đường đi của ánh sáng -->
-  <g class="tia-nang">
-    <path d={run([g(GIUA - 0.05, CAO + 1.05), g(...cham(-1)), g(...tren(GIUA - 2.1)), g(0.12, 1.75)], 0.4)} />
-    <path d={run([g(GIUA + 0.3, CAO + 1.05), g(...cham(1)), g(...tren(GIUA + 2.1)), g(RONG - 1.5, 0)], 0.4)} />
+  <!-- Bức tranh trên tường nhìn nghiêng, và người đứng ngắm, cao 1,7 m, quay mặt về bức tranh.
+       Lớp bọc ngoài mới được chạy hiệu ứng: đặt lên nhóm có transform thì người bị phóng to khổng lồ. -->
+  <g class="len" style="--tre:1.15s">
+    <path class="diem-do" d={kin([[X(0.08), Y(2.17)], [X(0.08) + 3.4, Y(2.14)], [X(0.08) + 3, Y(1.2)], [X(0.08) - 0.2, Y(1.19)]])} />
+    <g class="nguoi-den" transform={`translate(${X(nguoi)} ${SAN}) scale(${-so(1.7 * M) / 1000} ${so(1.7 * M) / 1000})`} set:html={DUNG} />
   </g>
 
-  <!-- Bức tranh trên tường, nhìn nghiêng -->
-  <path class="diem-do" d={kin([[X(0.08), Y(2.17)], [X(0.08) + 3.4, Y(2.14)], [X(0.08) + 3, Y(1.2)], [X(0.08) - 0.2, Y(1.19)]])} />
-
-  <!-- Người đứng ngắm tranh, cao 1,7 m, bóng đen quay mặt về bức tranh -->
-  <g class="nguoi-den" transform={`translate(${X(nguoi)} ${SAN}) scale(${-so(1.7 * M) / 1000} ${so(1.7 * M) / 1000})`} set:html={DUNG} />
+  <!-- Đường đi của ánh sáng, vẽ dần từ trên trời xuống -->
+  <g class="tia-nang" mask="url(#mc-nang)">
+    {tiaNang.map((d) => <path d={d} />)}
+  </g>
 
   <!-- Ghi chú và cốt cao độ -->
-  <g class="chu-ky-thuat">
+  <g class="chu-ky-thuat len" style="--tre:1.3s">
     <text x={X(GIUA - 1.5)} y={Y(CAO + 0.85)} text-anchor="end">{nhan.khe}</text>
     <path class="net-manh" fill="none" d={run([g(GIUA - 1.42, CAO + 0.92), g(GIUA - 0.5, CAO + 0.45)])} />
     <text x={X(GIUA)} y={Y(CAO - 1.35)} text-anchor="middle">{nhan.tam}</text>
@@ -249,7 +277,7 @@ const dinhVong = (x: number, y: number, r: number) => b.vong(x, y, r, 'nut');
   </g>
 
   <!-- Tên hình -->
-  <g class="ten-hinh">
+  <g class="ten-hinh len" style="--tre:1.3s">
     <path fill="none" d={run([[10, 298.4], [179, 297.6]], 0.7)} />
     <text x="12" y="292">{nhan.ten}</text>
   </g>
@@ -257,7 +285,7 @@ const dinhVong = (x: number, y: number, r: number) => b.vong(x, y, r, 'nut');
   <g class="diem-chu-thich">
     {
       viTri.map(([u, h, ma], i) => (
-        <g class="diem" role="button" tabindex="0" aria-label={giaiThich.diem[i][0]} data-ten={giaiThich.diem[i][0]} data-loi={giaiThich.diem[i][1]} data-ma={ma}>
+        <g class="diem len" style={`--tre:${treSo[i]}s`} role="button" tabindex="0" aria-label={giaiThich.diem[i][0]} data-ten={giaiThich.diem[i][0]} data-loi={giaiThich.diem[i][1]} data-ma={ma}>
           <circle class="vung" cx={X(u)} cy={Y(h)} r="15" />
           <g set:html={dinhVong(X(u), Y(h), 8)} />
           <text x={X(u)} y={Y(h) + 3} text-anchor="middle">{i + 1}</text>
