@@ -1,6 +1,6 @@
 ---
 lang: "en"
-title: "Tadao Ando Taught Himself to Build: Five Ideas for a Small House with Sky and Ground"
+title: "Tadao Ando Taught Himself to Build: Five Ideas for a Small House That Still Gets Sun, Wind and Sky"
 description: "Ando had no architecture degree. He learned from books and from walking. Five ideas he kept, from the plain box to the courtyard, for a small house."
 date: 2026-12-28T08:00:00+07:00
 draft: false

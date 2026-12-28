@@ -1,5 +1,5 @@
 ---
-title: "Tadao Ando tự học làm nhà: năm điều để nhà nhỏ vẫn có trời có đất"
+title: "Tadao Ando tự học xây nhà: năm điều để căn nhà nhỏ vẫn đón được nắng, gió và thấy được bầu trời"
 description: "Ando không có bằng kiến trúc, ông học bằng sách và đôi chân. Năm điều ông giữ lại, từ khối hộp tới cái sân, dùng được cho ngôi nhà nhỏ của bạn."
 date: 2026-12-28T08:00:00+07:00
 draft: false
