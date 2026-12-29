@@ -17,7 +17,7 @@ const { lang } = Astro.props;
 const tatCa = await tatCaBai(lang);
 const theoKhu = KHU.map((k) => tatCa.filter((b) => b.khu === k.slug && b.data.cover).slice(0, 2).map((b) => {
   const anh = anhBia(b.data.cover!);
-  return { t: b.data.title, k: k.ten[lang], u: duongNgon(lang, `/${b.khu}/${b.slug}/`), a: anh.srcset?.split(' ')[0] ?? anh.src };
+  return { t: b.data.title, m: b.data.description, k: k.ten[lang], u: duongNgon(lang, `/${b.khu}/${b.slug}/`), a: anh.srcset?.split(' ')[0] ?? anh.src };
 }));
 const baiTrienLam = [0, 1].flatMap((i) => theoKhu.map((ds) => ds[i])).filter(Boolean);
 
@@ -28,7 +28,6 @@ const L = {
     cat: '✂ Mặt cắt',
     boCat: '← Đi tiếp',
     docBai: 'Đọc bài →',
-    nhan: ['Sông', 'Bãi sông', 'Đường đê', 'Trong nhà', 'Đường', 'Vườn liễu'],
     vao: 'Vào',
     boQua: 'Bỏ qua',
     doc: 'Vào đọc',
@@ -47,7 +46,6 @@ const L = {
     cat: '✂ Section',
     boCat: '← Keep walking',
     docBai: 'Read →',
-    nhan: ['River', 'Floodplain', 'Dyke path', 'Indoors', 'Road', 'Willow garden'],
     vao: 'Enter',
     boQua: 'Skip',
     doc: 'Start reading',
@@ -62,11 +60,12 @@ const L = {
   },
 }[lang];
 
-// nét vẽ trên màn chờ: một mặt cắt qua sông, bãi, đê, nhà, đường và vườn liễu, hiện dần theo số phần trăm
-const lieuVe = (x: number, y: number, h: number) => {
-  const t = y - h;
-  const ru = [-30, -18, -6, 7, 19, 30].map((d, i) => `M${x + d} ${t + 6 + Math.abs(d) * 0.3}q${d * 0.12} ${18 + (i % 3) * 8} ${d * 0.04} ${34 + (i % 2) * 14}`).join('');
-  return [`M${x} ${y}L${x} ${t + 14}`, `M${x - 34} ${t + 20}C${x - 36} ${t - 12} ${x + 36} ${t - 14} ${x + 34} ${t + 20}`, ru];
+// nét vẽ trên màn chờ: một mặt cắt qua sông, bãi, đê, nhà, đường và vườn cây, hiện dần theo số phần trăm
+const cayVe = (x: number, y: number, h: number) => {
+  const r = h * 0.34;
+  const t = y - h + r;
+  const canh = [[-1, 0.5], [1, 0.3], [-1, 0.05]].map(([ben, k]) => `M${x} ${t + r * k + r * 0.3}q${ben * r * 0.4} ${-r * 0.1} ${ben * r * 0.55} ${-r * 0.6}`).join('');
+  return [`M${x} ${y}L${x} ${t - r * 0.5}`, `M${x - r} ${t}a${r} ${r} 0 1 0 ${r * 2} 0a${r} ${r} 0 1 0 ${-r * 2} 0`, canh];
 };
 const nguoiVe = (x: number, y: number) => `M${x} ${y}l4 -11l4 11M${x + 4} ${y - 11}l0 -12M${x + 4} ${y - 29}a3 3 0 1 0 .1 0`;
 const netCho = [
@@ -79,7 +78,7 @@ const netCho = [
   'M236 232L262 40Q272 22 282 40L300 228',
   [0, 1, 2, 3, 4, 5].map((i) => `M${270 + i * 2} ${44 + i * 14}L${120 - i * 12} ${168}M${270 + i * 2} ${44 + i * 14}L${420 + i * 12} ${168}`).join(''),
   'M60 168L470 168',
-  ...[lieuVe(372, 210, 74), lieuVe(846, 180, 88), lieuVe(930, 193, 96)].flat(),
+  ...[cayVe(372, 210, 74), cayVe(846, 180, 88), cayVe(930, 193, 96)].flat(),
   nguoiVe(540, 168),
   nguoiVe(700, 168),
   nguoiVe(428, 188),
@@ -112,7 +111,6 @@ const netCho = [
       <button type="button" class="ov-cat" aria-pressed="false" data-cat={L.cat} data-bo={L.boCat}>{L.cat}</button>
       <button type="button" class="ov-mua" aria-pressed="false" data-tuyet={L.tuyet} data-he={L.he}>{L.tuyet}</button>
     </div>
-    <div class="ov-nhan" aria-hidden="true">{L.nhan.map((n) => <span hidden>{n}</span>)}</div>
     <a class="ov-bai" href="#" hidden><small></small><strong></strong><span>{L.docBai}</span></a>
     <p class="ov-goi ov-goi-cuon"><span class="ov-phim">{L.goiCuon}</span><span class="ov-cham">{L.goiVuot}</span></p>
     <p class="ov-goi ov-goi-di"><span class="ov-phim">{L.goiPhim}</span><span class="ov-cham">{L.goiCham}</span></p>
@@ -140,7 +138,7 @@ const netCho = [
     };
     mua.addEventListener('click', function () { datMua(!coTuyet); canvas.focus({ preventScroll: true }); });
     var nutCat = tim('.ov-cat'), dangCat = false, theBai = tim('.ov-bai'), baiHien = -1;
-    var cacNhan = goc.querySelectorAll('.ov-nhan span'), bai = JSON.parse(goc.dataset.bai || '[]');
+    var bai = JSON.parse(goc.dataset.bai || '[]');
     var datCat = function (bat) {
       dangCat = bat;
       phim = {};
@@ -242,12 +240,6 @@ const netCho = [
         sau.style.color = coTuyet ? '#c9c7c0' : '#dedacf';
       }
       datBai(typeof kq.bai === 'number' ? kq.bai : -1);
-      cacNhan.forEach(function (n, i) {
-        var cho_ = kq.nhan && kq.nhan[i];
-        var thay = !!cho_ && cho_[0] > 0.04 && cho_[0] < 0.96;
-        n.hidden = !thay;
-        if (thay) { n.style.left = cho_[0] * 100 + '%'; n.style.top = cho_[1] * 100 + '%'; }
-      });
     };
     var chay = function () {
       cancelAnimationFrame(khungHinh);
@@ -286,7 +278,6 @@ const netCho = [
       datMua(false);
       datCat(false);
       datBai(-1);
-      cacNhan.forEach(function (n) { n.hidden = true; });
       lop.classList.remove('dang-di');
       sau.style.opacity = '0';
       goc.style.backgroundColor = '';
@@ -423,7 +414,6 @@ const netCho = [
   .ov-nut button[aria-pressed='true'] { background: #1d1b17; border-color: #1d1b17; color: #f7f4ed; }
   .ov .ov-sau.tren { top: 37%; font-size: 18vw; }
   .ov-di.co-bai .ov-goi-di, .ov-di.co-cat .ov-goi-di, .ov-di.co-cat .ov-can { display: none; }
-  .ov-nhan span { position: absolute; transform: translate(-50%, -50%); color: #1d1b17; font-size: clamp(11px, 1.3vw, 15px); font-weight: 600; white-space: nowrap; }
   .ov-bai { position: absolute; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); transform: translateX(-50%); width: min(340px, calc(100% - 32px)); display: flex; flex-direction: column; gap: 3px; padding: 9px 16px 10px; border-radius: 12px; border: 1px solid #1d1b17; background: rgba(255, 253, 248, 0.97); color: #1c1b19; text-decoration: none; pointer-events: auto; }
   .ov-bai small { color: #55524b; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
   .ov-bai strong { font-size: 14px; font-weight: 600; line-height: 1.35; }
