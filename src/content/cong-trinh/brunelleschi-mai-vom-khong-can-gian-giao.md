@@ -23,6 +23,13 @@ Thử xếp một cổng vòm bằng những khối gỗ của trẻ con. Hai b�
 
 Giờ hãy phóng cái cổng ấy lên rộng hơn bốn mươi mét, đặt ở độ cao 55 mét, rồi khép kín cả vòng tròn. Chẳng khung gỗ nào đỡ nổi, và đó chính là bài toán mà Filippo Brunelleschi nhận ở Florence.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=TJRoq2PtPb8" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-brunelleschi-mai-vom-khong-can-gian-giao.jpg" alt="Phim màu nước về mái vòm Florence của Brunelleschi: hai lớp vỏ gạch và những vòng đai quanh chân vòm" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một cái lỗ chờ cả thế hệ
 
 Nhà thờ Santa Maria del Fiore cứ để hở một khoảng trống lớn ngay trên chỗ giao của các gian. Phần tang trống hình bát giác, cao 13 mét, đã dựng xong từ năm 1413. Còn cái vòm che lên trên thì chưa ai biết dựng bằng cách nào.

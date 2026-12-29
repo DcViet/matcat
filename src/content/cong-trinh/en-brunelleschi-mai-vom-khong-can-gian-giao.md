@@ -17,6 +17,13 @@ Try building an arch out of a child's wooden blocks. The two sides go up easily.
 
 Now blow the arch up to more than forty meters across, set it 55 meters in the air, and close the whole circle. What wooden frame could hold it? That was the problem Filippo Brunelleschi took on in Florence.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=TJRoq2PtPb8" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-brunelleschi-mai-vom-khong-can-gian-giao.jpg" alt="A watercolour film about Brunelleschi's Florence dome: two brick shells and the rings around its base" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A hole that waited a generation
 
 The cathedral of Santa Maria del Fiore had a large gap left open right over the crossing. The octagonal drum, 13 meters high, was already finished in 1413. The dome that would cover it was another matter, because nobody knew how to build it.

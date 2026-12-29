@@ -23,6 +23,13 @@ Giả sử bạn cần dặn thợ lát một bức tường gạch dài hai mư
 
 Nhưng nó gần với điều một người làm vườn đã làm ở Anh năm 1850, khi ông vẽ trên tờ giấy thấm một công trình mà về sau dài hơn năm trăm mét.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=IzeroyGN5DY" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-paxton-cung-thuy-tinh-ban-phac-giay-tham.jpg" alt="Phim kiểu phim câm về Cung Thủy Tinh của Paxton: một gian nhà lặp lại thành tòa nhà dài hơn 500 mét" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Người làm vườn ngồi trong phòng họp
 
 Joseph Paxton làm quản lý vườn ở Chatsworth cho Công tước thứ sáu của Devonshire. Ở đó ông dựng nhà kính hết cái này đến cái khác. Nhà kính lớn nhất, gọi là Great Stove, xây trong khoảng 1836 đến 1841, và thời ấy là công trình kính lớn nhất thế giới. Đến năm 1849, một cây súng nước Victoria Regia (loài sen khổng lồ Nam Mỹ) về tới Chatsworth và nở hoa chỉ sau chừng một tháng. Paxton dựng riêng cho nó một nhà kính mới, và kể rằng ông lấy cảm hứng từ chính lá sen: các gân tỏa ra từ tâm, nối với nhau bằng những gân ngang nhỏ.

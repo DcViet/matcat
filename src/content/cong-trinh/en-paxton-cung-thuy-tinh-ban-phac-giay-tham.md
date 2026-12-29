@@ -24,6 +24,13 @@ Say you need to tell a mason how to lay a brick wall twenty meters long. You hav
 
 But it is close to what a gardener did in England in 1850, when he drew on a sheet of blotting paper a building that would end up more than five hundred meters long.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=IzeroyGN5DY" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-paxton-cung-thuy-tinh-ban-phac-giay-tham.jpg" alt="A silent-film-style film about Paxton's Crystal Palace: one bay repeated into a building more than 500 metres long" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A gardener in a meeting room
 
 Joseph Paxton was head gardener at Chatsworth for the 6th Duke of Devonshire. There he built greenhouse after greenhouse. The biggest, the Great Stove, went up between about 1836 and 1841 and was then the largest glass building in the world. In 1849 a Victoria Regia, the giant South American water lily, arrived at Chatsworth and flowered within about a month. Paxton built it a new glasshouse of its own, and the story goes that he took his cue from the leaf itself: ribs fanning out from the center, tied together by small cross-ribs.
