@@ -23,6 +23,13 @@ Thử hình dung một căn nhà phố có phòng khách, bàn ăn và bếp th�
 
 Mình kể nó vì có một công trình nổi tiếng cho cả hai điều ấy cùng lúc, và Mies van der Rohe đã đẩy ý tưởng bỏ vách tới mức đẹp nhất vào năm 1929.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=U3w4P6V9CV8" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-mies-barcelona-tuong-tach-roi.jpg" alt="Phim sách dựng hình về Barcelona Pavilion: tám cây cột gánh mái và những bức tường đứng tự do" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một tòa nhà không ai ở
 
 Mies và Lilly Reich thiết kế gian Đức cho Hội chợ Quốc tế Barcelona 1929, trên đồi Montjuïc. Theo Fundació Mies van der Rohe, nó được dựng để tổ chức buổi tiếp đón chính thức nhà vua, hoàng hậu Tây Ban Nha cùng các quan chức Đức. Nó khai mạc ngày 27/5/1929, rồi bị dỡ vào đầu năm 1930 khi hội chợ đóng cửa.

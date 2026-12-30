@@ -25,6 +25,13 @@ Picture a town house where the living room, dining table and kitchen run togethe
 
 I bring it up because a famous building gives you both at once, and in 1929 Mies van der Rohe pushed the idea of dropping walls to its most beautiful point.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=U3w4P6V9CV8" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-mies-barcelona-tuong-tach-roi.jpg" alt="A pop-up book film about the Barcelona Pavilion: eight columns carry the roof and the walls stand free" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A Building Nobody Lived In
 
 Mies and Lilly Reich designed the German Pavilion for the 1929 International Exposition in Barcelona, on Montjuïc hill. According to the Fundació Mies van der Rohe, it was built to host the official reception for the Spanish king and queen and German officials. It opened on May 27, 1929, and was taken down in early 1930 when the fair closed.
