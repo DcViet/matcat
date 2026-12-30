@@ -325,11 +325,11 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
     c.quadraticCurveTo((x1 + x2) / 2 + lech, (y1 + y2) / 2, x2, y2);
     net(c, w);
   };
-  // cây diễn hoạ theo mẫu: thân mảnh, cành vẽ nét, tán là một mảng phẳng, nét viền in lệch khỏi mảng
+  // cây diễn hoạ màu nước nhạt: thân cành mảnh màu xám ấm, tán là hai mảng xanh chồng lệch, không viền, không nét đen
   // vẽ trên khung 1024 x 1280, gốc cây ở giữa mép dưới
   function veCayDienHoa(c, kieu, ngau) {
     const trong = (a, b) => a + (b - a) * ngau();
-    const MUC_ = '#1c1c1c';
+    const CANH = '#b0ae9c'; // thân, cành
     c.lineCap = 'round';
     c.lineJoin = 'round';
 
@@ -358,18 +358,12 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
       c.fillStyle = nen;
       c.fill();
     };
-    const ke = (p, w) => {
-      duong(p);
-      c.strokeStyle = MUC_;
-      c.lineWidth = w;
-      c.stroke();
-    };
     // nét run nhẹ theo đường cong bậc hai
     const net = (x1, y1, mx, my, x2, y2, w) => {
       c.beginPath();
       c.moveTo(x1, y1);
       c.quadraticCurveTo(mx, my, x2, y2);
-      c.strokeStyle = MUC_;
+      c.strokeStyle = CANH;
       c.lineWidth = w;
       c.stroke();
     };
@@ -381,7 +375,7 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
       c.lineTo(x + 3, dinh);
       c.quadraticCurveTo(523, (1278 + dinh) / 2, 512 + goc / 2, 1278);
       c.closePath();
-      c.fillStyle = MUC_;
+      c.fillStyle = CANH;
       c.fill();
       return x;
     };
@@ -406,14 +400,14 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
           [[x2 + ben * l * 0.2, y2 - l * 0.34], [nx + ben * l * 0.08, ny - l * 0.46]].forEach(([px, py]) => {
             c.beginPath();
             c.arc(px, py, 9, 0, 6.283);
-            c.fillStyle = MUC_;
+            c.fillStyle = CANH;
             c.fill();
           });
         }
       }
     };
     const laRoi = (cx, cy, rx, ry, so, dai) => {
-      c.fillStyle = '#555555';
+      c.fillStyle = '#acbf93';
       for (let i = 0; i < so; i++) {
         const a = ngau() * 6.283;
         const r = Math.sqrt(ngau());
@@ -422,19 +416,17 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
         c.fill();
       }
     };
-    // một tán: nền giấy, mảng xám in lệch, bóng ở góc dưới, nét viền, gạch bóng
-    const tan = (p, cx, cy, rx, ry, xam = '#d6d6d6') => {
+    // một tán: mảng nhạt in lệch, mảng chính, bóng đậm hơn một chút ở góc dưới
+    const tan = (p, cx, cy, rx, ry, nen = '#d5e0c6') => {
       const khoi = doi(p, -ry * 0.07, ry * 0.045);
       const vien = doi(p, ry * 0.065, -ry * 0.04);
-      to(vien, '#ffffff');
-      to(khoi, xam);
+      to(vien, '#e7eedc');
+      to(khoi, nen);
       c.save();
       duong(khoi);
       c.clip();
-      to(mang(cx - rx * 0.42, cy + ry * 0.5, rx * 0.75, ry * 0.55, 9, 0.18), '#bdbdbd');
-      for (let k = -rx; k < rx * 0.15; k += 30) net(cx + k, cy + ry * 1.15, cx + k + ry * 0.16, cy + ry * 0.9, cx + k + ry * 0.32, cy + ry * trong(0.6, 0.72), 3);
+      to(mang(cx - rx * 0.42, cy + ry * 0.5, rx * 0.75, ry * 0.55, 9, 0.18), '#c5d3b2');
       c.restore();
-      ke(vien, 5);
     };
 
     const trong_ = {
@@ -467,7 +459,7 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
       than(330, 26);
       [[552, 300, 340, 105], [330, 590, 180, 66], [712, 700, 150, 56]].forEach(([x, y, rx, ry], i) => {
         if (i) net(512, y + 110, (512 + x) / 2, y + 90, x, y + ry * 0.5, 7);
-        tan(mang(x, y, rx, ry, 9, 0.16), x, y, rx, ry * 1.2, '#cccccc');
+        tan(mang(x, y, rx, ry, 9, 0.16), x, y, rx, ry * 1.2, '#cedbbd');
       });
       return;
     }
@@ -476,9 +468,9 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
     const cy = thap ? 560 : 460;
     const rx = thap ? 380 : 280;
     const ry = thap ? 300 : 380;
-    to(mang(512, cy, rx, ry, 8, 0.2), '#d2d2d2');
-    to(mang(512 - rx * 0.2, cy + ry * 0.2, rx * 0.55, ry * 0.55, 7, 0.28), '#c0c0c0');
-    to(mang(512 + rx * 0.22, cy - ry * 0.25, rx * 0.42, ry * 0.4, 7, 0.28), '#e4e4e4');
+    to(mang(512, cy, rx, ry, 8, 0.2), '#d9e3cb');
+    to(mang(512 - rx * 0.2, cy + ry * 0.2, rx * 0.55, ry * 0.55, 7, 0.28), '#c9d7b7');
+    to(mang(512 + rx * 0.22, cy - ry * 0.25, rx * 0.42, ry * 0.4, 7, 0.28), '#e8efde');
     net(512, 1278, 522, (1278 + cy) / 2, 512, cy + ry * 0.2, 12);
   }
   const daVe = {};
@@ -601,7 +593,7 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
   for (let x = -270; x < 140; x += trong(9, 14)) cayXa.push([x, trong(27, 33), trong(0.95, 1.3)]);
   for (let x = -270; x < 140; x += trong(10, 16)) cayXa.push([x, trong(37, 47), trong(1.1, 1.5)]);
   // mỗi dáng cây là một tấm vẽ, gieo nhiều bản
-  const trongCay = (kieu, ds, rong, cao) => gieo(tamDung, vatVe(vanCay(kieu), { dua: 0.006, thoang: 1 }), ds.length, (i, o) => {
+  const trongCay = (kieu, ds, rong, cao) => gieo(tamDung, vatVe(vanCay(kieu), { dua: 0.006, thoang: 1, dam: 1, mau: true }), ds.length, (i, o) => {
     const [x, v, sx] = ds[i];
     o.position.set(x, yDat(v) - 0.05, -v);
     o.scale.set(rong * sx * (ngau() < 0.5 ? -1 : 1), cao * sx * trong(0.9, 1.12), 1);
