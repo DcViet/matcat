@@ -23,6 +23,13 @@ Giả sử bạn đang ngồi với kiến trúc sư, trên bàn là bản phố
 
 Đó là Farnsworth House, do Mies van der Rohe thiết kế cho bác sĩ Edith Farnsworth, dựng bên sông Fox ở Plano, bang Illinois, khoảng năm 1945 đến 1951. Trong chuyên khảo về Mies (bản Akal), Jean-Louis Cohen mô tả nó như một hộp kính "lơ lửng" giữa tám cột thép. Mình chia câu chuyện thành năm câu hỏi, đúng những câu bạn nên hỏi khi ai đó đề nghị tường kính.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=kbwVSgzPeRo" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-farnsworth-house-mies-nha-kinh-nang-khoi-mat-dat.jpg" alt="Phim vẽ tay về nhà Farnsworth của Mies: ngôi nhà kính nâng khỏi mặt đất mà nước sông vẫn vào tận phòng khách" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Nhà này thật ra to nhỏ cỡ nào, và vì sao phải nâng lên?
 
 Sàn nhà dài khoảng 23,55 m, rộng khoảng 8,74 m, tức 77 ft 3 in nhân 28 ft 8 in theo số đo công bố. Tám cột thép chữ H đứng thành hai hàng, mỗi hàng bốn cột cách nhau 6,71 m, đỡ sàn cao 1,6 m so với mặt đất và tấm mái cao hơn sàn 2,9 m. Cả sàn lẫn mái vươn ra ngoài cặp cột ngoài cùng khoảng 1,68 m.

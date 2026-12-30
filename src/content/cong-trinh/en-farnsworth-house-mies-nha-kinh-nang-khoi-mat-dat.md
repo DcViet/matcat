@@ -25,6 +25,13 @@ Suppose you are sitting with your architect, and on the table is a rendering of 
 
 This is Farnsworth House, designed by Mies van der Rohe for Dr. Edith Farnsworth and built beside the Fox River in Plano, Illinois, between about 1945 and 1951. In his monograph on Mies (the Akal edition), Jean-Louis Cohen describes it as a glass box that seems to hover between eight steel columns. I have split the story into five questions, the ones you should ask whenever someone proposes glass walls.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=kbwVSgzPeRo" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-farnsworth-house-mies-nha-kinh-nang-khoi-mat-dat.jpg" alt="A hand-drawn film about the Farnsworth House by Mies: a glass house lifted off the ground that the river still came into" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## How big is it, and why is it lifted?
 
 The floor is about 23.55 m long and 8.74 m wide, which is 77 ft 3 in by 28 ft 8 in in the published figures. Eight steel H-columns stand in two rows of four, 6.71 m apart, holding up a floor 1.6 m above the ground and a roof 2.9 m above the floor. Both floor and roof reach about 1.68 m beyond the outermost pair of columns.
