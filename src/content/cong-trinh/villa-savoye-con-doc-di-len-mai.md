@@ -23,13 +23,6 @@ Giả sử bạn đi chợ về, hai tay hai túi nặng. Cửa vừa mở, trư
 
 Villa Savoye có đúng hai lối ấy, đặt gần nhau ngay trong sảnh. Ngôi nhà nằm ở Poissy, ngoại ô Paris, do Le Corbusier và người em họ Pierre Jeanneret thiết kế cho ông bà Pierre và Eugénie Savoye, xây trong những năm 1928 đến 1931.
 
-<figure style="margin:1.5rem auto;">
-<a href="https://www.youtube.com/watch?v=AAvCVx8G-18" target="_blank" rel="noopener" style="display:block;position:relative;">
-<img src="/images/phim-villa-savoye-con-doc-di-len-mai.jpg" alt="Phim mô hình trắng về Villa Savoye: cầu thang xoắn, con dốc thoải và khu vườn trên mái" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
-<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
-</a>
-</figure>
-
 ## Con đường bắt đầu từ bánh xe
 
 Khách đến nhà bằng ô tô. Xe chạy vào bên dưới ngôi nhà, vì cả tầng ở được nâng lên trên những cây cột mảnh, gọi là *pilotis*. Bức vách kính cong ở tầng trệt uốn theo đúng vòng quay của một chiếc xe. Tài xế thả khách ở cửa rồi đánh xe vào gara, còn tầng này ngoài sảnh và gara chỉ có thêm phòng cho người lái xe và người giúp việc.

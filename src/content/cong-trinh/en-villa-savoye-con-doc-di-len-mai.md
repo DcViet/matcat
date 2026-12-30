@@ -17,13 +17,6 @@ Imagine you are coming home from the market with a heavy bag in each hand. The d
 
 The Villa Savoye offers exactly those two ways, close together in the entrance hall. The house stands in Poissy, outside Paris. Le Corbusier and his cousin Pierre Jeanneret designed it for Pierre and Eugénie Savoye, and it was built between 1928 and 1931.
 
-<figure style="margin:1.5rem auto;">
-<a href="https://www.youtube.com/watch?v=AAvCVx8G-18" target="_blank" rel="noopener" style="display:block;position:relative;">
-<img src="/images/phim-villa-savoye-con-doc-di-len-mai.jpg" alt="A white-model film about the Villa Savoye: the spiral stair, the gentle ramp and the roof garden" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
-<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
-</a>
-</figure>
-
 ## The route starts with the wheels
 
 Guests arrive by car. The car drives in underneath the house, because the whole living floor is lifted on slender columns called *pilotis*. The curved glass wall at ground level follows the turning circle of an automobile. The chauffeur drops everyone at the door and takes the car to the garage. Apart from the hall and the garage, this level holds only rooms for the driver and the maid.
