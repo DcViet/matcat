@@ -488,7 +488,7 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
   }));
 
   // tấm vẽ: ghi alpha 0,5 để bước lọc nét giữ nguyên nét vẽ, không tự gạch bóng lên đó
-  const vatVe = (anh, { dua = 0, thoang = 0, quay = true, cat = 0.45, dam = 1.6 } = {}) => {
+  const vatVe = (anh, { dua = 0, thoang = 0, quay = true, cat = 0.45, dam = 1.6, mau = false } = {}) => {
     const v = new T.MeshBasicMaterial({ map: anh, alphaTest: cat, side: T.DoubleSide });
     v.onBeforeCompile = (sd) => {
       Object.assign(sd.uniforms, { uGio: gio, uDua: { value: dua }, uThoang: { value: thoang }, uXa: xaNguoi, uNhat: nhat, uMo: { value: quay ? 0.3 : 0 }, uDam: { value: dam } });
@@ -513,191 +513,69 @@ export async function dung(canvas, duongThuVien, tienDo, baiViet = []) {
       sd.fragmentShader = 'uniform float uThoang;\nuniform float uXa;\nuniform vec2 uNhat;\nuniform float uMo;\nuniform float uDam;\nvarying vec3 vXem;\n' + sd.fragmentShader
         .replace('void main() {', 'void main() {\nif (uThoang > 0.5 && -vXem.z < uXa - 0.6 && length(vXem.xy) < 2.4) discard;')
         .replace('#include <map_fragment>', 'diffuseColor *= texture2D(map, vMapUv, -0.9);')
-        .replace('#include <opaque_fragment>', '#include <opaque_fragment>\ngl_FragColor.rgb = pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(uDam));\ngl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(1.0), smoothstep(uNhat.x, uNhat.y, -vXem.z) * uMo);\ngl_FragColor.a = 0.5;');
+        .replace('#include <opaque_fragment>', '#include <opaque_fragment>\ngl_FragColor.rgb = pow(max(gl_FragColor.rgb, vec3(0.0)), vec3(uDam));\ngl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(1.0), smoothstep(uNhat.x, uNhat.y, -vXem.z) * uMo);\ngl_FragColor.a = ' + (mau ? '0.25' : '0.5') + ';');
     };
-    v.customProgramCacheKey = () => (quay ? 'matcat-ve-quay' : 'matcat-ve');
+    v.customProgramCacheKey = () => (quay ? 'matcat-ve-quay' : 'matcat-ve') + (mau ? '-mau' : '');
     return v;
   };
 
   const tamDung = new T.PlaneGeometry(1, 1); // tấm đứng cho cây vẽ nét
   tamDung.translate(0, 0.5, 0);
 
-  // bụi và cỏ diễn hoạ, cùng nét với cây: mảng phẳng, viền lệch, vài nét cỏ gọn
+  // bụi cỏ diễn hoạ: nhiều lá mảnh màu xanh xám nhạt, mọc thành dải nhấp nhô, không viền, không nét đen
   // vẽ trên khung 1024 x 640, gốc ở giữa mép dưới
-  function veBuiDienHoa(c, kieu, ngau) {
+  const XANH_CO = ['#c3d1ad', '#b2c499', '#a1b688', '#8fa676']; // nhạt vẽ trước, đậm hơn đè lên
+  function veBuiCo(c, { so, cao, rong, pha }, ngau) {
     const trong = (a, b) => a + (b - a) * ngau();
-    const MUC_ = '#1c1c1c';
-    c.lineCap = 'round';
-    c.lineJoin = 'round';
-    const duong = (p) => {
-      const n = p.length;
-      c.beginPath();
-      c.moveTo(p[0][0], p[0][1]);
-      for (let i = 0; i < n; i++) {
-        const [a, b, d, e] = [p[(i + n - 1) % n], p[i], p[(i + 1) % n], p[(i + 2) % n]];
-        c.bezierCurveTo(b[0] + (d[0] - a[0]) / 6, b[1] + (d[1] - a[1]) / 6, d[0] - (e[0] - b[0]) / 6, d[1] - (e[1] - b[1]) / 6, d[0], d[1]);
-      }
-      c.closePath();
-    };
-    const mang = (cx, cy, rx, ry, so = 10, lech = 0.12) => {
-      const g0 = trong(0, 6.28);
-      return Array.from({ length: so }, (_, i) => {
-        const a = g0 + (i / so) * Math.PI * 2;
-        const s = 1 + trong(-lech, lech);
-        return [cx + Math.cos(a) * rx * s, Math.min(636, cy + Math.sin(a) * ry * s)];
-      });
-    };
-    const to = (p, nen) => {
-      duong(p);
-      c.fillStyle = nen;
-      c.fill();
-    };
-    const net = (x1, y1, mx, my, x2, y2, w) => {
-      c.beginPath();
-      c.moveTo(x1, y1);
-      c.quadraticCurveTo(mx, my, x2, y2);
-      c.strokeStyle = MUC_;
-      c.lineWidth = w;
-      c.stroke();
-    };
-    // một tán bụi: mảng xám in lệch khỏi nét viền, gạch bóng ở góc dưới
-    const tan = (cx, cy, rx, ry, xam) => {
-      const p = mang(cx, cy, rx, ry, 9, 0.14);
-      const khoi = p.map(([x, y]) => [x - rx * 0.09, y + ry * 0.04]);
-      const vien = p.map(([x, y]) => [x + rx * 0.07, y - ry * 0.07]);
-      to(vien, '#ffffff');
-      to(khoi, xam);
-      c.save();
-      duong(khoi);
-      c.clip();
-      for (let k = -rx; k < 0; k += 34) net(cx + k, cy + ry * 1.15, cx + k + 22, cy + ry * 0.82, cx + k + 46, cy + ry * trong(0.42, 0.6), 3.5);
-      c.restore();
-      duong(vien);
-      c.strokeStyle = MUC_;
-      c.lineWidth = 5.5;
-      c.stroke();
-    };
-    // lá cỏ: nét đặc thon dần, vươn lên rồi ngả đầu
-    const la = (x, cao, nga, w) => {
-      const x2 = x + nga;
-      const y2 = 640 - cao;
-      const mx = x + nga * 0.18;
-      const my = 640 - cao * 0.95;
-      c.beginPath();
-      c.moveTo(x - w / 2, 640);
-      c.quadraticCurveTo(mx - w / 3, my, x2, y2);
-      c.quadraticCurveTo(mx + w / 3, my + 6, x + w / 2, 640);
-      c.closePath();
-      c.fillStyle = '#7c7c7c';
-      c.fill();
-    };
-
-    if (kieu === 'bui' || kieu === 'bui2' || kieu === 'loang') {
-      // tán nâng cao, thân cành mảnh lộ bên dưới, vài lá cỏ ở gốc
-      const canh_ = (x, den, y) => net(x, 640, x + (den - x) * 0.25, (640 + y) / 2, den, y, 7);
-      if (kieu === 'bui') {
-        tan(512, 270, 330, 215, '#d9d9d9');
-        [-230, -110, 0, 120, 240].forEach((d) => canh_(512 + d * 0.12, 512 + d, trong(170, 330)));
-        c.fillStyle = '#4a4a4a';
-        for (let i = 0; i < 30; i++) {
-          c.beginPath();
-          c.ellipse(512 + trong(-260, 260), trong(120, 380), 17, 7, trong(-1.2, 1.2), 0, 6.283);
-          c.fill();
-        }
-      } else if (kieu === 'bui2') {
-        [[300, 330], [700, 350], [520, 220]].forEach(([x, y]) => canh_(512 + (x - 512) * 0.1, x, y));
-        tan(310, 320, 210, 150, '#cfcfcf');
-        tan(720, 340, 200, 135, '#dedede');
-        tan(530, 200, 190, 155, '#e6e6e6');
-        [[300, 330], [700, 350], [520, 220]].forEach(([x, y]) => {
-          for (let j = -1; j <= 1; j++) net(x, y + 60, x + j * 20, y, x + j * 70, y - 80, 4);
-        });
-      } else {
-        to(mang(470, 290, 360, 200, 8, 0.2), '#dadada');
-        to(mang(650, 340, 230, 150, 7, 0.24), '#c8c8c8');
-        to(mang(350, 370, 170, 120, 7, 0.24), '#e6e6e6');
-        [-190, -60, 70, 200].forEach((d) => canh_(512 + d * 0.1, 512 + d, trong(200, 340)));
-        for (let i = 0; i < 12; i++) {
-          const x = 512 + trong(-240, 240);
-          const y = trong(180, 390);
-          net(x, y + 50, x, y, x + trong(-50, 50), y - trong(10, 60), 3.5);
-        }
-      }
-      for (let i = 0; i < 11; i++) {
-        const t = trong(-1, 1);
-        la(512 + t * 130, trong(90, 240), t * 210, trong(11, 17));
-      }
-      return;
-    }
-    if (kieu === 'co' || kieu === 'co2') {
-      // khóm cỏ xoè quạt
-      const so = kieu === 'co' ? 15 : 11;
+    XANH_CO.forEach((mau, lop) => {
+      c.fillStyle = mau;
       for (let i = 0; i < so; i++) {
-        const t = (i / (so - 1)) * 2 - 1;
-        la(512 + t * 110 + trong(-20, 20), trong(330, 590) * (1 - Math.abs(t) * 0.3), t * trong(180, 380) + trong(-60, 60), trong(11, 17));
+        const t = trong(-1, 1);
+        const x = 512 + t * rong;
+        // đường ngọn: cao ở giữa, thấp dần ra hai đầu, nhấp nhô
+        const h = cao * (1 - 0.62 * Math.abs(t) ** 1.6) * (0.78 + 0.22 * Math.sin(t * 6 + pha)) * trong(0.55, 1) * (1 - lop * 0.09);
+        const goc = 640 - trong(0, 60) * (1 - lop * 0.2); // chân lá so le
+        const x2 = x + t * 40 + trong(-45, 45);
+        const y2 = goc - h;
+        const w = trong(9, 16);
+        c.beginPath();
+        c.moveTo(x - w / 2, goc);
+        c.quadraticCurveTo(x - w * 0.4, goc - h * 0.6, x2, y2);
+        c.quadraticCurveTo(x + w * 0.55, goc - h * 0.55, x + w / 2, goc);
+        c.closePath();
+        c.fill();
       }
-      if (kieu === 'co2') {
-        // vài bông lau phất theo gió
-        for (let i = 0; i < 3; i++) {
-          const x = 512 + (i - 1) * 90 + trong(-30, 30);
-          const x2 = x + trong(10, 120);
-          const y2 = trong(50, 150);
-          net(x, 640, x + 6, 330, x2, y2, 7);
-          c.fillStyle = MUC_;
-          for (let j = 0; j < 9; j++) {
-            c.beginPath();
-            c.ellipse(x2 + j * 9, y2 + j * 4 + (j % 2) * 16 - 8, 24 - j * 1.4, 6, 0.55, 0, 6.283);
-            c.fill();
-          }
-        }
-      }
-      return;
-    }
-    // hoa: cuống mảnh, đầu hoa là chấm tròn và vòng tròn
-    for (let i = 0; i < 9; i++) {
-      const t = (i / 8) * 2 - 1;
-      const x2 = 512 + t * 300 + trong(-40, 40);
-      const y2 = trong(120, 380);
-      net(512 + t * 60, 640, 512 + t * 90, (640 + y2) / 2, x2, y2, 6);
-      c.beginPath();
-      c.arc(x2, y2, trong(26, 38), 0, 6.283);
-      c.fillStyle = i % 2 ? '#ffffff' : '#8c8c8c';
-      c.fill();
-      c.strokeStyle = MUC_;
-      c.lineWidth = 6;
-      c.stroke();
-    }
-    for (let i = 0; i < 9; i++) {
-      const t = trong(-1, 1);
-      la(512 + t * 120, trong(150, 300), t * 190, 18);
-    }
+    });
   }
-  // mỗi dáng một tấm vẽ; trồng thành cụm, chừa giấy trống giữa các cụm
-  const khom = { bui: [], bui2: [], loang: [], co: [], co2: [], hoa: [] };
+  // mỗi dáng một tấm vẽ; trồng nối nhau thành dải, chừa giấy trống giữa các dải
+  const DANG_CO = {
+    cao: { so: 26, cao: 600, rong: 380, pha: 0.6 },
+    vua: { so: 34, cao: 470, rong: 440, pha: 2.4 },
+    thap: { so: 40, cao: 340, rong: 470, pha: 4.1 },
+  };
+  const khom = { cao: [], vua: [], thap: [] };
   const trongKhom = (kieu, u, v, rong, cao) => khom[kieu].push([u, v, rong, cao]);
   const satMayQuay = (u, v) => Math.hypot(u - 64, v + 24) < 10 || Math.hypot(u - 88, v + 22) < 10; // chỗ đứng chụp bìa
   for (let i = 0; i < (nho ? 170 : 300); i++) {
     const u = ngau() < 0.7 ? trong(-55, 135) : trong(-285, -55);
     const v = trong(-22.5, -5.5);
     if (satMayQuay(u, v)) continue;
-    if (ngau() < 0.55) trongKhom(chonMau(['bui', 'bui2', 'loang']), u, v, trong(1.6, 3), trong(1.3, 2.2));
-    for (let k = 2 + Math.floor(ngau() * 3); k > 0; k--) trongKhom(ngau() < 0.35 ? 'co2' : 'co', u + trong(-1.8, 1.8), v + trong(-1, 1), trong(0.9, 1.5), trong(0.8, 1.45));
-    if (ngau() < 0.22) trongKhom('hoa', u + trong(-1.5, 1.5), v + trong(-0.8, 0.8), trong(0.7, 1), trong(0.6, 0.85));
+    if (ngau() < 0.45) trongKhom('cao', u, v, trong(2, 3.2), trong(1.1, 1.7));
+    for (let k = 2 + Math.floor(ngau() * 2); k > 0; k--) trongKhom(ngau() < 0.5 ? 'vua' : 'thap', u + trong(-2.6, 2.6), v + trong(-0.9, 0.9), trong(1.6, 2.8), trong(0.7, 1.15));
   }
-  // cỏ thấp ở lề đê và trong công viên, ít hoa dọc hai mép đỉnh đê
+  // cỏ thấp ở lề đê và trong công viên
   for (let i = 0; i < (nho ? 110 : 200); i++) {
     const k = ngau();
     const v = k < 0.14 ? trong(-4.6, -3.1) : k < 0.24 ? trong(5.0, 6.3) : trong(12.2, 34);
-    trongKhom('co', k < 0.24 ? trong(-30, 110) : trong(-90, 140), v, trong(0.5, 0.85), trong(0.35, 0.6));
+    trongKhom('thap', k < 0.24 ? trong(-30, 110) : trong(-90, 140), v, trong(0.9, 1.5), trong(0.4, 0.7));
   }
-  for (let i = 0; i < (nho ? 50 : 90); i++) trongKhom('hoa', trong(-30, 110), ngau() < 0.5 ? trong(-1.4, -0.8) : trong(5.15, 5.85), trong(0.35, 0.55), trong(0.3, 0.5));
   const [rongTam, caoTam] = nho ? [384, 240] : [512, 320];
   Object.entries(khom).forEach(([kieu, ds]) => {
     const anh = anhVe(rongTam, caoTam, (c) => {
       c.scale(rongTam / 1024, caoTam / 640);
-      veBuiDienHoa(c, kieu, ngau);
+      veBuiCo(c, DANG_CO[kieu], ngau);
     });
-    gieo(tamDung, vatVe(anh, { dua: 0.02, thoang: 1, cat: 0.3, dam: 1.1 }), ds.length, (i, o) => {
+    gieo(tamDung, vatVe(anh, { dua: 0.02, thoang: 1, cat: 0.3, dam: 1, mau: true }), ds.length, (i, o) => {
       const [u, v, rong, cao] = ds[i];
       o.position.set(u, (v > -1.5 && v < 6 ? -0.3 : yDat(v)) - 0.03, -v);
       o.scale.set(rong * (ngau() < 0.5 ? -1 : 1), cao, 1);
