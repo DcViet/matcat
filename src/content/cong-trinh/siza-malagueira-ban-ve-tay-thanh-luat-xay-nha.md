@@ -47,7 +47,7 @@ Tờ giấy trình bày hai loại nhà trên lô khoảng 8 × 12 m, tức 96 m
 
 Một tờ khác trong slide *Case 1954-2004* (do người làm slide ở Ý tổng hợp năm 2012) cho thấy các nhà "phát triển dần", đánh số từ T1 đến T5. Mặt bằng tô đỏ trên giấy kem, kèm chú giải: phòng khách, bếp, vệ sinh, phòng ngủ, phòng phụ, kho, và một bảng diện tích theo từng loại. Ý của nó khá rõ: nhà có thể lớn lên theo từng bước mà không làm hỏng trật tự chung. Mái xếp bậc thang và tường trắng liên tục là những thứ được giữ cố định để các hộ có chỗ tựa mà thay đổi.
 
-Cũng slide ấy tổng hợp chín điểm lặp lại trong nhà ở của Siza, như quan hệ nhà với vườn, nhà với đường, "bộ lọc" giữa ngoài và trong, ngưỡng cửa. Đây là cách đọc của người làm slide, không phải lý thuyết do Siza nói ra, và chính ông từng nói mình không có lý thuyết nền.
+Cũng slide ấy tổng hợp chín điểm lặp lại trong nhà ở của Siza, như quan hệ nhà với vườn, nhà với đường, "bộ lọc" giữa ngoài và trong, ngưỡng cửa. Chín điểm này do người làm slide tự đọc ra và tổng hợp lại, còn bản thân Siza thì từng nói mình không có lý thuyết nền.
 
 ## Luật vẽ trên giấy giữ được đến đâu
 

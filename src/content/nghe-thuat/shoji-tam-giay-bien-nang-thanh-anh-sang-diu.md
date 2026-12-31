@@ -59,7 +59,7 @@ Kiến trúc sư Kengo Kuma đem tờ giấy đi xa hơn nữa. Ở trung tâm c
 
 Đến đây thì mình phải nói thật. Giấy và gỗ không ưa cái ẩm kéo dài: gỗ dễ cong vênh làm cánh cửa trượt nặng nề, giấy có thể chùng, ố rồi mốc, gặp mưa hắt là hỏng. Nhà tắm, khu bếp nhiều hơi nước hay ô cửa không có mái che đều chẳng phải chỗ dành cho nó.
 
-Tờ giấy cũng không phải tấm chống nóng. Nó làm dịu cái chói, còn nắng đã xuyên qua kính thì hơi nóng vẫn ở trong nhà. Muốn mát, hãy chặn nắng từ bên ngoài trước bằng mái đua, giàn cây hay tấm mành tre, như mình đã bàn ở bài [Chống nóng bằng vỏ nhà](/bai-viet/chong-nong-bang-vo-nha/). Sau đó mới đặt lớp giấy ở bên trong, nơi khô ráo, chừa một khoảng thoáng với kính. Ngày nay cũng có loại giấy được ép thêm lớp nhựa mỏng cho bền, đáng để bạn hỏi thợ.
+Còn về chuyện chống nóng, tờ giấy giúp được rất ít. Nó làm dịu cái chói, còn nắng đã xuyên qua kính thì hơi nóng vẫn ở trong nhà. Muốn mát, hãy chặn nắng từ bên ngoài trước bằng mái đua, giàn cây hay tấm mành tre, như mình đã bàn ở bài [Chống nóng bằng vỏ nhà](/bai-viet/chong-nong-bang-vo-nha/). Sau đó mới đặt lớp giấy ở bên trong, nơi khô ráo, chừa một khoảng thoáng với kính. Ngày nay cũng có loại giấy được ép thêm lớp nhựa mỏng cho bền, đáng để bạn hỏi thợ.
 
 ## Thử với một tờ giấy bên cửa sổ
 

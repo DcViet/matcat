@@ -25,7 +25,7 @@ Mình đặt hai căn nhà cạnh nhau, đi qua từng điểm một. Càng nhì
 
 ## Cái nào có trước
 
-Năm 1947, Johnson đứng ra tổ chức triển lãm về Mies tại Bảo tàng Nghệ thuật Hiện đại ở New York, và mô hình Farnsworth nằm trong số đó. Ông nghĩ về nhà của mình từ khoảng 1945. Theo lời kể trên trang của The Glass House, Johnson mất ba bốn năm lăn lộn với phương án, mà phần khó nhất là mảnh đất chứ không phải cái nhà. Ông tự nhận nhà mình là bản "nhận nuôi" từ bậc thầy, trộn thêm Malevich, đền Parthenon và vườn Anh thế kỷ XVIII.
+Năm 1947, Johnson đứng ra tổ chức triển lãm về Mies tại Bảo tàng Nghệ thuật Hiện đại ở New York, và mô hình Farnsworth nằm trong số đó. Ông nghĩ về nhà của mình từ khoảng 1945. Theo lời kể trên trang của The Glass House, Johnson mất ba bốn năm lăn lộn với phương án, và mảnh đất làm ông vất vả còn hơn cả cái nhà. Ông tự nhận nhà mình là bản "nhận nuôi" từ bậc thầy, trộn thêm Malevich, đền Parthenon và vườn Anh thế kỷ XVIII.
 
 Nicolai Ouroussoff, trên New York Times năm 2007, còn kể rằng Mies đứng xem Glass House xong thì bực mình bỏ về.
 

@@ -60,7 +60,7 @@ Philippe Boudon, an architect, interviewed Pessac's residents and published the 
 | Walled in covered courts, garages and terraces | They needed more room to live in | These were covered, open spaces, missing only a wall |
 | Divided rooms, repainted, added small annexes | Every family's needs differ | The frame carries the load, so inner partitions can move |
 
-Notice that nothing on this list touches the columns and beams; it is all roofs, windows, partitions and open spaces. The way the houses were built had already drawn that boundary. Steadman observes that many changes reflect flexibility built into the plans from the start. Boudon argued they were a positive, not a negative, consequence of the original idea, because the houses left room for occupants to meet their own needs. He also saw owners pulling their houses toward the traditional Bordeaux type, and called that tendency "vernacularization."
+Notice that nothing on this list touches the columns and beams; it is all roofs, windows, partitions and open spaces. The way the houses were built had already drawn that boundary. Steadman observes that many changes reflect flexibility built into the plans from the start. Boudon argued they were a positive consequence of the original idea, because the houses left room for occupants to meet their own needs. He also saw owners pulling their houses toward the traditional Bordeaux type, and called that tendency "vernacularization."
 
 Asked about all this, Le Corbusier is quoted as replying: "Life is always right; it is the architect who is wrong" (through Boudon, as repeated by Steadman and Wikipedia).
 

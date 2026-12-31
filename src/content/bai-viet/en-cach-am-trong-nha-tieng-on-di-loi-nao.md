@@ -49,7 +49,7 @@ Few homes can spare a few meters, so the separation is done on a smaller scale. 
 
 Hardly. Foam or acoustic panels on a wall mostly soak up echo inside your own room, so it rings less and speech is easier to follow. The sound from the other side still comes through the wall as before.
 
-Acoustic ceilings are chosen by their NRC, which measures absorption, while blocking sound between two rooms is measured by STC. These are two different jobs. Absorbent material helps insulation most when it sits inside the cavity of a layered wall with solid boards on both faces.
+Acoustic ceilings are chosen by their NRC, which measures absorption, while blocking sound between two rooms is measured by STC. Absorbent material helps insulation most when it sits inside the cavity of a layered wall with solid boards on both faces.
 
 ## Will a plasterboard ceiling stop footsteps from upstairs?
 

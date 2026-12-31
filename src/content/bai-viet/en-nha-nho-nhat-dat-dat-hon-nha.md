@@ -51,13 +51,13 @@ Seen this way, Fujimoto's 35 cm step is not a trick that fell from the sky. He t
 
 ## What a Vietnamese Town House Can Take From This
 
-I think three questions are worth bringing home, not three shapes.
+I think what is worth bringing home from these three houses is a set of three questions.
 
 - **Do you need floor area, or volume?** All three houses give up floor area to gain height, a yard, or space that runs through several floors. In [A Narrow Terrace House That Is Still Bright: Jalan Elok Turns the Plan Inside Out](/en/bai-viet/lat-nguoc-nha-lien-ke-jalan-elok/), one owner does exactly that.
 - **What else can the stair do?** In Tower Machiya it is a corridor, a garden, a place to sit. In our narrow town houses, the stair usually only goes up.
 - **Which side do you close, and which do you open?** Ando closed the street side and opened to the sky. The Vietnamese tube house also has just one street face, so the question is identical.
 
-For the tube house, the real lesson is experimenting with a plan. Kazuhiro Kojima proposed stacking cubes on one module, each cube equal to one tube-house unit, into a "porous structure" with vertical courtyards for air and light. One of his test houses was built at the Hanoi University of Civil Engineering, finished in September 2003, with a reinforced concrete frame and plastered brick painted white, like an ordinary Vietnamese house (Bay and Ong, 2006, pp. 228-240). He tested on a real house, at close to an average price, something anyone could build, rather than putting up a strange object.
+For the tube house, the real lesson is experimenting with a plan. Kazuhiro Kojima proposed stacking cubes on one module, each cube equal to one tube-house unit, into a "porous structure" with vertical courtyards for air and light. One of his test houses was built at the Hanoi University of Civil Engineering, finished in September 2003, with a reinforced concrete frame and plastered brick painted white, like an ordinary Vietnamese house (Bay and Ong, 2006, pp. 228-240). He tested the idea on a real house, at close to an average price, something anyone could build.
 
 A few cautions are in order. The book presents these experiments as good ideas and does not discuss maintenance, small children, older people, or a humid climate. The Final Wooden House is a lodge for short stays, so it has never been tested by a family living there all year. And the 25-year life of Japanese houses hardly translates to us: Vietnamese homes are usually long-term assets that several generations share. To me that means experiments here should be slower and quieter, for example trying one corner of the stair before trying the whole house.
 

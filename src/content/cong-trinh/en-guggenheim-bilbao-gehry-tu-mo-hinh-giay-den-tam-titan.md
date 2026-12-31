@@ -15,7 +15,7 @@ tags: ["Frank Gehry", "Guggenheim Bilbao", "CATIA", "titanium", "museum", "digit
 
 Crumple a sheet of paper, then let it spring half open on its own. You get a shape with folds, curved faces, bulges and dips, nothing like what a geometry book shows. Now ask yourself: how would you build that in steel, stone and glass, on a riverbank, on a fixed budget, with a few thousand workers?
 
-That was the question Frank Gehry and his team had to answer in Bilbao. I will tell it in the order it happened, because each stage had one concrete job to do.
+Frank Gehry and his team had to answer that very question in Bilbao. I will tell it in the order it happened, because each stage had one concrete job to do.
 
 ## 1991: a neglected riverbank and an offer
 
@@ -23,7 +23,7 @@ In 1991 the Basque government asked the Solomon R. Guggenheim Foundation to buil
 
 Gehry did not avoid those tight spots. He let the smaller volumes squeeze between river and road, slip under the bridge, and then rise into the great roof above the central hall. Forster notes that he continued the unbroken curving forms of Aalto and Scharoun, and placed the volumes beside each other like a choreographer arranging dancers.
 
-And the first drawing? In *Architects' Drawings* (2005), Kendra Schank Smith describes the sketch of October 1991: three elevations in ink, nearly one unbroken line without lifting the pen, much like a painter's gesture drawing. Its aim was to catch the energy inside the mass, not the outline.
+And the first drawing? In *Architects' Drawings* (2005), Kendra Schank Smith describes the sketch of October 1991: three elevations in ink, nearly one unbroken line without lifting the pen, much like a painter's gesture drawing. Its aim was to catch the energy living inside the mass.
 
 ## From sketch to model
 
@@ -57,7 +57,7 @@ Look back at the drawing above: the largest gallery is 130 m long and 30 m wide,
 
 On 18 October 1997 King Juan Carlos I opened the museum. It has about 24,000 m² of floor, of which 11,000 m² is exhibition space in nineteen galleries, ten orthogonal and nine of irregular shape. The Basque government agreed to cover a construction budget of about 100 million US dollars.
 
-Forster called the building joyously superfluous: both a heavy mass in the city and a creature stretching beside the river, a luminous cave inside and a metal mountain outside. What stays with me most is this: the lesson of Bilbao is not in the shape but in the chain of links. Hand to model, model to coordinates, coordinates to a numbered titanium sheet. Break one link and the building is just a crumpled sheet of paper again.
+Forster called the building joyously superfluous: both a heavy mass in the city and a creature stretching beside the river, a luminous cave inside and a metal mountain outside. What stays with me most is the chain of links behind that shape. Hand to model, model to coordinates, coordinates to a numbered titanium sheet. Break one link and the building is just a crumpled sheet of paper again.
 
 For another Guggenheim across the Atlantic, you can read [The Guggenheim in New York: Wright Sent Visitors to the Top First, Then Let Them Walk Down](/en/cong-trinh/guggenheim-new-york-wright-doc-xoay-di-tu-tren-xuong/), or for a very different way of finding form through models, [Gaudi and the Hanging Chain: Turning a Model Upside Down to Find an Arch](/en/cong-trinh/gaudi-mo-hinh-day-xich/).
 

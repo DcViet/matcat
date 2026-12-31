@@ -41,7 +41,7 @@ Qua khoảng sân sáng, bạn lại chui vào bóng râm dưới mái hiên r�
 
 ## Mặt tiền như một tấm phông nhiều lớp
 
-Rasmussen ví mặt tiền của Cortona với phông cảnh trên sân khấu: nhiều lớp, đặt xiên, lớp trước lớp sau, nên người đứng trong sân chẳng bao giờ gom được toàn bộ vào một cái nhìn. Phần phía trên là một tổ hợp những góc chéo và đường cong, đầu hồi cũng bị ngắt quãng chứ không chạy liền một mạch.
+Rasmussen ví mặt tiền của Cortona với phông cảnh trên sân khấu: nhiều lớp, đặt xiên, lớp trước lớp sau, nên người đứng trong sân chẳng bao giờ gom được toàn bộ vào một cái nhìn. Phần phía trên là một tổ hợp những góc chéo và đường cong, đến cả đầu hồi cũng bị ngắt ra thành từng quãng.
 
 Bạn nhìn ảnh đầu bài sẽ hình dung được phần nào. Mái hiên tròn nhô ra gần người xem nhất. Thân nhà thờ lùi phía sau nó. Hai cánh tường hai bên lại uốn cong, lùi thêm nữa, như cánh gà của một nhà hát. Đứng lệch sang trái, bạn thấy một góc khác. Bước sang phải, góc ấy khuất đi và góc mới hiện ra. Muốn hiểu mặt tiền này, người ta phải đi, và khi đã chịu đi thì họ đã ở trong vở diễn rồi!
 

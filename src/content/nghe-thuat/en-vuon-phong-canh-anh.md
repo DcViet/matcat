@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 You stand at the gate of a garden and raise both hands to make a rectangular frame. Inside it: a lawn, a big tree on the left, and a hillside far off. You walk a few dozen steps, round a bend, and raise the frame again. Now it holds a lake and a small temple. Each time you raise it, you get a different picture, and none repeats another.
 
-The style that my sources call the English landscape garden aims at exactly that feeling. Its makers did not build one painting for you to admire from a distance. They built a whole series of paintings, and let the path lead you through them.
+The style that my sources call the English landscape garden aims at exactly that feeling. Its makers built a whole series of paintings, and let the path lead you through them.
 
 ## The Opposite of the Axis Garden
 
@@ -50,9 +50,9 @@ Han writes that the followers of Capability Brown added water with many small ba
 
 In another chapter Han lists a few tricks for making water and space look deeper than they are (pp. 88–98). Plant trees taller on the near bank than on the far one and the water seems deeper. Hide part of a channel with a hill or a building and the lake looks wider. Islands and strips of planting that screen the shore make the water seem longer. Cool colors fade more with distance than warm ones, so ending a view in a cool color makes it look deeper. Han states these for landscape design in general, not for English gardens in particular. Put next to Kent's three layers, they fit well: both are ways to make a limited piece of land feel deep.
 
-## Walking, Not Standing
+## A Garden to Walk Through
 
-Han (pp. 86–102) makes one more point that suits this kind of garden: people see a landscape from many angles and at different speeds. Move fast and detail blurs, so landscape design has to be planned around the route people take, on foot or by vehicle. The English garden does just that: the pictures lie along the path, not at one standing spot.
+Han (pp. 86–102) makes one more point that suits this kind of garden: people see a landscape from many angles and at different speeds. Move fast and detail blurs, so landscape design has to be planned around the route people take, on foot or by vehicle. The English garden does just that: the pictures are strung out along the path.
 
 Another way of drawing comes from here too. Han's book prints Repton's "before and after" views of a landscape being remade, the same viewpoint drawn twice. I told that story in [Central Park: A Landscape Painting You Can Walk Into](/en/nghe-thuat/central-park-buc-tranh-de-di-vao/), where Olmsted and Vaux carried this way of making gardens to New York.
 

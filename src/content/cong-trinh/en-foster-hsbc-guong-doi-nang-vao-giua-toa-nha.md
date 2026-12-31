@@ -45,7 +45,7 @@ An atrium taller than ten storeys in the heart of an office building costs a gre
 
 This is the spirit of the high-tech line Foster followed from the days when he and Richard Rogers formed Team 4 (1963): push the heavy machinery of construction to the outside so the floors within stay free. For the way Rogers and Piano went further and put the pipes on the facade, see [The Pompidou Center: Pipes on the Outside, or Hidden in the Ceiling?](/en/cong-trinh/pompidou-phoi-ong-hay-giau-ong/).
 
-What I find worth remembering is the order of decisions. The structure was chosen first to leave room for light, not the other way round.
+What I find worth remembering is the order of decisions. From the very start, the structure was picked so that light would already have its place.
 
 ## Bright, but not hot
 
@@ -70,6 +70,6 @@ For ways of bringing light into a narrow house, you can read [Soo Chan and SCDA:
 
 ## Try a small mirror
 
-On a sunny morning, take a small mirror near a window, catch a patch of sun and bounce it onto the ceiling. The whole room will soften, especially the corner farthest from the window. One patch of light on a ceiling is enough to explain a 47-storey tower! Tilt your hand slowly and watch where the patch runs. That is exactly the work the mirrors in Hong Kong do all day long.
+On a sunny morning, take a small mirror near a window, catch a patch of sun and bounce it onto the ceiling. The whole room will soften, especially the corner farthest from the window. One patch of light on a ceiling is enough to explain a 47-storey tower! Tilt your hand slowly and watch where the patch runs. The mirrors in Hong Kong do this same job all day long.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

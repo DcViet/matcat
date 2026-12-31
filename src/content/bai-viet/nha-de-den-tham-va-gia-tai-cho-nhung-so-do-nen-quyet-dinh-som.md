@@ -22,7 +22,7 @@ Nghe như chuyện của người khác, nhưng câu trả lời lại dùng cho
 
 ## Nhà dễ đến thăm gồm những gì?
 
-Ching và Binggeli, trong cuốn *Interior Design Illustrated* (2012), gọi nó là *visitability*: xây nhà mới sao cho người khó đi lại có thể vào ở và đến thăm dễ dàng (tr. 364). Hai tác giả nhận xét rằng nhiều nhà một gia đình có bậc ở mọi lối vào, và đó là rào cản đầu tiên (tr. 5, 31). Ian Chown, trong *Metric Handbook* (Adler biên tập, ấn bản 2, 1999, chương 33), gom thành ba việc: lối vào bằng phẳng, cửa và hành lang đủ rộng, và ngay tầng vào có phòng khách cùng nhà vệ sinh.
+Ching và Binggeli, trong cuốn *Interior Design Illustrated* (2012), gọi nó là *visitability*: xây nhà mới sao cho người khó đi lại có thể vào ở và đến thăm dễ dàng (tr. 364). Hai tác giả nhận xét rằng nhiều nhà một gia đình có bậc ở mọi lối vào, khiến người khó đi lại bị chặn ngay từ bước đầu tiên (tr. 5, 31). Ian Chown, trong *Metric Handbook* (Adler biên tập, ấn bản 2, 1999, chương 33), gom thành ba việc: lối vào bằng phẳng, cửa và hành lang đủ rộng, và ngay tầng vào có phòng khách cùng nhà vệ sinh.
 
 Cả ba nằm trong tường, trong sàn, trong cao độ nền, nên chúng phải được chốt lúc còn vẽ mặt bằng. Mình thử vẽ lại bằng một nhà phố rộng 4 m, và gom các con số vào cùng một hình.
 

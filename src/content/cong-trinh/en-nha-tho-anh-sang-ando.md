@@ -76,7 +76,7 @@ In Ando's own words, the sketch helps him clarify and refine his first image, an
 
 Before copying any of this, a bit of caution is in order. Most of the praise for Ando in the books I read comes from critics who already admire him. Taking it to a Vietnamese house is harder still: I think his kind of open-sky courtyard must account for rain, heat, and humidity.
 
-One more thought: in a place with a lot of sun, a narrow slit in a closed wall can easily become a point of glare and heat. Kahn faced exactly this problem in Luanda, and he placed a sun-blocking wall a few steps from the window, as I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). So what we can take home may be just a few small things rather than a whole church: fewer openings, a dark ground, and light only where it deserves to enter.
+One more thought: in a place with a lot of sun, a narrow slit in a closed wall can easily become a point of glare and heat. Kahn faced exactly this problem in Luanda, and he placed a sun-blocking wall a few steps from the window, as I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). So what we can take home may be just a few small things: fewer openings, a dark ground, and light only where it deserves to enter.
 
 Try it one morning: close the curtains and leave a single gap. Then sit still for a while.
 

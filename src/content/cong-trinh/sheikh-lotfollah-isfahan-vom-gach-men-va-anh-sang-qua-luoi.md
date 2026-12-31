@@ -19,7 +19,7 @@ tags: ["Sheikh Lotfollah", "Isfahan", "Safavid", "mái vòm", "squinch", "ánh s
 (5) Chỗ chưa chắc: đường kính vòm mỗi nguồn một số (13 m, 12 m, 22 m), bài chỉ nêu chiều cao ngoài khoảng 32 m; số cửa sổ lưới ghi 16 ô vòm ở trống, có nguồn đếm khác; đường đi trong sơ đồ vẽ giản lược; chuyện lối ngầm cho phụ nữ trong cung là một cách kể.
 -->
 
-Bốn mươi lăm độ. Đó là con số mà người dựng thánh đường Sheikh Lotfollah phải giải trước tiên, trước cả chuyện gạch men hay hoa văn. Quảng trường Naqsh-e Jahan ở Isfahan chạy theo trục bắc nam, còn hướng về Mecca từ đây là phía tây nam. Theo Barbara Brend trong *Islamic Art* (1991), hai hướng ấy lệch nhau đúng 45 độ. Một công trình đặt cổng trên mặt quảng trường, nhưng căn phòng cầu nguyện bên trong lại phải quay chéo đi, nên mọi thứ còn lại trong tòa nhà đều xoay quanh bài toán nhỏ này.
+Bốn mươi lăm độ. Người dựng thánh đường Sheikh Lotfollah phải giải xong con số ấy trước, rồi mới tính được đến gạch men hay hoa văn. Quảng trường Naqsh-e Jahan ở Isfahan chạy theo trục bắc nam, còn hướng về Mecca từ đây là phía tây nam. Theo Barbara Brend trong *Islamic Art* (1991), hai hướng ấy lệch nhau đúng 45 độ. Một công trình đặt cổng trên mặt quảng trường, nhưng căn phòng cầu nguyện bên trong lại phải quay chéo đi, nên mọi thứ còn lại trong tòa nhà đều xoay quanh bài toán nhỏ này.
 
 ## Lối vào gấp khúc, vì căn phòng phải quay chéo
 

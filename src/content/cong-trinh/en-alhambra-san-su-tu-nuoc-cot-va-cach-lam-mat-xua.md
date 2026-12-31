@@ -73,7 +73,7 @@ A small court with moving water works better than you might expect. You do not n
 
 Second, plan the path of the air before you plan the windows. The light well in a narrow tube house is a cousin of that tower room: a high place for hot air to leave and a low, shaded place for cool air to enter. A deep gallery or porch between the two buffers both.
 
-And finally, treat water as part of the house, not decoration added later. Barragan, as I wrote in [Water Lets Silence Sing: From the Courts of the Alhambra to Barragan](/en/nghe-thuat/nuoc-va-im-lang-san-vuon-andalus/), carried water home from these courts. At the Alhambra it was in the plan from the start.
+And finally, treat water as a real part of the house. Barragan, as I wrote in [Water Lets Silence Sing: From the Courts of the Alhambra to Barragan](/en/nghe-thuat/nuoc-va-im-lang-san-vuon-andalus/), carried water home from these courts. At the Alhambra it was in the plan from the start.
 
 Next time you stand in your own house at the hottest hour, try tracing the cool air. Where does it start, what does it pass through, and where does it leave? If you can tell that path, the house is already cooling itself.
 

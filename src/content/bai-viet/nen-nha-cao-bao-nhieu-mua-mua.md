@@ -65,7 +65,7 @@ Nếu lô đất không cho phép nâng nền tới mức mong muốn, bạn v�
 
 Mưa tạnh, nước xuống từng ngón tay một, để lại một đường bùn mảnh trên tường. Đừng vội lau. Hãy chụp lại, dùng thước đo từ vỉa hè lên tới vệt ấy rồi ghi kèm ngày tháng. Vài mùa mưa như thế, bạn sẽ có trong tay dữ liệu mà không bản đồ nào vẽ riêng cho cửa nhà mình.
 
-Chân tường ngâm nước còn ẩm lâu sau khi sân đã ráo, và đó là lúc [nước tìm ra những chỗ hở](/bai-viet/chong-tham-nhung-cho-nuoc-tim-ra-truoc/). Ching tách chống ẩm, dùng khi nước không ép vào tường, với chống thấm, dùng khi tường nằm gần hay dưới mực nước ngầm. Vùng trũng nên để kỹ sư xem cùng [đất nền và móng](/bai-viet/mong-nha-hoi-dat-truoc-khi-chon-mong/).
+Chân tường ngâm nước còn ẩm lâu sau khi sân đã ráo, đủ thời gian để [nước tìm ra những chỗ hở](/bai-viet/chong-tham-nhung-cho-nuoc-tim-ra-truoc/). Ching tách chống ẩm, dùng khi nước không ép vào tường, với chống thấm, dùng khi tường nằm gần hay dưới mực nước ngầm. Vùng trũng nên để kỹ sư xem cùng [đất nền và móng](/bai-viet/mong-nha-hoi-dat-truoc-khi-chon-mong/).
 
 ## Trước khi ký bản vẽ
 

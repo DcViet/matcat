@@ -29,7 +29,7 @@ Theo cuốn *SCDA Architects* của Robert Powell (kèm lời tựa của Aaron 
 
 Sách coi đây là bước đầu Chan chuyển từ nền học vấn Mỹ sang nghề kiến trúc ở châu Á. Ngôi nhà nằm giữa hai bên: lối nhiệt đới dân dã và các ngôi nhà đầu thế kỷ 20 của Frank Lloyd Wright. Theo sách, cảm hứng đến từ quan hệ giữa các phòng với những sân nhỏ thân mật. Trong mô tả của Powell, nhà có trụ gạch, mái ngói đất sét, mái hiên nhô rộng, cột gỗ tròn khỏe và một *pendopo* mở cạnh lối vào chính. Các tiết diện thép để lộ ra, đi cùng gỗ, làm cả ngôi nhà nhẹ nhàng hơn.
 
-Giữa đoạn tả, Powell dừng lại hỏi: Chan gọi ngôi nhà là "dân dã", nhưng dân dã của ai? Theo ông, nếu đây là lối dân dã địa phương thì nó gần với Java hơn. Mình thích câu hỏi ấy, vì nó nhắc rằng "nhà truyền thống" luôn thuộc về một nơi cụ thể, không phải một cái nhãn chung. Cảnh quan do Made Wijaya làm, hơi hướng Bali; phòng nhạc cao đôi bên trái sảnh có chút chi tiết Nhật.
+Giữa đoạn tả, Powell dừng lại hỏi: Chan gọi ngôi nhà là "dân dã", nhưng dân dã của ai? Theo ông, nếu đây là lối dân dã địa phương thì nó gần với Java hơn. Mình thích câu hỏi ấy, vì nó nhắc rằng "nhà truyền thống" nào cũng thuộc về một nơi cụ thể. Cảnh quan do Made Wijaya làm, hơi hướng Bali; phòng nhạc cao đôi bên trái sảnh có chút chi tiết Nhật.
 
 Cũng nên nhớ: cuốn sách do kiến trúc sư cùng tham gia làm, nên giọng thiên về khen, và không có con số nào về hiệu quả che nắng, thông gió hay ánh sáng của ngôi nhà này.
 
@@ -61,6 +61,6 @@ Nhà phố, nhà ống hay căn hộ của bạn chẳng có sân sỏi, ao cá 
 
 Bạn có thể đọc thêm bài [Bản yêu cầu gửi kiến trúc sư: viết gì trước khi vẽ](/bai-viet/ban-yeu-cau-gui-kien-truc-su/) để biết một bản yêu cầu nên có những mục nào. Về cách một lối đi dài có nhịp tối sáng, bạn có thể xem [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/), còn về một ngôi nhà nhiệt đới sinh ra để đi xuyên qua thì có [Geoffrey Bawa: ngôi nhà nhiệt đới là nơi để đi qua và ở lại](/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/).
 
-Tối nay bạn thử lấy bản vẽ mặt bằng nhà mình, hoặc phác nhanh một tờ, rồi dùng hai màu bút. Màu đỏ cho đường đi của khách, màu xanh cho đường đi hằng ngày của người trong nhà. Nếu hai đường chồng lên nhau gần hết, hoặc cắt nhau ở chỗ bạn không muốn, đó chính là câu hỏi để mang đi hỏi người thiết kế...
+Tối nay bạn thử lấy bản vẽ mặt bằng nhà mình, hoặc phác nhanh một tờ, rồi dùng hai màu bút. Màu đỏ cho đường đi của khách, màu xanh cho đường đi hằng ngày của người trong nhà. Nếu hai đường chồng lên nhau gần hết, hoặc cắt nhau ở chỗ bạn không muốn, bạn đã có sẵn một câu để hỏi người thiết kế...
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

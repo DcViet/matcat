@@ -49,7 +49,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Chỗ hay là ở sắt. Hãy nhìn vào hình: trụ chống ngoài đứng khá sát vòm, nên nhiều tài liệu nhận xét rằng một mình chúng không đủ để cản hết lực đẩy ngang. Người thợ bổ sung bằng những thanh và xích sắt ngang, giấu trong thanh chia kính, xuyên qua các trụ để giữ cho trụ khỏi bị bung ra và kính khỏi bị gió ép. Thép trong nhà bê tông của chúng ta ngày nay làm một việc na ná như thế, chỉ khác là người xưa đặt thép ngay chỗ người ta nhìn mà không thấy.
 
-Về cách ánh sáng đi vào một căn phòng từ trên cao, mình từng viết ở [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), nơi bức tường dày đặc và chỉ có một lỗ tròn. Sainte-Chapelle làm ngược lại: không khoét lỗ vào tường, mà gần như bỏ tường đi.
+Về cách ánh sáng đi vào một căn phòng từ trên cao, mình từng viết ở [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), nơi bức tường dày đặc và chỉ có một lỗ tròn. Sainte-Chapelle làm ngược lại và gần như bỏ luôn bức tường.
 
 ## Mấy thế kỷ sau: suýt mất
 

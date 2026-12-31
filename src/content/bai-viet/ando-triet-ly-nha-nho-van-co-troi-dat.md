@@ -18,7 +18,7 @@ tags: ["Tadao Ando", "nhà nhỏ", "bê tông", "ánh sáng", "sân trời", "x�
 
 Ở một hiệu sách cũ tại Osaka có bán một cuốn sách về Le Corbusier, và có một chàng trai phải để dành tiền suốt mấy tuần mới mua nổi. Mang sách về, anh đồ lại các bản vẽ thời đầu của Le Corbusier nhiều lần đến mức, theo lời kể sau này, các trang giấy đen kịt.
 
-Chàng trai ấy là Tadao Ando, người nhận giải Pritzker năm 1995. Tiểu sử trên trang của giải cho biết ông không có bằng kiến trúc, cũng không theo học một kiến trúc sư lớn nào, chỉ làm việc ngắn ngày cho vài người thiết kế và quy hoạch đô thị. Chính ông nói mình chưa bao giờ là học trò giỏi, và thích tự học ngoài lớp hơn. Quyết định lớn nhất của ông không phải là mua cuốn sách kia. Quyết định ấy là không đi tìm một ngôi trường, mà tự dựng chương trình học cho mình: đọc sách, đồ lại bản vẽ, rồi đi xem nhà thật.
+Chàng trai ấy là Tadao Ando, người nhận giải Pritzker năm 1995. Tiểu sử trên trang của giải cho biết ông không có bằng kiến trúc, cũng không theo học một kiến trúc sư lớn nào, chỉ làm việc ngắn ngày cho vài người thiết kế và quy hoạch đô thị. Chính ông nói mình chưa bao giờ là học trò giỏi, và thích tự học ngoài lớp hơn. Mua cuốn sách kia mới là bước đầu. Quyết định lớn nhất của ông là tự dựng lấy một chương trình học ở ngoài trường lớp: đọc sách, đồ lại bản vẽ, rồi đi xem nhà thật.
 
 ## Chương trình của một người tự học
 
@@ -46,6 +46,6 @@ Từ chương trình tự học ấy, những ngôi nhà nhỏ của Ando lặp 
 
 Ando không sống ở Sài Gòn. Nhà Sumiyoshi buộc người ở băng qua sân cả ngày mưa, và chỉ ai thật lòng đồng ý với ý tưởng ấy mới sống nổi với nó. Phần đáng chép nhất nằm ở chỗ khác. Hội đồng giải Pritzker khen công trình của ông có hình khối và bố cục gắn với kiểu đời sống sẽ diễn ra bên trong, bất kể trào lưu nào đang thịnh hành. Ông bắt đầu từ đời sống, rồi mới đến hình dáng. Bạn cũng làm được như vậy bằng cách viết ra cách nhà mình sống trước khi gặp kiến trúc sư, như bài [Bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/) đã gợi ý. Cái hộp bê tông thì để Ando giữ.
 
-Cuối tuần này, bạn thử học theo cách của ông. Mang theo một cuốn sổ, đến xem một ngôi nhà có thật, nhà người quen hay một quán cà phê trong căn nhà cũ đều được. Vẽ sơ mặt bằng, ghi nắng vào từ đâu, gió đi lối nào, chỗ nào ngồi lâu thấy dễ chịu. Làm vài lần như thế, bạn sẽ nói chuyện với kiến trúc sư bằng những điều chính mắt mình đã thấy, chứ không chỉ bằng vài tấm ảnh tìm được trên mạng.
+Cuối tuần này, bạn thử học theo cách của ông. Mang theo một cuốn sổ, đến xem một ngôi nhà có thật, nhà người quen hay một quán cà phê trong căn nhà cũ đều được. Vẽ sơ mặt bằng, ghi nắng vào từ đâu, gió đi lối nào, chỗ nào ngồi lâu thấy dễ chịu. Làm vài lần như thế, rồi khi ngồi với kiến trúc sư, ngoài mấy tấm ảnh tìm trên mạng, bạn còn kể được những điều chính mắt mình đã thấy.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

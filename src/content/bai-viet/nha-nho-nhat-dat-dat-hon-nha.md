@@ -50,13 +50,13 @@ Nhìn như vậy, bậc 35 cm của Fujimoto không phải trò lạ từ đâu 
 
 ## Học gì cho nhà phố Việt Nam
 
-Mình thấy đáng mang về ba câu hỏi, không phải ba hình dáng.
+Theo mình, thứ đáng mang về từ ba ngôi nhà ấy là ba câu hỏi.
 
 - **Bạn cần mặt bằng, hay cần thể tích?** Cả ba ngôi nhà trên đều bỏ bớt diện tích sàn để lấy chiều cao, sân hay khoảng thông tầng. Ở bài [Nhà liền kề hẹp mà vẫn sáng: Jalan Elok lật ngược mặt bằng](/bai-viet/lat-nguoc-nha-lien-ke-jalan-elok/) có một chủ nhà làm đúng như vậy.
 - **Cầu thang có thể làm thêm việc gì?** Ở Tower Machiya nó là hành lang, là vườn, là chỗ ngồi. Ở nhà phố hẹp của ta, cầu thang thường chỉ để đi lên.
 - **Đóng kín mặt nào, mở mặt nào?** Ando đóng mặt phố và mở lên trời. Nhà ống Việt Nam cũng chỉ có một mặt phố, nên câu hỏi ấy giống hệt.
 
-Về nhà ống, bài học thật nằm ở chỗ thử nghiệm có tính toán. Kazuhiro Kojima đề xuất ghép các khối lập phương theo một mô-đun, mỗi khối tương đương một hộ nhà ống, thành "cấu trúc xốp" có sân đứng để lấy gió và sáng. Một nhà thử nghiệm của ông được xây ở Đại học Xây dựng Hà Nội, xong tháng 9 năm 2003, bằng khung bê tông cốt thép, gạch trát vữa sơn trắng như nhà thường ở Việt Nam (Bay và Ong, 2006, tr. 228 đến 240). Ông thử trên một ngôi nhà thật, giá gần mức trung bình, ai cũng làm được, chứ không dựng một khối lạ.
+Về nhà ống, bài học thật nằm ở chỗ thử nghiệm có tính toán. Kazuhiro Kojima đề xuất ghép các khối lập phương theo một mô-đun, mỗi khối tương đương một hộ nhà ống, thành "cấu trúc xốp" có sân đứng để lấy gió và sáng. Một nhà thử nghiệm của ông được xây ở Đại học Xây dựng Hà Nội, xong tháng 9 năm 2003, bằng khung bê tông cốt thép, gạch trát vữa sơn trắng như nhà thường ở Việt Nam (Bay và Ong, 2006, tr. 228 đến 240). Ông đem ý tưởng ra thử bằng một ngôi nhà thật, giá gần mức trung bình và ai cũng làm được.
 
 Cũng nên dè dặt. Sách giới thiệu các thí nghiệm này như những ý hay, chưa bàn chuyện bảo trì, trẻ nhỏ, người già hay khí hậu ẩm. Final Wooden House là nhà nghỉ cho khách ở ít ngày, nên nó chưa hề được thử bằng đời sống quanh năm của một gia đình. Và vòng đời 25 năm của nhà Nhật khó áp dụng ở ta: nhà Việt thường là tài sản dài hạn, nhiều thế hệ cùng ở. Theo mình, điều đó có nghĩa là thí nghiệm ở ta nên chậm hơn và kín đáo hơn, ví dụ thử ở một góc cầu thang trước khi thử cả ngôi nhà.
 

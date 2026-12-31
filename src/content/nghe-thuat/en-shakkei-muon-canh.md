@@ -27,7 +27,7 @@ Japanese gardeners turned that trick into a technique with a name: *shakkei*, bo
 
 In *Japanese Gardens* (Taschen, 2003), Günter Nitschke explains that *shakkei* literally means "capturing alive." It is the way of bringing far scenery into a garden design: a mountain range, a hill, a plain, a temple gate, a tower. Nitschke places it in the Edo period (1603–1868), when the older garden types had hardened into templates and people needed a new device (pp. 168–196).
 
-The two characters 借景 that the Japanese use came from China. The garden treatise *Yuanye* (1635) gives its last chapter to "borrowing scenery," and sorts it into four kinds: distant views like mountains and lakes, nearby views like the neighboring buildings, views upward like clouds and stars, and views downward like rocks and ponds. So borrowing is hardly the private business of mountains. The neighbor's treetop in the example above counts as a "nearby" view.
+The two characters 借景 that the Japanese use came from China. The garden treatise *Yuanye* (1635) gives its last chapter to "borrowing scenery," and sorts it into four kinds: distant views like mountains and lakes, nearby views like the neighboring buildings, views upward like clouds and stars, and views downward like rocks and ponds. So there is far more to borrow than mountains. The neighbor's treetop in the example above counts as a "nearby" view.
 
 ## Four Planes, Receding
 
@@ -52,7 +52,7 @@ Another case is Ninna-ji, where a five-story pagoda is drawn into a frame betwee
 
 ## The Price of Borrowing
 
-Borrowed scenery does not belong to you. That is the weak point of shakkei, and Entsu-ji shows it clearly. According to Kyoto's tourism site, the view of Mount Hiei from the garden narrows year by year as buildings go up around the temple, and a condominium is reportedly about to be built directly in front of the garden.
+The weak point of shakkei is that borrowed scenery does not belong to you, and Entsu-ji shows this clearly. According to Kyoto's tourism site, the view of Mount Hiei from the garden narrows year by year as buildings go up around the temple, and a condominium is reportedly about to be built directly in front of the garden.
 
 The cover photo was taken at Entsu-ji, facing Mount Hiei: between the viewer and the mountain are a plaster wall, ordinary roofs, a few bare trees. The mountain is still there. But imagine a view where more than a row of trees stands between you and the mountain, and you can see how hard it is to keep a borrowed scene.
 

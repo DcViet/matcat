@@ -34,7 +34,7 @@ What stands out is that he belongs to no camp. Chan himself writes (p. 18) that 
 
 Betsky is clear that the word is not about floating. He explains it through three houses.
 
-At Fifth Avenue House, the courtyard is a dense pond of planting, and you walk around it through rooms whose walls, in places, begin on the second floor as if hanging on timber posts. Bedroom and study rise under a steep ceiling above the timber louvers. At East Coast House, light runs along the walls so that they read as planes. But just when you think Chan is chasing a weightless effect, a beam joining the ceiling to the back wall and a spiral stair squeezed into a narrow slot pull the feeling of structure back in. Betsky writes, roughly, that the space is neither an abstract loft nor a room with an image, but suspended. At Sennett House, he built two versions of the same house side by side, because it holds two families. Sitting in the living room on one side, you look across at an identical space.
+At Fifth Avenue House, the courtyard is a dense pond of planting, and you walk around it through rooms whose walls, in places, begin on the second floor as if hanging on timber posts. Bedroom and study rise under a steep ceiling above the timber louvers. At East Coast House, light runs along the walls so that they read as planes. But just when you think Chan is chasing a weightless effect, a beam joining the ceiling to the back wall and a spiral stair squeezed into a narrow slot pull the feeling of structure back in. Betsky writes, roughly, that the space feels suspended, somewhere outside both the abstract loft and the room with an image. At Sennett House, he built two versions of the same house side by side, because it holds two families. Sitting in the living room on one side, you look across at an identical space.
 
 So suspended means you cannot read how the parts relate: which holds which, which is the main volume, which is an addition. The house is light to the eye, yet the structure is still present, just not shown off.
 
@@ -60,7 +60,7 @@ The book was made with the architect's own participation, so it leans toward pra
 
 ## Taking It Home
 
-You do not need a copper roof or timber posts. What is worth taking is a way of looking: a house reads heavy or light largely through three places, the roof, the wall faces, and where the wall meets the ground. Whether you have a town house, a garden house, or even an apartment with a balcony and a screen, these are three things you can ask your architect. Is the roof thick or thin, and how far does it reach out? Does every wall face need the same material? Does the base of the wall meet the ground as one solid mass, or is there a recess and a shadow?
+You do not need a copper roof or timber posts. What is worth taking is a way of looking: a house reads heavy or light largely through three places, the roof, the wall faces, and where the wall meets the ground. Whether you have a town house, a garden house, or even an apartment with a balcony and a screen, you can ask your architect about all three. Is the roof thick or thin, and how far does it reach out? Does every wall face need the same material? Does the base of the wall meet the ground as one solid mass, or is there a recess and a shadow?
 
 This weekend, take a photo of your house's front, or of a house you like. Then draw three lines on it: one under the roof, one between the wall faces, one at the base of the wall. See which line makes the house feel heaviest, and imagine that line half as thick...
 

@@ -30,7 +30,7 @@ The word is new. The conversation behind it is old. That novelty is exactly why 
 
 Japanese minimalism did not begin by removing objects. According to *Japan Style* (Tuttle, 2005), from the 14th century people dropped what was unnecessary and kept a sense of space inside a small house. The method depended on concrete things. Room sizes were set by tatami mats, each 90 × 180 cm. Shoji and fusuma panels slid aside, and when a panel moved, the room changed with it. The engawa, a deep veranda, ran along the house and made a cushion between inside and outside.
 
-Kengo Kuma, reading Edo-period sukiya through Bognar (2005), describes a slender timber frame, tatami, paper walls, a raised floor and wide eaves. The word "frame" says more than the word "minimal" does. Steen Eiler Rasmussen, in *Experiencing Architecture* (1959, Vietnamese edition 2007, chapter IV), calls this two-dimensional architecture: thin walls, a light frame and a grid, rather than solid mass or empty space. A room is not sealed off. A light frame wraps the people and their things. Rasmussen also notes that his view was shaped by Western ideas of the 1950s, so his reading needs care.
+Kengo Kuma, reading Edo-period sukiya through Bognar (2005), describes a slender timber frame, tatami, paper walls, a raised floor and wide eaves. The word "frame" says more than the word "minimal" does. Steen Eiler Rasmussen, in *Experiencing Architecture* (1959, Vietnamese edition 2007, chapter IV), calls this two-dimensional architecture: thin walls, a light frame and a grid, a world apart from thinking in solid mass and empty space. A room is not sealed off. A light frame wraps the people and their things. Rasmussen also notes that his view was shaped by Western ideas of the 1950s, so his reading needs care.
 
 The original relies on timber joints that can be taken apart, earth plaster over bamboo lath, thick roofs and deep eaves. None of these are luxurious in a glossy way. They can be repaired, and they age in place. Claudia Hildner, in *Small Houses* (2011), links the Japanese house to wabi-sabi and mono no aware, a feeling for living materials that change with the seasons. The excerpt of this book runs only about 44 pages, so I offer that point as a direction, not a full argument.
 
@@ -65,6 +65,6 @@ Four questions help you decide without buying anything yet:
 
 For more on wood in the home, read [Wood in the House: Choosing the Species Is Not Enough, Look at Where Two Pieces Meet](/en/bai-viet/go-trong-nha-chon-go-va-moi-noi/). For light that is soft rather than strong, see [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
-Japandi is not a bad thing. It is a new word placed over an old meeting, and it becomes useful only when the homeowner keeps asking: where does this house hold back, and where am I only buying more beautiful things?
+Japandi is fine to use. It is a new word placed over an old meeting, and it becomes useful only when the homeowner keeps asking: where does this house hold back, and where am I only buying more beautiful things?
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

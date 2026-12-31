@@ -30,7 +30,7 @@ The church is a single rectangular hall about 16 meters wide and 30 meters long.
 
 The two side walls are 7 meters high and only 30 centimeters thick: two leaves of solid brick with waterproof mortar between them and 3 mm steel wires in the joints. At that height and that thickness, a flat wall would be easily shaken by wind and by the push of a roof.
 
-Dieste kept the foot of each wall dead straight. The higher the wall goes, the more it bends, until the top is a wave made of parabolic curves, swinging out and back six times along the length of the building. The measured roof spans show that the top moves about 1.4 meters either side of the foot. A 30 cm wall therefore occupies, up high, a depth of more than 3 meters, roughly ten times its own body. This is the pleat in your sheet of paper.
+Dieste kept the foot of each wall dead straight. The higher the wall goes, the more it bends, until the top is a wave made of parabolic curves, swinging out and back six times along the length of the building. The measured roof spans show that the top moves about 1.4 meters either side of the foot. A 30 cm wall therefore occupies, up high, a depth of more than 3 meters, roughly ten times its own body. Your pleated sheet of paper stands thanks to that very same depth.
 
 ![Two cross sections and an angled view of a side wall of the Atlántida church: the foot is straight, the top waves, the roof arches high where the walls lean out and lies nearly flat where they lean in](/images/dieste-nha-tho-atlantida-tuong-gach-luon-en.svg)
 

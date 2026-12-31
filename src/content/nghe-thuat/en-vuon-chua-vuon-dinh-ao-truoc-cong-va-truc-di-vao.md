@@ -27,7 +27,7 @@ Village halls and pagodas in Vietnam are rarely large, and they never soar the w
 
 In his historical survey (pp. 41-55), Han Tat Ngan argues that pre-industrial Vietnamese landscape grew out of two currents of thought, Buddhist and Confucian, plus geomancy. People chose land where "mountain and water meet": water flowing across the front from left to right, and a mound on either side standing for the Azure Dragon and the White Tiger. A natural body of water carried the meaning "gathered water gathers fortune," and that water decided where everything else went.
 
-That is his reading, and historians may tell it differently. I keep only the visible part: water in front, the house behind, and something on either side holding it. Those three moves are enough to shape an entrance.
+The reading is his, and historians may tell it differently. I keep only the visible part: water in front, the house behind, and something on either side holding it. Those three moves are enough to shape an entrance.
 
 ## A Square or Round Pond Before the Village Hall
 
@@ -49,7 +49,7 @@ Here is how I would lay out those layers by what a visitor feels:
 | Fourth | The Dai Thanh gate, the ceremonial court, the Dai Bai house | The platform is higher, your pace slows |
 | Fifth | The Thai Hoc courtyard | You have reached the deepest point |
 
-The Thien Quang well in the cover photo sits in the third layer, not in front of the gate. It is square, and right before it stands the Khue Van pavilion with its round window: round for heaven, square for earth. Water is placed a second time in the middle of the chain of courtyards, a second pause before you enter the shrine precinct.
+The Thien Quang well in the cover photo sits deeper inside, in the third layer. It is square, and right before it stands the Khue Van pavilion with its round window: round for heaven, square for earth. Water is placed a second time in the middle of the chain of courtyards, a second pause before you enter the shrine precinct.
 
 ![Long section of a temple approach: gate, pond, three courtyards stepping up, and the shrine at the end of the axis](/images/vuon-chua-vuon-dinh-ao-truoc-cong-va-truc-di-vao-en.svg)
 
@@ -67,7 +67,7 @@ The imperial city of Hue follows the same thinking at a much larger size: the ci
 
 Why does a low little hall make us lower our voices? I think the answer lies in the number of layers we pass through. The gate separates us from the village road. The pond slows us down and makes us look from a distance. The courtyard gives us an open stretch to cross. The steps tell us we are nearly there. By the time we stand before the shrine, we have been prepared four times, and the building only has to stand there and receive us. In [Roji: The Path to the Tea House](/en/nghe-thuat/roji-loi-di-den-nha-tra/), the Japanese build a path of several stages so that guests leave the dust of the road behind before entering the tea room.
 
-This is something you can take home. If you are building a house with a front yard, even a few meters of one, try arranging it as "water first, house after, steps rising." A small dry basin or a bowl of water with a lotus just inside the gate, so that a guest pauses for a beat and sees the house across the water. A path that goes around the basin instead of driving straight at the door. Then a step or two up to the veranda, the veranda higher than the yard, the house higher than the veranda. A narrow townhouse can do it at a small size too: a patch of water the size of a table, two steps, veranda, door.
+This is something you can take home. If you are building a house with a front yard, even a few meters of one, try arranging it as "water first, house after, steps rising." A small dry basin or a bowl of water with a lotus just inside the gate, so that a guest pauses for a beat and sees the house across the water. A path that bends around the basin before it reaches the door. Then a step or two up to the veranda, the veranda higher than the yard, the house higher than the veranda. A narrow townhouse can do it at a small size too: a patch of water the size of a table, two steps, veranda, door.
 
 ## Next Time You Visit a Village Hall
 

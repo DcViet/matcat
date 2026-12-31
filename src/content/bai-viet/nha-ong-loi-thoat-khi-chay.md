@@ -30,7 +30,7 @@ Sách cũng nói phần lớn đám cháy giữ được trong căn phòng nơi 
 
 Francis Ching, trong *A Visual Dictionary of Architecture* (ấn bản thứ hai, 2012, tr. 90 đến 93), chia đường thoát nạn thành ba đoạn: đoạn đi tới lối thoát, bản thân lối thoát, và chỗ xả ra nơi an toàn; luật xây dựng Mỹ giới hạn khoảng cách đi tới lối thoát và độ dài hành lang cụt. Matthew Frederick, trong *101 Things I Learned in Architecture School* (2007, mục 79), dặn sinh viên đặt hai cầu thang thoát hiểm ở hai phía đối diện công trình ngay từ những nét vẽ đầu tiên.
 
-Đó là luật Anh và luật Mỹ, viết cho căn hộ và nhà công cộng, mình không bê nguyên về làm luật cho nhà phố Việt Nam được. Nhưng cách nghĩ thì mượn được: lối ra là chuyện nằm ở bản phác đầu tiên, chứ không phải chuyện gắn thêm về sau.
+Đó là luật Anh và luật Mỹ, viết cho căn hộ và nhà công cộng, mình không bê nguyên về làm luật cho nhà phố Việt Nam được. Nhưng cách nghĩ thì mượn được: bạn nên tính lối ra ngay từ bản phác đầu tiên.
 
 ## Dịch sang tiếng nhà ống
 
@@ -65,7 +65,7 @@ Cửa cuốn chạy điện, mà cháy thì thường cúp điện. Cửa cuốn
 
 ## Quy chuẩn Việt Nam nói gì
 
-Theo văn bản hợp nhất số 92/2026/VBHN-TT-BXD ngày 28 tháng 9 năm 2026 của Bộ Xây dựng (QCVN 06:2022/BXD và Sửa đổi 1:2023), mục 1.1.2 quy định quy chuẩn này áp dụng cho nhà ở riêng lẻ cao từ bảy tầng trở lên (hoặc chiều cao phòng cháy từ 25 m), có khối tích từ 5.000 m³, hoặc có nhiều hơn một tầng hầm. Nhà nhỏ hơn thì "có thể áp dụng" các yêu cầu trong tiêu chuẩn về nhà ở riêng lẻ. Vậy nên với ngôi nhà ba bốn tầng, phần lớn chuyện lối ra nằm trong tay bạn và kiến trúc sư; những nguyên tắc trên là để hỏi, không phải để tra luật.
+Theo văn bản hợp nhất số 92/2026/VBHN-TT-BXD ngày 28 tháng 9 năm 2026 của Bộ Xây dựng (QCVN 06:2022/BXD và Sửa đổi 1:2023), mục 1.1.2 quy định quy chuẩn này áp dụng cho nhà ở riêng lẻ cao từ bảy tầng trở lên (hoặc chiều cao phòng cháy từ 25 m), có khối tích từ 5.000 m³, hoặc có nhiều hơn một tầng hầm. Nhà nhỏ hơn thì "có thể áp dụng" các yêu cầu trong tiêu chuẩn về nhà ở riêng lẻ. Vậy nên với ngôi nhà ba bốn tầng, phần lớn chuyện lối ra nằm trong tay bạn và kiến trúc sư; những nguyên tắc trên giúp bạn biết đường mà hỏi.
 
 ## Sáu câu hỏi mang đến buổi gặp kiến trúc sư
 

@@ -52,11 +52,11 @@ Moriconi đi tiếp sang mặt cắt. Hành lang sâu 6 mét, phần trên cao 4
 
 Bốn tỷ lệ này, theo Moriconi, chính là bốn tỷ lệ Alberti ghi trong quyển IX chuyên luận của ông, và Rudolf Wittkower đã bàn kỹ trong *Architectural Principles in the Age of Humanism*. Bạn đừng hiểu là Siza ngồi tra sách Alberti rồi mới vẽ. Chính ông nói trong cuộc phỏng vấn rằng những đường điều chỉnh ông chỉ dùng về sau, khi đã cân nhắc xong, để kiểm tra lại; công cụ chắc chắn nhất của ông là so sánh.
 
-## Hình vuông là ngoại lệ, không phải viên gạch
+## Hình vuông, một ngoại lệ tuyệt đẹp
 
 Đọc tới đây bạn có thể nghĩ: vậy thì cứ lấy một ô vuông rồi nhân lên mãi là xong. Moriconi lại nói ngược. Nhân vô hạn một tấm gạch A × A là cách giấu đi mọi khác biệt giữa các phòng, vừa ảo tưởng vừa trái tự nhiên. Với ông, hình vuông ở Setúbal là một "ngoại lệ tuyệt đẹp", một hưu chiến ngắn ngủi trong cuộc giằng co giữa các số đo. Modulor của Le Corbusier là một thang đo định sẵn, mang đi đâu cũng dùng được; Siza thì dò lưới lại từng lần, cho các số đo "khớp" với nhau trong từng công trình. Phòng thể dục, hội trường và sân phía bắc ở Setúbal vì thế có những lưới riêng.
 
-Còn một chuyện mình thấy thú vị hơn cả. Trong cái lưới vuông vắn ấy, Siza cố ý kẻ vài đường xiên nối các điểm lưới với nhau. Moriconi đoán rằng ngày nay thi công chính xác tới mức tuyệt đối, nên Siza "tái tạo" những chỗ lệch mà thợ xưa gặp phải, để không gian khỏi đồng đều. Độ lệch, với ông, là dịp để dệt một mối nối, chứ không phải để khoe những mảnh rời. Guido Campodonico, trong bài luận cùng cuốn sách, đọc hành lang cột này như "một ngôi đền có phế tích", và mình nghĩ hình ảnh ấy hợp với cả cách Siza để cho lưới có chỗ lệch. Nghe cũng khớp với điều ông nói với Dominique Machabert năm 1998 (bài in lại trên tạp chí *Kiến trúc* số 1 năm 1999): hình thức nằm ở chỗ vượt qua những ràng buộc. Cái lưới là ràng buộc ông tự đặt ra cho mình, còn những chỗ lệch là lúc ông vượt qua nó.
+Còn một chuyện mình thấy thú vị hơn cả. Trong cái lưới vuông vắn ấy, Siza cố ý kẻ vài đường xiên nối các điểm lưới với nhau. Moriconi đoán rằng ngày nay thi công chính xác tới mức tuyệt đối, nên Siza "tái tạo" những chỗ lệch mà thợ xưa gặp phải, để không gian khỏi đồng đều. Với ông, mỗi độ lệch mở ra một dịp để dệt mối nối, buộc các mảnh lại với nhau. Guido Campodonico, trong bài luận cùng cuốn sách, đọc hành lang cột này như "một ngôi đền có phế tích", và mình nghĩ hình ảnh ấy hợp với cả cách Siza để cho lưới có chỗ lệch. Nghe cũng khớp với điều ông nói với Dominique Machabert năm 1998 (bài in lại trên tạp chí *Kiến trúc* số 1 năm 1999): hình thức nằm ở chỗ vượt qua những ràng buộc. Cái lưới là ràng buộc ông tự đặt ra cho mình, còn những chỗ lệch là lúc ông vượt qua nó.
 
 ## Mang về cho ngôi nhà của bạn
 

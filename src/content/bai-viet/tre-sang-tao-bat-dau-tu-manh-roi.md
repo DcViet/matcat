@@ -32,7 +32,7 @@ Mình chưa thấy phép đo nào đi kèm. Đây là một lập luận có s�
 
 Kiến trúc sư người Đan Mạch Steen Eiler Rasmussen kể một chuyện cùng hướng, trong chương đầu cuốn *Experiencing Architecture* (1959, bản tiếng Việt 2007). Trẻ nhỏ làm quen với thế giới bằng cách ném, nắm, xoay, trèo, gõ. Lớn thêm một chút, trẻ dựng hang bằng một tấm chăn và hai chiếc ghế. Rasmussen xem đó là mầm của việc làm ra một không gian cho mục đích riêng.
 
-Ông còn tả những cậu học trò ở phía sau nhà thờ Santa Maria Maggiore ở Rome. Chúng dùng bậc thềm và bức tường cong của nhà thờ làm sân bóng, chơi như môn squash. Ông viết rằng trẻ nhờ đó nhận ra mặt ngang, mặt đứng trên triền dốc rõ hơn nhiều du khách cầm sách hướng dẫn. Rasmussen nói thẳng đây là quan sát của riêng ông, không phải nghiên cứu tâm lý thực nghiệm.
+Ông còn tả những cậu học trò ở phía sau nhà thờ Santa Maria Maggiore ở Rome. Chúng dùng bậc thềm và bức tường cong của nhà thờ làm sân bóng, chơi như môn squash. Ông viết rằng trẻ nhờ đó nhận ra mặt ngang, mặt đứng trên triền dốc rõ hơn nhiều du khách cầm sách hướng dẫn. Rasmussen cũng nói thẳng rằng đây mới là quan sát của riêng ông, chưa qua thực nghiệm tâm lý.
 
 Nhìn hai chuyện cạnh nhau, bạn thấy một điểm chung. Chiếc ghế, tấm chăn, bậc thềm đều không sinh ra để làm hang hay làm sân bóng. Chính vì chưa có công dụng định sẵn nên trẻ mới giao cho nó công dụng của mình.
 

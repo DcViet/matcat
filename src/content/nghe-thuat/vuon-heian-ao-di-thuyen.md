@@ -24,7 +24,7 @@ Cách đây hơn một nghìn năm, giới quý tộc Nhật đã làm vườn c
 
 ## Vườn ao, suối và thuyền
 
-Trong *Japanese Gardens* (Taschen, 2003), Günter Nitschke chia lịch sử vườn Nhật thành năm nguyên mẫu. Nguyên mẫu đầu tiên thuộc thời Heian (794–1185), tên Nhật là *chisen shuyu teien*, dịch từng chữ là "vườn ao, suối, đi thuyền" (tr. 29–53). Đó là lúc ảnh hưởng Trung Hoa tràn vào Nhật đợt đầu. Vườn rất lớn, và theo Nitschke, nó giống cảnh biển hơn là cảnh núi. Chủ nhà là quý tộc, tự tay nghĩ ra khu vườn của mình và dùng nó làm nền cho những buổi yến tiệc.
+Trong *Japanese Gardens* (Taschen, 2003), Günter Nitschke chia lịch sử vườn Nhật thành năm nguyên mẫu. Nguyên mẫu đầu tiên thuộc thời Heian (794–1185), tên Nhật là *chisen shuyu teien*, dịch từng chữ là "vườn ao, suối, đi thuyền" (tr. 29–53). Heian cũng là thời ảnh hưởng Trung Hoa tràn vào Nhật đợt đầu. Vườn rất lớn, và theo Nitschke, nó giống cảnh biển hơn là cảnh núi. Chủ nhà là quý tộc, tự tay nghĩ ra khu vườn của mình và dùng nó làm nền cho những buổi yến tiệc.
 
 Trang này đã có hai bài về vườn Nhật đời sau. Ở [Ryōan-ji](/nghe-thuat/ryoan-ji-ba-cach-doc/), người xem ngồi yên ở hiên. Ở [roji](/nghe-thuat/roji-loi-di-den-nha-tra/), người ta đi bộ từng bước trên đá. Vườn Heian có trước cả hai, và nó chọn cách thứ ba: cho người ngắm xuống thuyền.
 

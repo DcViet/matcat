@@ -33,7 +33,7 @@ Mình hay nghĩ nét chì như giàn giáo dựng quanh một ngôi nhà đang x
 
 ## Lượt hai: mực tự tin, để quyết
 
-Đến lúc đổi bút: bút bi, bút máy, hay ngòi nhúng mực. Holmes gọi đây là nét thư pháp (*calligraphic line*): bạn chồng nét mực lên bản chì bằng một tâm thế khác hẳn lượt trước. Ông khuyên nên đứng mà vẽ, dùng cả người chứ không chỉ cổ tay (trong sách có nhắc đến cả loại bàn nhỏ cầm trên tay để vẽ đứng).
+Đến lúc đổi bút: bút bi, bút máy, hay ngòi nhúng mực. Holmes gọi đây là nét thư pháp (*calligraphic line*): bạn chồng nét mực lên bản chì bằng một tâm thế khác hẳn lượt trước. Ông khuyên nên đứng mà vẽ, để cả thân người cùng đưa nét bút (trong sách có nhắc đến cả loại bàn nhỏ cầm trên tay để vẽ đứng).
 
 Nét mực không cần liền một mạch. Cứ để hở, cứ đổi độ đậm nhạt theo từng nét. Một đường thẳng của mái nhà có chỗ đậm chỗ nhạt trông sống động hơn nhiều so với một đường kẻ đều như thước. Holmes còn dặn tránh kiểu gạch chéo vuông góc dày đặc vì nó cứng.
 
@@ -53,7 +53,7 @@ Muốn chuyển từ bóng sang sáng cho mềm, bạn dùng nét gạch thưa; 
 
 Quen tay rồi, Holmes cho một bài tập gọi là *minimalist scribbling*: đo đủ ít, vừa đủ để mực được tự do, sau đó bấm giờ 10 phút, 5 phút, rồi 3 phút cho cùng một cảnh. Mỗi lần giờ bị rút ngắn, lượt chì mỏng đi một chút và nét mực phải gan hơn một chút. Khi cần nhanh nữa thì có cách *straight to ink*: bỏ hẳn chì, chấp nhận hình hơi lệch tỉ lệ để đổi lấy sinh khí.
 
-Cách chia ba lượt không phải là luật. Nó giống một bậc thang tập đi: lúc đầu bạn cần cả ba bậc, về sau bước vài bậc một lần.
+Cách chia ba lượt giống một bậc thang tập đi: lúc đầu bạn cần đủ cả ba bậc, về sau muốn bước vài bậc một lần cũng được.
 
 ## Nhìn lại bản vẽ ở đầu bài
 

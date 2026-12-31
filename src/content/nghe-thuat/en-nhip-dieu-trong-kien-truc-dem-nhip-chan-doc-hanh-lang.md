@@ -28,7 +28,7 @@ Now put two strings side by side: the distances on the wall and the steps on the
 
 Steen Eiler Rasmussen gives all of chapter VI of *Experiencing Architecture* (1959; Vietnamese edition 2007, p. 143) to this. He describes rhythm as the regular repetition of an element in a sequence, with subtle variations. His neatest example is a flock of swallows perched on four telephone wires: the frame is fixed, but each bird sits differently, so the whole picture comes alive. Francis Ching, in *A Visual Dictionary of Architecture* (2012, pp. 54 to 55), defines rhythm in the same spirit: regular movement produced by repeating a shape or motif, unchanged or varied.
 
-Your string of 4, 4, 5, 4, 4, 5 is swallows on a wire: the columns are the frame, and your steps are the posture. Rasmussen also points out that architecture stands still, yet experiencing it takes time. The viewer builds the rhythm inside, the way a listener feels a beat in the body and not only with the ears.
+Your string of 4, 4, 5, 4, 4, 5 is swallows on a wire: the columns are the frame, and your steps are the posture. Rasmussen also points out that architecture stands still, yet experiencing it takes time. The viewer builds the rhythm inside, the way a listener feels a beat running through the whole body.
 
 ## Three ways a facade counts the beat
 
@@ -48,7 +48,7 @@ Try matching your numbers to this table. If your steps alternate long and short,
 
 One idea of Rasmussen's is my favorite. He says rhythm makes movement easier, because the muscles rest at regular intervals. At first the walker controls the rhythm; then the rhythm carries the walker, and the mind is set free. You may have felt this walking to music: at first you pick your steps, and after a while the music picks them for you.
 
-He also describes the Spanish Steps in Rome, which he likens to a polonaise: the flights run side by side in a straight line, split left and right, turn, pause at a landing, and join again at the top, where you turn around and see Rome at your feet. A stair like that has planned where you breathe and where you look. It is exactly what you just tested with the tape measure, only in a much smaller corridor.
+He also describes the Spanish Steps in Rome, which he likens to a polonaise: the flights run side by side in a straight line, split left and right, turn, pause at a landing, and join again at the top, where you turn around and see Rome at your feet. A stair like that has planned where you breathe and where you look. With your tape measure, you have just checked the same idea in a much smaller corridor.
 
 Rasmussen admits that he does not fully explain what architectural rhythm "means"; you have to go through it to understand. I think the exercise above is one way of doing that.
 
@@ -64,7 +64,7 @@ That loops back to the measuring exercise. A corridor of evenly spaced columns s
 
 ## Take the numbers home
 
-If you are about to build a house, try this on the future hallway in the drawings: count the steps from one door to the next using your own stride. Doors spaced evenly make everyone walk evenly, which is gentle. If you want somewhere to slow people down, say in front of the altar room or at the turn toward the light well, you can ask the architect to break the rhythm right there, with a wider gap or one window shifted aside. That is my own thinking, and you can bring it to the meeting as a question: where is the rhythm of this corridor strong, where is it light, and where should a person slow down?
+If you are about to build a house, try this on the future hallway in the drawings: count the steps from one door to the next using your own stride. Doors spaced evenly make everyone walk evenly, which is gentle. If you want somewhere to slow people down, say in front of the altar room or at the turn toward the light well, you can ask the architect to break the rhythm right there, with a wider gap or one window shifted aside. These suggestions are my own thinking, and you can take them to the meeting as a question: where is the rhythm of this corridor strong, where is it light, and where should a person slow down?
 
 If you still have the tape in your hand, walk one more lap. Every corridor has its own string of numbers, and the one you wrote down today is the smallest piece of music that house has.
 

@@ -4,7 +4,7 @@ description: "Ở Singapore, Sandalwood (2002) của SCDA Architects đặt 16 n
 date: 2026-12-11
 draft: false
 cover: "/images/sandalwood-nha-pho-cu-canh-chung-cu-moi-tabledreamer.jpg"
-coverAlt: "Một dãy nhà phố Peranakan hai tầng ở khu Joo Chiat, Singapore, mỗi căn một màu pastel, cửa chớp gỗ, mái ngói, tường rào thấp và cổng sắt phía trước. Đây là dãy nhà cùng kiểu, cùng vùng Peranakan phía đông đảo, không phải chính Sandalwood."
+coverAlt: "Một dãy nhà phố Peranakan hai tầng ở khu Joo Chiat, Singapore, mỗi căn một màu pastel, cửa chớp gỗ, mái ngói, tường rào thấp và cổng sắt phía trước. Đây là một dãy nhà khác cùng kiểu, cũng trong vùng Peranakan phía đông đảo như Sandalwood."
 coverCredit: "Tabledreamer, CC BY-SA 4.0, qua Wikimedia Commons"
 architect: "Soo Chan, SCDA Architects"
 location: "Đường Tembeling, khu Peranakan cũ phía đông đảo Singapore"

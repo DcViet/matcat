@@ -22,7 +22,7 @@ Chuyện xảy ra vì ta hay nghĩ màu thuộc về bức tường. Các sách 
 
 ## Ta chỉ thấy những màu có sẵn trong ánh sáng
 
-Theo Gordon (*Interior Lighting for Designers*, 2003), màu không phải thuộc tính của vật. Nó là kết quả của những bước sóng mà vật phản xạ hoặc cho đi qua, và ta chỉ thấy được các màu có trong nguồn sáng. Ông lấy ví dụ quả cà chua: đỏ dưới ánh sáng thường, nhưng xám tối dưới đèn xanh lục (ch. 4).
+Theo Gordon (*Interior Lighting for Designers*, 2003), màu ta thấy là kết quả của những bước sóng mà vật phản xạ hoặc cho đi qua, và ta chỉ thấy được các màu có trong nguồn sáng. Vì thế cùng một vật đặt dưới đèn khác có thể ra màu khác. Ông lấy ví dụ quả cà chua: đỏ dưới ánh sáng thường, nhưng xám tối dưới đèn xanh lục (ch. 4).
 
 Mỗi nguồn sáng có một "nhiệt độ màu" riêng, đo bằng kelvin. Khoảng 2800 K là trắng vàng ấm, như đèn sợi đốt. Khoảng 5000 K là trắng như ban ngày. Lên 8000 K thì ngả trắng xanh. Ánh sáng giàu đỏ làm da người hồng hào, nguồn lạnh làm da xanh xao, và tường nhà bạn cũng theo đúng quy luật ấy.
 
@@ -57,7 +57,7 @@ Rasmussen nghĩ khác. Ông cho rằng kiểu "nguy trang" này có thể phản
 
 Rasmussen nhắc rằng màu gắn với vật liệu và cách dệt: cùng một loại sợi, sa tanh bóng khác nhung dày. Thuở đầu, màu của nhà đến từ vật liệu địa phương, như tường bùn, đá, rơm. Ở Siena, tường trát bằng màu đất của vùng. Ông cũng cảnh báo hai chuyện hay gặp. Một màu đẹp trên tường này có thể mất sức hút khi chép sang phòng khác. Và màu xám đứng cạnh đỏ sẽ ngả xanh.
 
-Nutsch bàn chuyện ấy ở đồ gỗ và nội thất (ch. 5–7, tr. 13–20). Gỗ ấm và sống động, kim loại lạnh, thủy tinh ở giữa; thép không gỉ lạnh nên không hợp phòng cần cảm giác thoải mái. Cách phối của ông là chọn vật liệu theo độ tương phản, rồi chọn một tông cho cả bộ, như hòa âm trong một bản nhạc. Một chi tiết quá nổi là một nốt lạc. Phần sách tả từng màu "vui", "nóng" hay "huyền bí" chỉ là ước lệ của phương Tây, không phải kết quả thực nghiệm, nên bạn đừng coi nó là luật.
+Nutsch bàn chuyện ấy ở đồ gỗ và nội thất (ch. 5–7, tr. 13–20). Gỗ ấm và sống động, kim loại lạnh, thủy tinh ở giữa; thép không gỉ lạnh nên không hợp phòng cần cảm giác thoải mái. Cách phối của ông là chọn vật liệu theo độ tương phản, rồi chọn một tông cho cả bộ, như hòa âm trong một bản nhạc. Một chi tiết quá nổi là một nốt lạc. Phần sách tả từng màu "vui", "nóng" hay "huyền bí" là theo ước lệ của phương Tây, chưa có thực nghiệm nào đứng sau, nên bạn đừng coi nó là luật.
 
 Hiểu vậy thì khi chọn sàn gỗ, rèm hay tủ, đừng chọn riêng từng món. Đặt các mẫu cạnh nhau, sát ngay màu tường, dưới đèn bạn sẽ dùng.
 

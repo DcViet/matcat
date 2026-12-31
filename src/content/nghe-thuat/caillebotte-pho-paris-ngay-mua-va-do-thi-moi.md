@@ -27,7 +27,7 @@ Nhưng lùi ra một bước, những viên đá ấy bỗng xếp thành hàng.
 
 Trước hết, đây không phải phố tưởng tượng. Theo trang tư liệu về tác phẩm, Caillebotte đứng trên vỉa hè phố Turin, nhìn về phía nơi nay là place de Dublin, thuộc quận 8 Paris. Bên trái là phố Moscou, giữa tranh là phố Clapeyron, bên phải là phần phía bắc của phố Turin. Chỗ ấy cách nhà ông một quãng đi bộ ngắn. Tranh ra mắt ở kỳ triển lãm Ấn tượng thứ ba, tháng Tư năm 1877. Đến nay, theo bài về place de Dublin trên Wikipedia tiếng Pháp, các tòa nhà trong tranh hầu như vẫn còn nguyên.
 
-Một thành phố vừa được làm mới mà lại là cảnh đời thường của họa sĩ, đó là điều khiến bức tranh thú vị. Nó vẽ đô thị Paris ngay sau những năm xây dựng ồ ạt.
+Bức tranh thú vị ở chỗ một thành phố vừa được làm mới đã thành cảnh đời thường trong mắt người họa sĩ. Nó vẽ đô thị Paris ngay sau những năm xây dựng ồ ạt.
 
 ## Con phố này có luật
 
@@ -49,7 +49,7 @@ Rồi đến cột đèn xanh sẫm, gần chính giữa khung, cắt bức tran
 
 ## Người đi bộ có chỗ của họ
 
-Còn một chi tiết nữa mình quý. Trong tranh, vỉa hè và lòng đường tách nhau rõ ràng. Cặp đôi che ô bước trên vỉa hè nổi cao bên phải, còn ai cần băng qua phố thì xuống mặt đá, len giữa những chiếc xe ngựa. Nghe thì hiển nhiên, nhưng với một đô thị đông người, đó là nhịp thở: ai đi đâu có đường nấy, trời mưa vẫn có chỗ đặt chân. Bài [đường phố không chỉ để xe chạy](/bai-viet/duong-pho-khong-chi-de-xe-chay/) kể thêm vì sao cách chia lòng đường quyết định cả cách người ta sống ở phố.
+Còn một chi tiết nữa mình quý. Trong tranh, vỉa hè và lòng đường tách nhau rõ ràng. Cặp đôi che ô bước trên vỉa hè nổi cao bên phải, còn ai cần băng qua phố thì xuống mặt đá, len giữa những chiếc xe ngựa. Nghe thì hiển nhiên, nhưng với một đô thị đông người, cách chia ấy giúp cả thành phố thở được: ai đi đâu có đường nấy, trời mưa vẫn có chỗ đặt chân. Bài [đường phố không chỉ để xe chạy](/bai-viet/duong-pho-khong-chi-de-xe-chay/) kể thêm vì sao cách chia lòng đường quyết định cả cách người ta sống ở phố.
 
 Trong bài điểm triển lãm ngày 19 tháng 4 năm 1877, Émile Zola khen những người qua đường trong tranh là "thật" một cách đẹp đẽ, và gọi họa sĩ là một người trẻ rất can đảm. Tới giờ nhìn lại, mình vẫn thấy đúng như thế: một con phố không có nhân vật chính, chỉ có những người xa lạ đi cạnh nhau.
 
@@ -57,7 +57,7 @@ Trong bài điểm triển lãm ngày 19 tháng 4 năm 1877, Émile Zola khen nh
 
 Nếu bạn đang chuẩn bị xây nhà ở phố, bức tranh này nhắc ba điều dùng được ngay.
 
-- **Nhà bạn là một viên đá trong hàng.** Mặt tiền đẹp không nằm ở chuyện nổi bật nhất phố, mà ở chỗ nó vào hàng với hai nhà bên: cao gần ngang, nhịp cửa gần nhau, đường mái nối được.
+- **Nhà bạn là một viên đá trong hàng.** Một mặt tiền đẹp biết nương theo hai nhà bên: cao gần ngang, nhịp cửa gần nhau, đường mái nối được.
 - **Hỏi về luật trước khi vẽ.** Mỗi lô đất có chỉ giới xây dựng và độ cao tối đa riêng. Hãy hỏi kiến trúc sư những con số ấy ngay buổi đầu, vì cả dáng mặt tiền lẫn lượng ánh sáng vào nhà đều hình thành từ đó.
 - **Chừa chỗ cho người đi qua.** Một mái hiên, một bậc thềm, một khoảng lùi nhỏ trước cửa cũng đủ làm vỉa hè của bạn dễ chịu hơn. Bạn có thể xem thêm một ngôi nhà chịu chen vào phố cũ ở bài [Maison de Verre](/cong-trinh/maison-de-verre-chareau-nha-gach-kinh-chen-giua-phu-do-cu/).
 

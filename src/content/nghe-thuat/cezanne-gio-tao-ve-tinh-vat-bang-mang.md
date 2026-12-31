@@ -52,7 +52,7 @@ Quả táo trong ảnh tròn nhờ màu chuyển dần từ sáng sang tối, m�
 
 Năm 1904, trong thư gửi họa sĩ trẻ Émile Bernard, ông khuyên hãy xử lý thiên nhiên bằng khối trụ, khối cầu và khối nón, tất cả đặt vào phối cảnh. Với quả táo, lời khuyên ấy rất dễ hiểu: trước hết nó là một khối cầu, mỗi mảng màu là một mặt nhỏ đang quay về một hướng.
 
-Francis Ching, trong cuốn *Architectural Graphics* (ấn bản thứ sáu, 2015), viết cho người vẽ kiến trúc, cũng đi từ một gốc như vậy: nét chỉ cho ta đường viền, còn mảng sáng tối mới cho thấy khối, chất liệu và chiều sâu (tr. 148 và 159). Ông còn lưu ý rằng cạnh gắt báo chỗ hình khối bẻ góc hay vật tách khỏi nền, cạnh mềm báo một mặt cong (tr. 158). Cézanne có thêm một thứ mà bản vẽ đen trắng không có, đó là để màu ấm và màu lạnh gánh một phần công việc của sáng và tối.
+Francis Ching, trong cuốn *Architectural Graphics* (ấn bản thứ sáu, 2015), viết cho người vẽ kiến trúc, cũng đi từ một gốc như vậy: nét chỉ cho ta đường viền, còn mảng sáng tối mới cho thấy khối, chất liệu và chiều sâu (tr. 148 và 159). Ông còn lưu ý rằng cạnh gắt báo chỗ hình khối bẻ góc hay vật tách khỏi nền, cạnh mềm báo một mặt cong (tr. 158). Cézanne còn có một lợi thế so với bản vẽ đen trắng: ông để màu ấm và màu lạnh gánh một phần công việc của sáng và tối.
 
 ## Tập vẽ quả táo ấy bằng ba lượt
 

@@ -67,7 +67,7 @@ Gia đình rời Brno từ tháng Năm năm 1938. Họ không bao giờ trở l�
 
 ## Mang gì về cho nhà mình
 
-Bạn không cần một tấm kính 4,80 m để học điều từ nhà Tugendhat. Điều có thể lấy về là cách sắp thứ tự: cửa vào khiêm tốn, một đoạn chuyển tiếp, rồi mới đến chỗ sáng nhất, nơi nhìn ra vườn. Riêng khí hậu thì mình phải nói thật. Brno có mùa đông lạnh, kính lớn giúp đón nắng vào nhà. Ở xứ nóng ẩm, một vách kính lớn hứng nắng chiều sẽ biến phòng thành chiếc lò, nên ta cần học chữ "vào kín, ra sáng" bằng hiên, mái đua và cây che, chứ không bằng kính trần. Chuyện này mình có bàn kỹ hơn trong bài [Để ngôi nhà tự mát lành trước khi cần đến máy lạnh](/bai-viet/nha-mat-khong-chi-nho-may-lanh/).
+Bạn không cần một tấm kính 4,80 m để học điều từ nhà Tugendhat. Điều có thể lấy về là cách sắp thứ tự: cửa vào khiêm tốn, một đoạn chuyển tiếp, rồi mới đến chỗ sáng nhất, nơi nhìn ra vườn. Riêng khí hậu thì mình phải nói thật. Brno có mùa đông lạnh, kính lớn giúp đón nắng vào nhà. Ở xứ nóng ẩm, một vách kính lớn hứng nắng chiều sẽ biến phòng thành chiếc lò, nên ta cần học chữ "vào kín, ra sáng" bằng hiên, mái đua và cây che. Chuyện này mình có bàn kỹ hơn trong bài [Để ngôi nhà tự mát lành trước khi cần đến máy lạnh](/bai-viet/nha-mat-khong-chi-nho-may-lanh/).
 
 Nếu bạn sắp gặp kiến trúc sư, bốn câu sau đáng mang theo:
 

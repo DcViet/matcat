@@ -61,7 +61,7 @@ The architect Kengo Kuma took paper even further. At the Takayanagi Community Ce
 
 Here I have to be honest. Paper and wood dislike long spells of damp: the wood can warp until the panel drags in its track, the paper can sag, stain and grow mold, and driving rain ruins it. Bathrooms, steamy kitchens and openings without any roof over them are no place for it.
 
-Nor is paper a shield against heat. It softens glare, but once the sun has come through the glass, its warmth is already indoors. For a cool house, stop the sun outside first, with a deep eave, a planted trellis or a bamboo blind, as I discussed in [Keeping Cool with the Building Shell](/en/bai-viet/chong-nong-bang-vo-nha/). Then put the paper layer inside, somewhere dry, with an airy gap between it and the glass. There are also papers laminated with a thin plastic film for durability, worth asking your carpenter about.
+Against heat, paper does very little. It softens glare, but once the sun has come through the glass, its warmth is already indoors. For a cool house, stop the sun outside first, with a deep eave, a planted trellis or a bamboo blind, as I discussed in [Keeping Cool with the Building Shell](/en/bai-viet/chong-nong-bang-vo-nha/). Then put the paper layer inside, somewhere dry, with an airy gap between it and the glass. There are also papers laminated with a thin plastic film for durability, worth asking your carpenter about.
 
 ## Try It with One Sheet by a Window
 

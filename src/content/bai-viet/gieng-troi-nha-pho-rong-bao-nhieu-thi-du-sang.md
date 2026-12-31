@@ -1,6 +1,6 @@
 ---
 title: "Đo giếng trời nhà bạn bằng thước và dây dọi: rộng bao nhiêu thì đủ sáng?"
-description: "Sáng hay tối nằm ở tỉ lệ, không ở số mét vuông. Đo ba con số bằng thước và dây dọi để biết giếng trời nhà bạn đã đủ sáng chưa."
+description: "Giếng trời sáng hay tối là do nó cao gấp mấy lần bề rộng. Đo ba con số bằng thước và dây dọi để biết giếng trời nhà bạn đã đủ sáng chưa."
 date: 2027-01-26T20:00:00+07:00
 draft: false
 tags: ["giếng trời", "ánh sáng tự nhiên", "nhà phố", "nhà ống", "mái kính", "xây nhà"]
@@ -19,7 +19,7 @@ Bước đầu tiên là đo bề rộng. Giếng trời thường là hình ch�
 
 Có ba con số rồi, mình cùng xem chúng kể gì về ngôi nhà.
 
-## Ánh sáng đi xuống giếng theo góc, không theo mét vuông
+## Tầng dưới sáng tới đâu là tùy góc trời nhìn thấy
 
 Nhiều người hỏi kiến trúc sư: giếng trời cần mấy mét vuông? Câu ấy hơi thiếu. Một cái ống dài và hẹp có diện tích nhỏ nhưng tầng dưới nhìn lên thấy bầu trời bé như cái khe. Cái đáng hỏi hơn là giếng cao gấp mấy lần bề rộng, và từ ô cửa sổ của từng tầng, bạn thấy được bao nhiêu độ trời.
 

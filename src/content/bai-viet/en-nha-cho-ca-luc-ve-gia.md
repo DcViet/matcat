@@ -18,7 +18,7 @@ Older people also tend to reach less far than they did when young, especially up
 
 ## A way in without steps
 
-Ching and Binggeli observe that many single-family houses have steps at every entrance, and that is the first barrier. In the *Metric Handbook* (edited by Adler, 1999), Ian Chown summarizes British recommendations for lifetime housing: a level or gently sloping approach, and a door threshold with an upstand of no more than 15 mm.
+Ching and Binggeli observe that in many single-family houses the first barrier is the steps at every entrance. In the *Metric Handbook* (edited by Adler, 1999), Ian Chown summarizes British recommendations for lifetime housing: a level or gently sloping approach, and a door threshold with an upstand of no more than 15 mm.
 
 In Vietnam, floors are often raised against flooding, so this has to be worked out when the floor level is set. The same handbook advises ramps no steeper than 8%, preferably 6%. Say the floor sits 45 cm above the sidewalk: even at 8%, the ramp has to be more than 5.5 m long. A short front yard cannot hold that unless you think of it while the house is still being drawn, perhaps running the ramp along the side. Do not get rid of steps altogether, though. For someone on crutches a ramp can be harder than stairs, so a few low steps with a handrail beside the ramp are a good idea.
 

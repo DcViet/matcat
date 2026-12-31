@@ -34,7 +34,7 @@ Số đo của hình lấy từ quy cách gạch thông dụng của nhà sản 
 
 ## Tường nào chịu lực, tường nào chỉ ngăn?
 
-Trong nhà phố làm khung bê tông cốt thép, tải của sàn và mái đi xuống cột, dầm, rồi xuống móng. Khung ấy được tính theo tiêu chuẩn kết cấu bê tông (TCVN 5574). Tường 100 lẫn tường 200 đều nằm giữa các cột dầm, chỉ làm hai việc: ngăn phòng và che nắng mưa. Người ta thường dùng tường 200 cho tường bao ngoài, tường 100 cho vách ngăn trong nhà, nhưng đó là thói quen chứ không phải luật.
+Trong nhà phố làm khung bê tông cốt thép, tải của sàn và mái đi xuống cột, dầm, rồi xuống móng. Khung ấy được tính theo tiêu chuẩn kết cấu bê tông (TCVN 5574). Tường 100 lẫn tường 200 đều nằm giữa các cột dầm, chỉ làm hai việc: ngăn phòng và che nắng mưa. Thói quen chung là tường bao ngoài xây 200, vách ngăn trong nhà xây 100, và không có luật nào buộc bạn phải làm đúng như vậy.
 
 Tường chịu lực đúng nghĩa là chuyện khác. Trong cuốn *Building Construction Illustrated* (2008), Francis Ching nói tường xây chịu lực phải dày tối thiểu khoảng 205 mm theo mã Mỹ, kèm các dầm giằng ngang ở đỉnh, ở sàn và trên cửa. Ông nhắc đây là số của sách, cần đối chiếu với quy định từng nơi. Điều rút ra cho chủ nhà: đừng đục, đừng dỡ một đoạn tường trước khi hỏi bản vẽ kết cấu. Ngay cả tường "chỉ ngăn" cũng đang tựa vào cột, dầm ở hai đầu.
 

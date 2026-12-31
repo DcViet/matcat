@@ -29,7 +29,7 @@ The lecture also warns about something a family home faces too. When noisy rooms
 
 ## Three questions for each zone
 
-When you divide a house, ask three things about each area: when it is used, how loud it gets, and who is allowed in. Architecture books cover each question separately. Putting them together in a table, as below, is a way of making them easier to remember. It is not a rule that comes from any one author.
+When you divide a house, ask three things about each area: when it is used, how loud it gets, and who is allowed in. Architecture books cover each question separately. I put them together in the table below myself, to make them easier to remember.
 
 | Zone | Busiest when | Noise level | Privacy | Typical rooms |
 |---|---|---|---|---|
@@ -63,9 +63,9 @@ The house on the cover is an older example. The drawing records that it was buil
 
 ## Clustered rooms
 
-Ching calls one kind of spatial organization clustered. Rooms are linked by their closeness to one another rather than by a rigid grid, so the house can grow or change its use while keeping its character. Because this type has no room that is automatically central, an important room must stand out through size, shape or orientation (p. 234). For a house built in stages over several years, I think the clustered arrangement fits well, because a third bedroom can be added later without redrawing the whole plan.
+Ching calls one kind of spatial organization clustered. Rooms are linked simply by sitting close to one another, in a loose arrangement, so the house can grow or change its use while keeping its character. Because this type has no room that is automatically central, an important room must stand out through size, shape or orientation (p. 234). For a house built in stages over several years, I think the clustered arrangement fits well, because a third bedroom can be added later without redrawing the whole plan.
 
-The diagram below is a concept sketch. It shows the order from outside to inside, from loud to quiet. It is not the floor plan of any particular house.
+The diagram below shows the order from outside to inside, from loud to quiet.
 
 ![Concept diagram of three zones from the street to the bedroom: a moderately noisy shared zone, a buffer zone in the middle, and a quiet zone far from the road](/images/phan-khu-ngay-va-dem-en.svg)
 

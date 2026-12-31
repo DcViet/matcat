@@ -48,7 +48,7 @@ Nitschke is not fond of this era. In his view most Edo gardens just turn the old
 
 ## Meiji to today: the garden of the mind
 
-After Meiji, many old gardens were turned into public parks and the craft knowledge faded. In 1940 Shigemori made the dry garden at Tofuku-ji with four sides: one upright stone as Mount Horai, seven stones arranged as the Big Dipper, and 6 × 6 ft squares alternating clipped shrubs and sand. After the war the fifth archetype appeared, which Nitschke calls *mindscape*: the garden is no longer a copy of a landscape but a thought projected onto nature. Cut stone and even metal trees entered gardens. He also guesses that the sixth archetype will be a merging of architecture and landscape, as in Tadao Ando's Water Temple at Honpukuji (1992).
+After Meiji, many old gardens were turned into public parks and the craft knowledge faded. In 1940 Shigemori made the dry garden at Tofuku-ji with four sides: one upright stone as Mount Horai, seven stones arranged as the Big Dipper, and 6 × 6 ft squares alternating clipped shrubs and sand. After the war the fifth archetype appeared, which Nitschke calls *mindscape*: here the garden becomes a thought projected onto nature. Cut stone and even metal trees entered gardens. He also guesses that the sixth archetype will be a merging of architecture and landscape, as in Tadao Ando's Water Temple at Honpukuji (1992).
 
 ## Bringing the rope home
 

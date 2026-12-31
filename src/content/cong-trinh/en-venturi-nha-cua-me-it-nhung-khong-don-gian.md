@@ -23,13 +23,13 @@ What the book argues I covered in [Both, Not Just One](/en/bai-viet/venturi-ca-h
 
 Look at the photo at the top. A steep roof, a door, windows, a chimney: exactly what we drew when we were small. Venturi himself compared the front to a child's drawing of a house. In the early 1960s houses were commonly designed with flat roofs and a ground floor open through columns and glass, so keeping a pitched roof was a deliberate choice.
 
-But a child would not draw the gable split right at the peak, with a slot of daylight and the chimney rising through it. Nor the thin arch stuck onto the wall above the entrance, a curve that is only decoration and carries no load. The house is a familiar picture of a house and, at the same time, reminds you that it is a picture. It covers roughly 1,800 square feet (about 170 m²), with five rooms on two floors, and the tallest point, the top of the chimney, is about 30 feet (9 m). Small as it is, Vincent Scully, who wrote the introduction to the book, called it the biggest small building of the second half of the twentieth century.
+But a child would not draw the gable split right at the peak, with a slot of daylight and the chimney rising through it. Nor the thin arch stuck onto the wall above the entrance, a curve added purely as decoration. The house is a familiar picture of a house and, at the same time, reminds you that it is a picture. It covers roughly 1,800 square feet (about 170 m²), with five rooms on two floors, and the tallest point, the top of the chimney, is about 30 feet (9 m). Small as it is, Vincent Scully, who wrote the introduction to the book, called it the biggest small building of the second half of the twentieth century.
 
 ## Chimney and stair fighting over one spot
 
 Inside, the tidy way would say: chimney here, stair there, keep them out of each other's way. Venturi did the opposite. Both claim the heart of the house, so each presses on the other and each bends a little. If you have ever squeezed a fridge, a door and a staircase into a kitchen that was too small, you know the scene: everyone has a reason to be there, and nobody gives way entirely.
 
-The top of the stair is even more memorable. It looks like it climbs to a third floor that does not exist. Venturi treated that as a gentle joke: seen one way, the stair goes nowhere; seen another way, it is a ladder for reaching the tall arched window above. One step carries two opposite meanings and they live together. That is the "both-and" he wrote about.
+The top of the stair is even more memorable. It looks like it climbs to a third floor that does not exist. Venturi treated that as a gentle joke: seen one way, the stair goes nowhere; seen another way, it is a ladder for reaching the tall arched window above. One step carries two opposite meanings and they live together. The "both-and" of his book is right there on these steps.
 
 ## Windows of many sizes on one wall
 
@@ -43,7 +43,7 @@ That person was Vanna Venturi, then a widow close to seventy who did not drive, 
 
 ## Complexity takes work
 
-I don't want you to come away thinking the messier, the better. Venturi himself separates real complexity from fake, and in his opening chapter he cites Paul Rudolph's remark that Mies could make beautiful buildings because he ignored so many problems (p. 16). For Venturi, simplicity is most beautiful when it rests on a complexity that has already been solved. This house shows how much work that takes: according to accounts of the building, he revised the design at least five times, and many scale models of those schemes are now in the collection of the Museum of Modern Art. The crowding we see is the result of long deliberation, not improvisation.
+I don't want you to come away thinking the messier, the better. Venturi himself separates real complexity from fake, and in his opening chapter he cites Paul Rudolph's remark that Mies could make beautiful buildings because he ignored so many problems (p. 16). For Venturi, simplicity is most beautiful when it rests on a complexity that has already been solved. This house shows how much work that takes: according to accounts of the building, he revised the design at least five times, and many scale models of those schemes are now in the collection of the Museum of Modern Art. The crowding we see is the result of long deliberation.
 
 ## What to take home for your own house
 

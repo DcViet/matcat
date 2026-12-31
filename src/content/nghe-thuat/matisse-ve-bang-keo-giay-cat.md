@@ -50,7 +50,7 @@ Nhà mình thì một tấm bìa xốp hay bìa thùng carton dựng đứng là
 
 ## Sau cùng mới dán
 
-Chỉ khi đã ưng mắt thì hình mới được dán xuống nền. Bức *The Snail* (1953), hiện thuộc bảo tàng Tate ở Anh, là những mảng giấy màu dán trên nền giấy trắng bồi lên vải, mỗi chiều gần 2,9 mét. Ở bức này ông xé giấy bằng tay chứ không cắt, nên mép hình xù xì trông rất vui mắt. Bức hồ bơi thì mãi sau khi ông qua đời năm 1954 mới được thợ ở Paris gắn cố định lên nền. Nhiều năm sau, lúc phục chế, MoMA lại ghim các hình xanh vào đúng những lỗ ghim cũ.
+Chỉ khi đã ưng mắt thì hình mới được dán xuống nền. Bức *The Snail* (1953), hiện thuộc bảo tàng Tate ở Anh, là những mảng giấy màu dán trên nền giấy trắng bồi lên vải, mỗi chiều gần 2,9 mét. Riêng bức này ông bỏ kéo, xé giấy bằng tay, nên mép hình xù xì trông rất vui mắt. Bức hồ bơi thì mãi sau khi ông qua đời năm 1954 mới được thợ ở Paris gắn cố định lên nền. Nhiều năm sau, lúc phục chế, MoMA lại ghim các hình xanh vào đúng những lỗ ghim cũ.
 
 Khi dán ở nhà, bạn chụp một tấm ảnh trước để nhớ chỗ, nhấc từng hình lên, chấm vài chấm hồ ở mặt sau rồi đặt lại. Đừng quét hồ kín cả tờ, giấy đã sơn gặp nhiều nước rất dễ nhăn nhúm.
 

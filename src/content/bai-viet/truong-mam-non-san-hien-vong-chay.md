@@ -36,11 +36,11 @@ Trường Josephine Baker ở La Courneuve (Pháp) đi xa hơn: nhóm thiết k�
 
 ## Sân và hiên là phần nối dài của lớp
 
-Trong catalogue, chỗ chơi ngoài trời không phải phần phụ. Nó là lớp học nối dài, có mái che và có kích thước vừa tầm trẻ.
+Trong catalogue, chỗ chơi ngoài trời được coi là lớp học nối dài, có mái che và có kích thước vừa tầm trẻ.
 
 La Rambleta (Moncada, Tây Ban Nha) là một ngôi nhà nhỏ quanh sân, mọi phòng đều nhìn vào sân để tránh tiếng ồn giao thông. Hugging the Garden (Áo) có ban công và mái nhô ra, nên trời mưa trẻ vẫn chơi ngoài được và vẫn thấy mùa, thấy thời tiết. Matsuigaoka 2 (Nhật) làm mái hiên sâu, vừa thành chỗ chơi vừa chỉnh nắng. Hai trường Jelka và Ajda (Slovenia) cũng có hiên che mưa và nắng gắt.
 
-Một lưu ý trung thực: hiệu quả của sân trong, thông gió xuyên và hiên phụ thuộc khí hậu, mà phần lớn ví dụ trong sách ở vùng ôn đới và Địa Trung Hải. Đó là điều mình rút ra thêm: ở nước mình mưa to và nắng gắt đều nhiều, nên cái hiên càng đáng được tính kỹ, ngay từ lúc vẽ mặt bằng.
+Một lưu ý trung thực: hiệu quả của sân trong, thông gió xuyên và hiên phụ thuộc khí hậu, mà phần lớn ví dụ trong sách ở vùng ôn đới và Địa Trung Hải. Mình còn rút ra thêm một điều: ở nước mình mưa to và nắng gắt đều nhiều, nên cái hiên càng đáng được tính kỹ, ngay từ lúc vẽ mặt bằng.
 
 ## Đường đi cũng là chỗ chơi
 
@@ -54,9 +54,9 @@ Matsuigaoka 1 (Nhật) cắt không gian theo chiều dọc và chiều ngang r�
 
 Cũng cần nói thêm hai mặt trái. Hình khối phức tạp làm chi phí tăng và khó giám sát hơn. Sảnh chung lớn, như ở Zarja (Slovenia, 10 đơn vị cho 170 trẻ), dễ ồn nếu không có góc yên tĩnh. Cho nên cái vòng nào cũng phải có chỗ trẻ lui về.
 
-## Màu và ánh sáng để chơi, không để trang trí
+## Màu và ánh sáng cho trẻ chơi cùng
 
-Ở Velez-Rubio (Tây Ban Nha), màu sàn và chân tường chia theo tuổi: xanh dương cho trẻ dưới một tuổi, cam cho một đến hai tuổi, xanh lá cho hai đến ba tuổi. Gắn mỗi màu với một trạng thái, như thư giãn hay vận động, là diễn giải của kiến trúc sư, không phải kết quả đo. Dù vậy, màu ở đây làm đúng việc chỉ đường cho trẻ.
+Ở Velez-Rubio (Tây Ban Nha), màu sàn và chân tường chia theo tuổi: xanh dương cho trẻ dưới một tuổi, cam cho một đến hai tuổi, xanh lá cho hai đến ba tuổi. Kiến trúc sư còn gắn mỗi màu với một trạng thái, như thư giãn hay vận động, nhưng phần này là diễn giải của họ và chưa được đo kiểm. Dù vậy, màu ở đây làm đúng việc chỉ đường cho trẻ.
 
 Ở trường Rainbow (Paris), cửa lớp cùng màu với sàn, còn tường lớp để trắng để trẻ tự thể hiện. Ở Kekec (Ljubljana), những thanh gỗ xoay có một mặt gỗ mộc và một mặt sơn chín màu: vừa che nắng, vừa là đồ chơi, vừa đổi diện mạo trường. Ở Leimond-Nagahama (Nhật), những giếng sáng nhiều hình dạng và màu trên trần cao đem ánh sáng đổi theo giờ và theo mùa vào nhà, để trẻ đuổi theo và chơi với nó. Trường Shani Hay (Israel) lại đi hướng ngược: chỉ dùng xanh dương, trắng, đỏ và gỗ, cho môi trường yên và không rối.
 

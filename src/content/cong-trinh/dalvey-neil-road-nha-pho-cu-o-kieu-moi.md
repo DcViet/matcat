@@ -5,7 +5,7 @@ metaDescription: "Hai ngôi nhà phố cũ ở Singapore được sửa để �
 date: 2026-12-15
 draft: false
 cover: "/images/dalvey-neil-road-nha-pho-cu-o-kieu-moi-lannuzel.jpg"
-coverAlt: "Ba căn nhà phố hai tầng sát nhau trên đường Neil ở Singapore, sơn vàng, xanh nhạt và đỏ, có cửa sổ vòm với cửa chớp gỗ và hiên đi bộ phía trước. Đây là dãy nhà phố cùng đường, không phải số 153."
+coverAlt: "Ba căn nhà phố hai tầng sát nhau trên đường Neil ở Singapore, sơn vàng, xanh nhạt và đỏ, có cửa sổ vòm với cửa chớp gỗ và hiên đi bộ phía trước. Đây là một dãy nhà phố khác trên cùng con đường với căn số 153."
 coverCredit: "Nicolas Lannuzel, Shophouses along Neil Road (2012), CC BY-SA 2.0, qua Wikimedia Commons"
 architect: "Soo Chan, SCDA Architects"
 location: "Dalvey Estate và Neil Road, Singapore"
@@ -34,11 +34,11 @@ Một nhà thì gỗ mục, một nhà thì mặt bị lột. Cả hai cùng m�
 
 ## Giữ: kể cả cái bất tiện
 
-Ở Dalvey, SCDA giữ kết cấu gỗ và những phẩm chất giản dị của không gian gốc. Chi tiết mình thích nhất là độ dốc. Sàn nhà cũ nghiêng 70 mm từ trước ra sau, và họ để nguyên. Theo sách, san phẳng sẽ gây ứng suất không đáng có lên công trình, nên chấp nhận cái giá: khi thay cửa sổ, cửa phải làm hơi "nghiêng" cho khớp. Họ không sửa ngôi nhà cho vừa với cái cửa, mà làm cái cửa vừa với ngôi nhà.
+Ở Dalvey, SCDA giữ kết cấu gỗ và những phẩm chất giản dị của không gian gốc. Chi tiết mình thích nhất là độ dốc. Sàn nhà cũ nghiêng 70 mm từ trước ra sau, và họ để nguyên. Theo sách, san phẳng sẽ gây ứng suất không đáng có lên công trình, nên chấp nhận cái giá: khi thay cửa sổ, cửa phải làm hơi "nghiêng" cho khớp.
 
-Ở Neil Road, thứ được giữ là chiếc vỏ nhà dãy và gương mặt của nó. Sách kể rất nhiều thời gian và công sức đã bỏ vào việc xác định, phục hồi chi tiết và hình dáng nguyên bản của mặt tiền, vì chính vữa trang trí đã mất. Một mặt nhà bị lột thì muốn trả lại phải đi tìm bằng chứng về diện mạo cũ, chứ không thể đoán cho đẹp.
+Ở Neil Road, thứ được giữ là chiếc vỏ nhà dãy và gương mặt của nó. Sách kể rất nhiều thời gian và công sức đã bỏ vào việc xác định, phục hồi chi tiết và hình dáng nguyên bản của mặt tiền, vì chính vữa trang trí đã mất. Mặt nhà đã bị lột thì muốn trả lại như cũ, người ta phải lần cho ra bằng chứng xem xưa kia nó trông thế nào.
 
-## Bỏ: cái thêm về sau, không phải cái gốc
+## Bỏ: những thứ thêm về sau
 
 Hai lần "bỏ" trong hai nhà đều nhắm vào thứ đến sau. Ở Dalvey, SCDA dỡ bớt các vách ngăn trong "không hợp lý" tích tụ qua năm tháng, để nhà gốc thở lại. Ở Neil Road, họ phá khu kho một tầng phía sau, đúng chỗ cần cho không gian mới.
 
@@ -48,7 +48,7 @@ Phân biệt được đâu là xương của ngôi nhà, đâu là lớp thêm 
 
 Cả hai nhà đều thêm diện tích. Ở Dalvey, họ đào một tầng hầm ở được, cao trọn chiều cao, bao quanh bởi một lối đi nửa kín; sách tả đó là không gian thân mật. Thêm vào là một khối một tầng gồm chỗ đậu xe và bếp, dùng ngôn ngữ hiện đại nhưng không lấn át nhà gốc. Nhà chính chỉ cải tạo tinh tế, có cầu thang ngoài đi xuống sân hồ bơi.
 
-Neil Road khó hơn: một vỏ nhà cho hai gia đình. Họ dựng phần mở rộng ba tầng ở chỗ khu kho cũ và tạo thêm một tầng lửng trong nhà phố gốc. Gia đình thứ nhất ở tầng một của nhà cũ, phần mở rộng, cộng với tầng hai của phần mở rộng. Gia đình thứ hai ở tầng hai của nhà cũ, tầng lửng và tầng ba của phần mở rộng. Hai căn lồng vào nhau theo mặt cắt, chứ không chia đôi theo mặt bằng, và sách cho rằng cách ấy tạo được hai chỗ ở tách biệt. Một cầu bộ hành vắt qua hồ phản chiếu dọc tường chung, và một giếng trời hẹp, dài dẫn ánh sáng vào căn phía sau.
+Neil Road khó hơn: một vỏ nhà cho hai gia đình. Họ dựng phần mở rộng ba tầng ở chỗ khu kho cũ và tạo thêm một tầng lửng trong nhà phố gốc. Gia đình thứ nhất ở tầng một của nhà cũ, phần mở rộng, cộng với tầng hai của phần mở rộng. Gia đình thứ hai ở tầng hai của nhà cũ, tầng lửng và tầng ba của phần mở rộng. Nhìn trên mặt cắt mới thấy hai căn lồng vào nhau, tầng của nhà này xen với tầng của nhà kia, và sách cho rằng cách ấy tạo được hai chỗ ở tách biệt. Một cầu bộ hành vắt qua hồ phản chiếu dọc tường chung, và một giếng trời hẹp, dài dẫn ánh sáng vào căn phía sau.
 
 ![Bảng giữ, thêm, bỏ của hai căn nhà: Dalvey Estate House giữ kết cấu gỗ và độ dốc 70 mm, bỏ vách ngăn thêm về sau, thêm tầng hầm và khối một tầng; 153 Neil Road giữ vỏ nhà dãy và mặt tiền, bỏ khu kho sau, thêm phần mở rộng ba tầng và tầng lửng](/images/dalvey-neil-road-nha-pho-cu-o-kieu-moi.svg)
 
@@ -58,7 +58,7 @@ Hình xếp lại những gì sách kể về hai căn nhà theo ba việc: gi�
 
 Từ hai căn nhà, mình rút ra mấy câu mà chủ nhà nên tự hỏi, và hỏi kiến trúc sư, trước khi ai cầm búa.
 
-1. **Bức tường này có từ ngày đầu hay thêm về sau?** Dalvey bỏ những vách ngăn tích tụ qua năm tháng, chứ không đụng vào xương nhà. Hỏi người già trong nhà, tìm ảnh cũ, gõ thử xem tường gạch hay vách ván.
+1. **Bức tường này có từ ngày đầu hay thêm về sau?** Dalvey bỏ những vách ngăn tích tụ qua năm tháng, còn xương nhà thì để nguyên. Hỏi người già trong nhà, tìm ảnh cũ, gõ thử xem tường gạch hay vách ván.
 2. **Cái gì đang lệch mà vẫn đúng?** Sàn nghiêng 70 mm là điều khó chịu với người thích thẳng thớm, nhưng theo sách, san phẳng nó còn làm ngôi nhà gánh thêm ứng suất. Nhà bạn có chỗ nào lệch như thế?
 3. **Cần thêm gì, và nó nên nằm ở đâu?** Ở Dalvey, phần mới nằm dưới nền và trong một khối riêng; ở Neil Road, nó nằm phía sau, nơi khu kho cũ đã bị phá. Cả hai chọn chỗ ít làm đau nhà cũ nhất, và khối thêm ở Dalvey nói giọng hiện đại, không giả làm đồ cũ.
 4. **Gương mặt cũ của nhà còn dấu vết nào?** Neil Road mất vữa nhưng vẫn phục hồi được nhờ nghiên cứu. Ảnh cũ, hàng xóm cùng dãy, vết trên tường là chứng cứ.

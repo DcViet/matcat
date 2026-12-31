@@ -18,7 +18,7 @@ tags: ["cây leo", "giàn", "pergola", "vườn", "nhà phố", "sân thượng"
 
 Hình dung một ngôi nhà phố rộng bốn mét, xây kín từ vỉa hè tới bức tường sau. Trước cửa là một bậc thềm vừa đủ dựng chiếc xe máy, trên cùng là khoảng sân thượng lát gạch đỏ, trưa nào cũng hầm hập nắng. Chủ nhà thích cây lắm, nhưng nhìn quanh chẳng thấy tấc đất nào để trồng. Mấy chậu cây cảnh xếp hàng dọc lan can thì cứ lèo tèo, chẳng ra một khu vườn.
 
-Mình nghĩ ngôi nhà ấy vẫn có vườn được, chỉ là khu vườn phải mọc theo chiều đứng và che lên trên đầu, chứ không trải ra mặt đất. Hai thứ làm được việc này là cây leo và chiếc giàn cho nó bám.
+Mình nghĩ ngôi nhà ấy vẫn có vườn được, miễn là khu vườn chịu mọc theo chiều đứng rồi tỏa bóng lên trên đầu. Hai thứ làm được việc này là cây leo và chiếc giàn cho nó bám.
 
 ## Cây leo, loài cây chỉ cần một chỗ dựa
 
@@ -40,7 +40,7 @@ Kiểu thứ ba là kiểu mình thích nhất cho nhà hẹp. Nó không đòi 
 
 ## Giàn, tấm đan cho nắng xuyên qua
 
-Theo Hàn Tất Ngạn, giàn (pergola) là một tấm đan gác trên hệ cột. Ánh sáng xuyên qua tấm đan, rơi xuống thành những dải sáng tối nối nhau, và gió vẫn lùa qua thoải mái. Đây chính là điều làm nên vẻ đẹp của giàn: bóng râm của nó không đặc như mái tôn, mà lốm đốm, chuyển động theo giờ trong ngày.
+Theo Hàn Tất Ngạn, giàn (pergola) là một tấm đan gác trên hệ cột. Ánh sáng xuyên qua tấm đan, rơi xuống thành những dải sáng tối nối nhau, và gió vẫn lùa qua thoải mái. Giàn đẹp chính nhờ thứ bóng râm lốm đốm ấy, cứ xê dịch theo từng giờ trong ngày, khác hẳn mảng tối đặc dưới một mái tôn.
 
 Sách chia giàn ra hai loại. Loại đứng độc lập trong vườn, thường làm thành một hành lang nối hai khu với nhau. Loại gắn với công trình, đặt trên sân thượng, trên ban công hay ngay trước cửa. Nhà phố gần như chỉ dùng loại thứ hai. Về kích thước, sách gợi ý giàn cao khoảng 2,5 đến 3 m, rộng 2 đến 3 m, làm bằng gỗ, đá, thép hay bê tông cốt thép.
 
@@ -62,7 +62,7 @@ Sách còn có một lời dặn nhỏ mà mình thấy rất đáng nhớ: ch�
 
 Ở một phần trước trong cùng chương (tr. 159 đến 165), Hàn Tất Ngạn bàn về cây trồng thành dải. Hàng rào cây cao từ 0,5 đến 3 m, đường viền thấp dưới 0,5 m để làm rõ chu vi bồn hoa, còn tường cây cao trên 3 m thì quây kín một khoảng đất nhỏ, kiểu mà vườn Pháp gọi là "phòng xanh". Cây leo trên giàn thật ra cũng là một bức tường cây, chỉ khác là nó mượn khung của con người để đứng. Ông còn nhắc rằng tán cây chồm lên nhau thì mát, nhưng kín quá lại làm không khí tù đọng. Với giàn cũng vậy, phủ kín mít thì mất cái hay của những dải sáng tối.
 
-Còn khi bàn về vườn nhà ở (tr. 130 đến 135 và 181 đến 195), ông gọi vườn là "căn phòng ngoài trời", khoảng chuyển tiếp từ sinh hoạt trong nhà ra ngoài trời. Mình thấy cách gọi ấy hợp với giàn nhất. Có giàn, sân thượng không còn là chỗ phơi đồ nữa, mà thành một căn phòng có trần lá, có tường là lan can và chậu cây. Nếu nhà bạn còn một khoảng sân dưới đất và đang phân vân trồng gì, bài [Một cây hay một khóm cây](/nghe-thuat/mot-cay-hay-mot-khom-cay/) có thể giúp bạn chọn.
+Còn khi bàn về vườn nhà ở (tr. 130 đến 135 và 181 đến 195), ông gọi vườn là "căn phòng ngoài trời", khoảng chuyển tiếp từ sinh hoạt trong nhà ra ngoài trời. Mình thấy cách gọi ấy hợp với giàn nhất. Có giàn, cái sân thượng vốn chỉ để phơi đồ bỗng thành một căn phòng có trần lá, có tường là lan can và chậu cây. Nếu nhà bạn còn một khoảng sân dưới đất và đang phân vân trồng gì, bài [Một cây hay một khóm cây](/nghe-thuat/mot-cay-hay-mot-khom-cay/) có thể giúp bạn chọn.
 
 ## Bạn thử nhé
 

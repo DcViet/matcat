@@ -21,7 +21,7 @@ year: "1921–1931 (thời gian Hébrard làm việc ở Đông Dương)"
 (5) Chỗ chưa chắc: năm Hébrard đến (1921 theo Wikipedia, Hirschhausen, Saigoneer, Wikipédia FR; Rusty Compass và ghi chú thư viện ghi 1923); năm hoàn thành các công trình lệch nhau giữa nguồn (Bộ Tài chính 1924-28, 1927 hoặc 1928; Bảo tàng 1926-31 hoặc 1926-32; nhà thờ Cửa Bắc 1931 hoặc 1932; Viện Pasteur 1930, một nguồn ghi giữa thập niên 1920); mô tả hiên, cửa sổ có mái hắt, phòng rộng, mái mansard không hợp khí hậu lấy từ blog du lịch của Jim Goodman, có Saigoneer xác nhận phần mái hiên rộng và ban công che lưới; chưa tìm được lời của chính Hébrard; hình vẽ là mặt cắt ví dụ (số đo giả định ghi ở chân hình, một tỉ lệ), không phải bản vẽ công trình nào.
 -->
 
-Phong cách Đông Dương không phải là kiến trúc truyền thống của người Việt. Đó là một công thức do người Pháp pha chế, và những kiến trúc sư Việt đầu tiên được đào tạo bài bản lại chính là những người sớm rẽ sang hướng khác. Nghe thì phũ phàng với những quán cà phê mái ngói, cửa chớp vàng mà bạn hay gặp, nhưng lần lại câu chuyện thì mình thấy nó hay hơn nhiều, và có vài điều đáng mang về cho ngôi nhà của mình.
+Phong cách Đông Dương là một công thức do người Pháp pha chế, khác với kiến trúc truyền thống của người Việt, và những kiến trúc sư Việt đầu tiên được đào tạo bài bản lại chính là những người sớm rẽ sang hướng khác. Nghe thì phũ phàng với những quán cà phê mái ngói, cửa chớp vàng mà bạn hay gặp, nhưng lần lại câu chuyện thì mình thấy nó hay hơn nhiều, và có vài điều đáng mang về cho ngôi nhà của mình.
 
 ## Người pha công thức
 

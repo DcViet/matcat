@@ -43,7 +43,7 @@ If the house has a balcony or stairs, read [How High Should a Balcony Railing Be
 
 ## The 116 cm mark: the first real desk
 
-By six, a child is ready for a proper desk. The Vietnamese standard TCVN 7490:2005 divides school desks and chairs into six sizes for students from 100 to 175 cm, chosen by the child's height, not age. A six-year-old at the median, 115 to 116 cm, falls into size II: desk 48 cm, chair 28 cm. According to Nutsch, an adult desk is 72 to 74 cm, so the child's desk sits about 25 cm lower. Put a child at an adult desk and the shoulders hike up while the feet dangle. Panero and Zelnik (1979) are plain about it: a seat that is too high presses under the thighs, restricts circulation and takes the feet off the floor.
+By six, a child is ready for a proper desk. The Vietnamese standard TCVN 7490:2005 divides school desks and chairs into six sizes for students from 100 to 175 cm, and the size is picked by the child's actual height. A six-year-old at the median, 115 to 116 cm, falls into size II: desk 48 cm, chair 28 cm. According to Nutsch, an adult desk is 72 to 74 cm, so the child's desk sits about 25 cm lower. Put a child at an adult desk and the shoulders hike up while the feet dangle. Panero and Zelnik (1979) are plain about it: a seat that is too high presses under the thighs, restricts circulation and takes the feet off the floor.
 
 A chair of the right size means feet flat on the floor. TCVN asks for a seat height of roughly 80% to 99% of the child's popliteal height (floor to the hollow behind the knee), best at 88% to 99%. I showed how to measure it in [How High Should a Chair Be? Measure Your Own Legs First](/en/bai-viet/ghe-cao-bao-nhieu-thi-ngoi-khong-moi/); with a child, you simply measure for them.
 

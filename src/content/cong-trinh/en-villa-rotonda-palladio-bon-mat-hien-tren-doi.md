@@ -53,7 +53,7 @@ Rowe does not force the two houses into one mould. He remarks that both can be s
 
 Entering the Rotonda is simple: you pick a stair, climb about ten piedi (roughly 3.6 m), cross the portico, pass through a narrow doorway, and stand in the middle of the round hall. Every route leads to one centre. Entering Savoye, you follow the ramp, [as I described in the post on that house](/en/cong-trinh/villa-savoye-con-doc-di-len-mai/), and the house has no single centre to stop at.
 
-The top of each house says much the same. Palladio drew a tall dome, but Scamozzi built a lower one, with a round opening at the top in the manner of the [Pantheon](/en/cong-trinh/pantheon-anh-sang-tu-tren/), and had a small lantern set above it. The top of the lantern stands about 20 m above the main floor. On the roof of Savoye there is no dome, only curved walls that shelter a sun terrace, which is where the ramp leads.
+The top of each house says much the same. Palladio drew a tall dome, but Scamozzi built a lower one, with a round opening at the top in the manner of the [Pantheon](/en/cong-trinh/pantheon-anh-sang-tu-tren/), and had a small lantern set above it. The top of the lantern stands about 20 m above the main floor. On the roof of Savoye, the ending is a set of curved walls sheltering a sun terrace, right where the ramp leads.
 
 ## If your house stands alone, what to ask
 

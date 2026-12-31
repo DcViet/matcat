@@ -21,7 +21,7 @@ tags: ["chùa Keo", "gác chuông", "gỗ lim", "mộng gỗ", "chùa Bắc Bộ
 
 Ra sân, bạn lấy một cuộn thước dây, hoặc nếu không có thì cứ đi bằng bước chân. Một bước người lớn dài chừng bảy phần mười mét. Bạn đi mười hai bước theo một hướng, rẽ vuông góc đi thêm mười hai bước, rồi khép lại. Mình vừa nhờ bạn vạch ra mặt bằng tầng một của gác chuông chùa Keo, tám mét rưỡi nhân gần chín mét.
 
-Bây giờ bạn đi vào bên trong, vạch một hình thứ hai, mỗi cạnh chừng tám bước. Rồi một hình nhỏ hơn nữa, chừng năm bước. Những hình lồng nhau như mấy chiếc hộp xếp chồng lên nhau, và đó chính là cách người xưa dựng một tòa tháp gỗ ở làng Keo, Thái Bình, gần bốn trăm năm trước.
+Bây giờ bạn đi vào bên trong, vạch một hình thứ hai, mỗi cạnh chừng tám bước. Rồi một hình nhỏ hơn nữa, chừng năm bước. Gần bốn trăm năm trước, người xưa dựng một tòa tháp gỗ ở làng Keo, Thái Bình, theo đúng lối ấy: những hình lồng nhau như mấy chiếc hộp xếp chồng lên nhau.
 
 ## Những hình chữ nhật thu nhỏ dần
 
@@ -44,7 +44,7 @@ Chiều cao thì mỗi nơi ghi một khác. Báo chí thường viết 11,04 m,
 
 Giờ bạn cầm sợi dây dài đúng 2,1 m, tức chu vi một cây cột cái của gác. Quấn nó quanh thân mình, rồi giang hai tay ra. Khoảng 1,7 m sải tay của một người cao vừa phải ôm không đủ vòng. Trang của chùa ghi cột cái đường kính 65 cm, dáng búp đòng nên càng lên cao càng thon, và cả bốn cây đều cao tổng cộng 8,7 m.
 
-Nhưng gỗ đâu có cây nào dài liền một mạch tới 8,7 m. Cũng theo trang ấy, tầng một và tầng hai dùng một cây liền dài 6,04 m, đoạn trên dài 2,65 m được chồng lên đầu cột, nơi tầng thượng bắt đầu. Cột đứng trên tảng đá chạm cánh sen cao 0,45 m, chứ không chôn xuống đất.
+Nhưng gỗ đâu có cây nào dài liền một mạch tới 8,7 m. Cũng theo trang ấy, tầng một và tầng hai dùng một cây liền dài 6,04 m, đoạn trên dài 2,65 m được chồng lên đầu cột, nơi tầng thượng bắt đầu. Chân cột được kê hẳn trên tảng đá chạm cánh sen cao 0,45 m.
 
 Xung quanh bốn cột cái có 12 cột quân, mỗi cây cao 2,5 m, đường kính 46 cm. Bốn cột cái cộng mười hai cột quân là mười sáu cây. Bạn thử hình dung một lưới bốn nhân bốn: bốn cây giữa là cột cái, vòng ngoài là cột quân. Ở tầng hai và tầng ba, cột quân không đứng trực tiếp trên nền nữa mà tựa lên đầu xà ngang, ăn mộng với dầm của từng tầng.
 
@@ -56,7 +56,7 @@ Còn mộng thì sao? Theo báo Dân Việt (2023), các mộng được ghép t
 
 ## Vì sao gỗ lim đứng được bốn trăm năm?
 
-Mình nghĩ không có một lý do duy nhất, mà là bốn điều cùng giữ nhau.
+Mình nghĩ câu trả lời nằm ở bốn điều cùng giữ nhau.
 
 **Gỗ.** Lim là loại gỗ nặng, chắc và dai. Một công bố về bộ gen của loài lim (Wen và cộng sự, BMC Genetics, 2023) nhận xét gỗ chi Erythrophleum đặc, nặng, dai và chứa nhiều hợp chất alkaloid. Nhiều tài liệu về gỗ còn cho rằng lim chống mối mọt tốt, nhưng sợ nước ngâm lâu. Mình chưa thấy phép đo độ bền nào riêng cho gác chuông này, nên chỉ nói tới đặc tính chung của loại gỗ.
 

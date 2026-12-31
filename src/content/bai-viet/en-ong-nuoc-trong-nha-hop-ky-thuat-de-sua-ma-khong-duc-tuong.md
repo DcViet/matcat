@@ -33,7 +33,7 @@ These numbers help you picture the room to leave.
 - Ching, in *Building Construction Illustrated* (2008, sections 11.22 to 11.24), keeps hot pipes at least 150 mm from cold ones and advises insulating them.
 - Adler's *Metric Handbook* (1999, chapter 46, section 10.04) gives insulation 25 to 75 mm thick, and chapter 45 says to allow two to three times the pipe diameter, insulation included, for joints and bends.
 
-Add those up for one 100 mm drain, two supply pipes and the gap between them, and I get a shaft of roughly 600 x 300 mm clear. That is my own sum for the pipes in the drawing, not a rule. Bigger or more numerous pipes need a wider shaft, so ask your architect to redraw it with your real pipes. A shaft that is too tight leaves no room for a wrench, and the access door becomes a lid that does nothing.
+Add those up for one 100 mm drain, two supply pipes and the gap between them, and I get a shaft of roughly 600 x 300 mm clear. I worked that sum out myself, and it only fits the pipes in the drawing. Bigger or more numerous pipes need a wider shaft, so ask your architect to redraw it with your real pipes. A shaft that is too tight leaves no room for a wrench, and the access door becomes a lid that does nothing.
 
 Where should it go? TCVN 4474 keeps risers away from walkways and out of bedrooms and living rooms (clause 5.4). The natural answer is to gather kitchen, bathroom and laundry on one wall. Ching calls this the "wet wall": compact, and deep enough for the drains. The standing room around the toilet and basin is in [Small Bathrooms: Leave Room to Stand Before You Pick the Fixtures](/en/bai-viet/phong-tam-nho-cho-dung-quanh-bon-cau-va-chau/). The shaft sits right behind that space.
 
@@ -65,7 +65,7 @@ Concealed against exposed is not a matter of right and wrong. Some architects ma
 
 ## Pressure test before you tile
 
-When the supply pipes are in but the walls are not plastered and the floor is not tiled, that is the cheapest moment to learn whether they hold. The plumber fills the system to the test pressure, shuts it off and watches the gauge. A steady needle means tight pipes. A falling needle means a leak somewhere, and you find it while the wall is still open. For drains, fill each fixture with water, see whether it runs away smoothly, and check that the joints stay dry.
+The cheapest moment to learn whether the supply pipes hold is once they are in, while the walls are still unplastered and the floor untiled. The plumber fills the system to the test pressure, shuts it off and watches the gauge. A steady needle means tight pipes. A falling needle means a leak somewhere, and you find it while the wall is still open. For drains, fill each fixture with water, see whether it runs away smoothly, and check that the joints stay dry.
 
 The test pressure and hold time are set by the pipe maker and the site supervisor. TCVN 4519:1988 is the standard for installing and accepting indoor water and drainage systems. I could not check the figures in it, so I do not copy any here. Ask your plumber or supervisor to write down the test pressure and how long it was held, then photograph the gauge with the date and time.
 

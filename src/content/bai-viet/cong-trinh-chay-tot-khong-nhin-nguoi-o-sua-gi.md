@@ -1,6 +1,6 @@
 ---
 title: "Một công trình có chạy tốt không? Hãy nhìn người ở đã sửa gì"
-description: "Công trình có hoạt động hiệu quả hay không không nằm trên bản vẽ, mà ở chuyện người ta dùng nó ra sao. Năm câu hỏi để tự kiểm tra, rút từ tòa Mahaweli của Bawa, lời hứa hiệu năng của Carrier và những khối nhà ở Singapore."
+description: "Muốn biết công trình có hoạt động hiệu quả hay không, hãy xem người ta đang dùng nó ra sao. Năm câu hỏi để tự kiểm tra, rút từ tòa Mahaweli của Bawa, lời hứa hiệu năng của Carrier và những khối nhà ở Singapore."
 date: 2026-11-19
 draft: false
 cover: "/images/cong-trinh-chay-tot-khong-nhin-nguoi-o-sua-gi-de-hooch.jpg"
@@ -38,7 +38,7 @@ Bụi và tiếng ồn xe khiến người ta đóng cửa. Giấy bay ở các 
 
 Hai tác giả đề xuất cách sửa: tấm chắn ồn bên ngoài, tấm trượt chỉnh gió (giống "cửa sổ gió mùa" của WOHA ở One Moulmein Rise), quạt trần, chế độ hỗn hợp cho mùa nóng, mành đục lỗ, che nắng ngoài nhà, và mặt bằng mở với vách thấp, thêm vài phòng kín gần lõi. Bài học họ rút ra là thông gió tự nhiên cần kiểm soát được, cần giáo dục người dùng, và cần đánh giá sau khi sử dụng.
 
-Cần nói thẳng một giới hạn. Số liệu trong bài của họ là quan sát và phỏng vấn, không phải đo đạc, và công trình đã bị sửa nhiều nên khó coi nó là bằng chứng cho cả hai phía.
+Cần nói thẳng một giới hạn. Số liệu trong bài của họ đến từ quan sát và phỏng vấn, không kèm phép đo nào, và công trình đã bị sửa nhiều nên khó coi nó là bằng chứng cho cả hai phía.
 
 ## Hỏi 2: lời hứa của công trình có đo được không?
 
@@ -48,7 +48,7 @@ Năm 1907, ở nhà máy tơ Huguet (Wayland, New York), Willis Carrier lần đ
 
 ## Hỏi 3: người ở có quyền điều khiển không?
 
-Banham cho rằng mục tiêu của khoa học môi trường là tìm vùng dung sai, không phải áp một chuẩn như 18 độ C của Le Corbusier. Chuẩn của ông là "con người toàn thể", không lý tưởng cũng không trung bình. Cơ thể thích nghi được với biến động ngắn, nên hệ thống không cần đáp ứng từng độ; đôi khi chỉ cần kéo rèm. Chuyện này mình có kể ở bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/).
+Banham không tán thành một chuẩn cứng như 18 độ C của Le Corbusier. Theo ông, khoa học môi trường phải đi tìm vùng dung sai. Chuẩn của ông là "con người toàn thể", không lý tưởng cũng không trung bình. Cơ thể thích nghi được với biến động ngắn, nên hệ thống không cần đáp ứng từng độ; đôi khi chỉ cần kéo rèm. Chuyện này mình có kể ở bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/).
 
 Mô hình thích nghi của Humphreys, qua lời tóm của Hawkes (Bay và Ong, 2006, tr. 37–38), nói cùng ý: khi điều kiện gây khó chịu, con người hành động để lấy lại dễ chịu. Ở nhà không cưỡng bức bằng máy, người ở dung thứ biên độ rộng hơn so với nhà điều hòa khép kín. Từ đó ra mấy đề nghị thiết kế: môi trường nên dự đoán được, nằm trong khoảng bình thường của khí hậu ấy, có đa dạng nhiệt khi thích hợp, ai phải ngồi cố định thì cần quyền điều khiển sát người, và tránh đổi nhiệt độ đột ngột. Mô hình mô tả hành vi, không bảo đảm mọi người chịu nổi nóng; ở nhà nhiều tầng đông dân có thể vẫn cần quạt và điều hòa bổ trợ.
 
@@ -62,7 +62,7 @@ Quy tắc rút ra: hãy thiết kế "lý do mở cửa", gồm tầm nhìn, ri�
 
 ## Hỏi 5: đã có ai quay lại hỏi chưa?
 
-Mahaweli chưa bao giờ được đánh giá sau khi sử dụng, và đó là chỗ thiếu lớn nhất của câu chuyện. Trong bài giảng về chương trình công trình (Steinmüller, 2010–2011), chương trình không còn là danh sách phòng cố định mà là hoạt động theo thời gian. UNStudio vẽ mặt cắt hoạt động 24 giờ cho đề dự thi ở New York năm 1997. Bài giảng còn nhiều ví dụ khác, nhưng mình chỉ kể ví dụ này.
+Chỗ thiếu lớn nhất của câu chuyện là Mahaweli chưa bao giờ được đánh giá sau khi sử dụng. Trong bài giảng về chương trình công trình (Steinmüller, 2010–2011), chương trình không còn là danh sách phòng cố định mà là hoạt động theo thời gian. UNStudio vẽ mặt cắt hoạt động 24 giờ cho đề dự thi ở New York năm 1997. Bài giảng còn nhiều ví dụ khác, nhưng mình chỉ kể ví dụ này.
 
 Một cách làm đơn giản: ba tháng sau khi dọn vào, đi một vòng quanh nhà và ghi ba thứ. Cái gì đã bị dời, che hay bít. Chỗ nào hầu như không ai đặt chân tới. Chỗ nào mọi người cứ tụ lại. Rồi hỏi nhà thiết kế, hoặc hỏi chính mình, vì sao.
 

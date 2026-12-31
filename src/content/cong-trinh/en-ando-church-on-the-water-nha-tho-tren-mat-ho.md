@@ -20,7 +20,7 @@ tags: ["Tadao Ando", "chapel", "water", "four seasons", "concrete", "Hokkaido"]
 (5) Uncertain: floor area (345 m2 per ArchEyes, 520 m2 per Japanese Wikipedia); pond size 45 x 90 m and the 15 m and 10 m volumes come only from aggregator pages, not checked against Ando's drawings; the cross position in the diagram is illustrative; the cross material is described differently by different pages (steel per ArchEyes and Pen); the spring and autumn scenes in the diagram are illustrative.
 -->
 
-The glass wall of this chapel is 15 meters wide and 5 meters high, and it does the job of a picture frame. The picture sits behind the glass: a shallow pond, a cross standing in the water, and a birch forest beyond. The frame never moves, while the forest changes color through the year. That is why I want to tell this building by time, season after season, instead of room by room.
+The glass wall of this chapel is 15 meters wide and 5 meters high, and it does the job of a picture frame. The picture sits behind the glass: a shallow pond, a cross standing in the water, and a birch forest beyond. The frame never moves, while the forest changes color through the year. So I want to tell this building through time, moving from one season to the next.
 
 ## A frame set down in a forest
 

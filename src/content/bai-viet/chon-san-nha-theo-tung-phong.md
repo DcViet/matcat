@@ -28,7 +28,7 @@ Phía dưới lớp gạch mới là chỗ quyết định độ bền. Vòi sen
 
 ## Vì sao gạch mát chân còn gỗ lại ấm?
 
-Vì gạch rút nhiệt từ da nhanh hơn gỗ, dù hai tấm đang cùng một nhiệt độ. Một nhóm nghiên cứu ở Đại học Aalto (tạp chí *Energy and Buildings*, 2019) cho 24 người lấy ngón tay chạm thử. Tấm gỗ thông ở 20°C gây cảm giác lạnh ngang với tấm gạch gốm ở 22,8°C. Gỗ sồi nằm ở giữa, gần gỗ thông hơn. Họ thử bằng tay chứ không bằng chân, nên bạn hiểu đó là chiều hướng, đừng coi là con số cho đôi chân mình.
+Vì gạch rút nhiệt từ da nhanh hơn gỗ, dù hai tấm đang cùng một nhiệt độ. Một nhóm nghiên cứu ở Đại học Aalto (tạp chí *Energy and Buildings*, 2019) cho 24 người lấy ngón tay chạm thử. Tấm gỗ thông ở 20°C gây cảm giác lạnh ngang với tấm gạch gốm ở 22,8°C. Gỗ sồi nằm ở giữa, gần gỗ thông hơn. Thí nghiệm mới thử trên ngón tay, nên khi nghĩ tới đôi chân mình, bạn chỉ nên đọc kết quả ấy như một chiều hướng.
 
 Ở xứ nóng, cái mát của gạch và đá là điều đáng quý vào mùa hè. Đến sáng mùa đông miền Bắc thì cũng chính nó làm người ta co chân lại. Phòng ngủ, góc đọc sách, chỗ trẻ bò chơi vì thế hợp với gỗ hơn, hoặc với một tấm thảm trải thêm.
 

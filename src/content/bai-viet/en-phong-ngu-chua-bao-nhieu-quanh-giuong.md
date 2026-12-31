@@ -25,7 +25,7 @@ This piece is about reading that white strip before the house is built: a few qu
 
 Double mattresses in Vietnam are usually 1.6 x 2 m or 1.8 x 2 m, according to mattress shops. The label can be a centimeter or two off the real thing, so measure the one you plan to buy.
 
-The frame is larger than the mattress. In *Basic Rules for Furniture and Interior Design* (Nutsch, Hawa-GIZ, 2014), the mattress sits in the frame by about a third to two thirds of its thickness, and a double bed made of two mattresses needs an extra gap between them (ch. 21, pp. 64-66). Headboards and bedside tables take space too. So when a drawing says "bed 1.6 x 2 m," the first question is the outer size of the whole frame, not the mattress.
+The frame is larger than the mattress. In *Basic Rules for Furniture and Interior Design* (Nutsch, Hawa-GIZ, 2014), the mattress sits in the frame by about a third to two thirds of its thickness, and a double bed made of two mattresses needs an extra gap between them (ch. 21, pp. 64-66). Headboards and bedside tables take space too. So when a drawing says "bed 1.6 x 2 m," the first thing to ask is how big the whole frame is on the outside.
 
 ## Around the bed, it is the body that counts
 
@@ -37,7 +37,7 @@ In *Human Dimension and Interior Space* (1979), Julius Panero and Martin Zelnik 
 | Making the bed | A low bed makes you stoop; raising it to about 61 cm eases that, but sitting on it gets harder | Which side has room to stand and pull the sheet? |
 | Vacuuming under the bed | Needs a working zone of about 122-137 cm | Is the space under the bed used for storage? |
 
-I arranged this table myself; the numbers are the book's. They were measured in the United States and are nearly half a century old, so treat them as reference points, not law. The authors themselves warn that rules of thumb can be wrong and that you should not use yourself as the model. That is why I give no "standard" figure for the sides of a double bed: it depends on who sleeps there.
+I arranged this table myself; the numbers are the book's. They were measured in the United States and are nearly half a century old, so use them only as reference points for comparison. The authors themselves warn that rules of thumb can be wrong and that you should not use yourself as the model. That is why I give no "standard" figure for the sides of a double bed: it depends on who sleeps there.
 
 ## The foot of the bed and the wardrobe doors
 

@@ -36,7 +36,7 @@ Mô hình dưới đây cho bạn chọn một trong bốn lô, kéo thanh trư�
 
 QCVN 01:2021/BXD có một bảng mật độ xây dựng thuần tối đa cho lô đất xây nhà ở riêng lẻ, gồm nhà liền kề, nhà biệt thự và nhà độc lập. Theo bảng này, lô từ 90 m² trở xuống được xây tối đa 100% diện tích lô, lô 100 m² là 90%, lô 200 m² là 70%, lô 300 m² là 60%, lô 500 m² là 50%, và lô từ 1.000 m² trở lên là 40%. Lô càng lớn thì phần đất phải chừa trống càng nhiều.
 
-Trong mô hình, chọn lô 5 × 20 m, bỏ hết khoảng lùi và kéo lên bốn tầng, bạn sẽ thấy dòng chữ báo mật độ vượt mức 90%. Mình dùng chỗ này để minh họa khái niệm, không phải để bạn tra luật. Quy định thật tùy từng địa phương: quy hoạch chi tiết, khoảng lùi, chiều cao tối đa và cách tính diện tích sàn đều có thể khác với bảng trên. Muốn biết lô của bạn được xây bao nhiêu, hãy hỏi cơ quan quản lý xây dựng của địa phương.
+Trong mô hình, chọn lô 5 × 20 m, bỏ hết khoảng lùi và kéo lên bốn tầng, bạn sẽ thấy dòng chữ báo mật độ vượt mức 90%. Mình đưa chỗ này vào chỉ để bạn dễ hình dung khái niệm. Quy định thật tùy từng địa phương: quy hoạch chi tiết, khoảng lùi, chiều cao tối đa và cách tính diện tích sàn đều có thể khác với bảng trên. Muốn biết lô của bạn được xây bao nhiêu, hãy hỏi cơ quan quản lý xây dựng của địa phương.
 
 ## Cùng diện tích sàn: nhà ống cao hay nhà thấp trải rộng
 
@@ -53,7 +53,7 @@ Mật độ cao đồng nghĩa phần đất trống còn lại nhỏ, mà phầ
 ## Ba câu hỏi nên hỏi trước khi vẽ
 
 1. Lô này được xây tối đa bao nhiêu phần trăm, cao tối đa mấy tầng, và phải lùi bao nhiêu mét? Hãy xin con số từ cơ quan quản lý.
-2. Mình cần bao nhiêu mét vuông sàn để ở thoải mái? Con số này nên đến từ [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/), không phải từ chiều cao nhà hàng xóm.
+2. Mình cần bao nhiêu mét vuông sàn để ở thoải mái? Con số này nên đến từ [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/). Nhà hàng xóm cao mấy tầng thì cũng chưa nói được gì về nhu cầu của nhà mình.
 3. Mình chịu bớt bao nhiêu sàn để có một khoảng trống?
 
 ## Bài tập năm phút

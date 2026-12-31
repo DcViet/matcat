@@ -1,6 +1,6 @@
 ---
 title: "Roji, lối đi đến nhà trà"
-description: "Roji là khu vườn nhỏ của người Nhật, làm ra để đi chứ không để ngồi ngắm. Từ cổng zigzag, đá bước, chậu nước đến cái cổng chui bé xíu, mỗi chặng buộc bạn chậm lại, và ba thầy trà đã nghĩ về thiên nhiên theo ba cách khác nhau."
+description: "Roji là khu vườn nhỏ của người Nhật, làm ra để người ta thong thả bước qua. Từ cổng zigzag, đá bước, chậu nước đến cái cổng chui bé xíu, mỗi chặng buộc bạn chậm lại, và ba thầy trà đã nghĩ về thiên nhiên theo ba cách khác nhau."
 date: 2026-11-18
 draft: false
 medium: "Vườn trà Nhật (roji)"
@@ -52,7 +52,7 @@ Ba thứ dưới đây gánh phần việc chính của roji.
 
 **Cổng chui (*nijiri-guchi*).** Cửa vào nhà trà chỉ khoảng 2 × 2 ft, tức chừng 60 cm mỗi chiều. Muốn qua, bạn phải cúi hẳn người, gần như bò. Có một điều mình thấy thú vị: cổng chui đổi tỉ lệ, nên lọt xuống gian ba chiếu bạn lại thấy nó rộng hơn. Có lẽ vì thân người đã hạ thấp, thang đo của căn phòng đổi theo (đây là suy đoán của mình).
 
-Mình xếp ba thủ pháp này vào một nhóm: làm chậm, hạ thấp, thanh tẩy. Điều đáng học là thủ pháp, không phải hình thức. Cái nghi lễ Phật và Thiền đằng sau chúng là của một nền văn hóa, mình không dám bê nguyên sang một sân nhà ở Việt Nam. Nhưng chuyện làm cho khách chậm lại ở ngưỡng cửa thì nhà nào cũng thử được.
+Mình xếp ba thủ pháp này vào một nhóm: làm chậm, hạ thấp, thanh tẩy. Cả ba đều rất đáng để mình học. Cái nghi lễ Phật và Thiền đằng sau chúng là của một nền văn hóa, mình không dám bê nguyên sang một sân nhà ở Việt Nam. Nhưng chuyện làm cho khách chậm lại ở ngưỡng cửa thì nhà nào cũng thử được.
 
 ## Ba thầy trà, ba thái độ với cây và đá
 

@@ -16,7 +16,7 @@ tags: ["Tadao Ando", "lối vào", "nhà phố", "sân", "xây nhà", "tuyến �
 (5) Chỗ chưa chắc: tiểu luận Heneghan mô tả Forest of Tombs là bốn sân nối tiếp, còn các trang web chỉ nhắc lối dốc, tường cong và bậc ngoài trời nên bài chỉ nêu phần đối chiếu được; trang chính thức của bảo tàng không ghi năm khai trương, năm 1992 theo sách; số gò mộ quanh Chikatsu-Asuka mỗi nguồn ghi một khác nên bài chỉ nói "hàng trăm".
 -->
 
-Nhiều chủ nhà mong một điều nghe rất hợp lý: mở toang cửa, đứng ngoài cổng đã thấy hết từ phòng khách đến sân sau, nhìn sướng mắt, bạn bè ghé qua cũng trầm trồ. Mình lại nghĩ trên một khu đất nhỏ, đó là cách nhanh nhất để nhà trông nhỏ đi. Cái rộng của nhà không nằm hết ở số mét vuông. Nó còn nằm ở việc bạn phải mất bao lâu, qua mấy chặng, mới đọc xong ngôi nhà. Thấy hết trong một ánh nhìn thì ba giây là hết chuyện.
+Nhiều chủ nhà mong một điều nghe rất hợp lý: mở toang cửa, đứng ngoài cổng đã thấy hết từ phòng khách đến sân sau, nhìn sướng mắt, bạn bè ghé qua cũng trầm trồ. Mình lại nghĩ trên một khu đất nhỏ, mở toang như vậy là cách nhanh nhất để nhà trông nhỏ đi. Cái rộng của nhà không nằm hết ở số mét vuông. Nó còn nằm ở việc bạn phải mất bao lâu, qua mấy chặng, mới đọc xong ngôi nhà. Thấy hết trong một ánh nhìn thì ba giây là hết chuyện.
 
 Tadao Ando thì làm ngược lại ở nhiều công trình của ông. Ông không giấu nhà cho vui. Ông xếp tường, sân, bậc thang thành một chuỗi, để người đến đi qua từng lớp một, và mỗi lớp lại cho xem một thứ khác.
 

@@ -1,6 +1,6 @@
 ---
 title: "Nhà thảo nguyên của Wright: căn phòng khách tự lo lấy khí hậu"
-description: "Mái đua, dải kính cao, cửa sổ lồi có ghế, ống nước nóng giấu dưới chân tường: Reyner Banham đọc phòng khách nhà Baker của Frank Lloyd Wright như một cỗ máy giữ nhiệt và gió, và đó là chỗ nhiều người bỏ sót ở các ngôi nhà thảo nguyên."
+description: "Mái đua, dải kính cao, cửa sổ lồi có ghế, ống nước nóng giấu dưới chân tường: Reyner Banham đọc phòng khách nhà Baker của Frank Lloyd Wright như một cỗ máy giữ nhiệt và gió, một khía cạnh mà nhiều người hay bỏ sót ở các ngôi nhà thảo nguyên."
 metaDescription: "Reyner Banham đọc phòng khách nhà Baker của Wright như một cỗ máy giữ nhiệt và gió, chỗ nhiều người bỏ sót ở các nhà thảo nguyên."
 date: 2026-11-24
 draft: false
@@ -43,7 +43,7 @@ Nhìn sơ đồ, bạn thấy không có món nào làm đúng một việc. Cá
 
 ## Ngôi nhà khác cũng vậy
 
-Banham kể thêm mấy ngôi nhà khác của Wright để cho thấy đây là thói quen chứ không phải ngẫu nhiên. Ở nhà Gale, tản nhiệt nằm trong những "trụ chống" rỗng. Ở nhà Robie, sân phía bắc mát như một bể khí lạnh, và mái hiên đổ bóng đúng giờ. Hầu như ô cửa nào mở được cũng có một bộ sưởi đi kèm. Nhà Ross (1902) mở ba mặt cho gió chéo, và 84 phần trăm tường phòng khách là cửa sổ.
+Banham kể thêm mấy ngôi nhà khác của Wright để cho thấy Wright giữ thói quen này qua nhiều công trình. Ở nhà Gale, tản nhiệt nằm trong những "trụ chống" rỗng. Ở nhà Robie, sân phía bắc mát như một bể khí lạnh, và mái hiên đổ bóng đúng giờ. Hầu như ô cửa nào mở được cũng có một bộ sưởi đi kèm. Nhà Ross (1902) mở ba mặt cho gió chéo, và 84 phần trăm tường phòng khách là cửa sổ.
 
 Banham còn đặt nhà Wright cạnh các nhà ở California cùng thời để so cách chống nóng. Irving Gill dùng tường bê tông nặng gần với adobe. Maybeck dùng mái đua và giàn cây. Greene and Greene đẩy mái đến cực ở Gamble House (Pasadena, 1908), nơi hiên ngủ và sân có mái chiếm diện tích gần bằng trong nhà. Còn nhà của Behrens ở Darmstadt, cùng năm đó, vẫn là một cái hộp lập phương chia thành những hộp nhỏ. Theo Banham, Wright có lợi thế về khí hậu cực đoan, kết cấu nhẹ, nhà thầu khéo, khách hàng thông minh, và hơn hết là thiên tài.
 

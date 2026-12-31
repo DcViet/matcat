@@ -42,7 +42,7 @@ Nhà có ban công hay cầu thang thì xem thêm bài [lan can ban công cao ba
 
 ## Vạch 116 cm: chiếc bàn học đầu tiên
 
-Đến sáu tuổi, bé sắp có chiếc bàn học thật. Tiêu chuẩn Việt Nam TCVN 7490:2005 chia bàn ghế học sinh thành sáu cỡ, cho học sinh cao từ 100 đến 175 cm, và chọn cỡ theo chiều cao của bé chứ không theo tuổi. Bé 6 tuổi ở mức trung vị cao 115 đến 116 cm, rơi vào cỡ II: bàn cao 48 cm, ghế cao 28 cm. Bàn người lớn thì theo Nutsch cao 72 đến 74 cm, tức cao hơn bàn của bé chừng 25 cm. Cho bé ngồi bàn người lớn, vai bé phải nhún lên, chân thì lơ lửng. Panero và Zelnik (1979) nói rõ ghế quá cao sẽ ép dưới đùi, cản máu và làm chân mất chỗ tựa trên sàn.
+Đến sáu tuổi, bé sắp có chiếc bàn học thật. Tiêu chuẩn Việt Nam TCVN 7490:2005 chia bàn ghế học sinh thành sáu cỡ, cho học sinh cao từ 100 đến 175 cm, và khi chọn cỡ, thứ cần nhìn là chiều cao thật của bé. Bé 6 tuổi ở mức trung vị cao 115 đến 116 cm, rơi vào cỡ II: bàn cao 48 cm, ghế cao 28 cm. Bàn người lớn thì theo Nutsch cao 72 đến 74 cm, tức cao hơn bàn của bé chừng 25 cm. Cho bé ngồi bàn người lớn, vai bé phải nhún lên, chân thì lơ lửng. Panero và Zelnik (1979) nói rõ ghế quá cao sẽ ép dưới đùi, cản máu và làm chân mất chỗ tựa trên sàn.
 
 Ghế đúng cỡ nghĩa là bàn chân chạm sàn. TCVN đòi ghế cao khoảng 80% đến 99% chiều cao từ sàn tới khoeo chân của bé, tốt nhất là 88% đến 99%. Cách đo khoeo mình đã chỉ trong bài [Ghế cao bao nhiêu thì ngồi không mỏi](/bai-viet/ghe-cao-bao-nhieu-thi-ngoi-khong-moi/); với bé, bạn chỉ cần đo giúp bé.
 

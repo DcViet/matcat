@@ -40,7 +40,7 @@ Look at the diagram and you will see that nothing does just one job. The seat is
 
 ## Other houses do the same
 
-Banham lists more Wright houses to show this was a habit, not an accident. At the Gale House, radiators sit inside hollow "supports." At the Robie House, the north court is cool like a pool of cold air, and the eaves cast shade at the right hours. Almost every opening has a heater beside it. The Ross cottage (1902) opens on three sides for cross breezes, and 84 percent of the living room walls are windows.
+Banham lists more Wright houses to show that Wright did this as a matter of habit. At the Gale House, radiators sit inside hollow "supports." At the Robie House, the north court is cool like a pool of cold air, and the eaves cast shade at the right hours. Almost every opening has a heater beside it. The Ross cottage (1902) opens on three sides for cross breezes, and 84 percent of the living room walls are windows.
 
 Banham also sets Wright beside California houses of the same years to compare ways of keeping out heat. Irving Gill used heavy concrete walls close to adobe. Maybeck used deep eaves and pergolas. Greene and Greene pushed the roof to the limit at the Gamble House (Pasadena, 1908), where the sleeping porches and the covered court take up nearly as much area as the interior. Behrens's own house in Darmstadt, the same year, is still a cube cut into smaller boxes. By Banham's account, Wright's advantages were an extreme climate, light construction, skilled builders, intelligent clients, and above all genius.
 

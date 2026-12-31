@@ -44,7 +44,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Căn hộ có phòng khách cao 4,80 m, gấp đôi các phòng còn lại, vốn chỉ cao 2,26 m. Con số 2,26 không phải ngẫu nhiên: nó là chiều cao tay giơ lên của "người chuẩn" trong hệ Modulor mà Le Corbusier dựng nên từ tỉ lệ vàng, một người đàn ông cao 1,83 m. Nhìn hình trên, bạn sẽ thấy phần chênh 0,28 m giữa 4,80 và hai lần 2,26 chính là bề dày sàn.
 
-Steen Eiler Rasmussen, trong *Experiencing Architecture* (1959, chương V), không nể nang. Ông cho rằng để giữ chi phí, các phòng bị ép thấp và hẹp, kết quả chưa thuyết phục. Theo ông, cái làm nên sức vóc của tòa nhà không phải Modulor mà là quy mô: những chân cột khổng lồ cao bằng bốn người đứng chồng, và khối điêu khắc trên mái.
+Steen Eiler Rasmussen, trong *Experiencing Architecture* (1959, chương V), không nể nang. Ông cho rằng để giữ chi phí, các phòng bị ép thấp và hẹp, kết quả chưa thuyết phục. Theo ông, sức vóc của tòa nhà đến từ quy mô: những chân cột khổng lồ cao bằng bốn người đứng chồng, và khối điêu khắc trên mái. Trong chuyện này, ông không ghi công cho Modulor.
 
 Mình thấy nhận xét ấy rất đáng nhớ với người làm nhà. Ta dễ tin rằng đặt đúng con số thì ra căn phòng đẹp. Có thể, nhưng bước vào phòng, ta cảm cái gì trước: số đo, hay độ cao trên đầu mình?
 

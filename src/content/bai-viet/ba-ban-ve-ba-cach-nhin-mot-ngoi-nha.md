@@ -28,7 +28,7 @@ Bấm lần lượt ba nút ở dưới mô hình. Mỗi nút đặt ngôi nhà 
 
 <iframe src="/hinh/ba-ban-ve-3d.html" title="Mô hình ba chiều tương tác một ngôi nhà hai tầng, có các nút xem mặt đứng, mặt bằng và mặt cắt, và thanh trượt dời mặt phẳng cắt" loading="lazy" style="width:100%;height:700px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
-Ngôi nhà trong mô hình rộng 8 m, dài 10 m, cao 6,4 m, vẽ đúng tỉ lệ, với một người cao 1,7 m đứng cạnh để so cỡ. Đây là nhà minh họa, không phải công trình có thật.
+Ngôi nhà trong mô hình rộng 8 m, dài 10 m, cao 6,4 m, vẽ đúng tỉ lệ, với một người cao 1,7 m đứng cạnh để so cỡ. Đây là một ngôi nhà giả định, dựng lên chỉ để minh họa.
 
 ## Mặt bằng: cắt ngang rồi nhìn từ trên xuống
 

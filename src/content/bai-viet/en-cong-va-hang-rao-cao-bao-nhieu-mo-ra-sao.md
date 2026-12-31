@@ -65,7 +65,7 @@ What about regulation? Vietnam's planning code, QCVN 01:2021/BXD, has one clause
 
 ## Materials, and the wind
 
-A solid fence is a sail planted in the ground. In typhoon season wind presses on the whole face, so the posts and footing must be sized for wind, not only for weight. A 2001 numerical simulation by Lee and Lim found that a fence with about 30 to 50% gaps lowers the pressure and the turbulence behind it better than a closed one. That fits everyday experience: slats, bars and wire mesh stay open and still block part of the sun, and the breeze through the house is not thrown back. The piece on [cross ventilation or stack ventilation for a city house](/en/bai-viet/thong-gio-cheo-hay-thong-gio-chenh-nhiet-cho-nha-pho/) explains why the path of the wind matters, and a tall solid fence right beside the air intake is one way to ruin that path.
+A solid fence is a sail planted in the ground. In typhoon season wind presses on the whole face, so the posts and footing must be sized for wind as well as weight. A 2001 numerical simulation by Lee and Lim found that a fence with about 30 to 50% gaps lowers the pressure and the turbulence behind it better than a closed one. That fits everyday experience: slats, bars and wire mesh stay open and still block part of the sun, and the breeze through the house is not thrown back. The piece on [cross ventilation or stack ventilation for a city house](/en/bai-viet/thong-gio-cheo-hay-thong-gio-chenh-nhiet-cho-nha-pho/) explains why the path of the wind matters, and a tall solid fence right beside the air intake is one way to ruin that path.
 
 A few common choices:
 

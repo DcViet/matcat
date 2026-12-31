@@ -40,7 +40,7 @@ The surprise is on the inside. According to ArchDaily, earth dug from the site's
 
 Two ways up give two moods. A formal granite stair of two flights climbs on the east side. On the west are steps of turf edged in timber planks, and walking up them feels as easy as climbing a grassy hill. The yard is only partly paved, and the rest is left to grass.
 
-Wikipedia reports that Aalto thought of the building as an organism made of cells, and linked them to the cellular nature of brick. Seen that way, the yard is the nucleus. Whoever steps in is held by walls at roughly shoulder height, as in a small Italian piazza, instead of being pressed down by a huge block.
+Wikipedia reports that Aalto thought of the building as an organism made of cells, and linked them to the cellular nature of brick. Seen that way, the yard is the nucleus. Whoever steps in is held by walls at roughly shoulder height, as in a small Italian piazza.
 
 ## The room high above
 

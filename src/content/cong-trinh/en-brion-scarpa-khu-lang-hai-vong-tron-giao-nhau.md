@@ -1,6 +1,6 @@
 ---
 title: "Scarpa's Brion Tomb: Two Interlocking Circles and Graves That Lean Toward Each Other"
-description: "Carlo Scarpa's Brion Tomb gathers two leaning graves, pools of water and a gate of two interlocking circles into a garden, not a gloomy place."
+description: "Carlo Scarpa's Brion Tomb gathers two leaning graves, pools of water and a gate of two interlocking circles into a serene garden."
 date: 2027-01-01T20:00:00+07:00
 draft: false
 lang: "en"

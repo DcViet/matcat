@@ -20,7 +20,7 @@ year: "1877–1880; hai mái chóp thêm năm 1895"
 (5) Chỗ chưa chắc: gạch Marseille hay Toulouse (nguồn mâu thuẫn, nêu trong bài); chiều cao tháp 57 / 57,6 / 58 m; tổng chiều dài 93 m (vài nguồn ghi 133 m); nhà thờ gỗ bị mối mọt (Wikipedia tiếng Việt, câu không chú thích nguồn); bề ngang mặt tiền, cửa và mái đầu hồi trong sơ đồ ước từ ảnh; ảnh bìa chụp khoảng năm 2014, trước đợt trùng tu, chưa có giàn giáo.
 -->
 
-Điều người ta kể nhiều nhất về Nhà thờ Đức Bà Sài Gòn là gạch đỏ chở nguyên từ Marseille sang. Mình thì thấy ngược lại: đó là chi tiết kém vững nhất của cả công trình. Có nơi ghi Marseille, có nơi ghi Toulouse, và khi lần theo, thứ mang tên Marseille mà ta nhìn thấy tận mắt lại là ngói chứ không phải gạch.
+Điều người ta kể nhiều nhất về Nhà thờ Đức Bà Sài Gòn là gạch đỏ chở nguyên từ Marseille sang. Mình thì thấy chi tiết này lại kém vững chắc nhất trong cả công trình. Có nơi ghi Marseille, có nơi ghi Toulouse, và khi lần theo, thứ mang tên Marseille mà ta nhìn thấy tận mắt lại là những viên ngói.
 
 Nghe thì như bắt bẻ chuyện nhỏ. Nhưng với người đang tính xây nhà, chuyện này dạy được nhiều thứ: vật liệu nhập về giữa nắng mưa nhiệt đới sống ra sao, phần nào của ngôi nhà chịu nổi, phần nào phải chăm.
 
@@ -75,6 +75,6 @@ Nếu bạn định xây tường gạch để trần, bài học từ đây kh�
 
 ## Lần tới đi ngang quảng trường
 
-Khi đứng trước nhà thờ, bạn thử nhìn lên chỗ mái ngói và chỗ giáp giữa tháp gạch với mái chóp xám. Đó là nơi một công trình hơn một trăm năm tuổi cần được chăm nhiều nhất, và cũng là nơi những viên ngói khắc tên Marseille hay Sài Gòn còn kể được chuyện của chúng.
+Khi đứng trước nhà thờ, bạn thử nhìn lên chỗ mái ngói và chỗ giáp giữa tháp gạch với mái chóp xám. Một công trình hơn một trăm năm tuổi cần được chăm nom kỹ nhất ở những chỗ ấy, và những viên ngói khắc tên Marseille hay Sài Gòn trên đó vẫn còn kể được chuyện của chúng.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

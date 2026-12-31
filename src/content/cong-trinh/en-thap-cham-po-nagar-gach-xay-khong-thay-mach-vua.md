@@ -40,7 +40,7 @@ The dates deserve a word too. Steles from 781 and 784 show there was already a t
 
 ## A vault with no arch
 
-Inside the tower, many sources describe the roof and ceiling as a corbel vault, or false vault. Unlike a true arch, whose wedge-shaped pieces push the load sideways, a corbel vault sets each course of brick a little farther out than the one below until the two sides meet at the top. The weight presses almost straight down, so the walls beneath usually have to be thick and sturdy. Even this is not settled: a study of Mỹ Sơn raises the hypothesis that some towers were roofed with tile rather than built with brick vaults, because many fired-clay tile fragments were found inside. For Po Nagar I could not find published measurements or drawings to say more.
+Inside the tower, many sources describe the roof and ceiling as a corbel vault, or false vault. Unlike a true arch, whose wedge-shaped pieces push the load sideways, a corbel vault sets each course of brick a little farther out than the one below until the two sides meet at the top. The weight presses almost straight down, so the walls beneath usually have to be thick and sturdy. Even this is not settled: a study of Mỹ Sơn raises the hypothesis that some towers carried tiled roofs where one would picture a brick vault, because many fired-clay tile fragments were found inside. For Po Nagar I could not find published measurements or drawings to say more.
 
 | | True arch | Corbel vault |
 |---|---|---|

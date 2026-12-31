@@ -51,7 +51,7 @@ A straight path lets people in the lane look straight at the door, and sometimes
 
 ## What about the flush door?
 
-I do not want you to come away thinking the flush door is a poor choice. It keeps the wall unbroken, and if needed the door can be hidden on purpose. For a minimalist facade that is a sound choice. Only in a country with plenty of rain and sun like ours, choosing flush means making up for it elsewhere: a deep eave on the floor above, a step, or two slim posts to mark where you cross. Ching says such markers can be much gentler than cutting a hole in the wall.
+I do not want you to come away thinking the flush door is a poor choice. It keeps the wall unbroken, and if needed the door can be hidden on purpose. It suits a minimalist facade well. Only in a country with plenty of rain and sun like ours, choosing flush means making up for it elsewhere: a deep eave on the floor above, a step, or two slim posts to mark where you cross. Ching says such markers can be much gentler than cutting a hole in the wall.
 
 | Door type | Strength | What to ask |
 |---|---|---|

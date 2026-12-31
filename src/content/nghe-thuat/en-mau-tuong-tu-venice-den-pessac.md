@@ -33,7 +33,7 @@ The drawing above is my version of that example, and this whole piece turns arou
 
 ## Venice: Carpets Hung Outside the Walls
 
-Rasmussen describes Venice as an unreal city, where sky, water and buildings melt into one another. Its architecture makes its impression through planes and color, not through heavy mass.
+Rasmussen describes Venice as an unreal city, where sky, water and buildings melt into one another. Its architecture makes its impression through planes and color.
 
 On festival days, he writes, Venetians hung carpets from their window frames. The Procuratie Vecchie on Piazza San Marco (he gives it as built about 1500 and about 150 m long) has an arcade below and two stories of windows above. Covered in carpets, the whole front became a row of colored patches. At the Palazzo Danieli, each pointed Gothic window sits inside a rectangular frame, so it looks more like a prayer rug hung on the outside of the wall than like a hole cut into it.
 

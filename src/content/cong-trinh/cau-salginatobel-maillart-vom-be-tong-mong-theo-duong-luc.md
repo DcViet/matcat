@@ -54,7 +54,7 @@ Nhìn kỹ hình vẽ, bạn sẽ thấy tấm vòm không đều. Số đo tron
 
 Chỗ lực đẩy lớn nhất là hai chân, nên vòm dày gấp đôi và loe rộng hơn ở đó, còn ở đỉnh thì thon lại. Trang Structural Art cũng ghi đúng điều này: vòm Salginatobel mỏng ở đỉnh hơn ở chân, nơi lực đẩy lớn nhất. Vật liệu nằm đúng chỗ lực cần, và không có chỗ nào thừa. Hình dạng vì thế vừa là kết quả của tính toán vừa đẹp mắt, và Maillart không phải chọn một trong hai.
 
-Nếp gấp của tờ giấy ban nãy, ở cây cầu này nằm ở chỗ khác. Vòm không phải một tấm phẳng. Đó là một hộp rỗng: tấm vòm ở dưới, các vách bê tông dọc hai bên, và mặt cầu ở trên, nối thành một khối. Trong một bài viết về Maillart, Structural Art cho biết mặt cắt hộp rỗng dùng ít hơn khoảng một phần ba vật liệu so với vòm đặc. Cũng như tờ giấy gấp, độ cứng đến từ hình, không từ khối.
+Nếp gấp của tờ giấy ban nãy, ở cây cầu này nằm ở chỗ khác. Cả cái vòm được làm thành một hộp rỗng: tấm vòm ở dưới, các vách bê tông dọc hai bên, và mặt cầu ở trên, nối thành một khối. Trong một bài viết về Maillart, Structural Art cho biết mặt cắt hộp rỗng dùng ít hơn khoảng một phần ba vật liệu so với vòm đặc. Giống tờ giấy gấp, cái vòm cứng được là nhờ hình dạng của nó.
 
 ## Rẻ nhất, nên phải mỏng nhất
 

@@ -1,6 +1,6 @@
 ---
 title: "Drawing to See, Not to Show Off"
-description: "Architects sketch not to produce a beautiful picture but to see something that does not exist yet. Six jobs a sketch can do, a few ways the masters used it, and a one-month habit for beginners."
+description: "Architects sketch to see something that does not exist yet. Six jobs a sketch can do, a few ways the masters used it, and a one-month habit for beginners."
 date: 2026-11-17
 draft: false
 lang: "en"
@@ -17,7 +17,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: assigning names to each function is the note-taker's arrangement, not Smith's; the cover description comes from the Gallica caption ("coupe, représentation de jour avec effet intérieur de nuit"), I have not read further about the building; page numbers for Ando's sketch in Smith are not recorded; Holmes's tools belong to the North American market.
 -->
 
-Many people say "I can't draw," because they think drawing means producing something beautiful. Architects draw almost all day, and most of their drawings never get hung on a wall. They draw the way the rest of us scribble a draft: to think, not to show anyone.
+Many people say "I can't draw," because they think drawing means producing something beautiful. Architects draw almost all day, and most of their drawings never get hung on a wall. They draw the way the rest of us scribble a draft, as a way of thinking things through.
 
 In [Wrong Compared to What?](/en/nghe-thuat/dung-sai-va-cai-dep/) I separated three kinds of "right": right to the eye, right to the rules, right to the idea. A sketch adds a fourth: right for the job it has to do. An ugly drawing that helps its maker see something they could not see before is still a good sketch.
 
@@ -52,13 +52,13 @@ As Smith tells it, Tadao Ando's sketch of the Church of the Light is drawn in ma
 
 Not erasing is a way of forcing yourself to keep going. The slowly filling sheet is also a record of the thinking.
 
-## A Promise, Not Proof
+## A Promise Left Open
 
 For [Zumthor](/en/bai-viet/zumthor-khong-khi-cua-mot-can-phong/), a project drawing is a "preliminary promise" about a building that does not yet exist. He advises leaving a few gaps for the imagination, and stopping when the atmosphere you are looking for has appeared. I went into this in more detail in [The Vals Baths](/en/cong-trinh/nha-tam-vals-zumthor/). The point worth repeating here is the stopping place: a sketch does not need to be complete, only complete enough for the viewer to step in.
 
 ## Drawings Also Persuade, and Also Hide
 
-Some sketches are no longer a private conversation for the person drawing; they are a tool for persuading viewers while the building does not yet exist. Smith gives several cases:
+Some sketches step outside the private conversation of the person drawing and become a tool for persuading viewers while the building does not yet exist. Smith gives several cases:
 
 - **Boullée** describes a pyramid-shaped memorial wrapped in storm shadow, and says the sadness lies in the light-absorbing plane of the ceiling, while ornament is just shadow. Through light, a diagram becomes an argument (p. 79).
 - **Ferriss** used charcoal and an eraser to make light rise from below at Hoover Dam, valuing grandeur over accuracy (p. 109).
@@ -72,7 +72,7 @@ I would add a warning: every persuasive drawing chooses what to show and what to
 
 ## How to Practice: Three Passes and One Month
 
-In *The Urban Sketcher*, Marc Taro Holmes lays out a three-pass way of drawing, so that the measuring work of reason stays separate from the pleasure of the line. Pass one is pencil: a loose hand, drawing from the outside in, measuring and checking angles, blocking in the shadow shapes; if something is off, you draw over it rather than erase. Pass two is a ballpoint or fountain pen: a confident line, with gaps left open and varied weight. Pass three is a brush pen or a brush with ink, filling in the important dark areas. Every black spot is a decision about where the eye will rest (pp. 40–65).
+In *The Urban Sketcher*, Marc Taro Holmes lays out a three-pass way of drawing, so that the measuring work of reason stays separate from the pleasure of the line. Pass one is pencil: a loose hand, drawing from the outside in, measuring and checking angles, blocking in the shadow shapes; if something is off, you just draw over it and leave the eraser alone. Pass two is a ballpoint or fountain pen: a confident line, with gaps left open and varied weight. Pass three is a brush pen or a brush with ink, filling in the important dark areas. Every black spot is a decision about where the eye will rest (pp. 40–65).
 
 For beginners, he suggests a one-month habit (pp. 10–11): always carry minimal drawing supplies, such as a pocket sketchbook about 8 × 13 cm, a pencil, and an eraser; draw in every spare moment, a few minutes at a time; find subjects right around you; do not grade yourself, just count how many pages you have filled. When one book is full, start another. According to the book, urban sketching is an international movement started by Gabriel Campanario in 2007, built on drawing on location, from direct observation, and sharing freely.
 

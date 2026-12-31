@@ -48,7 +48,7 @@ Mặt nước, theo ông, là yếu tố hình khối quan trọng thứ hai sau
 
 Cây xanh thì mình đã bàn riêng ở bài [Một cây hay một khóm cây](/nghe-thuat/mot-cay-hay-mot-khom-cay/): cây đứng riêng làm nhân vật chính, khóm cây làm cầu nối hay khép tầm nhìn. Ở đây chỉ cần nhớ rằng trong năm yếu tố, cây là thứ đổi dáng theo mùa, theo năm, nên cảnh vườn nào cũng có một phần sống.
 
-Công trình nhỏ trong vườn cũng có kích thước gợi ý. Theo Hàn, giàn thường cao khoảng 2,5 đến 3 mét, rộng 2 đến 3 mét, và chòi nghỉ có cạnh khoảng 3,5 đến 5 mét. Đó là gợi ý của sách, còn thực tế tùy kết cấu và khí hậu. Việc của chúng là che nắng mưa, báo chỗ rẽ, đóng khung một góc nhìn, hay làm điểm nhấn như tháp Bút đặt cạnh núi Nghiên. Nhà phố chật hẹp cũng dùng được ý ấy, như bài [Cây leo và giàn](/nghe-thuat/cay-leo-va-gian-khu-vuon-cho-nha-pho/) đã kể.
+Công trình nhỏ trong vườn cũng có kích thước gợi ý. Theo Hàn, giàn thường cao khoảng 2,5 đến 3 mét, rộng 2 đến 3 mét, và chòi nghỉ có cạnh khoảng 3,5 đến 5 mét. Các con số này là gợi ý trong sách, kích thước thật còn tùy kết cấu và khí hậu. Việc của chúng là che nắng mưa, báo chỗ rẽ, đóng khung một góc nhìn, hay làm điểm nhấn như tháp Bút đặt cạnh núi Nghiên. Nhà phố chật hẹp cũng dùng được ý ấy, như bài [Cây leo và giàn](/nghe-thuat/cay-leo-va-gian-khu-vuon-cho-nha-pho/) đã kể.
 
 ## Đồ tạo hình: nhỏ nhất mà nói nhiều nhất
 
@@ -56,7 +56,7 @@ Yếu tố thứ năm hay bị bỏ quên: tượng, điêu khắc, chậu, gh�
 
 ## Khung bao ngoài cả năm yếu tố
 
-Có một thủ pháp không thuộc yếu tố nào, nhưng làm giá trị của cả năm tăng lên. Đó là phong cảnh được khung. Le Corbusier viết về nó sau chuyến Brazil năm 1936: cả phong cảnh bước vào phòng. Barragán nghe ông ở Paris năm 1931 rồi nhắc lại trong bài giảng năm 1951. Ở quảng trường Salk, hai khối song song đối xứng khung lấy biển Thái Bình Dương, và phía trên bỏ trống để mở ra trời và mây. Kengo Kuma thì đứng ở cực đối diện: ông muốn kiến trúc là khung để nhìn môi trường từ bên trong, không để ai thành người ngoài cuộc, nhưng vẫn dùng khung khi cần. Chuyện nhìn xa mượn cảnh có thể đọc thêm ở bài [Mượn cảnh](/nghe-thuat/shakkei-muon-canh/).
+Ngoài năm yếu tố còn có thủ pháp đóng khung phong cảnh, không thuộc riêng yếu tố nào mà làm giá trị của cả năm tăng lên. Le Corbusier viết về nó sau chuyến Brazil năm 1936: cả phong cảnh bước vào phòng. Barragán nghe ông ở Paris năm 1931 rồi nhắc lại trong bài giảng năm 1951. Ở quảng trường Salk, hai khối song song đối xứng khung lấy biển Thái Bình Dương, và phía trên bỏ trống để mở ra trời và mây. Kengo Kuma thì đứng ở cực đối diện: ông muốn kiến trúc là khung để nhìn môi trường từ bên trong, không để ai thành người ngoài cuộc, nhưng vẫn dùng khung khi cần. Chuyện nhìn xa mượn cảnh có thể đọc thêm ở bài [Mượn cảnh](/nghe-thuat/shakkei-muon-canh/).
 
 Sách có một lời dặn đáng giữ: khung lệ thuộc cao độ, nội thất, đồ đạc, nên tầm nhìn đẹp không thể thành chiêu rập khuôn.
 

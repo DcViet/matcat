@@ -37,7 +37,7 @@ A third of a very tight house goes to the sky. Tom Heneghan, introducing *Tadao 
 
 The first reason is practical. A house squeezed between two party walls can barely open windows on its long sides, and the street side was already sealed. If the rooms were to get sun and air, both had to come from above. The court does that job: all four rooms have glass facing it.
 
-The second reason is what Ando was really after. He calls his houses "devices for appropriating nature" (as Heneghan quotes him). Nature here does not mean potted plants or a rock garden, since he plants almost nothing. It means sun, wind and rain, which he treats as building materials on a par with concrete. The four flat, quiet walls serve as a backdrop, so a patch of sun moving across them or a downpour falling between them is impossible to miss.
+The second reason is what Ando was really after. He calls his houses "devices for appropriating nature" (as Heneghan quotes him). Nature here means sun, wind and rain, which he treats as building materials on a par with concrete; he plants almost nothing. The four flat, quiet walls serve as a backdrop, so a patch of sun moving across them or a downpour falling between them is impossible to miss.
 
 Heneghan also points out that Ando is not looking for a soft harmony with nature. He wants people and nature to face each other, with some tension. Crossing the court in the rain is one such meeting, several times a day, like it or not. At [the Church of the Light](/en/cong-trinh/nha-tho-anh-sang-ando/) you can sit still and watch the light. Here the weather lands on your shoulders.
 
@@ -50,7 +50,7 @@ Heneghan also points out that Ando is not looking for a soft harmony with nature
 | Crossing the court to reach other rooms | Cover up on rainy days, shiver on winter nights | You know what the weather is doing without checking your phone |
 | Bare concrete | Heat and cold pass indoors more easily than through insulated walls | A calm surface for sun and shadow |
 
-In 1979 the house won the prize of the Architectural Institute of Japan. The jury did not skip over the hard part: they noted that residents must cross the court even on rainy days, and that this is a real worry in daily life. They still rated the house highly, partly because the architect's side kept coming back to look after it once it was built.
+In 1979 the house won the prize of the Architectural Institute of Japan. The jury did not skip over the hard part: they noted that having to cross the court even on rainy days is a real worry in the residents' daily life. They still rated the house highly, partly because the architect's side kept coming back to look after it once it was built.
 
 And the person living there? Nearly half a century later, the prefecture's file records that the original client was still in the house, and quotes this owner as saying that life could not have done without it. A client who seeks out an idea out of agreement, and then stays with it that long, is fairly rare. I think the court works because someone is willing to live with it.
 

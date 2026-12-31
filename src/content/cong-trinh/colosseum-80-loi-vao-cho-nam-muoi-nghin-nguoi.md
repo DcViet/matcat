@@ -34,7 +34,7 @@ Sức chứa của Colosseum vẫn còn tranh cãi, từ 50.000 đến 80.000 ng
 - Theo sổ tay kỹ thuật phòng cháy SFPE (Nelson và Mowrer), dòng người qua một cửa nhiều nhất khoảng 1,3 người mỗi giây trên mỗi mét bề rộng. Nhân ra được khoảng 5 người mỗi giây.
 - 660 người chia 5 người mỗi giây, ra chừng 130 giây. Hơn hai phút một chút.
 
-Con số ấy chỉ tính riêng khung cửa. Thực tế sẽ chậm hơn, vì sau cửa còn cầu thang và hành lang. Dù vậy, nó cho thấy mỗi cổng chỉ phải gánh một lượng người vừa sức. Wikipedia ghi rằng khán giả rời đấu trường chỉ trong vài phút; mốc mười lăm phút hay gặp trên mạng là ước tính của người thời nay, không phải ghi chép từ thời La Mã.
+Con số ấy chỉ tính riêng khung cửa. Thực tế sẽ chậm hơn, vì sau cửa còn cầu thang và hành lang. Dù vậy, nó cho thấy mỗi cổng chỉ phải gánh một lượng người vừa sức. Wikipedia ghi rằng khán giả rời đấu trường chỉ trong vài phút; mốc mười lăm phút hay gặp trên mạng chỉ là ước tính của người thời nay.
 
 ![Mặt bằng Colosseum vẽ theo tỉ lệ, 80 vòm tầng trệt, một nhóm chỗ ngồi tô đậm, và phép tính cho một cổng](/images/colosseum-80-loi-vao-cho-nam-muoi-nghin-nguoi.svg)
 

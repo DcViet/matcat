@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 
 The main door of Santa Maria church is ten meters tall, yet on an ordinary day almost nobody walks through it. People step in through a small glass door at the foot of the right-hand tower. The great door simply stands there, narrow and straight as a blade, so that the whole building looks like a church.
 
-That is how Álvaro Siza begins a building he designed between about 1990 and 1996 in Marco de Canaveses, a town on a hillside in northern Portugal. I want to tell this story starting from that one detail and moving inward.
+With that door, Álvaro Siza opens a building he designed between about 1990 and 1996 in Marco de Canaveses, a town on a hillside in northern Portugal. I want to tell this story starting from that one detail and moving inward.
 
 ## A big door to look at, a small door to use
 

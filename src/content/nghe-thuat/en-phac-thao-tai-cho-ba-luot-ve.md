@@ -34,7 +34,7 @@ I like to think of the pencil as scaffolding around a house under construction. 
 
 ## Pass two: confident ink, for committing
 
-Now you switch tools: a ballpoint, a fountain pen, or a dip pen. Holmes calls this the *calligraphic line*, ink laid over the pencil with a completely different attitude from the first pass. He suggests standing while you draw, using your whole body rather than just your wrist (the book even mentions a small palm-held desk for drawing on your feet).
+Now you switch tools: a ballpoint, a fountain pen, or a dip pen. Holmes calls this the *calligraphic line*, ink laid over the pencil with a completely different attitude from the first pass. He suggests standing while you draw, putting your whole body into the line (the book even mentions a small palm-held desk for drawing on your feet).
 
 The ink line does not need to be one unbroken stroke. Leave gaps, and let the weight change from line to line. A roofline that is dark in one place and light in another looks far more alive than one ruled evenly. Holmes also warns against dense square crosshatching, because it looks stiff.
 
@@ -54,7 +54,7 @@ To soften the move from shadow to light, use sparse hatching; when the ink is fu
 
 Once your hand is used to it, Holmes offers an exercise called *minimalist scribbling*: measure just enough to leave the ink free, then time yourself at 10 minutes, 5 minutes, and 3 minutes on the same scene. Each time the clock shrinks, the pencil pass gets thinner and the ink has to be bolder. When you need to go faster still, there is *straight to ink*: drop the pencil entirely and accept a drawing that is slightly off in proportion in exchange for life.
 
-The three-pass split is not a law. It works more like training wheels: at first you need all three steps, and later you take several at a time.
+Think of the three passes as a practice staircase: at first you need every step, and later you are free to take several at once.
 
 ## A second look at the picture above
 

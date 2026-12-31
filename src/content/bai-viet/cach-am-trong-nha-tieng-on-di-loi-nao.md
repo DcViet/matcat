@@ -48,7 +48,7 @@ Trong nhà ở bình thường chẳng ai chừa được vài mét, nên ngư�
 
 Gần như không. Tấm mút hay tấm tiêu âm trên mặt tường chủ yếu nuốt bớt tiếng dội trong chính căn phòng của bạn, giúp phòng đỡ vang, nói chuyện dễ nghe. Phần tiếng từ bên kia vẫn đi qua tường như trước.
 
-Người ta chọn trần tiêu âm theo hệ số NRC, tức khả năng hút âm, còn chuyện chặn tiếng giữa hai phòng lại đo bằng STC. Đó là hai việc khác nhau. Vật liệu hút âm góp sức cách âm rõ nhất khi nằm trong khoảng rỗng của một vách nhiều lớp, có tấm kín ở cả hai mặt.
+Người ta chọn trần tiêu âm theo hệ số NRC, tức khả năng hút âm, còn chuyện chặn tiếng giữa hai phòng lại đo bằng STC. Vật liệu hút âm góp sức cách âm rõ nhất khi nằm trong khoảng rỗng của một vách nhiều lớp, có tấm kín ở cả hai mặt.
 
 ## Trần thạch cao có chặn được tiếng chân trên lầu không?
 

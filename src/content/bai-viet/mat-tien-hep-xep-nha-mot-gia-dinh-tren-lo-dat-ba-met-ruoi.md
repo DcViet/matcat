@@ -16,7 +16,7 @@ tags: ["nhà ống", "mặt tiền hẹp", "bố trí phòng", "Metric Handbook"
 (5) Chỗ chưa chắc: số đo là của nước Anh cuối thập niên 1990, từ bản quét có OCR; chưa rõ "mặt tiền" của Chown tính cả tường hay thông thủy (bài tính cả tường); kích thước giường đôi theo NHBC bị mờ nên bài dùng 2,0 x 1,5 m theo danh mục đồ đạc; giường 1,6 và 1,8 m là cỡ phổ biến ở Việt Nam, không lấy từ sách; ảnh bìa là nhà một ô cửa ở Amsterdam, chỉ minh họa mặt tiền hẹp.
 -->
 
-Lấy cuộn thước dây ra, đứng giữa phòng ngủ nhà bạn. Kéo một đoạn 1,5 m theo chiều ngang, một đoạn 2,0 m theo chiều dọc, rồi dán băng keo xuống sàn thành hình chữ nhật. Đó là một giường đôi theo số đo Ian Chown ghi trong *Metric Handbook* (David Adler chủ biên, ấn bản hai, 1999). Giờ chừa thêm 0,4 m mỗi bên và 0,45 m ở cuối giường, đúng khoảng đi lại mà sách khuyên. Bạn bước một vòng quanh hình băng keo ấy xem sao: chỗ đứng đã thoải mái chưa?
+Lấy cuộn thước dây ra, đứng giữa phòng ngủ nhà bạn. Kéo một đoạn 1,5 m theo chiều ngang, một đoạn 2,0 m theo chiều dọc, rồi dán băng keo xuống sàn thành hình chữ nhật. Hình ấy vừa bằng một chiếc giường đôi theo số đo Ian Chown ghi trong *Metric Handbook* (David Adler chủ biên, ấn bản hai, 1999). Giờ chừa thêm 0,4 m mỗi bên và 0,45 m ở cuối giường, đúng khoảng đi lại mà sách khuyên. Bạn bước một vòng quanh hình băng keo ấy xem sao: chỗ đứng đã thoải mái chưa?
 
 Mình bắt đầu bằng việc nhỏ này vì ai sắp làm nhà trên lô đất hẹp cũng sẽ gặp cùng một câu hỏi: ngang có ba mét rưỡi thì xếp được những gì? Trả lời bằng cảm giác thì khó. Trả lời bằng cuộn thước và vài con số thì được, và bạn tự làm được trước cả khi gặp kiến trúc sư.
 

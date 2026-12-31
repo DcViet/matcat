@@ -69,7 +69,7 @@ Nhưng Hume không dừng ở đó, và đây là chỗ người ta hay bỏ só
 
 Kant, viết năm 1790, để ý một điều rất đời thường trong cách ta nói. Khi thích một món ăn, ta nói "mình thích món này" và chẳng buồn cãi nếu bạn không thích. Nhưng khi đứng trước một cảnh hoàng hôn, ta nói "đẹp quá", không nói "đẹp đối với mình". Và nếu người bên cạnh nhún vai, ta thấy hơi hụt, như thể họ bỏ lỡ điều gì.
 
-Với Kant, đó chính là điểm riêng của phán đoán về cái đẹp. Nó xuất phát từ cảm nhận của riêng ta, không chứng minh được bằng quy tắc nào, nhưng ta vẫn nói như thể ai cũng nên đồng ý. Ông còn cho rằng cái thích ấy phải vô tư: ta thấy bức tranh đẹp không phải vì nó đắt, vì nó của bạn mình, hay vì nó hợp với bộ ghế trong phòng khách.
+Kant xem đây là nét riêng của phán đoán về cái đẹp. Nó xuất phát từ cảm nhận của riêng ta, không chứng minh được bằng quy tắc nào, nhưng ta vẫn nói như thể ai cũng nên đồng ý. Ông còn cho rằng cái thích ấy phải vô tư: ta thấy bức tranh đẹp không phải vì nó đắt, vì nó của bạn mình, hay vì nó hợp với bộ ghế trong phòng khách.
 
 ### Trong bối cảnh
 

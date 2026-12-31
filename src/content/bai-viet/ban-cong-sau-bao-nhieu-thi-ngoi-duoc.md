@@ -72,6 +72,6 @@ Phơi đồ cũng đòi chỗ riêng của nó. Mình nghĩ một ban công khô
 
 ## Cuối tuần, bạn cầm cuộn băng keo ra thử
 
-Hãy dán hình chiếc bàn và hai ghế lên sàn ban công nhà bạn, hoặc lên sàn một phòng có cùng kích thước nếu nhà chưa xây. Ngồi xuống, đứng lên, bưng ly nước đi ngang. Nếu thấy vướng, đó là điều tốt, vì bạn vừa tiết kiệm được một lần sửa sàn. Bạn chụp lại hình dán rồi đem đến buổi gặp kiến trúc sư, và nhờ họ ghi độ sâu thông thủy của ban công lên bản vẽ.
+Hãy dán hình chiếc bàn và hai ghế lên sàn ban công nhà bạn, hoặc lên sàn một phòng có cùng kích thước nếu nhà chưa xây. Ngồi xuống, đứng lên, bưng ly nước đi ngang. Nếu thấy vướng thì càng nên mừng, vì bạn vừa tiết kiệm được một lần sửa sàn. Bạn chụp lại hình dán rồi đem đến buổi gặp kiến trúc sư, và nhờ họ ghi độ sâu thông thủy của ban công lên bản vẽ.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

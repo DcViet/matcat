@@ -32,7 +32,7 @@ Bên trong hộp, những con số sau đây giúp bạn hình dung chỗ cần 
 - Ching, trong *Building Construction Illustrated* (2008, mục 11.22 đến 11.24), dặn ống nước nóng cách ống lạnh ít nhất 150 mm và nên bọc cách nhiệt.
 - Cuốn *Metric Handbook* của Adler (1999, chương 46, mục 10.04) cho lớp bọc dày từ 25 đến 75 mm, và ở chương 45 nhắc rằng chỗ cho ống nên tính bằng hai đến ba lần đường kính, kể cả lớp bọc, để còn đủ chỗ cho mối nối và co.
 
-Cộng các điều ấy lại cho một ống thoát 100 mm, hai ống cấp và khoảng cách giữa chúng, mình ra một hộp chừng 600 x 300 mm thông thủy. Đó là phép cộng của mình cho đúng ống trong hình, không phải quy định. Ống nhà bạn lớn hơn hay nhiều hơn thì hộp phải rộng hơn, nên nhờ kiến trúc sư vẽ lại bằng ống thật. Hộp hẹp quá thì thợ chẳng có chỗ đặt cờ lê, và nắp thăm sẽ chỉ là cái nắp chẳng làm được việc gì.
+Cộng các điều ấy lại cho một ống thoát 100 mm, hai ống cấp và khoảng cách giữa chúng, mình ra một hộp chừng 600 x 300 mm thông thủy. Phép cộng này mình tự làm, và nó chỉ đúng với mấy ống vẽ trong hình. Ống nhà bạn lớn hơn hay nhiều hơn thì hộp phải rộng hơn, nên nhờ kiến trúc sư vẽ lại bằng ống thật. Hộp hẹp quá thì thợ chẳng có chỗ đặt cờ lê, và nắp thăm sẽ chỉ là cái nắp chẳng làm được việc gì.
 
 Hộp nên đặt ở đâu? TCVN 4474 không cho đặt ống đứng gần lối đi, hay xuyên qua phòng ngủ, phòng khách (điều 5.4). Cách tự nhiên nhất là gom bếp, nhà vệ sinh và chỗ giặt về cùng một vách. Ching gọi đó là "tường ướt": gọn, và đủ sâu cho ống thoát. Những khoảng đứng quanh bồn cầu và chậu mình đã bàn trong bài [Phòng tắm nhỏ: chừa chỗ đứng trước khi chọn thiết bị](/bai-viet/phong-tam-nho-cho-dung-quanh-bon-cau-va-chau/). Hộp kỹ thuật nằm ngay sau lưng những khoảng ấy.
 
@@ -64,7 +64,7 @@ Chìm hay nổi không phải chuyện đúng sai. Có những kiến trúc sư 
 
 ## Thử áp trước khi lát gạch
 
-Khi ống cấp đã lắp xong mà tường chưa trát, nền chưa lát, đó là lúc rẻ nhất để biết ống có kín không. Thợ bơm nước vào hệ ống tới mức áp thử, khóa lại rồi nhìn đồng hồ. Kim đứng yên thì ống kín. Kim tụt thì đâu đó đang rỉ, và bạn tìm nó khi tường còn trống. Với ống thoát, bạn đổ đầy nước vào từng thiết bị, xem nước chảy đi êm không và các mối nối có khô không.
+Muốn biết ống cấp có kín không, thời điểm ít tốn kém nhất là khi ống đã lắp xong mà tường chưa trát, nền chưa lát. Thợ bơm nước vào hệ ống tới mức áp thử, khóa lại rồi nhìn đồng hồ. Kim đứng yên thì ống kín. Kim tụt thì đâu đó đang rỉ, và bạn tìm nó khi tường còn trống. Với ống thoát, bạn đổ đầy nước vào từng thiết bị, xem nước chảy đi êm không và các mối nối có khô không.
 
 Con số áp thử và thời gian giữ áp do nhà sản xuất ống và đơn vị giám sát quy định. TCVN 4519:1988 là tiêu chuẩn thi công và nghiệm thu hệ cấp thoát nước trong nhà. Mình chưa kiểm được con số trong đó nên không chép ra đây. Bạn cứ xin thợ hoặc giám sát viết ra giấy: áp thử là bao nhiêu, giữ trong bao lâu. Rồi chụp lại mặt đồng hồ kèm ngày giờ.
 

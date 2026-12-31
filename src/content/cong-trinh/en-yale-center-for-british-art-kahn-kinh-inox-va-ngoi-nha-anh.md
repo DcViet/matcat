@@ -19,7 +19,7 @@ Stainless steel and glass are about the coldest materials an architect could pic
 
 Paul Mellon gave his collection of British art to Yale in 1966. Louis Kahn took the commission in 1969 and placed the building on the corner of Chapel Street, directly across from the Yale Art Gallery he had designed sixteen years earlier, with its street face of solid brick and almost no windows. Kahn died in 1974 while the building was under construction. Pellecchia & Meyers finished it, and the museum opened on April 19, 1977.
 
-According to the essays in *Arquitectura Viva* (Monografías, 2001), Kahn's first scheme was so grand that he wrote "Palazzo Melloni" in the margin. Then he understood that the client wanted a modest English country house, not a palace with his name on it. Jules Prown, the museum's first director, put it simply: the architecture was to serve the art, not the other way around. Each of the next three schemes shrank, partly because Mellon's money was flowing toward I. M. Pei's wing in Washington.
+According to the essays in *Arquitectura Viva* (Monografías, 2001), Kahn's first scheme was so grand that he wrote "Palazzo Melloni" in the margin. Then he understood that what the client wanted was a modest English country house. Jules Prown, the museum's first director, put it simply: the architecture was there to serve the art. Each of the next three schemes shrank, partly because Mellon's money was flowing toward I. M. Pei's wing in Washington.
 
 The same issue reports that Kahn had avoided stainless steel until then. Yet here he used it across the whole facade.
 
@@ -43,7 +43,7 @@ There is a twist in this story. Kahn meant to bring the Kimbell lighting system 
 
 A building more than forty years old tells you more than a new one. In 1996 most windows were replaced with triple glazing and given an ultraviolet-filtering film. The restoration completed in 2016 found that sun had bleached the white oak panels in the entrance court, so they had to be refinished. The pewter steel, according to Architectural Record, could not be reproduced exactly as it was. The wall behind it is only about 7.6 cm (3 inches) thick, and it was rebuilt from the inside for better insulation while staying as thin as before. The roof and more than two hundred glazed domes were replaced in full, finishing in 2025, with more durable material.
 
-However durable a material is, it ages, so repairs and refinishing belong in the plan from the first drawing, not after the color has faded.
+However durable a material is, it ages, so plan for repairs and refinishing from the very first drawing.
 
 ## Three questions for your own house
 

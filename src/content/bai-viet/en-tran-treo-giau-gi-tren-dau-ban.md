@@ -54,7 +54,7 @@ Bathrooms add one more thing. Ching notes that plaster should not be used in wet
 
 Not everyone agreed to hide. Banham describes, in chapter 11 (p. 234), a group of buildings from the early 1960s that exposed their services outright: Marco Zanuso's Olivetti factory in Argentina, where hollow concrete beams carried the air and the air-conditioning units were clamped outside the beams where they were easy to see and to maintain; or the Queen Elizabeth Hall in London (1967), with supply ducts crossing the open air. Louis Kahn, at the Richards Laboratories (1961), put the services into separate towers, and said it plainly: "I hate ducts, so I have to give them their own place." Even so, Banham records that the laboratory was hard to use, because people working there needed a flat, quiet, clean ceiling.
 
-Both routes teach the same thing: hidden or shown, the pipes need a place, and that place must be thought about from the first line of the drawing. The *Metric Handbook* says almost the same, that the distribution of services can decide the design intent itself. The suspended ceiling is only the most pleasing way to hide them, not a free one.
+Both routes teach the same thing: hidden or shown, the pipes need a place, and that place must be thought about from the first line of the drawing. The *Metric Handbook* says almost the same, that the distribution of services can decide the design intent itself. The suspended ceiling is the most pleasing way to hide them, and it still comes at a cost.
 
 ## Questions to Bring to Your Architect
 

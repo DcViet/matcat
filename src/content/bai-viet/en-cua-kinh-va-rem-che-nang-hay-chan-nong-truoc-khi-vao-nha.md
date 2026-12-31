@@ -40,7 +40,7 @@ Quite a lot better. A dark awning comes in at about 0.20 to 0.28, dense foliage 
 
 Two things to know before falling for louvres. Fixed ones are cheap but do not change with the day or the season, while movable ones work best but need a person or a motor to run them (Gordon). And shading outside can still leave glare from a bright cloudy sky or from the ground (section 6.02).
 
-On overhangs, Gordon and Akl make a good point: a fixed overhang follows the sun's season, not the hot season. They write for a temperate northern climate, where the sun is highest on June 21 but the hottest days come between late July and mid-August. Our climate is different, but the reasoning still holds, so ask your architect which month the overhang is being designed for.
+On overhangs, Gordon and Akl make a good point: a fixed overhang follows the sun's season, which is out of step with the hot season. They write for a temperate northern climate, where the sun is highest on June 21 but the hottest days come between late July and mid-August. Our climate is different, but the reasoning still holds, so ask your architect which month the overhang is being designed for.
 
 ## Is Special Glass Worth Buying?
 

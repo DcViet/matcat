@@ -1,6 +1,6 @@
 ---
 title: "Villa Müller: A Walk Through a House Where No Two Rooms Share a Height"
-description: "Walk from the front door to the bedrooms of Adolf Loos's Villa Müller and you climb or descend steps in almost every room. That is the Raumplan, and a lesson in ceiling height."
+description: "Walk from the front door to the bedrooms of Adolf Loos's Villa Müller and you climb or descend steps in almost every room. Known as the Raumplan, it has plenty to teach about ceiling height."
 date: 2026-12-24
 draft: false
 lang: "en"

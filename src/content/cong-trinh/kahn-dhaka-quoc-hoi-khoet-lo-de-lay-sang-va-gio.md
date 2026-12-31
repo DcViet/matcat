@@ -19,7 +19,7 @@ tags: ["Louis Kahn", "Dhaka", "bê tông", "ánh sáng", "khí hậu nóng ẩm"
 (5) Chỗ chưa chắc: thời điểm điện tín giao việc (1962 hay 1963, nguồn mâu thuẫn) nên bài chỉ ghi "đầu thập niên 1960"; chiều cao khối giữa 155 ft (Banglapedia còn ghi toàn công trình 163 ft); không có số đo mặt bằng nên sơ đồ chỉ đúng tỉ lệ ở chiều cao; vị trí nhà nguyện trên mặt bằng chỉ vẽ minh họa.
 -->
 
-Trong bản yêu cầu gửi tới văn phòng của Louis Kahn ở Philadelphia, chuyện cầu nguyện chỉ chiếm một dòng: một căn phòng 3.000 square feet, tức khoảng 280 mét vuông, kèm chỗ cất thảm. Đó là phần rất nhỏ của một tòa quốc hội mà chính phủ Pakistan muốn dựng ở Dhaka vào đầu thập niên 1960. Hai thập niên sau, tòa nhà mới khánh thành, và đất nước đã mang một cái tên khác.
+Trong bản yêu cầu gửi tới văn phòng của Louis Kahn ở Philadelphia, chuyện cầu nguyện chỉ chiếm một dòng: một căn phòng 3.000 square feet, tức khoảng 280 mét vuông, kèm chỗ cất thảm. Căn phòng ấy chỉ là một phần rất nhỏ của tòa quốc hội mà chính phủ Pakistan muốn dựng ở Dhaka vào đầu thập niên 1960. Hai thập niên sau, tòa nhà mới khánh thành, và đất nước đã mang một cái tên khác.
 
 Mình thích kể công trình này như chuyện của một người đứng trước vài lựa chọn. Nhìn từ ngoài, nó dữ dội và nặng nề, nhưng bên trong lại được dựng bằng những quyết định khá dễ hiểu.
 
@@ -51,7 +51,7 @@ Cuộc chiến năm 1971 làm công trường dừng lại. Cũng theo MoMA, nhi
 
 ## Một giải pháp vẫn bị hỏi lại
 
-Cũng bài của Curtis nhắc rằng đây có thể là một lời giải của xứ khô nóng, đem đặt vào xứ nóng ẩm. Ông ghi nhận nhiều ô mở về sau đã bị lắp kính. Curtis còn cảnh báo rủi ro mang màu sắc tân thực dân. Đó là nhận định của người nghiên cứu, không phải lời Kahn.
+Cũng bài của Curtis nhắc rằng đây có thể là một lời giải của xứ khô nóng, đem đặt vào xứ nóng ẩm. Ông ghi nhận nhiều ô mở về sau đã bị lắp kính. Curtis còn cảnh báo rủi ro mang màu sắc tân thực dân. Lời cảnh báo ấy là của người nghiên cứu, bạn đừng nhầm thành lời Kahn.
 
 Sau năm 1971, tòa nhà trở thành quốc hội của Bangladesh, và với nhiều người ở đó, nó mang ý nghĩa của dân chủ.
 

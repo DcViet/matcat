@@ -24,7 +24,7 @@ Steen Eiler Rasmussen, kiến trúc sư người Đan Mạch, nói gần như v�
 
 Hai mặt phẳng trắng gặp nhau ở góc phòng, nếu sáng đều như nhau thì đường góc biến mất. Chỉ cần một mặt tối hơn một chút là góc hiện rõ. Ánh sáng rọi thẳng vào mặt tường thì ít bóng, ít chất cảm; ánh sáng xiên mới làm nổi chỗ lồi chỗ lõm.
 
-Gary Gordon, tác giả giáo trình chiếu sáng nội thất, đi đến chỗ đó từ một hướng khác. Theo ông, ta nhận ra thế giới nhờ độ tương phản chứ không nhờ lượng sáng đi vào mắt (*Interior Lighting for Designers*, 2003, ch. 1, tr. 3–10). Một nơi mọi thứ đều sáng như nhau giống một ngày u ám, dễ làm người ta mệt và buồn (ch. 2, tr. 11–24). Ông dẫn thí nghiệm của Flynn: chỉ cần đổi ánh sáng là ấn tượng về độ rộng, độ rõ và độ dễ chịu của căn phòng đã đổi theo. Số thí nghiệm không nhiều, nên mình coi đó là giả thuyết hơn là quy luật.
+Gary Gordon, tác giả giáo trình chiếu sáng nội thất, đi đến chỗ đó từ một hướng khác. Theo ông, ta nhận ra thế giới nhờ độ tương phản, tức là nhờ chỗ này sáng hơn hay tối hơn chỗ kia (*Interior Lighting for Designers*, 2003, ch. 1, tr. 3–10). Một nơi mọi thứ đều sáng như nhau giống một ngày u ám, dễ làm người ta mệt và buồn (ch. 2, tr. 11–24). Ông dẫn thí nghiệm của Flynn: chỉ cần đổi ánh sáng là ấn tượng về độ rộng, độ rõ và độ dễ chịu của căn phòng đã đổi theo. Số thí nghiệm không nhiều, nên mình coi đó là giả thuyết hơn là quy luật.
 
 Gordon còn phân tích cả một nhà hàng: bàn nào là tiêu điểm thì sáng, những bàn khác lùi làm nền (ch. 2 và 13). Cảnh văn phòng đèn huỳnh quang phủ kín trần, hay quán cà phê chỉ một ngọn đèn trên mỗi bàn, là cách ví của mình.
 
@@ -36,7 +36,7 @@ Rasmussen nhận xét: chỉ cần dời cửa sổ từ giữa tường ra sát
 
 Nhà Hà Lan thế kỷ 17 hẹp và sâu vì đất khó, chỉ nhận sáng từ trước và từ sau, nên cửa sổ được chia thành những phần riêng: ô kính cố định ở trên, cánh chớp ở dưới. Nắng đẹp thì mở cánh dưới để lấy tầm nhìn. Trời xấu thì ô trên vẫn đủ sáng. Trong tranh [Vermeer](/nghe-thuat/vermeer-cua-chop-va-anh-sang/), cửa sổ dài chạy sát bức tường bên trái, tường trắng ở phía sau, và ta cảm nhận cả căn phòng qua ánh sáng phản xạ lên đồ vật.
 
-Mình thấy nhà phố hẹp và sâu của ta cũng gặp đúng bài toán của nhà Hà Lan; đó là liên tưởng của mình, không phải của Rasmussen. Chuyện kéo rèm nửa dưới, chừa nửa trên để lấy sáng, cũng là so sánh của mình.
+Mình tự liên tưởng thêm, ngoài những gì Rasmussen viết, rằng nhà phố hẹp và sâu của ta cũng gặp đúng bài toán của nhà Hà Lan. Chuyện kéo rèm nửa dưới, chừa nửa trên để lấy sáng, cũng là so sánh của mình.
 
 ## Chiều cao cửa quan trọng hơn kích thước
 

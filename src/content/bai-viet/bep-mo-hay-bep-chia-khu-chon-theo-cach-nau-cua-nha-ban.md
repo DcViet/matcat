@@ -50,7 +50,7 @@ Với bếp mở, mình còn thêm một thói quen: bật máy trước khi n�
 
 ## Ngồi ở bàn ăn có cần nhìn thấy người nấu?
 
-Nên nhìn thấy người nấu, chứ không cần nhìn thấy cái chảo. Đó là lý do vách kính lùa là một lời giải đẹp: mặt người nấu vẫn nằm trong tầm mắt cả nhà, nhà có trẻ nhỏ thì cha mẹ vẫn trông thấy con, còn khói dầu ở lại bên bếp ướt. Hôm chỉ luộc rau hay nấu canh thì kéo cánh kính ra, hai gian lại thành một.
+Theo mình là nên. Cả nhà thấy được người nấu là đủ, còn cái chảo cứ để khuất đi. Vách kính lùa vì thế là một lời giải đẹp: mặt người nấu vẫn nằm trong tầm mắt cả nhà, nhà có trẻ nhỏ thì cha mẹ vẫn trông thấy con, còn khói dầu ở lại bên bếp ướt. Hôm chỉ luộc rau hay nấu canh thì kéo cánh kính ra, hai gian lại thành một.
 
 
 ## Từ tủ lạnh đến bàn ăn nên đi bao xa?
@@ -67,7 +67,7 @@ Trên hai mặt bằng ở trên, mình thử đo đường đi cho một lượ
 
 Cách làm ấy không mới. Theo Trung tâm Bảo tồn Di sản Hội An, ở nông thôn kiểu nhà ba gian thường có nhà phụ riêng cho phòng ngủ, bếp và đôi khi cả chỗ vệ sinh. Ông bà ta đã đưa chỗ nấu nướng ra nhà phụ từ lâu, khi người ta chưa gọi nó là bếp ướt. Nhà vườn có thêm một lợi thế: khói thoát thẳng ra khoảng trời mở, không cần ống dài.
 
-Mình chỉ thêm một lưu ý nhỏ. Hãy xem gió mùa thổi về phía nào rồi đặt bếp ở phía cuối gió so với nhà chính, để mùi dầu đi ra vườn chứ không quay lại phòng khách. Cách đón gió cho cả ngôi nhà, mình đã bàn ở bài [Đón gió cho nhà ống](/bai-viet/gio-trong-nha-ong-hep-gieng-gio-hay-cua-doi-dien/).
+Mình chỉ thêm một lưu ý nhỏ. Hãy xem gió mùa thổi về phía nào rồi đặt bếp ở phía cuối gió so với nhà chính, để gió cuốn mùi dầu ra vườn, xa khỏi phòng khách. Cách đón gió cho cả ngôi nhà, mình đã bàn ở bài [Đón gió cho nhà ống](/bai-viet/gio-trong-nha-ong-hep-gieng-gio-hay-cua-doi-dien/).
 
 Khi viết [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/), bạn hãy ghi thẳng hai dòng này: nhà nấu những món gì, và nấu mấy lần mỗi ngày. Hai dòng ấy giúp người vẽ chọn đúng giữa mở và chia khu, hơn mọi ảnh mẫu bạn cất trong điện thoại.
 

@@ -28,7 +28,7 @@ Wood takes up and gives off water along with the air around it. According to the
 
 Some practical points follow, from Francis Ching's *Building Construction Illustrated* (4th ed., 2008). Flat-sawn boards have lively grain but warp easily and move a lot across their width. Quarter-sawn boards are more stable and wear evenly, but they waste more timber and cost more. Engineered boards such as plywood, OSB and particleboard move less than solid wood. And wood kept below about 20 percent moisture usually does not rot.
 
-A common mix-up: "softwood" and "hardwood" are botanical categories, conifers versus broadleaf trees, not measures of real hardness. Ching puts pine and fir in the soft group, and oak, maple and cherry in the hard one. So when someone praises a "hard" wood, keep asking: how hard, and for what job?
+A common mix-up: "softwood" and "hardwood" are botanical categories, conifers versus broadleaf trees, and they do not tell you how hard a given piece really is. Ching puts pine and fir in the soft group, and oak, maple and cherry in the hard one. So when someone praises a "hard" wood, keep asking: how hard, and for what job?
 
 One more property leads straight to joints. Wood carries tension and compression best parallel to the grain. Compressed across the grain, it keeps only about one fifth to one half of that strength, and pulled across the grain it splits. That is why wood fails more easily by sliding sideways than by sliding vertically. In my view, the places where force turns across the grain are very often the places where two pieces meet.
 
@@ -38,7 +38,7 @@ In *Japan Style* (Tuttle, 2005), the section on rural minka houses says the heav
 
 Hue's rường houses work the same way. According to the Vietnam Cultural Heritage Association, the frame of posts, rafters and tie beams is joined with mortises and wooden pegs, and the posts stand on stone bases instead of being buried in the ground, which keeps them away from damp and termites. I wrote about the Hue garden house in [The Hue Garden House: The Garden Is Part of the Home](/en/nghe-thuat/nha-vuon-hue-vuon-la-mot-phan-cua-nha/), and about the wooden frames of the Mekong Delta in [Old Houses of the Mekong Delta: Living Beside Water, Living Under the Roof](/en/bai-viet/nha-co-nam-bo-song-nuoc-va-mai-nha/).
 
-Here is one more thought, and it is mine, not a conclusion from any book. A joint held by shape, with wedges and pegs, holds because one piece of wood leans on another. When wood shrinks or swells, someone can take it apart, adjust it and close it again. A steel nail is driven straight through grain that is still moving, and nobody can adjust it.
+Here is one more thought of my own, going beyond what any book concludes. A joint held by shape, with wedges and pegs, holds because one piece of wood leans on another. When wood shrinks or swells, someone can take it apart, adjust it and close it again. A steel nail is driven straight through grain that is still moving, and nobody can adjust it.
 
 Louis Kahn looked at joints from the side of beauty. At the Otterlo congress in 1959 he said ornament begins with the joint, where parts meet: whoever knows how to make a joint wants to show it, and whoever does not hides it (*Louis Kahn: Essential Texts*, Twombly, 2003, p. 37). He was talking about concrete and brick, but wood is no different. I read the cover photo that way: the small wooden pegs showing at the ends of the timbers seem to be allowed to appear, not hidden.
 

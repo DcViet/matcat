@@ -30,7 +30,7 @@ Trong *Atmospheres* (Birkhäuser, 2006), bản in bài nói ông đọc ngày 1 
 
 ## Thứ ta chạm vào
 
-Điều thứ nhất là thân thể của kiến trúc. Zumthor muốn công trình là "thân thể chứ không phải ý niệm về thân thể" (*Atmospheres*): có da, có màng, có sức nặng thật, chứ không phải những mặt phẳng được dán nhãn vật liệu. Một bức tường dày đặt ra một câu hỏi rất đời thường: nó là vật có thật, hay chỉ là lớp sơn trên tấm thạch cao?
+Điều thứ nhất là thân thể của kiến trúc. Zumthor muốn công trình là "thân thể chứ không phải ý niệm về thân thể" (*Atmospheres*): có da, có màng, có sức nặng thật. Một bức tường dày đặt ra một câu hỏi rất đời thường: nó là vật có thật, hay chỉ là lớp sơn trên tấm thạch cao?
 
 Điều thứ hai là tương hợp vật liệu. Theo ông, mỗi cặp vật liệu có một khoảng cách tới hạn. Quá xa thì chúng chẳng nói chuyện với nhau, quá gần thì chúng triệt tiêu nhau. Ông tả lại một lần lo xa: tưởng gỗ tuyết tùng quá mềm khi đặt cạnh bê tông trần. Ra công trường nhìn tận mắt thì lại thấy hợp, nên ông còn thêm gỗ sẫm màu và cứng hơn vào sau. Cùng một viên đá, cưa, mài, chẻ hay đánh bóng đều cho ra một vật khác. Cách làm của ông giản dị: để mẫu vật liệu thật lên bàn, đặt cạnh nhau, nhìn và sờ, rồi hỏi cả thợ lẫn nhà thầu như hỏi người cùng làm. Ảnh bìa là nhà nguyện Saint Benedict ở Graubünden (1987 đến 1989), vỏ ngoài chỉ là những mảnh ván nhỏ xếp lớp, và nhìn ảnh cũng thấy đó là một thứ vật liệu được chọn kỹ.
 
@@ -40,7 +40,7 @@ Trong *Atmospheres* (Birkhäuser, 2006), bản in bài nói ông đọc ngày 1 
 
 Hai điều này hay bị bỏ quên vì không vẽ ra được. Âm thanh trước. Zumthor coi căn phòng như một nhạc cụ lớn, thu, khuếch đại và truyền tiếng đi. Hình dạng phòng và cách dùng vật liệu quyết định tiếng ấy: sàn ván lót trên dầm vang khác sàn dán lên bê tông. Có những tiếng làm ta thấy ở nhà, như tiếng mẹ nấu bếp ở phòng bên. Ông khuyên thử tưởng tượng công trình trong yên tĩnh, vì ngay cả khi đó nó vẫn có một tông riêng.
 
-Rồi đến nhiệt độ, và ông hiểu nó rộng hơn con số trên nhiệt kế. Đó còn là cảm giác khi chạm, khi nhìn, cả khi bàn chân đặt lên sàn. Thép lạnh, gỗ ấm, vì vật liệu hút nhiệt của cơ thể ta theo những cách khác nhau. Ông kể về pavilion Thụy Sĩ ở Expo 2000, dựng nhiều bằng gỗ: trời nóng thì mát như trong rừng, trời lạnh thì ấm hơn ngoài trời. Bài học cho người xây nhà ở xứ nóng ẩm không phải là dùng gỗ cho mọi chỗ. Đó là hỏi xem mỗi chỗ tay chạm, chân đứng hằng ngày sẽ nóng hay mát.
+Rồi đến nhiệt độ, và ông hiểu nó rộng hơn con số trên nhiệt kế. Đó còn là cảm giác khi chạm, khi nhìn, cả khi bàn chân đặt lên sàn. Thép lạnh, gỗ ấm, vì vật liệu hút nhiệt của cơ thể ta theo những cách khác nhau. Ông kể về pavilion Thụy Sĩ ở Expo 2000, dựng nhiều bằng gỗ: trời nóng thì mát như trong rừng, trời lạnh thì ấm hơn ngoài trời. Nếu bạn xây nhà ở xứ nóng ẩm, hãy đi qua từng chỗ tay chạm, chân đứng hằng ngày và hỏi xem chỗ ấy sẽ nóng hay mát, rồi mới quyết định nên dùng gỗ ở đâu.
 
 Điều thứ tám là mức thân mật, tức khối lượng và khoảng cách so với thân người. Cửa dày hay mỏng, tường dày hay mỏng đều đổi cảm giác. Ông nhắc Villa Rotonda là nhà lớn mà không làm người ta choáng, để nói rằng lớn không nhất thiết là vô nhân tính. Với một căn nhà ở, câu hỏi nhỏ hơn nhiều: trần cao bao nhiêu thì bạn thấy được che chở, bao nhiêu thì thấy lạc?
 
@@ -52,7 +52,7 @@ Nhà tắm Vals, nơi ông dùng nhiều điều trong số này cùng lúc, mì
 
 ## Khi phòng chưa đúng, đừng sửa lớp ngoài
 
-Zumthor có một thói quen mình thấy hữu ích cho chủ nhà: khi mô hình đã khớp với nơi chốn, công năng, vật liệu mà vẫn chưa đẹp, ông quay lại từ đầu chứ không tô thêm lớp ngoài. Với ông, hình thức là hệ quả của những thứ đó. Hiểu như vậy thì cảm giác "chưa đúng" khi đứng trong căn nhà mẫu hay bản dựng 3D cũng là một dữ kiện, không phải chuyện khẩu vị cần dẹp đi.
+Zumthor có một thói quen mình thấy hữu ích cho chủ nhà: khi mô hình đã khớp với nơi chốn, công năng, vật liệu mà vẫn chưa đẹp, ông quay hẳn lại từ đầu. Với ông, hình thức là hệ quả của những thứ đó. Hiểu như vậy thì cảm giác "chưa đúng" khi đứng trong căn nhà mẫu hay bản dựng 3D cũng là một dữ kiện. Bạn đừng vội cho là chuyện khẩu vị rồi gạt nó đi.
 
 Có hai giới hạn nên nói rõ. *Atmospheres* là bài nói, ngôn ngữ của nó là trực giác, nên khi áp dụng vẫn phải đối chiếu với đo đạc thật về âm thanh, nhiệt và chiếu sáng. Và Zumthor làm việc với xưởng cầu kỳ, ngân sách và nhà thầu sẵn lòng cùng thử, những điều kiện không phải dự án nhà ở nào cũng có.
 
@@ -68,6 +68,6 @@ Có hai giới hạn nên nói rõ. *Atmospheres* là bài nói, ngôn ngữ c�
 
 Bảy câu này có thể vào chung với [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/), ở mục cách sống trong nhà.
 
-Tối nay thử một việc năm phút ngay trong nhà bạn. Đứng ở cửa, nhắm mắt nghe, rồi mở mắt, đi chậm vào căn phòng bạn hay dùng nhất. Ghi lại ba điều: chạm vào đâu thấy thích, tiếng gì làm bạn thấy ở nhà, và chỗ nào bạn muốn đứng lại. Đó là khí quyển của chính căn nhà bạn, và là bản yêu cầu đầu tiên bạn có thể đưa cho người thiết kế.
+Tối nay thử một việc năm phút ngay trong nhà bạn. Đứng ở cửa, nhắm mắt nghe, rồi mở mắt, đi chậm vào căn phòng bạn hay dùng nhất. Ghi lại ba điều: chạm vào đâu thấy thích, tiếng gì làm bạn thấy ở nhà, và chỗ nào bạn muốn đứng lại. Ba điều vừa ghi tả được khí quyển của chính căn nhà bạn, và bạn có thể đưa cho người thiết kế làm bản yêu cầu đầu tiên.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

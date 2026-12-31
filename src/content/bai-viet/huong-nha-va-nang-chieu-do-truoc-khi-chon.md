@@ -28,7 +28,7 @@ Rồi bạn đứng sát mặt tiền, quay lưng vào tường, cầm điện t
 
 Cắm cây sào thẳng đứng trên nền phẳng. Đúng khoảng 16 giờ, nhìn bóng của nó đổ ra. Đừng nhìn thẳng vào mặt trời, chỉ cần nhìn bóng. Đặt cạnh điện thoại dọc theo bóng, từ chân sào ra đầu bóng, rồi đọc số. Mặt trời nằm ở phía ngược lại, nên bạn cộng hoặc trừ 180°. Giả sử bóng chỉ về 59°, tức đông bắc hơi nghiêng đông, thì mặt trời đang ở 239°, tây nam hơi nghiêng tây.
 
-Chọn 16 giờ có lý do. Ở TP.HCM và Hà Nội, giờ đồng hồ chỉ lệch giờ mặt trời vài phút, và đó là lúc tường tây đã nóng cả buổi mà nắng vẫn còn cao từ 17 đến 35 độ.
+Chọn 16 giờ có lý do. Ở TP.HCM và Hà Nội, giờ đồng hồ chỉ lệch giờ mặt trời vài phút, nên 16 giờ là lúc tường tây đã nóng cả buổi mà nắng vẫn còn cao từ 17 đến 35 độ.
 
 ## Bước ba: đọc kết quả
 

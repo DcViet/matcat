@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 (4) Mine, not from the sources: the three takeaways; the closing invitation.
 -->
 
-The Indochinese style is not the traditional architecture of the Vietnamese. It is a formula mixed by the French, and the first Vietnamese architects to be properly trained were among the first to turn away from it. That sounds harsh next to the tile-roofed cafés and yellow shutters you may know, but when I follow the story back, I find it far more interesting, and it hands you a few things worth taking home to your own house.
+The Indochinese style is a formula mixed by the French, distinct from traditional Vietnamese architecture, and the first Vietnamese architects to be properly trained were among the first to turn away from it. That sounds harsh next to the tile-roofed cafés and yellow shutters you may know, but when I follow the story back, I find it far more interesting, and it hands you a few things worth taking home to your own house.
 
 ## The man who mixed the formula
 

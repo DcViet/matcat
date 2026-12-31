@@ -18,7 +18,7 @@ tags: ["mua đất", "khu đất", "hướng nhà", "xây nhà", "Francis Ching"
 
 Chín giờ sáng chủ nhật, người môi giới dẫn bạn tới một mảnh đất trong hẻm. Trời còn mát, hẻm vắng, nắng xiên qua hàng cau nhà bên trông rất dễ chịu. Nửa tiếng sau bạn đã muốn gật đầu.
 
-Có điều, đó mới là mảnh đất lúc chín giờ sáng chủ nhật. Còn mảnh đất lúc hai giờ chiều tháng Sáu, mảnh đất sau một trận mưa lớn, mảnh đất lúc sáu giờ chiều thứ Hai khi cả hẻm đi làm về. Căn nhà xây xong mà chưa ưng thì còn sửa được. Hướng nắng, chỗ trũng, con đường và ông hàng xóm thì theo bạn suốt mấy chục năm.
+Có điều, bạn mới thấy mảnh đất lúc chín giờ sáng chủ nhật. Còn mảnh đất lúc hai giờ chiều tháng Sáu, mảnh đất sau một trận mưa lớn, mảnh đất lúc sáu giờ chiều thứ Hai khi cả hẻm đi làm về. Căn nhà xây xong mà chưa ưng thì còn sửa được. Hướng nắng, chỗ trũng, con đường và ông hàng xóm thì theo bạn suốt mấy chục năm.
 
 ## Danh sách của Ching
 
@@ -57,7 +57,7 @@ Nước là thứ người đi xem đất hay bỏ qua nhất, vì ngày nắng 
 
 Với đất dốc, Ching cho một mốc để ước lượng: dốc dưới khoảng 5% thì dễ xây và dùng được cho hầu hết sinh hoạt ngoài trời; ông cũng khuyên giữ địa hình sẵn có, cân bằng giữa đào và đắp (mục 1.08–1.11). Con số ấy là của một cuốn sách Mỹ, chỉ nên coi như mốc tham khảo.
 
-Đất nền thì mắt thường không đọc được. Ching tả đất sét co phồng mạnh theo độ ẩm nên kém ổn định, và nước ngầm cao làm đất chịu tải kém đi. Muốn biết chắc phải đào hố thử hoặc khoan, và đó là việc của kỹ sư. Phần của bạn là hỏi hai câu: trước kia chỗ này là gì, ruộng, ao lấp hay đất thổ cư lâu đời; và nhà hai bên làm móng gì, tường có nứt không. Khi chọn móng, Ching cũng tính tới cả nhà bên cạnh (mục 3.02).
+Đất nền thì mắt thường không đọc được. Ching tả đất sét co phồng mạnh theo độ ẩm nên kém ổn định, và nước ngầm cao làm đất chịu tải kém đi. Muốn biết chắc thì phải nhờ kỹ sư đào hố thử hoặc khoan. Phần của bạn là hỏi hai câu: trước kia chỗ này là gì, ruộng, ao lấp hay đất thổ cư lâu đời; và nhà hai bên làm móng gì, tường có nứt không. Khi chọn móng, Ching cũng tính tới cả nhà bên cạnh (mục 3.02).
 
 ## Hàng xóm, con đường và tờ quy hoạch
 

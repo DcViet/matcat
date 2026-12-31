@@ -23,7 +23,7 @@ tags: ["Van Gogh", "bedroom", "colour", "perspective", "small room", "post-impre
 
 The foot of the bed turns toward you, yellow as fresh butter, so large that it takes up almost the whole right half of the canvas. Behind it sit a bright red blanket, two pale lemon pillows and a white wall hung with a few frames. I like to begin *Bedroom in Arles* here, because one good look at that footboard explains most of how Van Gogh painted the room.
 
-It has no cast shadow. It has none of the dark grain of real wood, either, only a flat patch of yellow edged with a dark line. Every piece of furniture in the room is treated the same way, and that is exactly what he told his brother he was doing.
+It has no cast shadow. The dark grain of real wood is gone too, leaving a flat patch of yellow edged with a dark line. He told his brother himself that every piece of furniture in the room was painted this way.
 
 ![The three versions of Bedroom in Arles drawn at one scale, with the colours Van Gogh listed in his letter to Theo](/images/van-gogh-phong-ngu-o-arles-can-phong-nho-ve-nghieng-en.svg)
 
@@ -37,7 +37,7 @@ I think this passage is worth copying out for anyone about to design a bedroom. 
 
 ## A real room, and it really was crooked
 
-The room was in the Yellow House at 2 Place Lamartine in Arles. According to the Van Gogh Museum, the slanting back wall has a reason: the corner of the room truly was askew, so the room was a trapezoid, not a rectangle. The left corner of the front wall was obtuse and the right one acute. The door on the right led to the stairs, the door on the left to the guest room he was preparing for Gauguin, and the window looked out on the public garden of the square.
+The room was in the Yellow House at 2 Place Lamartine in Arles. According to the Van Gogh Museum, the slanting back wall has a reason: the corner of the room truly was askew, so the room was shaped like a trapezoid. The left corner of the front wall was obtuse and the right one acute. The door on the right led to the stairs, the door on the left to the guest room he was preparing for Gauguin, and the window looked out on the public garden of the square.
 
 The rest was his own decision. The bed looks huge and pulled toward the viewer, and the floor seems to tilt forward. The museum says plainly that the perspective was simplified on purpose, and Van Gogh himself said he had flattened the room to look like a Japanese print.
 

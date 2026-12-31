@@ -12,11 +12,11 @@ tags: ["three-bay house", "Hoi An", "projecting room", "veranda", "vernacular ho
 
 Suppose a day in this house begins in the middle bay. It is barely light, and someone stands before the altar to light a stick of incense, with a wooden set of table and chairs for guests behind them. This is the smallest bay in the house, held between two brick partition walls, so the solemn feeling arrives on its own.
 
-That is how I want to tell the story of a kind of house that is everywhere in Hoi An and rarely has a name: the three-bay house with a projecting room. I will follow the hours of the day, because the quickest way to understand a plan is to ask what each room does, and when.
+I want to follow that same thread through the story of a kind of house that is everywhere in Hoi An and rarely has a name: the three-bay house with a projecting room. I will follow the hours of the day, because the quickest way to understand a plan is to ask what each room does, and when.
 
 ## First, what kind of house is this?
 
-According to Trần Thanh Hoàng Phúc, writing on 24 March 2026 for the Hoi An Center for the Conservation of World Cultural Heritage, "projecting room" (*phòng lồi*) is a casual term, not an official housing type. The form grew out of the three-bay house, probably appeared around the 1970s, and was most common in the 1980s and 1990s. Many houses still carry the year of construction on the façade beam below the gutter, usually somewhere between 1985 and 1990.
+According to Trần Thanh Hoàng Phúc, writing on 24 March 2026 for the Hoi An Center for the Conservation of World Cultural Heritage, "projecting room" (*phòng lồi*) is a casual, everyday term that has no place among the official housing types. The form grew out of the three-bay house, probably appeared around the 1970s, and was most common in the 1980s and 1990s. Many houses still carry the year of construction on the façade beam below the gutter, usually somewhere between 1985 and 1990.
 
 The easiest feature to spot is the plan. One of the two side bays is pushed forward, the three bays are all still there, and the whole house takes the shape of an L. The projecting bay is wider than the other side bay, and the middle bay is the smallest of all. Seen from the front, the house leans to one side, pleasantly lopsided, unlike the symmetrical three-bay houses we are used to.
 

@@ -9,7 +9,7 @@ medium: "Oil on canvas"
 year: "1930 to 1952"
 tags: ["Edward Hopper", "windows", "slanting light", "cast shadows", "American painting", "building a house"]
 ---
-Try to find the front door of the diner in *Nighthawks*. You will see a curved sweep of glass wrapped around a street corner, three customers and a counterman under bright light, and no way in. Literary Hub's account of the painting observes that we peer at this fishbowl from a deserted street, with no discernible doorway into the haven of light. The only door mentioned in Jo Hopper's notes on the picture is a dull ochre one leading to the kitchen at the back, not an entrance from the street.
+Try to find the front door of the diner in *Nighthawks*. You will see a curved sweep of glass wrapped around a street corner, three customers and a counterman under bright light, and no way in. Literary Hub's account of the painting observes that we peer at this fishbowl from a deserted street, with no discernible doorway into the haven of light. The only door mentioned in Jo Hopper's notes on the picture is a dull ochre one that leads to the kitchen at the back.
 
 That small detail is worth a pause. Edward Hopper (1882 to 1967) was less interested in crowding a canvas with people than in deciding where the viewer stands. Nearly every time, a window makes that decision.
 

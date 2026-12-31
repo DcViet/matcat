@@ -22,7 +22,7 @@ Notre-Dame-du-Haut stands on a hill in Ronchamp, in eastern France. The old pilg
 
 According to Wikipedia, the south wall begins as a point at the east end, then thickens and curves until it reaches about three meters at the west. Treat that as approximate, since sources disagree. What everyone agrees on is that it is thick, far thicker than a wall meant only to keep out the rain.
 
-In *Light and Architecture* (2011, pp. 10–14), Maria Akl describes light entering from many directions: through openings of different sizes in the thick south wall, and through three light towers that rise above the roof like wind scoops. That light bounces off richly textured surfaces and passes through colored glass, which gives the room poetry and spirit. For Akl, light at Ronchamp does not serve a function. It is the center of the idea.
+In *Light and Architecture* (2011, pp. 10–14), Maria Akl describes light entering from many directions: through openings of different sizes in the thick south wall, and through three light towers that rise above the roof like wind scoops. That light bounces off richly textured surfaces and passes through colored glass, which gives the room poetry and spirit. For Akl, light at Ronchamp is there for its own sake, at the very center of the idea.
 
 ![Two frames: the plan of Ronchamp chapel with the south wall thickening toward the west and its splayed openings; below, a cross section through that wall comparing one large window in a thin wall with small splayed openings, glass set at different depths, and sunlight making colored patches in the room](/images/ronchamp-mai-vom-nhu-chiec-vo-so-va-nhung-o-cua-nho-en.svg)
 
@@ -30,7 +30,7 @@ In *Light and Architecture* (2011, pp. 10–14), Maria Akl describes light enter
 
 Compare the two drawings above. On the left is a large window in a thin wall. Light travels straight in, makes one glaring patch on the floor, and leaves the rest of the room flat. The eye registers "sun" and gets used to it at once.
 
-On the right is a small window in a thick wall. Light squeezes through a narrow mouth and hits two angled faces. Those faces become a second light source, softer and wider than the opening itself. The thicker the wall, the longer the faces, and the more time the light has to change its shape. Wikipedia adds that the glass at Ronchamp sits at alternating depths and is often red, green or yellow. So from inside you see a whole glowing wall face, not just a pane.
+On the right is a small window in a thick wall. Light squeezes through a narrow mouth and hits two angled faces. Those faces become a second light source, softer and wider than the opening itself. The thicker the wall, the longer the faces, and the more time the light has to change its shape. Wikipedia adds that the glass at Ronchamp sits at alternating depths and is often red, green or yellow. So from inside, the light spills past the pane and sets the whole splayed wall face glowing.
 
 There is another reason this works. The south wall does not carry the roof. Per Wikipedia, concrete columns hold the roof up, and the wall is free to curve and be cut. That is why Le Corbusier could make the openings big and small, and tilt them as he liked.
 
@@ -38,7 +38,7 @@ There is another reason this works. The south wall does not carry the roof. Per 
 
 Look past the window and you find the same thinking in the roof. It is two concrete shells about 2.1 meters apart, the underside still carrying the grain of its formwork. Because columns hold it up, only a thin strip of light separates roof from wall, and the roof seems to float. Le Corbusier said the shape came from a crab shell he picked up in America; other people compare it to a sail filled with wind.
 
-The light here behaves the way it does at the window: through a narrow gap, then across a curved surface. A curved roof lets light glide rather than drop.
+The light here behaves the way it does at the window: through a narrow gap, then across a curved surface. A curved roof lets light glide slowly along it.
 
 Le Corbusier also did not trust memory and thought alone. In Kendra Schank Smith's account (*Architects' Drawings*, 2005, p. 181), his February 1951 sketchbook page draws the chapel with scratched, rounded strokes for the roof plan and elevation, with words written right beside them. He made the drawing and the words work together. I think that suits a building where every curve was thought through before it was built.
 

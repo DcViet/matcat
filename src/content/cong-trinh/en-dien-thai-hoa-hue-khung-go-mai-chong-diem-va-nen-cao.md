@@ -59,7 +59,7 @@ Construction began in February 1805 under Emperor Gia Long, on a site about 50 m
 
 The most recent restoration, from late 2021 to late 2024, shows me best why timber needs care again and again. Before dismantling, the crew scanned the whole frame in 3D to record every dimension. Then they took it apart by hand, member by member, because termites had left some posts and beams liable to fall. Each piece was sorted: badly damaged ones were replaced with new timber, lightly damaged ones were patched or spliced with new joints, and sound ones were reused. Even the concrete posts (there are 16, holding up the porch eaves, and they were already there) kept their outer layer while the cores were replaced with steel.
 
-The palace reopened to visitors on November 23, 2024. Looking back, I see "standing firm" here as something done over and over, rather than something given once and for all: a stone platform to keep the posts dry, a copper gutter to send water the right way, and hands that replace a timber when its time comes.
+The palace reopened to visitors on November 23, 2024. Looking back, I see "standing firm" here as something done over and over: a stone platform to keep the posts dry, a copper gutter to send water the right way, and hands that replace a timber when its time comes.
 
 ## This weekend, try measuring
 

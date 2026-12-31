@@ -58,7 +58,7 @@ UNESCO đưa lăng vào danh sách di sản thế giới cùng Quần thể di t
 
 ## Điều chủ nhà mang về
 
-Bạn đang cân nhắc bê tông trần hay ốp một lớp gì đó? Lăng Khải Định không phải gương mẫu để bắt chước về hoa văn. Nó hay ở chỗ khác: cho thấy người ta đã nghĩ về hai lớp rất tách bạch. Lớp trong làm nhiệm vụ đứng vững. Lớp ngoài làm nhiệm vụ để người ta nhìn, chạm, ở lâu mà không chán. Nếu bạn để bê tông trần thì lớp ngoài cũng phải được nghĩ đến, như ta đã bàn trong bài [Bê tông để thô hay mài bóng](/bai-viet/be-tong-tho-hay-be-tong-bong/).
+Bạn đang cân nhắc bê tông trần hay ốp một lớp gì đó? Điều đáng học ở Lăng Khải Định, theo mình, là người ta đã nghĩ về hai lớp rất tách bạch. Lớp trong làm nhiệm vụ đứng vững. Lớp ngoài làm nhiệm vụ để người ta nhìn, chạm, ở lâu mà không chán. Nếu bạn để bê tông trần thì lớp ngoài cũng phải được nghĩ đến, như ta đã bàn trong bài [Bê tông để thô hay mài bóng](/bai-viet/be-tong-tho-hay-be-tong-bong/).
 
 Cuối tuần này bạn thử một việc nhỏ. Đứng trước bức tường nhà mình, hoặc nhà ai bạn hay đi ngang, rồi hỏi: lớp lõi là gì, lớp ngoài là gì, và ai đã chọn lớp ngoài ấy? Biết đâu bạn sẽ thấy cả một ngôi lăng thu nhỏ trong căn bếp!
 

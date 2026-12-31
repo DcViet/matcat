@@ -32,7 +32,7 @@ The book also says that most fires stay in the room where they start, which is w
 
 Francis Ching, in *A Visual Dictionary of Architecture* (2nd edition, 2012, pp. 90 to 93), divides the means of egress into three parts: the exit access, the exit itself, and the exit discharge to a safe place; American building codes limit the travel distance to an exit and the length of dead ends. Matthew Frederick, in *101 Things I Learned in Architecture School* (2007, item 79), tells students to place two fire stairs on opposite sides of the building from the very first lines of a sketch.
 
-These are British and American rules, written for apartment buildings and public buildings, and I cannot carry them over wholesale as law for a Vietnamese townhouse. But the way of thinking carries over well: the way out belongs in the first sketch, not among the things bolted on afterward.
+These are British and American rules, written for apartment buildings and public buildings, and I cannot carry them over wholesale as law for a Vietnamese townhouse. But the way of thinking carries over well: the way out should be worked out in the very first sketch.
 
 ## Translating into Tube House
 
@@ -67,7 +67,7 @@ The roller shutter runs on electricity, and a fire usually cuts the power. Every
 
 ## What the Vietnamese Code Says
 
-According to consolidated document 92/2026/VBHN-TT-BXD of 28 September 2026 from the Ministry of Construction (QCVN 06:2022/BXD with Amendment 1:2023), section 1.1.2 applies the code to detached houses of seven floors or more (or a fire-safety height of 25 m or more), with a volume of 5,000 cubic meters or more, or with more than one basement level. Smaller houses "may apply" the requirements of the standard for detached houses. So for a house of three or four floors, most of the question of the way out rests with you and your architect; the principles above are there to ask about, not to look up as law.
+According to consolidated document 92/2026/VBHN-TT-BXD of 28 September 2026 from the Ministry of Construction (QCVN 06:2022/BXD with Amendment 1:2023), section 1.1.2 applies the code to detached houses of seven floors or more (or a fire-safety height of 25 m or more), with a volume of 5,000 cubic meters or more, or with more than one basement level. Smaller houses "may apply" the requirements of the standard for detached houses. So for a house of three or four floors, most of the question of the way out rests with you and your architect; the principles above will help you know what to ask.
 
 ## Six Questions to Bring to the Architect
 

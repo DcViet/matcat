@@ -22,7 +22,7 @@ tags: ["vườn Trung Hoa", "cảnh quan", "Chuyết Chính Viên", "hành lang 
 
 Bạn bước vào đầu một hành lang có mái, bên trái là tường trắng, bên phải là mặt hồ. Đi được mười bước thì hành lang gấp lại, và trước mặt hiện ra một tảng đá dựng đứng mà ban nãy tường che mất. Đi thêm chục bước, hành lang lại gấp, tảng đá lùi ra sau lưng, mặt hồ mở rộng ra và giữa hồ có một hòn đảo con. Cứ mỗi chỗ rẽ bạn có thêm một cảnh mới.
 
-Người Trung Hoa làm vườn theo đúng cách ấy: không dựng một cảnh đẹp cho bạn đứng ngắm, mà xếp cả một chuỗi cảnh, rồi cho bạn đi qua từng cảnh một.
+Người Trung Hoa làm vườn theo đúng cách ấy: họ xếp cả một chuỗi cảnh, rồi dắt bạn đi qua từng cảnh một.
 
 ## Năm thứ để dựng một thế giới nhỏ
 
@@ -42,7 +42,7 @@ Hàn nhấn mạnh hai điều: bố cục tự do, xuất phát từ tình yêu
 
 Muốn thấy bố cục ấy ở một chỗ cụ thể, hãy nhìn Chuyết Chính Viên ở Tô Châu. Vườn do Vương Hiến Thần, một viên quan nhà Minh cáo quan về quê, dựng vào đầu thế kỷ XVI. Tên vườn lấy ý từ một câu của văn nhân Phan Nhạc: trồng cây, dựng nhà, sống thong dong. Chữ "chuyết" là vụng về; ông tự nhận mình vụng việc chính sự nên về làm vườn. Năm 1997, vườn được UNESCO ghi vào danh sách di sản cùng các khu vườn cổ khác của Tô Châu.
 
-Con số đáng để ý: toàn vườn rộng khoảng 5,2 hecta, cỡ bảy sân bóng đá. Trong chừng ấy đất có một cái hồ lớn nối với nhiều ao nhỏ, vài hòn đảo, hàng chục công trình, và một cây cầu mái che hiếm thấy ở vườn Tô Châu, gọi là cầu Phi Hồng. Đảo trong hồ dựng lại các đảo tiên ở biển Đông, theo cách chép của Wikipedia. Một khoảng đất không lớn, mà người ta nhét vào đó cả núi, biển và đảo tiên. Đó là lý do mình gọi nó là một thế giới thu nhỏ.
+Con số đáng để ý: toàn vườn rộng khoảng 5,2 hecta, cỡ bảy sân bóng đá. Trong chừng ấy đất có một cái hồ lớn nối với nhiều ao nhỏ, vài hòn đảo, hàng chục công trình, và một cây cầu mái che hiếm thấy ở vườn Tô Châu, gọi là cầu Phi Hồng. Đảo trong hồ dựng lại các đảo tiên ở biển Đông, theo cách chép của Wikipedia. Vì người ta nhét được cả núi, biển và đảo tiên vào một khoảng đất không lớn, mình gọi nơi này là một thế giới thu nhỏ.
 
 Muốn nhét được nhiều như vậy mà vườn không chật, người làm vườn phải biết giấu. Và để giấu, họ dùng hành lang.
 
@@ -60,7 +60,7 @@ Reid, trong *Từ ý đến hình trong thiết kế cảnh quan* (2006, chươn
 
 Có cảnh đổi mà không có chỗ để mắt dừng thì người đi chỉ thấy rối. Reid kể hai kỹ thuật giữ cho mỗi cảnh có trọng tâm. Một là điểm nhấn: sắp các vật xung quanh sao cho dẫn mắt về một chỗ. Hai là lồng khung: dùng cái ở ngoài làm khung, hướng tia nhìn vào một phần của cảnh. Nhà nhỏ hay chòi nghỉ bên bờ, như Hàn kể, chính là loại điểm nhấn ấy: mắt bám vào cái chòi, rồi mới loang ra mặt hồ.
 
-Ở Chuyết Chính Viên có những cổng tròn (cửa nguyệt) mở trên tường trắng. Đứng trong hành lang nhìn qua đó, bạn không thấy cả khu vườn mà thấy một lát cắt của nó, có đá, có cành cây, có khoảng sáng. Đó là lồng khung theo nghĩa của Reid.
+Ở Chuyết Chính Viên có những cổng tròn (cửa nguyệt) mở trên tường trắng. Đứng trong hành lang nhìn qua đó, bạn không thấy cả khu vườn mà thấy một lát cắt của nó, có đá, có cành cây, có khoảng sáng. Cái cổng tròn ở đây làm đúng việc mà Reid gọi là lồng khung.
 
 Reid cũng nhắc một chuyện về cân bằng. Cân bằng đúng quy tắc là hình học, đối xứng, cố định, dễ đoán. Cân bằng phi quy tắc là không đối xứng, linh động, cho cảm giác tự nhiên. Vườn Trung Hoa theo lối thứ hai: bên này là núi đá nặng, bên kia là mặt hồ rộng và nhẹ, hai bên không giống nhau mà vẫn thăng bằng. Và có một lời dặn đáng nhớ cho người làm vườn: nên dùng chỗ nổi bật có chừng mực, vì nếu đâu cũng nổi bật thì không còn chỗ nào nổi bật.
 

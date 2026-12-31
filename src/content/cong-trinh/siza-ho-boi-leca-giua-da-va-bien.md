@@ -68,7 +68,7 @@ Công trình được xếp hạng di tích quốc gia năm 2011, và năm 2017 
 
 Công trình cũng gặp chuyện đời thường. Khoảng 500 mét vuông tấm đồng và ống đồng từng bị lấy cắp, tới mức thành phố phải bỏ ra 150.000 euro để sửa vào năm 2004. Từ 2019 đến 2021, đợt trùng tu lớn tốn 1,3 triệu euro, đụng tới kết cấu bê tông cốt thép, bể chính và hệ lọc nước biển. Siza tham gia và chỉnh phần phía bắc, nơi từng dự kiến một nhà hàng nhưng không bao giờ được xây. Ván gỗ ốp bên trong được làm lại bằng gỗ tái sử dụng lấy từ những công trình phá dỡ. Hồ chỉ mở từ tháng Sáu đến tháng Chín.
 
-Trang tư liệu về đợt trùng tu cho biết gần nửa thế kỷ bảo dưỡng kém làm tường bê tông nứt, nhưng theo Siza thì vết nứt không đáng lo về kết cấu. Lớp dầu cháy dày chừng nửa phân, do những lần xử lý gỗ trước để lại, phải cạo đi mà không làm hỏng thớ gỗ đã mòn theo năm tháng, và đó là việc tốn công nhất. Mình thấy ở đây một bài học nhỏ: muốn giữ một công trình sống cạnh biển, người ta không thể thêm gì lên trên, chỉ có thể sửa đúng chỗ hỏng.
+Trang tư liệu về đợt trùng tu cho biết gần nửa thế kỷ bảo dưỡng kém làm tường bê tông nứt, nhưng theo Siza thì vết nứt không đáng lo về kết cấu. Tốn công nhất là việc cạo lớp dầu cháy dày chừng nửa phân do những lần xử lý gỗ trước để lại, vì phải cạo sao cho thớ gỗ đã mòn theo năm tháng vẫn còn nguyên. Mình thấy ở đây một bài học nhỏ: muốn giữ một công trình sống cạnh biển, người ta nên sửa đúng chỗ hỏng và đừng chồng thêm gì lên trên.
 
 ## Bạn thử một buổi
 

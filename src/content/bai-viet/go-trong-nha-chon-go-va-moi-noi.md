@@ -26,7 +26,7 @@ Gỗ lấy nước và nhả nước theo không khí quanh nó. Theo Wood Handb
 
 Từ đó ra mấy điều thực tế, theo Francis Ching trong *Building Construction Illustrated* (ấn bản 4, 2008). Tấm xẻ tiếp tuyến có vân phong phú nhưng dễ cong vênh và co dãn nhiều theo bề rộng. Tấm xẻ phần tư ổn định và mòn đều hơn, đổi lại hao gỗ nên đắt hơn. Ván công nghiệp như ván dán, OSB, ván dăm ít co dãn hơn gỗ khối. Còn gỗ giữ độ ẩm dưới khoảng 20% thì thường không mục.
 
-Một hiểu lầm hay gặp: "gỗ mềm", "gỗ cứng" là cách phân loại thực vật, lá kim với lá rộng, chứ không đo độ cứng thật. Ching xếp thông, linh sam vào nhóm mềm; sồi, thích, anh đào vào nhóm cứng. Nghe ai khen "gỗ cứng" thì cứ hỏi tiếp: cứng cỡ nào, dùng vào việc gì.
+Một hiểu lầm hay gặp: "gỗ mềm", "gỗ cứng" là cách chia theo thực vật, cây lá kim và cây lá rộng, nên hai chữ ấy chưa cho biết miếng gỗ cứng tới đâu. Ching xếp thông, linh sam vào nhóm mềm; sồi, thích, anh đào vào nhóm cứng. Nghe ai khen "gỗ cứng" thì cứ hỏi tiếp: cứng cỡ nào, dùng vào việc gì.
 
 Thêm một tính nữa, và nó dẫn thẳng tới mối nối. Gỗ chịu kéo và chịu nén tốt nhất theo phương song song với thớ. Nén vuông góc với thớ, sức chịu chỉ còn khoảng một phần năm đến một nửa; kéo vuông góc với thớ thì gỗ nứt. Vì vậy gỗ dễ hỏng do trượt ngang hơn trượt đứng. Theo mình, chỗ lực đổi hướng sang vuông góc với thớ thường chính là chỗ hai thanh gặp nhau.
 
@@ -36,7 +36,7 @@ Trong *Japan Style* (Tuttle, 2005), phần nói về nhà nông thôn minka cho 
 
 Nhà rường Huế cũng vậy. Theo Hội Di sản Văn hóa Việt Nam, khung nhà gồm cột, kèo, xuyên, ghép với nhau bằng mộng và chốt gỗ; chân cột không chôn xuống đất mà kê trên tảng đá để tránh ẩm và mối mọt. Chuyện ngôi nhà vườn Huế mình đã kể ở bài [Nhà vườn Huế](/nghe-thuat/nha-vuon-hue-vuon-la-mot-phan-cua-nha/), còn khung gỗ của nhà miền Tây thì ở bài [Nhà cổ Nam Bộ](/bai-viet/nha-co-nam-bo-song-nuoc-va-mai-nha/).
 
-Mình nghĩ thêm một điều, và đây là ý riêng của mình, không phải kết luận của sách nào. Mối nối bằng hình khối, có nêm và chốt, giữ nhau bằng cách gỗ này tựa vào gỗ kia. Khi gỗ co hay dãn, người ta có thể tháo ra, chỉnh, đóng lại. Một cây đinh thép thì ghim thẳng qua thớ đang chuyển động, và không ai chỉnh được nó.
+Mình góp thêm một suy nghĩ riêng, nằm ngoài những gì sách vở đã kết luận. Mối nối bằng hình khối, có nêm và chốt, giữ nhau bằng cách gỗ này tựa vào gỗ kia. Khi gỗ co hay dãn, người ta có thể tháo ra, chỉnh, đóng lại. Một cây đinh thép thì ghim thẳng qua thớ đang chuyển động, và không ai chỉnh được nó.
 
 Louis Kahn nhìn mối nối từ phía thẩm mỹ. Tại hội nghị Otterlo năm 1959, ông nói trang trí bắt đầu từ mối nối, nơi các phần gặp nhau: ai biết làm mối nối thì muốn phô nó ra, ai không biết thì giấu đi (*Louis Kahn: Essential Texts*, Twombly, 2003, tr. 37). Ông nói về bê tông và gạch, nhưng gỗ cũng thế. Mình đọc ảnh bìa theo cách ấy: mấy chiếc chốt gỗ nhỏ lộ ở đầu thanh như được phép hiện ra, không bị giấu đi.
 

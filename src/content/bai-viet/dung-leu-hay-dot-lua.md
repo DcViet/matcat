@@ -22,9 +22,9 @@ Hình dung một phòng trọ trên tầng thượng, mái tôn. Mùa hè, ngư�
 
 Ở chương 2 cuốn *The Architecture of the Well-Tempered Environment* (1969, chương bắt đầu ở tr. 18), Banham kể một truyện ngụ ngôn. Một bộ lạc dừng chân, có sẵn đống gỗ rơi. Dùng gỗ dựng cái chắn gió, hay đốt lửa?
 
-Đó là hai cách để một chỗ trở nên ở được: giải pháp kết cấu (tường, mái, lều) và giải pháp dùng năng lượng (lửa, đèn, quạt). Kết cấu là khoản đầu tư lớn một lần, năng lượng là khoản chi liên tục. Nhưng kết cấu một mình không làm ấm được khi trời giá lạnh, cũng không giúp nhìn khi trời tối, nên lửa và đèn vẫn phải tốn một phần năng lượng mỗi ngày.
+Câu hỏi ấy mở ra hai cách để một chỗ trở nên ở được: giải pháp kết cấu (tường, mái, lều) và giải pháp dùng năng lượng (lửa, đèn, quạt). Kết cấu là khoản đầu tư lớn một lần, năng lượng là khoản chi liên tục. Nhưng kết cấu một mình không làm ấm được khi trời giá lạnh, cũng không giúp nhìn khi trời tối, nên lửa và đèn vẫn phải tốn một phần năng lượng mỗi ngày.
 
-Xin nói ngay: lều và lửa trại chỉ là một sơ đồ lý tưởng, không phải tư liệu khảo cổ. Nó là một cái khung để đặt câu hỏi. Theo khung ấy, mình coi phòng mái tôn kia là lửa trại: không bỏ tiền một lần cho cái vỏ, mà đóng tiền điện mỗi tháng.
+Xin nói ngay: lều và lửa trại chỉ là một sơ đồ lý tưởng, mình không đưa nó ra làm bằng chứng khảo cổ. Nó là một cái khung để đặt câu hỏi. Theo khung ấy, mình coi phòng mái tôn kia là lửa trại: lúc xây thì tiết kiệm phần vỏ, rồi tháng nào cũng đóng tiền điện để bù lại.
 
 ## Ba cách sống cùng khí hậu
 
@@ -36,7 +36,7 @@ Cũng ở chương 2, Banham chia ba chế độ.
 
 **Tái sinh.** Dùng thẳng năng lượng: lò, đèn, điều hòa. Banham lấy mốc 1882, khi điện bước vào đời sống.
 
-Theo sách, thứ quyết định nên theo chế độ chọn lọc (khí hậu ẩm) hay bảo tồn (khí hậu khô) là độ ẩm, chứ không phải vĩ độ hay nhiệt độ. Còn khi ẩm vượt quá mức, các cách tiền kỹ thuật không đủ nữa, và chỉ năng lượng mới xử lý được: đó là chỗ chế độ tái sinh vào cuộc. Ẩm quá thì cách nào cũng thua, nên người giàu bỏ đi, như người Anh ở Ấn Độ lên Simla.
+Theo sách, muốn biết nên theo chế độ chọn lọc (khí hậu ẩm) hay bảo tồn (khí hậu khô) thì phải nhìn vào độ ẩm. Vĩ độ và nhiệt độ không giữ vai trò ấy. Còn khi ẩm vượt quá mức, các cách tiền kỹ thuật không đủ nữa, và chỉ năng lượng mới xử lý được, nên lúc này đến lượt chế độ tái sinh vào cuộc. Ẩm quá thì cách nào cũng thua, nên người giàu bỏ đi, như người Anh ở Ấn Độ lên Simla.
 
 ![Mặt cắt ba kiểu nhà theo Banham: tường dày giữ nhiệt ở xứ nóng khô, nhà sàn mái lớn đón gió ở xứ nóng ẩm, và phòng kín chạy máy điều hòa](/images/dung-leu-ba-cach-song-cung-khi-hau.svg)
 
@@ -50,7 +50,7 @@ Máy điều hòa cửa sổ ra thị trường khoảng 1946–1951 (Banham, ch
 
 Hệ quả thứ hai là đồng nhất: ngôi nhà nhẹ do các chủ đầu tư Mỹ xây có mặt từ Maine đến California. Ở chung cư, cái máy còn làm hỏng ý đồ của mặt đứng. Mies van der Rohe ở khu Lafayette Park (Detroit, 1961) chừa sẵn hộc dưới cửa sổ cho máy. Ở Kips Bay (New York, I. M. Pei, đầu thập niên 1960) không ai chừa, nên cư dân tự đặt máy, tạo thành một họa tiết ngẫu nhiên trên mặt nhà.
 
-Chuyện này làm mình nghĩ đến những cục nóng treo trước nhà phố của ta. Đó là liên tưởng của mình, Banham không viết vậy.
+Chuyện này làm mình nghĩ đến những cục nóng treo trước nhà phố của ta. Chỗ liên tưởng ấy là mình tự thêm vào, Banham không viết vậy.
 
 ## Một ví dụ nghiêng về vỏ nhà
 

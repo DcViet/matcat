@@ -1,6 +1,6 @@
 ---
 title: "Vẽ để thấy, không để khoe"
-description: "Kiến trúc sư vẽ phác không phải để có một bức tranh đẹp mà để thấy trước thứ chưa tồn tại. Sáu việc một bản phác làm được, vài cách các bậc thầy dùng nó, và một thói quen một tháng cho người mới."
+description: "Kiến trúc sư vẽ phác để thấy trước những thứ chưa tồn tại. Sáu việc một bản phác làm được, vài cách các bậc thầy dùng nó, và một thói quen một tháng cho người mới."
 date: 2026-11-17
 draft: false
 cover: "/images/boullee-newton-mat-cat.jpg"
@@ -16,7 +16,7 @@ tags: ["phác thảo", "bản vẽ kiến trúc", "học vẽ", "urban sketching
 (5) Chỗ chưa chắc: việc gán tên người cho từng chức năng là sắp xếp của người ghi chú vault, không phải của Smith; mô tả ảnh bìa lấy từ chú thích của Gallica ("coupe, représentation de jour avec effet intérieur de nuit"), mình chưa đọc thêm về công trình; vault chưa ghi trang Smith cho bản phác của Ando; dụng cụ trong Holmes là của thị trường Bắc Mỹ.
 -->
 
-Nhiều người bảo "tôi không biết vẽ", vì nghĩ vẽ là làm ra một bức đẹp. Kiến trúc sư vẽ gần như cả ngày, và phần lớn bản vẽ của họ chẳng bao giờ được treo tường. Họ vẽ như ta viết nháp: để nghĩ, không để đưa ai xem.
+Nhiều người bảo "tôi không biết vẽ", vì nghĩ vẽ là làm ra một bức đẹp. Kiến trúc sư vẽ gần như cả ngày, và phần lớn bản vẽ của họ chẳng bao giờ được treo tường. Họ vẽ như ta viết nháp, cốt để nghĩ cho ra.
 
 Ở bài [Vẽ thế nào là sai, và sai so với điều gì?](/nghe-thuat/dung-sai-va-cai-dep/) mình đã tách ba kiểu "đúng": đúng với mắt, đúng với luật, đúng với ý. Bản phác thêm kiểu thứ tư: đúng với việc nó phải làm. Một bản vẽ xấu mà giúp người vẽ nhìn ra điều trước đó chưa thấy thì vẫn là một bản phác tốt.
 
@@ -51,13 +51,13 @@ Như Smith kể, bản phác Nhà thờ Ánh sáng của Tadao Ando vẽ bằng 
 
 Không tẩy là một cách buộc mình đi tiếp. Tờ giấy kín dần cũng là bản ghi lại quá trình nghĩ.
 
-## Lời hứa chứ không phải bằng chứng
+## Một lời hứa còn để ngỏ
 
 Với [Zumthor](/bai-viet/zumthor-khong-khi-cua-mot-can-phong/), bản vẽ dự án là một "lời hứa sơ bộ" về công trình chưa có. Ông khuyên nên chừa vài mảng hở cho trí tưởng tượng, và dừng tay khi không khí mình đang tìm đã hiện ra. Mình đã nói kỹ hơn ở bài [Nhà tắm Vals](/cong-trinh/nha-tam-vals-zumthor/). Điều đáng nhắc ở đây là chỗ dừng ấy: bản phác không cần đầy đủ, chỉ cần đủ để người xem bước vào được.
 
 ## Bản vẽ cũng biết thuyết phục, và biết giấu
 
-Có loại bản phác không còn là cuộc trò chuyện riêng của người vẽ nữa, mà là công cụ để thuyết phục người xem khi công trình chưa có. Smith kể mấy trường hợp:
+Cũng có loại bản phác bước ra khỏi cuộc trò chuyện riêng của người vẽ, làm công cụ để thuyết phục người xem khi công trình chưa có. Smith kể mấy trường hợp:
 
 - **Boullée** tả một đài tưởng niệm hình kim tự tháp phủ bóng giông bão, và nói rằng nỗi buồn nằm ở mặt phẳng trần hút sáng, còn trang trí chỉ là bóng. Nhờ ánh sáng, một sơ đồ trở thành một lập luận (tr. 79).
 - **Ferriss** dùng than và cục tẩy để cho ánh sáng bật từ dưới lên ở đập Hoover, coi trọng vẻ hùng vĩ hơn độ chính xác (tr. 109).
@@ -71,7 +71,7 @@ Mình thêm một lời dặn: bản vẽ thuyết phục nào cũng chọn đi�
 
 ## Cách tập: ba lượt và một tháng
 
-Trong *The Urban Sketcher*, Marc Taro Holmes đề ra cách vẽ ba lượt, để việc đo đạc của lý trí tách khỏi niềm vui của nét vẽ. Lượt một dùng chì: nét lỏng tay, vẽ từ ngoài vào, đo và kiểm tra góc, phác các mảng bóng, sai thì vẽ đè lên chứ không cần tẩy. Lượt hai dùng bút bi hoặc bút máy: nét tự tin, để hở chỗ, đậm nhạt khác nhau. Lượt ba dùng cọ mực hoặc bút cọ tô các mảng tối quan trọng. Mỗi điểm đen là một quyết định về nơi mắt sẽ dừng lại (tr. 40–65).
+Trong *The Urban Sketcher*, Marc Taro Holmes đề ra cách vẽ ba lượt, để việc đo đạc của lý trí tách khỏi niềm vui của nét vẽ. Lượt một dùng chì: nét lỏng tay, vẽ từ ngoài vào, đo và kiểm tra góc, phác các mảng bóng, sai thì cứ vẽ đè lên, khỏi cần tẩy. Lượt hai dùng bút bi hoặc bút máy: nét tự tin, để hở chỗ, đậm nhạt khác nhau. Lượt ba dùng cọ mực hoặc bút cọ tô các mảng tối quan trọng. Mỗi điểm đen là một quyết định về nơi mắt sẽ dừng lại (tr. 40–65).
 
 Cho người mới, ông gợi ý một thói quen kéo dài một tháng (tr. 10–11): lúc nào cũng mang theo đồ vẽ tối thiểu, như sổ bỏ túi cỡ 8 × 13 cm, bút chì và tẩy; vẽ trong mọi lúc chờ đợi, mỗi lần vài phút; tìm đề tài ngay quanh mình; đừng chấm điểm, chỉ đếm xem đã đầy bao nhiêu trang. Đầy một cuốn thì sang cuốn khác. Theo sách, urban sketching là phong trào quốc tế do Gabriel Campanario khởi xướng năm 2007, với nguyên tắc vẽ tại chỗ, vẽ từ cái mắt nhìn thấy, và chia sẻ tự do.
 

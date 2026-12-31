@@ -37,13 +37,13 @@ Sơ đồ dưới đây vẽ lại những con số đó, theo một tỉ lệ d
 
 ![Sơ đồ cầu Alamillo vẽ theo tỉ lệ: tháp 140 m nghiêng 32 độ, 13 cặp cáp kéo xuống mặt cầu có nhịp chính 200 m](/images/calatrava-khung-xuong-lo-ra.svg)
 
-Ở cầu dây văng, lực từ mặt cầu được dây cáp đưa lên tháp. Ching trong *Building Construction Illustrated* (2008) nhắc hai điều về cáp. Cáp chỉ chịu kéo, và nó tự đổi dạng theo tải. Hệ dây thường dễ rung khi tải chết nhỏ. Hai điều này liên quan đến người đi cầu, chứ không riêng kỹ sư tính toán.
+Ở cầu dây văng, lực từ mặt cầu được dây cáp đưa lên tháp. Ching trong *Building Construction Illustrated* (2008) nhắc hai điều về cáp. Cáp chỉ chịu kéo, và nó tự đổi dạng theo tải. Hệ dây thường dễ rung khi tải chết nhỏ. Ngoài kỹ sư tính toán ra, người đi cầu cũng chịu ảnh hưởng của cả hai điều ấy.
 
 ## Hình dáng chính là lực
 
 Trong *Architects' Drawings* (2005), Kendra Schank Smith chọn một sơ đồ màu nước của Calatrava cho Auditorio de Tenerife. Cuốn sách ghi rằng chính màu sắc trong bản phác gợi ý vật liệu, dù đó chưa phải bản vẽ thi công. Cách nghĩ ấy hợp với Alamillo. Hình cái tháp và đường dây cáp không được thêm vào sau để trang trí. Chúng là đường đi của lực, và người xem đọc được lực ngay từ hình dáng.
 
-Đó là lý do cây cầu này đẹp, và cũng là lý do nó đòi giá. Nếu bạn phủ vỏ che tháp đi, cây cầu mất đi phần đẹp nhất. Nếu bạn để nó lộ ra, mỗi bề mặt thép, mỗi chỗ nối, mỗi neo cáp đều nằm dưới nắng mưa.
+Để lộ đường đi của lực như thế làm cây cầu đẹp, và cũng khiến nó đòi giá. Nếu bạn phủ vỏ che tháp đi, cây cầu mất đi phần đẹp nhất. Nếu bạn để nó lộ ra, mỗi bề mặt thép, mỗi chỗ nối, mỗi neo cáp đều nằm dưới nắng mưa.
 
 ## Cái giá của khung lộ ra
 
@@ -56,9 +56,9 @@ Mình không tìm được số liệu chi phí hay bảo trì công khai cho c�
 
 ## Mang về nhà mình
 
-Bạn không cần một cây tháp để có một ngôi nhà đẹp. Ở Kimbell, Kahn cũng để kết cấu vòm bê tông hiện ra trên đầu người xem, nhưng thứ đưa cả không gian về một cảm giác là ánh sáng chứ không phải khung. Bạn có thể đọc [bài về Kimbell](/cong-trinh/kimbell-kahn/) để so hai cách làm.
+Bạn không cần một cây tháp để có một ngôi nhà đẹp. Ở Kimbell, Kahn cũng để kết cấu vòm bê tông hiện ra trên đầu người xem, còn thứ đưa cả không gian về một cảm giác là ánh sáng. Bạn có thể đọc [bài về Kimbell](/cong-trinh/kimbell-kahn/) để so hai cách làm.
 
-Trước khi gặp kiến trúc sư, bạn nên hỏi ba câu. Phần nào của khung sẽ để lộ, và phần nào sẽ giấu? Mỗi phần lộ ra thì ai sơn, ai lau, ai kiểm tra, và bao lâu một lần? Phần kết cấu lộ này được tính giá và lịch thi công ra sao? Nếu người thiết kế trả lời trôi chảy, bạn đã có một đầu mối tốt. Nếu họ chỉ chỉ vào ảnh đẹp, đó là lúc cần hỏi thêm.
+Trước khi gặp kiến trúc sư, bạn nên hỏi ba câu. Phần nào của khung sẽ để lộ, và phần nào sẽ giấu? Mỗi phần lộ ra thì ai sơn, ai lau, ai kiểm tra, và bao lâu một lần? Phần kết cấu lộ này được tính giá và lịch thi công ra sao? Nếu người thiết kế trả lời trôi chảy, bạn đã có một đầu mối tốt. Nếu họ chỉ chỉ vào ảnh đẹp, bạn nên hỏi thêm.
 
 Lần tới khi đi ngang một cây cầu hay một nhà ga có khung thép lộ ra, hãy dừng lại và nhìn bu-lông, mối hàn, và chỗ nước đọng ở chân cột. Rồi tự hỏi ai là người lau chúng mỗi năm.
 

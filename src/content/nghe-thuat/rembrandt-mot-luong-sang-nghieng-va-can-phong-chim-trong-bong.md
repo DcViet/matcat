@@ -65,10 +65,10 @@ Mình rút ra ba điều, đều là ý riêng của mình:
 2. **Để luồng sáng có hướng.** Một ô cửa cao ở bên hông, ánh sáng đi chéo qua bàn, cho khối của vật hiện rõ. Sáng chính diện thì mọi vật phẳng đi.
 3. **Chừa bóng tối cho có chủ ý.** Phần phòng không cần sáng là chỗ mắt nghỉ. Gắn đèn chỉnh được độ sáng, hoặc tách mạch đèn, để buổi tối mình thu căn phòng lại quanh một góc. Bài [Hammershøi](/nghe-thuat/hammershoi-nhung-can-phong-gan-nhu-khong-co-gi/) cho thấy một cách chừa trống khác, êm hơn.
 
-Chỗ này cũng cần nói để khỏi hiểu lầm: phòng bếp, cầu thang, nhà vệ sinh vẫn cần sáng đủ để an toàn. Bóng tối kiểu Rembrandt dành cho những góc để ngồi lâu, không phải chỗ đi lại vội vàng.
+Chỗ này cũng cần nói để khỏi hiểu lầm: phòng bếp, cầu thang, nhà vệ sinh vẫn cần sáng đủ để an toàn. Còn bóng tối kiểu Rembrandt thì bạn hãy để dành cho những góc mình ngồi lại thật lâu.
 
 ## Thử bằng một ngọn đèn
 
-Chiều nay, chọn chiếc ghế bạn hay ngồi đọc. Tắt các đèn trần, chỉ để một ngọn đèn hoặc một ô cửa, đặt lệch sang một bên và cao hơn đầu bạn một chút. Ngồi mười phút, xem bàn tay, trang sách, khuôn mặt mình hiện ra thế nào, và xem bạn có muốn ngồi lại thêm không. Nếu có, bạn vừa tìm được chỗ ngồi của mình, và lần sau làm nhà, đó là chỗ đầu tiên bạn nói với kiến trúc sư.
+Chiều nay, chọn chiếc ghế bạn hay ngồi đọc. Tắt các đèn trần, chỉ để một ngọn đèn hoặc một ô cửa, đặt lệch sang một bên và cao hơn đầu bạn một chút. Ngồi mười phút, xem bàn tay, trang sách, khuôn mặt mình hiện ra thế nào, và xem bạn có muốn ngồi lại thêm không. Nếu có, bạn vừa tìm được chỗ ngồi của mình, và lần sau làm nhà, hãy kể về nó đầu tiên với kiến trúc sư.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

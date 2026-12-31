@@ -62,7 +62,7 @@ Vậy ai thắng? Mình nghĩ cả hai cách đều trả giá, chỉ là trả 
 
 ## Mang về nhà mình
 
-Nhà ở không cần tháp sáu mươi mét, nhưng ý này dùng được. Nhiều nhà phố có một dải "phục vụ" nằm sát tường bên, dồn nhà vệ sinh và ống đứng chồng lên nhau từ tầng dưới lên tầng trên, để phần giữa nhà được thoáng. Kiểu chia ấy không phải ngẫu nhiên. Nó giữ cho ống thoát đi thẳng, ít khúc quanh, và cho bạn khoảng sàn rộng để sau này đổi ý.
+Nhà ở không cần tháp sáu mươi mét, nhưng ý này dùng được. Nhiều nhà phố có một dải "phục vụ" nằm sát tường bên, dồn nhà vệ sinh và ống đứng chồng lên nhau từ tầng dưới lên tầng trên, để phần giữa nhà được thoáng. Cái lợi của kiểu chia ấy khá rõ: ống thoát đi thẳng, ít khúc quanh, còn bạn có khoảng sàn rộng để sau này đổi ý.
 
 Nếu bạn đang nhìn bản vẽ của kiến trúc sư, thử hỏi một câu thôi: những bức tường nào chứa ống, và những bức tường nào tự do?
 

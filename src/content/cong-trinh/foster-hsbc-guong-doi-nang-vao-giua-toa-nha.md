@@ -44,7 +44,7 @@ Một giếng sáng cao hơn mười tầng giữa lòng nhà văn phòng thì t
 
 Đây là tinh thần của dòng high-tech mà Foster theo từ thuở cùng Richard Rogers lập nhóm Team 4 (1963): đưa phần nặng nề của kỹ thuật ra phía ngoài để sàn bên trong thông thoáng. Bạn có thể xem cách Rogers cùng Piano làm điều tương tự theo hướng phơi cả đường ống ra mặt tiền ở bài [Trung tâm Pompidou](/cong-trinh/pompidou-phoi-ong-hay-giau-ong/).
 
-Cái đáng nhớ là thứ tự: kết cấu được chọn trước để giữ chỗ cho ánh sáng, chứ không phải tìm chỗ nhét ánh sáng vào sau.
+Cái đáng nhớ là thứ tự: ngay từ đầu, kết cấu đã được chọn sao cho ánh sáng có sẵn chỗ để đi vào.
 
 ## Sáng nhưng không nóng
 
@@ -69,6 +69,6 @@ Nếu muốn xem những cách lấy sáng cho nhà phố mà Soo Chan đã làm
 
 ## Thử một tấm gương nhỏ
 
-Sáng nào có nắng, bạn thử cầm một tấm gương nhỏ ra gần cửa sổ, hứng một vệt nắng rồi hắt lên trần phòng. Bạn sẽ thấy cả căn phòng sáng dịu lên, nhất là góc xa cửa sổ. Một vệt nắng hắt lên trần vừa đủ để giải thích cho cả một tòa nhà 47 tầng. Bạn thử xoay nhẹ tay xem vệt sáng chạy đi đâu. Đó chính là việc mà dãy gương ở Hồng Kông phải làm suốt cả ngày.
+Sáng nào có nắng, bạn thử cầm một tấm gương nhỏ ra gần cửa sổ, hứng một vệt nắng rồi hắt lên trần phòng. Bạn sẽ thấy cả căn phòng sáng dịu lên, nhất là góc xa cửa sổ. Một vệt nắng hắt lên trần vừa đủ để giải thích cho cả một tòa nhà 47 tầng. Bạn thử xoay nhẹ tay xem vệt sáng chạy đi đâu. Dãy gương ở Hồng Kông cũng phải làm công việc hứng rồi hắt nắng ấy suốt cả ngày.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

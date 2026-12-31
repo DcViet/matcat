@@ -60,7 +60,7 @@ Nhà có người lớn tuổi, Ching và Binggeli khuyên nên có ghế tay v�
 
 ## Cửa sổ gọi người ta quay lại phía mình
 
-Một khung cửa sáng sủa, có cây có trời, tự nhiên kéo ghế quay về phía nó (tr. 189). Đấy là món quà, miễn là bạn tính trước. Kính sát sàn đẹp thật nhưng lấy mất chỗ dựa của đồ đạc, và nắng chiếu thẳng vào dễ làm chói mắt, bạc vải. Nếu muốn vừa sáng vừa còn tường để kê sofa, hãy hỏi về cửa sổ đặt trên cao hoặc giếng trời.
+Một khung cửa sáng sủa, có cây có trời, tự nhiên kéo ghế quay về phía nó (tr. 189). Nếu biết tính trước, bạn sẽ được hưởng trọn món quà ấy. Kính sát sàn đẹp thật nhưng lấy mất chỗ dựa của đồ đạc, và nắng chiếu thẳng vào dễ làm chói mắt, bạc vải. Nếu muốn vừa sáng vừa còn tường để kê sofa, hãy hỏi về cửa sổ đặt trên cao hoặc giếng trời.
 
 ## Trước khi chốt kích thước phòng
 
@@ -77,6 +77,6 @@ Câu trả lời nên được ghi lại ngay trong [bản yêu cầu gửi ki�
 
 ## Tối nay bạn kê thử xem
 
-Bạn lấy mấy chiếc ghế ăn làm sofa và ghế bành, một thùng giấy làm bàn trà, rồi rủ người nhà ngồi xuống uống với nhau một ấm trà. Kéo ghế ra xa dần, tới lúc nào thấy mình phải cất giọng thì dừng lại mà đo. Đặt tách xuống thùng giấy xem có phải rướn người không, và nhờ một người đi ngang qua vài lượt. Biết đâu khoảng cách vừa lòng nhà bạn lại khác trong sách một chút, và đó mới là con số đáng mang đến buổi gặp kiến trúc sư!
+Bạn lấy mấy chiếc ghế ăn làm sofa và ghế bành, một thùng giấy làm bàn trà, rồi rủ người nhà ngồi xuống uống với nhau một ấm trà. Kéo ghế ra xa dần, tới lúc nào thấy mình phải cất giọng thì dừng lại mà đo. Đặt tách xuống thùng giấy xem có phải rướn người không, và nhờ một người đi ngang qua vài lượt. Biết đâu khoảng cách vừa lòng nhà bạn lại khác trong sách một chút, lúc ấy bạn hãy mang chính con số mình đo được đến buổi gặp kiến trúc sư!
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

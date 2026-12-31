@@ -24,7 +24,7 @@ Picture a three-generation household about to redo its kitchen. The grandparents
 
 ## Either-Or Was the Habit of an Era
 
-The book is *Complexity and Contradiction in Architecture* (Museum of Modern Art, 1966). Venturi looked at orthodox Modern architecture and saw it working on an "either" basis: a sunshade only shades the sun, a column rarely doubles as a wall, and every function gets its own separate wing. Even "flowing space" flows from inside to outside, rather than being inside and outside at the same time (pp. 23-32).
+The book is *Complexity and Contradiction in Architecture* (Museum of Modern Art, 1966). Venturi looked at orthodox Modern architecture and saw it working on an "either" basis: a sunshade only shades the sun, a column rarely doubles as a wall, and every function gets its own separate wing. Even "flowing space" only flows from inside to outside, and the two remain separate sides (pp. 23-32).
 
 He quotes [Louis Kahn](/en/cong-trinh/kimbell-kahn/), his closest teacher: architecture needs bad spaces as well as good ones. What is wrong in one part can be right in the whole.
 
@@ -60,11 +60,11 @@ Someone will ask: if you keep so many opposing things, does the building turn in
 
 He makes an odd remark about numbers. One part, or a great many parts, is easy for the eye to read as a single block. Three is the most common number for a grand sense of unity. The hard cases are two, and a middling amount of variety. According to Venturi, Modern architecture suppressed the number two, while tradition is full of examples: Gothic doorways, paintings of the Madonna and Child, and even Sullivan's bank in Columbus, Wisconsin, which is split in two and still reads as one.
 
-For him, unity here is unity that "just barely holds" things pulling in different directions, not the easy unity of everything looking like everything else.
+For him, unity here is far harder than making everything look like everything else: it "just barely holds" things pulling in different directions.
 
 ## Reading With Care
 
-I keep a few cautions when I read Venturi. He says himself that his book leans toward Mannerism, Baroque, and Rococo, so his examples are chosen to prove a point, not to survey the field fairly. The book never uses the word "postmodern"; that label is how later readers sorted him. And in his 1977 preface, the author admits that some supporters misread his ideas or inflated them to the point of parody.
+I keep a few cautions when I read Venturi. He says himself that his book leans toward Mannerism, Baroque, and Rococo, so his examples are chosen to prove a point and do not amount to a fair survey. The book never uses the word "postmodern"; that label is how later readers sorted him. And in his 1977 preface, the author admits that some supporters misread his ideas or inflated them to the point of parody.
 
 He also separates "real complexity" from "false complexity," so "both" cannot be an excuse for anything goes. In [The Duck and the Shed with a Sign](/en/bai-viet/con-vit-va-nha-che-co-bien-hieu/), I wrote about the second book by Venturi and his collaborators, which deals with symbols and signs.
 

@@ -11,7 +11,7 @@ tags: ["Tadao Ando", "small house", "concrete", "light", "courtyard", "building 
 ---
 In a second-hand bookshop in Osaka there was a book about Le Corbusier, and a young man who had to save for weeks before he could afford it. He took it home and traced Le Corbusier's early drawings so many times that, as he told it later, the pages turned black.
 
-That young man was Tadao Ando, who won the Pritzker Prize in 1995. His biography on the prize's website says he had no architecture degree and never trained under a master architect, only working briefly for a few designers and city planners. He says himself that he was never a good student and preferred to learn on his own outside class. So the biggest decision of his life was not buying that book. It was to skip the search for a school and build his own curriculum: read, trace drawings, and go see real buildings.
+That young man was Tadao Ando, who won the Pritzker Prize in 1995. His biography on the prize's website says he had no architecture degree and never trained under a master architect, only working briefly for a few designers and city planners. He says himself that he was never a good student and preferred to learn on his own outside class. Buying that book was only the start. The biggest decision of his life was to build his own curriculum outside any school: read, trace drawings, and go see real buildings.
 
 ## The curriculum of a self-taught man
 
@@ -39,6 +39,6 @@ From that self-made education, Ando's small houses return again and again to fiv
 
 Ando does not live in Saigon. The Sumiyoshi House makes its residents cross the court even on rainy days, and only someone who truly believes in the idea can live with it. The part most worth copying lies elsewhere. The Pritzker jury praised his buildings for having form and composition tied to the kind of life that will be lived inside, whatever movement happens to be fashionable. He starts from life, then moves to shape. You can do the same by writing down how your household lives before you meet an architect, as [A Brief for the Architect](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/) suggests. The concrete box can stay with Ando.
 
-This weekend, try studying the way he did. Take a notebook and go see a real house, a friend's home or a café in an old building will do. Sketch the plan roughly, note where the sun comes in, which way the wind goes, and where you could sit for a long time comfortably. After a few of these, you will talk to your architect with things you saw with your own eyes, not just a few photos found online.
+This weekend, try studying the way he did. Take a notebook and go see a real house, a friend's home or a café in an old building will do. Sketch the plan roughly, note where the sun comes in, which way the wind goes, and where you could sit for a long time comfortably. After a few of these, you will have things you saw with your own eyes to tell your architect, along with the photos you found online.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

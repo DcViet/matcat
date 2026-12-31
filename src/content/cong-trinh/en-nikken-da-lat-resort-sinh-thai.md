@@ -23,11 +23,11 @@ English edition of the Vietnamese article of the same slug.
 
 Imagine you are given a hilly site of more than two hundred hectares in Da Lat to build a resort. Many people would first draw a main road, line the rooms up in neat rows for easy management, and only then work out how much air conditioning the rooms need. The eco-resort masterplan by Nikken Sekkei works the other way round. It reads the land first, and only then decides where the buildings stand.
 
-The cover photo shows a lake in Da Lat, not the site of the masterplan. I chose it because it shows what the plan tries to keep: still water, pine forest, and the hillside behind them.
+The cover photo is for illustration only: it shows a lake in Da Lat, and the masterplan's site is elsewhere. I chose it because it shows what the plan tries to keep: still water, pine forest, and the hillside behind them.
 
 ## Read the land first: hills, valleys and slopes
 
-The detailed masterplan at 1/2000 follows a clear sequence: survey the existing site, set the schedule, develop the idea, then draw the land-use plan. The area it describes covers 221.45 hectares of mixed hills and valleys, rising roughly from 1,400 to 1,600 metres. The land is divided into three zones by slope: very steep, steep and gentle. This is not a blank sheet to rule a grid on. It has ridges, hollows and places where water collects.
+The detailed masterplan at 1/2000 follows a clear sequence: survey the existing site, set the schedule, develop the idea, then draw the land-use plan. The area it describes covers 221.45 hectares of mixed hills and valleys, rising roughly from 1,400 to 1,600 metres. The land is divided into three zones by slope: very steep, steep and gentle. This land already has a shape of its own, with ridges, hollows and places where water collects.
 
 In chapter 1 of *Building Construction Illustrated* (2008), Francis Ching lists what a site survey should cover before any building is placed: slope and soil, drainage, groundwater, flooding and erosion, trees and water worth keeping, the path of the sun, the wind and rain, and views worth keeping or avoiding. The list reads like a job to finish before the first block is drawn. The Da Lat plan turns on the same things: slope, water and forest.
 
@@ -46,7 +46,7 @@ The sample figures in the plan show how low the density is.
 | Villa | 3 | 10–15% | 0.3–0.45 |
 | Bungalow | 3, no higher than 12 m | 10–20% | 0.3–0.6 |
 
-A density of 10% means that for every 100 square metres of land, about 10 square metres is roof. The other 90 square metres go to trees, paths, gardens and water. A floor area ratio of 0.3 means the total floor area is only 0.3 times the area of the land. Both numbers say the same thing: the open space between the blocks is something the plan keeps on purpose, not land left over after the houses are placed.
+A density of 10% means that for every 100 square metres of land, about 10 square metres is roof. The other 90 square metres go to trees, paths, gardens and water. A floor area ratio of 0.3 means the total floor area is only 0.3 times the area of the land. Both numbers say the same thing: the plan keeps the open space between the blocks on purpose.
 
 The plan also asks for timber as the main material, muted colours from dark to medium, evergreen planting across the site, and parking that is shaded by trees. These details look small, but they stop the buildings from standing out sharply against the forest.
 
@@ -68,7 +68,7 @@ Look again at the three slope zones above and the reason becomes clear. Each blo
 
 ## What is still uncertain
 
-Be clear that this is a masterplan. I have not found any public source that confirms how much of the site has been built, or whether the final area is still 221.45 hectares. The year 2009 is when the plan was presented, not when the resort opened. So read this article as a way of reading a plan, not as a judgment on a finished resort.
+Be clear that this is a masterplan. I have not found any public source that confirms how much of the site has been built, or whether the final area is still 221.45 hectares. The year 2009 only tells you when the plan was presented. So read this article as a way of reading a plan; I do not have enough to judge it as a finished resort.
 
 ## Try reading your own land first
 

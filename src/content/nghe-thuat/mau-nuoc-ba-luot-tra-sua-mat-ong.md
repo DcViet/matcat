@@ -19,7 +19,7 @@ medium: "Màu nước trên giấy"
 
 Hình dung bạn vừa ngồi phác xong một dãy nhà phố bằng bút mực. Nét vẽ khá ưng ý, mái ngói, ban công, cột điện đều vào chỗ. Rồi bạn mở hộp màu nước, chấm chỗ này một chút, chỗ kia một chút, tô lại chỗ chưa vừa mắt, và chỉ mười phút sau bức tranh đã đục ngầu như nước rửa cọ. Nhiều người dừng học màu nước đúng ở khoảnh khắc ấy.
 
-Mình nghĩ cái khó không nằm ở tay, mà nằm ở thứ tự. Trong cuốn *The Urban Sketcher* (North Light Books, 2014), họa sĩ Marc Taro Holmes, người vẽ ký họa phố phường ở Montréal, đưa ra một trình tự rất dễ nhớ: tô ba lượt, mỗi lượt pha nước đặc hơn lượt trước, giống như đi từ trà sang sữa rồi sang mật ong. Bài này mình kể lại cách làm ấy, cho những ai đã quen cầm bút ký họa nhà cửa và muốn thêm chút màu.
+Theo mình, chỗ khó của màu nước nằm ở thứ tự tô. Trong cuốn *The Urban Sketcher* (North Light Books, 2014), họa sĩ Marc Taro Holmes, người vẽ ký họa phố phường ở Montréal, đưa ra một trình tự rất dễ nhớ: tô ba lượt, mỗi lượt pha nước đặc hơn lượt trước, giống như đi từ trà sang sữa rồi sang mật ong. Bài này mình kể lại cách làm ấy, cho những ai đã quen cầm bút ký họa nhà cửa và muốn thêm chút màu.
 
 ## Trước hết, nhìn cảnh thành ba mảng lớn
 
@@ -27,11 +27,11 @@ Holmes khuyên trước khi pha màu, bạn hãy nhìn cảnh vật thành ba m�
 
 Ảnh đầu bài là một bức màu nước nhỏ của Rudolf von Alt vẽ quảng trường trước nhà thờ Thánh Stephan ở Vienna năm 1838. Thử nheo mắt nhìn, bạn sẽ thấy đúng ba mảng: trời xanh nhạt phía trên, mặt đường vàng đất phía dưới, và khối nhà thờ cùng hai dãy phố đứng ở giữa. Hàng trăm chi tiết nhỏ sau đó chỉ là chuyện thêm thắt trên nền ba mảng ấy.
 
-Nếu bạn đã từng tập nhìn phần nền như ở bài [Cái bình hay hai khuôn mặt](/nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong/), cách nhìn này sẽ thấy quen. Bầu trời giữa các mái nhà cũng là một hình có đường viền rõ ràng, không phải phần thừa.
+Nếu bạn đã từng tập nhìn phần nền như ở bài [Cái bình hay hai khuôn mặt](/nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong/), cách nhìn này sẽ thấy quen. Mảng trời lọt giữa các mái nhà cũng có hình dạng riêng, với đường viền rõ ràng hẳn hoi.
 
 ## Nước ướt thì sống, giấy khô thì chết
 
-Trước khi vào ba lượt, cần hiểu một điều Holmes nhắc đi nhắc lại ở phần kỹ thuật (tr. 92 đến 101): nét màu còn ướt là nét "sống", giấy đã khô là "chết". Màu loang tự do trong vùng ướt, nhưng không vượt qua ranh giới giữa ướt và khô; tới đó nó dừng lại và đọng thành một mép sắc. Biết điều này rồi thì bạn sẽ dùng nó, chứ không còn sợ nó nữa.
+Trước khi vào ba lượt, cần hiểu một điều Holmes nhắc đi nhắc lại ở phần kỹ thuật (tr. 92 đến 101): nét màu còn ướt là nét "sống", giấy đã khô là "chết". Màu loang tự do trong vùng ướt, nhưng không vượt qua ranh giới giữa ướt và khô; tới đó nó dừng lại và đọng thành một mép sắc. Hiểu được chuyện này, bạn sẽ hết ngại cái mép sắc ấy và biết cách tận dụng nó.
 
 Từ đó Holmes đưa ra vài thao tác nền tảng, mình gọi tên theo cách dễ nhớ:
 

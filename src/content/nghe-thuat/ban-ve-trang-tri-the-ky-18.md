@@ -49,7 +49,7 @@ Bản vẽ không dừng ở khách. Nó đi từ phác đầu tiên đến bả
 
 Bài nghiên cứu của Femke Speelberg và Furio Rinaldi trong Metropolitan Museum Journal số 50 (2015) kể về một bản vẽ hiếm: một bàn thờ có tabernacle cho Pantheon ở Rome, khi đó là nhà thờ Santa Maria ad Martyres, do hội Virtuosi giao. Bản vẽ có ba hình chiếu và một mặt bằng, đo bằng braccia của Florence. Dòng chữ viết tay trên tờ giấy là chỗ các tác giả dựa vào để gán đúng người vẽ. Người vẽ hóa ra là điêu khắc gia Vincenzo de' Rossi, và bản vẽ cho thấy ông nghĩ như một kiến trúc sư: tỉ lệ, cột, bục và đầu hồi đều có mặt trên giấy trước khi có mặt trong nhà thờ.
 
-Hình dưới là cách mình xếp các bản vẽ này thành chuỗi. Các bước được sắp theo cách mình nhìn, không phải thứ tự cố định của một cuốn sách nào.
+Hình dưới là cách mình xếp các bản vẽ này thành chuỗi. Trình tự ấy theo con mắt của riêng mình, nên bạn cứ thoải mái xếp khác đi.
 
 ![Bốn chặng của một bản vẽ thế kỷ 18: phác ý tưởng, bản trình bày cho khách, bản thi công cho thợ, bản in để truyền đi xa](/images/ban-ve-trang-tri-the-ky-18.svg)
 
@@ -65,6 +65,6 @@ Bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/) của trang
 
 Với người sắp xây nhà, bài học thực tế là thế này. Khi nhờ kiến trúc sư vẽ phác, hãy hỏi bản vẽ ấy để làm gì: để bạn chọn, để thợ làm, hay để thử một ý. Một bản phác đúng mục đích sẽ đỡ tranh cãi hơn một bản đẹp nhưng không ai biết dùng vào đâu. Bạn cũng có thể đưa vào bản yêu cầu của mình ba câu: căn phòng này cần dùng để làm gì, ánh sáng từ đâu vào, và chỗ nào bạn cần thấy số đo rõ.
 
-Lần tới khi đi ngang một bức tường có gờ, khung cửa cong hay bậc thang trang trí, thử vẽ lại nó trên một tờ giấy, chỉ với số đo bạn đoán và vài dòng chữ. Khi xong, so với mắt, bạn sẽ thấy mình đã bỏ qua điều gì. Đó chính là việc mà người vẽ thế kỷ 18 làm mỗi ngày.
+Lần tới khi đi ngang một bức tường có gờ, khung cửa cong hay bậc thang trang trí, thử vẽ lại nó trên một tờ giấy, chỉ với số đo bạn đoán và vài dòng chữ. Khi xong, so với mắt, bạn sẽ thấy mình đã bỏ qua điều gì. Người vẽ thế kỷ 18 ngày nào cũng tập mắt theo cách này.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

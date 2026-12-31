@@ -29,11 +29,11 @@ Chuyện nhỏ này khiến mình để ý, vì hồ sơ chính thức của gia
 
 Năm 1896, hiệu trưởng Francis Newbery soạn đề bài cho cuộc thi thiết kế trường mới, dựa trên hướng dẫn của Bộ Khoa học và Nghệ thuật ở South Kensington. Đề bài nói rõ mấy điều: các xưởng vẽ chính phải quay về phía bắc, đỉnh cửa sổ xưởng phải cao ít nhất ba phần tư chiều sâu căn phòng, cửa không được chia thành những ô nhỏ. Ngân sách có sẵn chỉ 14.000 bảng, nên đó phải là một tòa nhà giản dị. Catalogue của Đại học Glasgow viết rằng chính đề bài đã định kích thước cho những ô cửa xưởng vẽ khổng lồ, còn chuyện thiếu tiền thì gạt đi mọi thứ trang trí cầu kỳ.
 
-Văn phòng Honeyman & Keppie thắng cuộc thi vào tháng 1 năm 1897. Vậy phần của người thiết kế nằm ở đâu? Theo mình, nó nằm ở một lựa chọn: không giấu những điều bị buộc ấy đi, mà để chúng làm nên cả mặt tiền.
+Văn phòng Honeyman & Keppie thắng cuộc thi vào tháng 1 năm 1897. Vậy phần của người thiết kế nằm ở đâu? Theo mình, nó nằm ở một lựa chọn: đem những điều bị buộc ấy ra dựng thành cả mặt tiền.
 
 ## Vì sao là phía bắc
 
-Ở Glasgow, xa về phía bắc đến mức mặt trời gần như lúc nào cũng nằm ở phía nam, nên một bức tường quay bắc hầu như không bao giờ hứng nắng trực tiếp. Với người vẽ, đó là điều quý. Trong sổ tay hướng dẫn xây trường mỹ thuật năm 1895, Richard Hatton, hiệu trưởng một trường ở Newcastle, viết rằng cửa sổ phòng học mà để nắng trực tiếp lọt vào thì rất bất tiện; tốt nhất là cho nhà quay về hướng bắc hoặc đông. Ánh sáng bắc đều, ít đổi, ít bóng đậm, nên mẫu, tĩnh vật và gương mặt không đổi hình khi mây trôi qua.
+Ở Glasgow, xa về phía bắc đến mức mặt trời gần như lúc nào cũng nằm ở phía nam, nên một bức tường quay bắc hầu như không bao giờ hứng nắng trực tiếp. Với người vẽ, một bức tường như vậy thật đáng quý. Trong sổ tay hướng dẫn xây trường mỹ thuật năm 1895, Richard Hatton, hiệu trưởng một trường ở Newcastle, viết rằng cửa sổ phòng học mà để nắng trực tiếp lọt vào thì rất bất tiện; tốt nhất là cho nhà quay về hướng bắc hoặc đông. Ánh sáng bắc đều, ít đổi, ít bóng đậm, nên mẫu, tĩnh vật và gương mặt không đổi hình khi mây trôi qua.
 
 Ranald Lawrence, trong bài nghiên cứu năm 2014 trên tạp chí *Construction History*, đo lại ánh sáng ở các xưởng tầng một và ghi những con số khá ấn tượng. Sát cửa, hệ số ánh sáng ngày lên đến 12%; ở cuối phòng không chỗ nào dưới 4%; trung bình khoảng 8%. Ông cũng nhắc rằng ngày xưa trời Glasgow thường mờ khói than, nên ánh sáng thật hẳn kém hơn. Lawrence cho biết cửa xưởng cao 22 ft, tức khoảng 6,7 m, và được lắp kính tấm lớn. Loại kính ấy đắt đến mức hai trường mỹ thuật ở Manchester và Birmingham, xây trước đó, đã không dùng.
 
@@ -45,7 +45,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Nhìn từ phố Renfrew, mặt bắc là một dải đá sa thạch phẳng, mái hiên đưa ra sâu hơn bình thường, và gần như không có hoa văn gì. Catalogue tả rằng mặt tường chỉ được làm dịu đi nhờ mép cửa sổ bo tròn và một chỗ phồng nhẹ quanh các thanh lanh tô tầng một. Món trang trí duy nhất là những giá sắt rèn dưới cửa sổ tầng một. Chúng có việc thật: lúc đầu, chúng đỡ tấm ván cho người lau kính đứng. Một món trang trí biết làm việc, đặt trên mặt đá đặc, nên trông gọn gàng và có lý.
 
-Cửa sổ ở đây không phải cái cao và hẹp mà bạn có thể nghĩ. Cửa xưởng vẽ thì cao và rộng. Còn những ô cao và hẹp nằm ở phòng họp phía đông nam, một cặp cửa sổ lồi cong ở mỗi đầu phòng, và đường cong của kính chạy liền vào hốc tường ốp gỗ. Mackintosh về sau còn dùng lại thủ pháp ấy ở phòng khách trong thiết kế House for an Art Lover. Khối cửa vào ở giữa thì gần với một căn nhà phố hơn: một bên là cửa sổ lồi, bên kia là cửa ra vào, đi lên bằng bậc thang cong như chữ S.
+Trên mặt này, cửa sổ xưởng vẽ được mở cao và rộng. Những ô cao và hẹp mà bạn có thể đang hình dung thì nằm ở phòng họp phía đông nam, một cặp cửa sổ lồi cong ở mỗi đầu phòng, và đường cong của kính chạy liền vào hốc tường ốp gỗ. Mackintosh về sau còn dùng lại thủ pháp ấy ở phòng khách trong thiết kế House for an Art Lover. Khối cửa vào ở giữa thì gần với một căn nhà phố hơn: một bên là cửa sổ lồi, bên kia là cửa ra vào, đi lên bằng bậc thang cong như chữ S.
 
 ## Khi được tự do hơn: thư viện gỗ trong vỏ đá
 
@@ -65,7 +65,7 @@ Tháng 7 năm 2026, hội đồng quản trị của trường thông báo trư�
 
 ## Mang về nhà mình
 
-Điều mình thấy hay nhất ở ngôi trường này là cách người thiết kế đón nhận một đề bài chặt: ông không tìm cách thoát ra, mà làm cho điều ràng buộc thành vẻ đẹp. Với nhà của bạn cũng vậy. Một mảnh đất nhỏ, một hướng nắng khó, một ngân sách vừa phải, đều là những "đề bài" như thế.
+Điều mình thấy hay nhất ở ngôi trường này là cách người thiết kế đón nhận một đề bài chặt: ông lấy ngay những điều ràng buộc làm chất liệu cho vẻ đẹp. Với nhà của bạn cũng vậy. Một mảnh đất nhỏ, một hướng nắng khó, một ngân sách vừa phải, đều là những "đề bài" như thế.
 
 Riêng chuyện hướng bắc, hãy cẩn thận khi đem về xứ mình. Glasgow nằm ở vĩ độ khoảng 56 độ bắc, mặt trời lúc nào cũng ở phía nam. Ở Sài Gòn, khoảng từ tháng Tư đến tháng Tám, mặt trời giữa trưa lại đứng hơi lệch về phía bắc so với đỉnh đầu, nên mặt bắc cũng có nắng, nhất là buổi sáng và chiều. Muốn một phòng làm việc ánh sáng ổn định, bạn cần biết phòng ấy nhận nắng lúc nào trước, như trong bài [đo thử hướng nhà bằng la bàn điện thoại](/bai-viet/huong-nha-va-nang-chieu-do-truoc-khi-chon/). Còn về cái cách một bức tường đón sáng từ một phía, bạn có thể xem thêm [cửa sổ bên trái trong tranh Vermeer](/nghe-thuat/vermeer-cua-so-ben-trai-va-anh-sang-tren-tuong/) hay bài [ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 

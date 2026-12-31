@@ -62,7 +62,7 @@ Rasmussen, in *Experiencing Architecture* (1959), observes that in Mies's buildi
 
 ## For Your Own House
 
-The table below is my own thinking, not Mies's.
+The table below is my own thinking.
 
 | Open works when | Closed walls are needed when |
 |---|---|
@@ -71,7 +71,7 @@ The table below is my own thinking, not Mies's.
 | A parent wants to see the kids playing from where they work | A home office needs meetings or phone calls |
 | There is little furniture, and an open view is lovely on its own | The house is air conditioned: the more connected the rooms, the harder the machine has to work |
 
-There are halfway options: sliding partitions, like those in [Rietveld's Schröder House: A House with Walls That Slide](/en/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/), a freestanding cabinet used as a wall, or a sliding glass door you shut while frying fish and open for dinner. Mies also built an empty room with no column in the middle in Berlin, in the [Neue Nationalgalerie: A Big Steel Roof and a Nearly Empty Room](/en/cong-trinh/neue-nationalgalerie-mies/), but that is a different matter: one big room for many uses, not walls that know how to stand alone.
+There are halfway options: sliding partitions, like those in [Rietveld's Schröder House: A House with Walls That Slide](/en/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/), a freestanding cabinet used as a wall, or a sliding glass door you shut while frying fish and open for dinner. Mies also built an empty room with no column in the middle in Berlin, in the [Neue Nationalgalerie: A Big Steel Roof and a Nearly Empty Room](/en/cong-trinh/neue-nationalgalerie-mies/), but there he took another route and let one big room serve many uses.
 
 One more thing to ask an engineer before you knock out any wall: is it holding up the roof or a floor? In many town houses, the two side walls are shared with the neighbors. If you want fewer walls, put that in [A Brief for the Architect: What to Write Before Drawing](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/): which rooms must be closable, and which only need to block the view.
 

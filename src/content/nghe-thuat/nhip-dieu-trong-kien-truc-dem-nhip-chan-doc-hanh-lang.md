@@ -31,7 +31,7 @@ Xong rồi thì nhìn hai dãy số cạnh nhau: dãy khoảng cách trên tư�
 
 Steen Eiler Rasmussen dành cả chương VI của cuốn *Trải nghiệm kiến trúc* (1959; bản Việt 2007, tr. 143) cho chuyện này. Ông tả nhịp là sự lặp lại có quy luật của một yếu tố trong chuỗi, kèm những biến thể tinh tế. Ví dụ gọn nhất của ông là đàn chim én đậu trên bốn sợi dây điện: khung của chúng cố định, mà tư thế mỗi con một khác nên cả bức tranh sống động. Francis Ching, trong *A Visual Dictionary of Architecture* (2012, tr. 54 đến 55), cũng định nghĩa nhịp theo hướng ấy: chuyển động có quy luật nhờ lặp lại một hình hay mô-típ, giữ nguyên hoặc đã biến đổi.
 
-Dãy số 4, 4, 5, 4, 4, 5 của bạn chính là chim én trên dây: khung là cột, bước chân đổi tư thế. Rasmussen cũng nhắc rằng kiến trúc đứng yên, nhưng muốn trải nghiệm nó thì phải mất thời gian. Người xem tự dựng nhịp ấy trong mình, giống cách người nghe nhạc cảm thấy nhịp ở trong người chứ không chỉ nghe bằng tai.
+Dãy số 4, 4, 5, 4, 4, 5 của bạn chính là chim én trên dây: khung là cột, bước chân đổi tư thế. Rasmussen cũng nhắc rằng kiến trúc đứng yên, nhưng muốn trải nghiệm nó thì phải mất thời gian. Người xem tự dựng nhịp ấy trong mình, giống người nghe nhạc thấy nhịp chạy khắp cơ thể mình.
 
 ## Ba cách một mặt đứng đếm nhịp
 
@@ -51,7 +51,7 @@ Bạn thử đếm lại dãy số lúc nãy theo bảng này. Số bước cứ
 
 Có một ý của Rasmussen mình thấy hay nhất. Ông nói rằng nhịp giúp cử động dễ dàng hơn, vì cơ bắp được nghỉ đều đặn. Lúc đầu người đi điều khiển nhịp, sau đó nhịp kéo họ đi, và tinh thần được thả ra. Bạn đã từng thấy điều này khi đi bộ theo nhạc: mới đầu bạn chọn bước, một lúc sau nhạc chọn bước cho bạn.
 
-Ông còn kể về bậc thang Tây Ban Nha ở Rome, thứ ông ví như một điệu polonaise: các dãy bậc đi cùng hàng thẳng, tách sang trái sang phải, rẽ, nghỉ ở chiếu nghỉ, rồi gộp lại trên đỉnh, và người quay lại sẽ thấy cả Rome dưới chân. Một cầu thang như vậy đã tính trước chỗ để bạn thở và chỗ để bạn nhìn. Đó chính là điều bạn vừa kiểm chứng bằng cuộn thước, chỉ khác là ở một hành lang nhỏ hơn nhiều.
+Ông còn kể về bậc thang Tây Ban Nha ở Rome, thứ ông ví như một điệu polonaise: các dãy bậc đi cùng hàng thẳng, tách sang trái sang phải, rẽ, nghỉ ở chiếu nghỉ, rồi gộp lại trên đỉnh, và người quay lại sẽ thấy cả Rome dưới chân. Một cầu thang như vậy đã tính trước chỗ để bạn thở và chỗ để bạn nhìn. Với cuộn thước trong tay, bạn vừa kiểm chứng chuyện ấy ở một hành lang nhỏ hơn nhiều.
 
 Rasmussen cũng cho biết ngay rằng ông không giải thích trọn vẹn nhịp kiến trúc "nghĩa là gì"; muốn hiểu thì phải đi qua nó. Mình nghĩ bài tập trên chính là cách đi qua ấy.
 
@@ -67,7 +67,7 @@ Thế kỷ 20 tìm lại nhịp thứ hai ấy. Rasmussen lấy ví dụ ký tú
 
 ## Mang con số về nhà mình
 
-Nếu bạn đang chuẩn bị xây nhà, hãy thử với chính hành lang nhà tương lai trên bản vẽ: đếm số bước từ cửa này sang cửa khác bằng bước chân của bạn. Các cửa phòng cách đều nhau thì ai đi qua cũng bước đều, rất êm. Nếu muốn một chỗ nào đó khiến người đi chậm lại, ví dụ trước cửa phòng thờ hay chỗ rẽ ra giếng trời, bạn có thể nhờ kiến trúc sư phá nhịp ngay chỗ ấy: khoảng cách rộng ra, hoặc một ô cửa lệch đi. Đó là suy nghĩ của mình, và bạn có thể mang nó đến buổi gặp như một câu hỏi: nhịp của hành lang này ở đâu mạnh, ở đâu nhẹ, và người đi nên chậm lại ở chỗ nào?
+Nếu bạn đang chuẩn bị xây nhà, hãy thử với chính hành lang nhà tương lai trên bản vẽ: đếm số bước từ cửa này sang cửa khác bằng bước chân của bạn. Các cửa phòng cách đều nhau thì ai đi qua cũng bước đều, rất êm. Nếu muốn một chỗ nào đó khiến người đi chậm lại, ví dụ trước cửa phòng thờ hay chỗ rẽ ra giếng trời, bạn có thể nhờ kiến trúc sư phá nhịp ngay chỗ ấy: khoảng cách rộng ra, hoặc một ô cửa lệch đi. Mấy gợi ý này là suy nghĩ của mình, và bạn có thể mang chúng đến buổi gặp thành một câu hỏi: nhịp của hành lang này ở đâu mạnh, ở đâu nhẹ, và người đi nên chậm lại ở chỗ nào?
 
 Cuộn thước vẫn còn trong tay thì đi thêm một vòng nữa. Mỗi hành lang có dãy số riêng của nó, và dãy số bạn ghi được hôm nay là bản nhạc nhỏ nhất của ngôi nhà ấy.
 

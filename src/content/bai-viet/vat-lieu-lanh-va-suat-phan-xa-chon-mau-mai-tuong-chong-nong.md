@@ -42,7 +42,7 @@ Sách vì thế nhắc rằng màu sáng chỉ có ích khi còn sạch, và đ�
 
 Chưa chắc. Metric Handbook (mục 4.03) gộp hai thứ vào một con số gọi là hệ số nhiệt mặt trời: tức phần nắng đập vào mặt ngoài mà lọt được vào trong, xấp xỉ bằng hệ số truyền nhiệt U của mái nhân với độ hấp thụ, chia cho 20 (nhân 100 ra phần trăm). Sách đặt mốc: dưới 4% thì trần không nóng hơn không khí quá khoảng 5 độ C.
 
-Mình thử tính cho một mái nhẹ có U bằng 1,1, mức tối đa sách cho phép với loại mái này. Nếu mặt mái hấp thụ 90% như bitum, hệ số là gần 5%, vượt mốc. Nếu sơn trắng hấp thụ 30%, hệ số chỉ còn khoảng 1,7%, vào được mốc với phần dư. Màu sáng giúp rất nhiều, nhưng nó đi cùng lớp cách nhiệt chứ không thay được lớp ấy. Chuyện mái nên dốc hay bằng, lớp nào nằm ngoài lớp nào, bạn có thể đọc thêm trong bài [Mái dốc hay mái bằng](/bai-viet/mai-doc-hay-mai-bang-chon-mai-cho-nha/).
+Mình thử tính cho một mái nhẹ có U bằng 1,1, mức tối đa sách cho phép với loại mái này. Nếu mặt mái hấp thụ 90% như bitum, hệ số là gần 5%, vượt mốc. Nếu sơn trắng hấp thụ 30%, hệ số chỉ còn khoảng 1,7%, vào được mốc với phần dư. Màu sáng giúp rất nhiều, nhưng mái vẫn cần có lớp cách nhiệt đi kèm. Chuyện mái nên dốc hay bằng, lớp nào nằm ngoài lớp nào, bạn có thể đọc thêm trong bài [Mái dốc hay mái bằng](/bai-viet/mai-doc-hay-mai-bang-chon-mai-cho-nha/).
 
 ## Tường thì sao, cũng sơn trắng hết à?
 
@@ -52,7 +52,7 @@ Một ý khác của Lin trong cùng cuốn Bay và Ong (chương 7, tr. 104 đ�
 
 ## Nhà mình sơn sáng thì xóm giềng có được nhờ không?
 
-Có được nhờ một phần. Mô phỏng khu trung tâm Singapore trong cùng chương sách cho thấy vật liệu có suất phản xạ thấp làm hẻm hẹp nóng thêm khoảng 1 độ C khi gió khá, và tới 2,5 độ C khi gió rất nhẹ. Tải điện đỉnh có thể tăng từ 6,8 đến 9%. Đó là số của mô phỏng, nên bạn hãy xem như một lời nhắc rằng màu mặt ngoài của cả dãy phố cộng lại thành khí hậu của phố.
+Có được nhờ một phần. Mô phỏng khu trung tâm Singapore trong cùng chương sách cho thấy vật liệu có suất phản xạ thấp làm hẻm hẹp nóng thêm khoảng 1 độ C khi gió khá, và tới 2,5 độ C khi gió rất nhẹ. Tải điện đỉnh có thể tăng từ 6,8 đến 9%. Mấy con số này đến từ mô phỏng, nên bạn hãy xem như một lời nhắc rằng màu mặt ngoài của cả dãy phố cộng lại thành khí hậu của phố.
 
 Nhưng mặt đứng sáng là một chuyện, mặt đất quanh nhà lại là chuyện khác. Geoffrey Bawa khuyên bề mặt quanh nhà, như sân và vườn cạnh chỗ người ngồi, nên là loại không phản xạ để giảm bức xạ và lóa. Đừng lẫn hai phạm vi này: mái và tường chọn sáng, còn sân nên chọn mặt nhám, có cây.
 

@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture this: you have just finished an ink sketch of a row of townhouses. The line work came out well; the roof tiles, the balconies, the utility pole are all where they should be. Then you open your watercolor box, dab a little here and a little there, go back over the spots that look off, and ten minutes later the whole thing is as murky as rinse water. That is the exact moment a lot of people give up on watercolor.
 
-I think the problem is not the hand but the order of operations. In *The Urban Sketcher* (North Light Books, 2014), Marc Taro Holmes, an illustrator who sketches the streets of Montréal, lays out a sequence that is easy to remember: paint in three passes, each mixed thicker than the last, the way you would go from tea to milk to honey. Here is how it works, for anyone who already sketches buildings in pen and wants to add some color.
+I think the trouble with watercolor lies in the order of operations. In *The Urban Sketcher* (North Light Books, 2014), Marc Taro Holmes, an illustrator who sketches the streets of Montréal, lays out a sequence that is easy to remember: paint in three passes, each mixed thicker than the last, the way you would go from tea to milk to honey. Here is how it works, for anyone who already sketches buildings in pen and wants to add some color.
 
 ## First, see the scene as three big shapes
 
@@ -28,11 +28,11 @@ Before you mix anything, Holmes suggests seeing the scene as three big shapes: t
 
 The picture at the top is a small watercolor by Rudolf von Alt of the square in front of St. Stephen's Cathedral in Vienna, painted in 1838. Squint at it and you will see exactly three shapes: pale blue sky above, earth-colored street below, and the cathedral with its two flanking rows of buildings in between. The hundreds of small details that follow are just additions on top of those three shapes.
 
-If you have practiced seeing the background, as in [A Vase or Two Faces](/en/nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong/), this way of looking will feel familiar. The sky between the roofs is a shape with a clear outline too, not leftover space.
+If you have practiced seeing the background, as in [A Vase or Two Faces](/en/nghe-thuat/hinh-va-nen-tap-nhin-khoang-trong/), this way of looking will feel familiar. The patch of sky between the roofs has a shape of its own too, with a clear outline.
 
 ## Wet paint is alive, dry paper is dead
 
-Before the three passes, there is one idea Holmes keeps returning to in his technique section (pp. 92-101): a wet stroke is "alive" and dry paper is "dead." Paint flows freely inside a wet area but will not cross the line between wet and dry; it stops there and settles into a crisp edge. Once you understand that, you start using it instead of fearing it.
+Before the three passes, there is one idea Holmes keeps returning to in his technique section (pp. 92-101): a wet stroke is "alive" and dry paper is "dead." Paint flows freely inside a wet area but will not cross the line between wet and dry; it stops there and settles into a crisp edge. Once you understand that, the fear goes away and you can put that edge to work.
 
 From there he builds a few basic moves:
 

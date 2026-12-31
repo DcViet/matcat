@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: the direction of the wedge's axis (sources differ); completion year of the arsenal (1876 to 1879 depending on source); the arsenal height could not be cross-checked, so it is not drawn.
 -->
 
-On the museum's own page about its architecture in Dresden there is an odd number I keep rereading: 40.1 degrees. Not 40, not 45. Nobody can tell a tenth of a degree by eye, so it is not there for anyone to measure. It is there to say that this angle was weighed down to the last digit.
+On the museum's own page about its architecture in Dresden there is an odd number I keep rereading: 40.1 degrees. Not 40, not 45. Nobody can tell a tenth of a degree by eye. The decimal is there to say that this angle was weighed down to the last digit.
 
 ## One angle carrying one night
 

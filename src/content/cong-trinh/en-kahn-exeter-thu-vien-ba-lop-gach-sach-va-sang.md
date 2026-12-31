@@ -26,7 +26,7 @@ In November 1965 the school gave the commission to Kahn, after looking at the wo
 
 The higher you go, the less each wall has to carry, so the brick piers taper: thick at the foot, slim at the top, while the windows widen to match. Lesser writes that at each step the pier loses one brick. When the building committee asked to cut one floor to save money, Kahn answered with a long letter refusing, because dropping a floor would break the rhythm of the narrowing piers. He kept all four floors. The brick works for real here, much as it does when he asks the brick what it wants at Ahmedabad, which I wrote about in [When Louis Kahn Asked the Brick What It Wanted to Be](/en/cong-trinh/kahn-iim-ahmedabad-hoi-gach-muon-gi/).
 
-The facade also hides the entrance. An arcade runs around the ground floor and covers the main door, and according to Lesser you can only step in at two chamfered corners. Past a low doorway you meet a double staircase faced in travertine that draws you up to the hall with an invitation rather than a sign.
+The facade also hides the entrance. An arcade runs around the ground floor and covers the main door, and according to Lesser you can only step in at two chamfered corners. Past a low doorway you meet a double staircase faced in travertine whose shape alone is enough to invite you up to the hall.
 
 ## The middle ring: books stay where the sun does not reach
 

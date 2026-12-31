@@ -17,7 +17,7 @@ It happens because we tend to think color belongs to the wall. The books I read 
 
 ## We only see the colors the light contains
 
-According to Gordon (*Interior Lighting for Designers*, 2003), color is not a property of an object. It results from the wavelengths an object reflects or lets through, and we can only see colors that exist in the light source. His example is a tomato: red under ordinary light, but dark gray under a green lamp (ch. 4).
+According to Gordon (*Interior Lighting for Designers*, 2003), the color we see comes from the wavelengths an object reflects or lets through, and we can only see colors that exist in the light source. So the same object can look different under another lamp. His example is a tomato: red under ordinary light, but dark gray under a green lamp (ch. 4).
 
 Every light source has its own "color temperature," measured in kelvins. Around 2800 K is a warm yellowish white, like an incandescent bulb. Around 5000 K is white like daylight. Up at 8000 K it leans bluish white. Light rich in red makes skin look healthy and pink, a cool source makes it look pale, and your walls obey the same rule.
 
@@ -52,7 +52,7 @@ Rasmussen does not fully agree. He thinks this kind of "camouflage" can backfire
 
 Rasmussen points out that color is tied to material and weave: with the same fiber, glossy satin differs from thick velvet. In the beginning a house took its color from local materials such as mud walls, stone, and straw. In Siena the walls were plastered in the local earth color. He also warns about two common surprises. A color that looks wonderful on one wall can lose its appeal when copied into another room. And gray placed beside red turns bluish.
 
-Nutsch discusses the same thing for furniture and interiors (ch. 5–7, pp. 13–20). Wood is warm and lively, metal is cold, glass sits in between, and cold stainless steel does not suit a room meant to feel comfortable. His method is to choose materials by contrast and then pick one overall tone for the whole set, like harmony in a piece of music. One detail that sticks out too much is a wrong note. The parts of the book that describe each color as "cheerful," "hot," or "mysterious" are Western convention, not experimental results, so do not treat them as laws.
+Nutsch discusses the same thing for furniture and interiors (ch. 5–7, pp. 13–20). Wood is warm and lively, metal is cold, glass sits in between, and cold stainless steel does not suit a room meant to feel comfortable. His method is to choose materials by contrast and then pick one overall tone for the whole set, like harmony in a piece of music. One detail that sticks out too much is a wrong note. The parts of the book that describe each color as "cheerful," "hot," or "mysterious" rest on Western convention, with no experiments behind them, so do not treat them as laws.
 
 With that in mind, when you choose a wood floor, curtains, or a cabinet, do not choose each item alone. Lay the samples next to each other, right up against the wall color, under the lamp you will use.
 

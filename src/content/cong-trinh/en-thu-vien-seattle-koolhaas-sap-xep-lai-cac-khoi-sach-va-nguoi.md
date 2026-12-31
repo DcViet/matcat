@@ -40,7 +40,7 @@ In short, the decision was to leave room for what will grow, instead of sizing e
 
 ## The skin comes later
 
-Outside, the building is wrapped in a diamond-pattern net of steel holding glass. The library itself calls it a diamond-shaped exterior of glass and steel. That net hugs the whole cluster of offset blocks inside, so from the street you see one folded glass volume, not the individual program boxes. It fits Koolhaas, who wrote about buildings so large that the facade stops telling the story of the inside. I wrote about that idea in [When a Building Gets Too Big](/en/bai-viet/koolhaas-do-lon/).
+Outside, the building is wrapped in a diamond-pattern net of steel holding glass. The library itself calls it a diamond-shaped exterior of glass and steel. That net hugs the whole cluster of offset blocks inside, so from the street you see a single folded glass volume that takes in all the program boxes. It fits Koolhaas, who wrote about buildings so large that the facade stops telling the story of the inside. I wrote about that idea in [When a Building Gets Too Big](/en/bai-viet/koolhaas-do-lon/).
 
 The building has 11 floors and about 33,700 square meters. But what stays with me is the order: blocks first, skin after.
 

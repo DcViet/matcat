@@ -27,7 +27,7 @@ I'm going to put the two houses side by side and go through them one point at a 
 
 ## Who Came First
 
-In 1947 Johnson organized an exhibition on Mies at the Museum of Modern Art in New York, and a model of Farnsworth was in it. He had been thinking about his own house since about 1945. According to The Glass House's own website, he spent three or four years wrestling with the scheme, and the hardest part was the land, not the building. He called his house an "adoption" from the master, then mixed in Malevich, the Parthenon and the English landscape garden of the eighteenth century.
+In 1947 Johnson organized an exhibition on Mies at the Museum of Modern Art in New York, and a model of Farnsworth was in it. He had been thinking about his own house since about 1945. According to The Glass House's own website, he spent three or four years wrestling with the scheme, and the land gave him even more trouble than the building did. He called his house an "adoption" from the master, then mixed in Malevich, the Parthenon and the English landscape garden of the eighteenth century.
 
 Nicolai Ouroussoff wrote in the New York Times in 2007 that Mies stormed out when he saw the Glass House.
 

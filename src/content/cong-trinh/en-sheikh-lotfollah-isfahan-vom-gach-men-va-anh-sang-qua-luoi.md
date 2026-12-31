@@ -12,7 +12,7 @@ coverAlt: "The Sheikh Lotfollah Mosque seen from Naqsh-e Jahan Square: a dome co
 coverCredit: "Bernard Gagnon, CC BY-SA 4.0, via Wikimedia Commons"
 tags: ["Sheikh Lotfollah", "Isfahan", "Safavid", "dome", "squinch", "natural light", "glazed tile"]
 ---
-Forty-five degrees. That is the number the builders of the Sheikh Lotfollah Mosque had to solve before they touched a single tile. Naqsh-e Jahan Square in Isfahan runs north to south, while the direction of Mecca from here is southwest. According to Barbara Brend in *Islamic Art* (1991), the two directions are 45 degrees apart. The gate had to sit on the square, yet the prayer room inside had to turn away from it, and nearly everything else in the building follows from that small puzzle.
+Forty-five degrees. The builders of the Sheikh Lotfollah Mosque had to solve that number before they touched a single tile. Naqsh-e Jahan Square in Isfahan runs north to south, while the direction of Mecca from here is southwest. According to Barbara Brend in *Islamic Art* (1991), the two directions are 45 degrees apart. The gate had to sit on the square, yet the prayer room inside had to turn away from it, and nearly everything else in the building follows from that small puzzle.
 
 ## A bent entrance, because the room has to turn
 

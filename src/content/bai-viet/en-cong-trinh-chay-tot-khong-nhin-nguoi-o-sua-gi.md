@@ -1,6 +1,6 @@
 ---
 title: "Does a Building Work? Look at What the Residents Changed"
-description: "Whether a building performs well is not written in its drawings but in how people actually use it. Five questions you can ask, drawn from Bawa's Mahaweli Building, Carrier's performance guarantee, and the housing blocks of Singapore."
+description: "To find out whether a building performs well, watch how people actually use it. Five questions you can ask, drawn from Bawa's Mahaweli Building, Carrier's performance guarantee, and the housing blocks of Singapore."
 lang: "en"
 date: 2026-11-19
 draft: false
@@ -33,7 +33,7 @@ Dust and traffic noise made people shut the windows. Papers blew around on the u
 
 The two authors propose fixes: outdoor noise barriers, sliding panels to adjust airflow (like WOHA's "monsoon windows" at One Moulmein Rise), ceiling fans, a mixed mode for the hot season, perforated blinds, shading outside the building, and an open plan with low partitions plus a few enclosed rooms near the core. The lesson they draw is that natural ventilation has to be controllable, that users need to be educated, and that post-occupancy evaluation is needed.
 
-One limit needs stating plainly. The data in their paper come from observation and interviews, not measurement, and the building has been altered so much that it is hard to treat as evidence for either side.
+One limit needs stating plainly. The data in their paper come from observation and interviews, with no measurements taken, and the building has been altered so much that it is hard to treat as evidence for either side.
 
 ## Question 2: can the building's promise be measured?
 
@@ -43,7 +43,7 @@ In housing we seldom promise by contract, but we can still ask with numbers. Acc
 
 ## Question 3: do the residents have control?
 
-Banham argues that the goal of environmental science is to find a tolerance zone, not to impose one standard, such as Le Corbusier's 18 degrees C. His measure is the "whole man," neither ideal nor average. The body adapts to short swings, so a system need not answer every degree; sometimes you only need to draw a curtain. I wrote about this in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/).
+Banham does not accept a single fixed standard such as Le Corbusier's 18 degrees C. For him, the goal of environmental science is to find a tolerance zone. His measure is the "whole man," neither ideal nor average. The body adapts to short swings, so a system need not answer every degree; sometimes you only need to draw a curtain. I wrote about this in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/).
 
 Humphreys's adaptive model, as summarized by Hawkes (Bay and Ong, 2006, pp. 37–38), says the same thing: when conditions are uncomfortable, people act to regain comfort. In buildings not forced by machines, occupants tolerate a wider range than in sealed air-conditioned ones. From that come a few design proposals: the environment should be predictable, within the "normal" range of that climate, varied in temperature where appropriate, give anyone who must sit still control close to their body, and avoid sudden temperature changes. The model describes behavior; it does not guarantee that everyone can stand the heat, and tall crowded buildings may still need fans and supplementary air conditioning.
 
@@ -57,7 +57,7 @@ The rule they draw: design the "reasons to open the window," meaning views, priv
 
 ## Question 5: has anyone come back to ask?
 
-Mahaweli was never evaluated after occupancy, and that is the biggest gap in its story. In the lecture on building programs (Steinmüller, 2010–2011), the program is no longer a fixed list of rooms but activity over time. UNStudio drew a 24-hour activity section for its 1997 New York competition entry. The lecture has many other examples, but I will mention just this one.
+The biggest gap in the story is that Mahaweli was never evaluated after occupancy. In the lecture on building programs (Steinmüller, 2010–2011), the program is no longer a fixed list of rooms but activity over time. UNStudio drew a 24-hour activity section for its 1997 New York competition entry. The lecture has many other examples, but I will mention just this one.
 
 A simple method I came up with, not from any book: three months after moving in, walk around the house and note three things. What has been moved, covered, or blocked. Which spots almost nobody visits. Where people keep gathering. Then ask the designer, or yourself, why.
 

@@ -21,7 +21,7 @@ tags: ["Frank Gehry", "Guggenheim Bilbao", "CATIA", "titan", "bảo tàng", "cô
 
 Hãy vò một tờ giấy rồi buông tay cho nó tự bung ra một nửa. Bạn sẽ được một hình khối có nếp gấp, có mặt cong, chỗ nhô chỗ trũng, chẳng giống hình nào trong sách hình học. Giờ thử hỏi: làm sao dựng được thứ ấy bằng thép, đá và kính, trên một bờ sông, với ngân sách có hạn và vài nghìn người thợ?
 
-Đó chính là câu hỏi mà Frank Gehry và các cộng sự phải trả lời ở Bilbao. Mình kể lại theo thứ tự thời gian, bởi mỗi chặng đều có một việc cụ thể cần làm.
+Frank Gehry và các cộng sự đã phải trả lời đúng câu hỏi ấy ở Bilbao. Mình kể lại theo thứ tự thời gian, bởi mỗi chặng đều có một việc cụ thể cần làm.
 
 ## 1991: một bờ sông bỏ hoang và lời đề nghị
 
@@ -29,7 +29,7 @@ Năm 1991, chính quyền xứ Basque đề nghị Quỹ Solomon R. Guggenheim l
 
 Gehry không né những chỗ chật ấy. Ông cho các khối phụ chen giữa dòng sông và con đường, luồn dưới cây cầu, rồi vươn lên thành mái lớn trên sảnh trung tâm. Forster ghi nhận ông đi tiếp mạch khối cong liên tục của Aalto và Scharoun, và đặt các khối cạnh nhau như một biên đạo múa sắp chỗ cho vũ công.
 
-Còn bản phác đầu tiên? Kendra Schank Smith, trong cuốn *Architects' Drawings* (2005), mô tả bản phác tháng 10 năm 1991: ba mặt đứng vẽ bằng mực, gần như một nét liền không nhấc bút, giống kiểu vẽ "gesture" của họa sĩ. Mục đích của nó là bắt lấy sức sống bên trong khối, chứ không phải viền ngoài.
+Còn bản phác đầu tiên? Kendra Schank Smith, trong cuốn *Architects' Drawings* (2005), mô tả bản phác tháng 10 năm 1991: ba mặt đứng vẽ bằng mực, gần như một nét liền không nhấc bút, giống kiểu vẽ "gesture" của họa sĩ. Nét vẽ ấy nhằm bắt lấy sức sống nằm bên trong khối.
 
 ## Từ phác thảo sang mô hình
 
@@ -63,7 +63,7 @@ Hãy nhìn lại hình ở trên: phòng trưng bày lớn nhất dài 130 m, r�
 
 Ngày 18 tháng 10 năm 1997, Quốc vương Juan Carlos I khai mạc bảo tàng. Công trình có khoảng 24.000 m² sàn, trong đó 11.000 m² là không gian trưng bày chia thành 19 phòng, mười phòng vuông vức và chín phòng hình dạng tự do. Chính quyền Basque nhận phần ngân sách xây dựng khoảng 100 triệu đô la Mỹ.
 
-Forster gọi bảo tàng là thừa thãi một cách hân hoan: vừa là khối nặng giữa thành phố, vừa như sinh vật uốn mình bên sông, trong là hang sáng, ngoài là núi kim loại. Còn mình thấy điều đáng nhớ nhất là thế này: bài học của Bilbao không nằm ở hình dạng, mà nằm ở chuỗi cầu nối. Từ bàn tay đến mô hình, từ mô hình đến tọa độ, từ tọa độ đến tấm titan có số. Đứt một mắt, ngôi nhà ấy chỉ còn là tờ giấy vò.
+Forster gọi bảo tàng là thừa thãi một cách hân hoan: vừa là khối nặng giữa thành phố, vừa như sinh vật uốn mình bên sông, trong là hang sáng, ngoài là núi kim loại. Còn điều mình thấy đáng nhớ nhất ở Bilbao là chuỗi cầu nối đứng phía sau hình dạng ấy. Từ bàn tay đến mô hình, từ mô hình đến tọa độ, từ tọa độ đến tấm titan có số. Đứt một mắt, ngôi nhà ấy chỉ còn là tờ giấy vò.
 
 Bạn có thể đọc thêm về một bảo tàng Guggenheim khác ở bên kia Đại Tây Dương trong bài [Guggenheim New York của Wright](/cong-trinh/guggenheim-new-york-wright-doc-xoay-di-tu-tren-xuong/), hoặc về một kiểu tìm hình bằng mô hình rất khác trong bài [Gaudí và sợi dây xích](/cong-trinh/gaudi-mo-hinh-day-xich/).
 

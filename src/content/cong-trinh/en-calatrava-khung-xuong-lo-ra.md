@@ -38,13 +38,13 @@ The diagram below redraws those numbers at one single scale, so you can see how 
 
 ![To-scale diagram of the Alamillo Bridge: a 140 m pylon tilted 32 degrees, with 13 cable pairs fanning down to a deck with a 200 m main span](/images/calatrava-khung-xuong-lo-ra-en.svg)
 
-In a cable-stayed bridge, the load from the deck travels up the cables to the pylon. Frank Ching, in *Building Construction Illustrated* (2008), makes two points about cables. A cable carries only tension, and it changes shape under load. Cable systems can also vibrate easily when the dead load is small. Both points matter to the person who uses the bridge, not only to the engineer who calculates it.
+In a cable-stayed bridge, the load from the deck travels up the cables to the pylon. Frank Ching, in *Building Construction Illustrated* (2008), makes two points about cables. A cable carries only tension, and it changes shape under load. Cable systems can also vibrate easily when the dead load is small. Both points matter to the engineer who calculates the bridge, and just as much to the person who uses it.
 
 ## The shape is the force
 
 In *Architects' Drawings* (2005), Kendra Schank Smith includes a watercolour study by Calatrava for the Auditorio de Tenerife. The book notes that the colours of that early sketch already hint at the material, even though the sketch was never a construction drawing. The same way of thinking fits the Alamillo. The pylon and the cable lines are not decoration added later. They show the path of the forces, and anyone who looks can read those forces from the shape.
 
-That is why the bridge is beautiful, and also why it costs something. If you cover the pylon, the bridge loses the part that makes it striking. If you leave it bare, every steel surface, every joint and every cable anchor stays exposed to sun and rain.
+Showing the forces this way makes the bridge beautiful, and it also comes at a price. If you cover the pylon, the bridge loses the part that makes it striking. If you leave it bare, every steel surface, every joint and every cable anchor stays exposed to sun and rain.
 
 ## What the frame costs over time
 
@@ -57,7 +57,7 @@ I could not find public figures for the cost or maintenance of this bridge. From
 
 ## Bringing it home
 
-You do not need a pylon to have a beautiful house. At the Kimbell, Kahn also let the concrete vaults show above the visitor's head, but what turns the whole space into something calm is the light, not the frame. You can read [the Kimbell article](/en/cong-trinh/kimbell-kahn/) to compare the two approaches.
+You do not need a pylon to have a beautiful house. At the Kimbell, Kahn also let the concrete vaults show above the visitor's head, and what turns the whole space into something calm is the light. You can read [the Kimbell article](/en/cong-trinh/kimbell-kahn/) to compare the two approaches.
 
 Before you meet an architect, ask three questions. Which parts of the structure will show, and which will be hidden? Who paints, cleans and inspects each exposed part, and how often? How are the exposed structure and its schedule priced and built? If the architect answers those clearly, you have found a good starting point. If they only point at a striking photo, ask more.
 

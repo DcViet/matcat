@@ -31,7 +31,7 @@ Take a sheet of paper, a ruler and a pencil. I will hand you one number at a tim
 
 **Step 4: four rays through four corners.** From the vanishing point, draw four light lines through the four corners of the back wall and keep going. They will become the four edges where the room's surfaces meet: floor against both walls, ceiling against both walls.
 
-**Step 5: trim to the frame.** Now you must decide where to stop. Measure from the vanishing point to one corner of the wall, then mark the same distance again along the same ray. Do this at all four corners and join the new points into a rectangle 16 cm wide and 11.2 cm high. That is your picture frame. Keep what is inside it and erase the rest: the two side walls, the floor and the ceiling appear around the back wall on their own.
+**Step 5: trim to the frame.** Now you must decide where to stop. Measure from the vanishing point to one corner of the wall, then mark the same distance again along the same ray. Do this at all four corners and join the new points: the rectangle you get, 16 cm wide and 11.2 cm high, is your picture frame. Keep what is inside it and erase the rest: the two side walls, the floor and the ceiling appear around the back wall on their own.
 
 **Step 6: people and floor squares.** A 1.7 m person standing against the back wall is 3.4 cm tall, and the top of the head clears the horizon by only 0.2 cm. Now add a second person halfway down the room, 2 m behind the frame: you will measure about 4.5 cm, and the head still sits only about 0.3 cm above the horizon. Near or far, heads stay close to that line. If one head leaps well above it or sinks well below, something in the drawing is off.
 

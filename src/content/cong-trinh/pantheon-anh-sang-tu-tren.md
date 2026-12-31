@@ -36,7 +36,7 @@ Ngôi đền ta thấy ngày nay là bản xây lại dưới thời hoàng đ�
 
 Trong chương VIII cuốn *Trải nghiệm kiến trúc* (1959), chương bàn về ánh sáng tự nhiên, Steen Eiler Rasmussen kể lại đường vào đền. Người ta đi qua một đám phố rối rắm, bước lên hiên cột, rồi vào căn phòng tròn lớn và gặp một thứ ánh sáng êm dịu rót từ trên cao xuống.
 
-Ông chỉ ra một điều về hình: phần tường trụ cao đúng bằng bán kính của vòm. Nếu kéo dài vòm xuống dưới, ta được một hình cầu trọn nằm vừa trong căn phòng. Còn ô tròn trên đỉnh là mối liên hệ duy nhất với thế giới bên ngoài. Qua nó, người đứng trong đền thấy bầu trời chứ không thấy phố xá.
+Ông chỉ ra một điều về hình: phần tường trụ cao đúng bằng bán kính của vòm. Nếu kéo dài vòm xuống dưới, ta được một hình cầu trọn nằm vừa trong căn phòng. Còn ô tròn trên đỉnh là mối liên hệ duy nhất với thế giới bên ngoài. Qua nó, người đứng trong đền chỉ còn thấy bầu trời.
 
 <iframe src="/hinh/pantheon-3d.html" title="Mặt cắt Pantheon vẽ theo tỉ lệ: vòm nửa hình cầu đặt trên tường trụ cao bằng bán kính vòm, một ô tròn trên đỉnh cho chùm nắng xiên rơi xuống sàn, đường chấm là hình cầu 43,3 m chạm sàn, một người cao 1,7 m đứng bên trái để so cỡ" loading="lazy" style="width:100%;height:640px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
@@ -58,12 +58,12 @@ Louis Kahn ít khi bàn về công trình của người khác. Robert Twombly, 
 
 Qua các bài nói của ông (Twombly, tr. 151, 220, 252), Kahn đọc căn phòng ấy thế này:
 
-- Phòng tròn chứ không vuông, vì góc phòng sẽ chỉ hướng, và gợi ngay ra một chỗ đặt bàn thờ.
+- Phòng được làm tròn, vì nếu vuông thì góc phòng sẽ chỉ hướng, và gợi ngay ra một chỗ đặt bàn thờ.
 - Ánh sáng chỉ đến từ ô tròn, mạnh đến mức như "cắt", nên người ta tránh đứng ngay bên dưới.
 - Cửa vào là chỗ "không thuần khiết" duy nhất.
 - Căn phòng chẳng hướng về một phía thờ nào, nên hợp với mọi tôn giáo. Ông cho rằng nó thể hiện một nghi lễ "được truyền cảm hứng", khác với nghi lễ theo mệnh lệnh.
 
-Kahn còn kể rằng hoàng đế Hadrian có thể đã định làm căn phòng rộng 300 foot, nhưng không có thợ làm nổi nên phải rút lại. Ông gọi đó là "kinh tế", theo nghĩa có người làm được hay không, chứ không phải tiền nhiều hay ít. Chuyện này là lời Kahn kể. Số đo thật của căn phòng chỉ khoảng 43 mét, và mình chưa biết nguồn sử học nào xác nhận ý định 300 foot, nên bạn đừng coi đó là điều đã kiểm chứng.
+Kahn còn kể rằng hoàng đế Hadrian có thể đã định làm căn phòng rộng 300 foot, nhưng không có thợ làm nổi nên phải rút lại. Ông gọi đó là "kinh tế". Chữ ấy thường gợi chuyện tiền bạc, còn ông dùng nó để hỏi có ai làm nổi việc đó hay không. Chuyện này là lời Kahn kể. Số đo thật của căn phòng chỉ khoảng 43 mét, và mình chưa biết nguồn sử học nào xác nhận ý định 300 foot, nên bạn đừng coi đó là điều đã kiểm chứng.
 
 Có một chỗ hai người nói như ngược nhau: Rasmussen thấy ánh sáng êm dịu, Kahn lại thấy nó "cắt". Có thể một người đang nhìn cả căn phòng, còn người kia đang nói về đúng chỗ chùm nắng rơi xuống.
 

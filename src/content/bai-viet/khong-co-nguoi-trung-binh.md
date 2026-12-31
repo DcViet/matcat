@@ -35,7 +35,7 @@ Nhân trắc học là môn đo cơ thể người. Muốn dùng được các s
 
 Vì không ai làm nổi một món đồ vừa với tất cả mọi người, người thiết kế thường bỏ hai đầu xa nhất và nhắm vào 90% ở giữa.
 
-Có hai chỗ dễ hiểu lầm. Bách phân vị gắn với một số đo chứ không gắn với một con người: người có chiều cao ở bách phân vị 50 có thể có chân dài ở bách phân vị 40 và tầm với ở bách phân vị 55. Còn "người bách phân vị 95" cũng chỉ là một hình nộm tưởng tượng, y như người trung bình. Trong sách có hình vẽ ba người thật, và đường nối các bách phân vị của mỗi người đều gấp khúc lên xuống qua từng số đo.
+Có hai chỗ dễ hiểu lầm. Mỗi bách phân vị chỉ nói về một số đo riêng, nên cùng một người có thể rơi vào nhiều bậc khác nhau: người có chiều cao ở bách phân vị 50 có thể có chân dài ở bách phân vị 40 và tầm với ở bách phân vị 55. Còn "người bách phân vị 95" cũng chỉ là một hình nộm tưởng tượng, y như người trung bình. Trong sách có hình vẽ ba người thật, và đường nối các bách phân vị của mỗi người đều gấp khúc lên xuống qua từng số đo.
 
 ## Với tay thì theo người thấp, lọt qua thì theo người cao
 

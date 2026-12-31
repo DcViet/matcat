@@ -42,7 +42,7 @@ Illustrative drawing, not an actual drawing of the building. Main dimensions fol
 
 The clever part is the iron. Look at the drawing: the outer buttresses stand quite close to the vault, so many accounts remark that on their own they could not stop all the sideways thrust. The builders added horizontal iron bars and chains, hidden in the bars that divide the glass and running through the piers, to keep the piers from spreading and the glass from being pushed by wind. The steel in a concrete house today does something similar, except that these builders put their iron exactly where people look and do not see it.
 
-For how light enters a room from above, I wrote about the [Pantheon](/en/cong-trinh/pantheon-anh-sang-tu-tren/), where the wall is thick and there is a single round opening. The Sainte-Chapelle does the opposite: it does not cut holes into the wall, it nearly gets rid of the wall.
+For how light enters a room from above, I wrote about the [Pantheon](/en/cong-trinh/pantheon-anh-sang-tu-tren/), where the wall is thick and there is a single round opening. The Sainte-Chapelle does the opposite and nearly does away with the wall altogether.
 
 ## Centuries later: almost lost
 

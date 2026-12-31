@@ -103,7 +103,7 @@ Gom các mảng trên lại, mình cho rằng câu nói bằng động từ mở
 | Không gợi sẵn một đồ vật | Người nghe thấy ngay cái thang, ý sau đó xoay quanh nó | Không có hình mẫu nào để bám, phải tự tìm thứ làm được việc đó | Duncker (1945); Jansson & Smith (1991); McCaffrey (2012) |
 | Lên một bậc "để làm gì" | Đứng ở bậc "bằng cách nào" | Đứng ở bậc mục đích, nơi nhiều cách cùng đáp ứng được | Vallacher & Wegner (1987); Trope & Liberman (2010) |
 
-Nếu ba lý do này đúng, ta đoán được một điều có thể đem ra kiểm tra: nhóm nhận đề bài bằng động từ sẽ nghĩ ra nhiều *kiểu* giải pháp hơn, chứ không chỉ nhiều ý hơn. Lớp học trong câu chuyện khớp với dự đoán này. Ba ý của họ thuộc ba kiểu khác hẳn nhau: đổi dụng cụ (cánh tay nối dài), đổi chính người dùng (giày tăng chiều cao), nhờ người khác (người lớn lấy giúp). Còn một kiểu thứ tư lớp chưa nhắc tới là đổi môi trường: hạ cái kệ xuống, hoặc xếp sách thiếu nhi ở tầng dưới cùng.
+Nếu ba lý do này đúng, ta đoán được một điều có thể đem ra kiểm tra: nhóm nhận đề bài bằng động từ sẽ nghĩ ra nhiều *kiểu* giải pháp hơn, nghĩa là các ý của họ sẽ tỏa ra theo nhiều hướng khác nhau hơn. Lớp học trong câu chuyện khớp với dự đoán này. Ba ý của họ thuộc ba kiểu khác hẳn nhau: đổi dụng cụ (cánh tay nối dài), đổi chính người dùng (giày tăng chiều cao), nhờ người khác (người lớn lấy giúp). Còn một kiểu thứ tư lớp chưa nhắc tới là đổi môi trường: hạ cái kệ xuống, hoặc xếp sách thiếu nhi ở tầng dưới cùng.
 
 ![Mindmap: "Cần cái thang" chỉ dẫn tới các loại thang. "Em bé cần với tới quyển sách" tỏa ra bốn nhánh: đổi dụng cụ, đổi chính người dùng, nhờ người khác, đổi môi trường.](/images/mindmap-voi-toi.svg)
 

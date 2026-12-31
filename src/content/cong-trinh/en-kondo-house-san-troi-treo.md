@@ -24,7 +24,7 @@ Picture a narrow house squeezed between two neighbors, its front facing a street
 
 In Setagaya, Tokyo, Makiko Tsukada faced exactly this when she designed Kondo House (completed in 2008). Her answer was to close the house off from its surroundings and let light flow in from above, through two patios in the heart of the house.
 
-This house is in Tokyo, not Singapore. But the way it uses the empty space at its center is very close to what Singapore architects do, so I'm setting it beside them here.
+This one house is all the way in Tokyo. But the way it uses the empty space at its center is very close to what Singapore architects do, so I'm setting it beside them here.
 
 ## A closed box with no columns inside
 
@@ -57,7 +57,7 @@ Two staircases let you walk a loop instead of coming and going by one route, and
 | Noise | Comes straight in | The house turns its back on the street |
 | The cost | Cheap and familiar | Some floor area lost, and rain to deal with |
 
-I put this table together myself; it isn't in the book.
+I put this table together myself.
 
 ## The same idea in a hot climate
 

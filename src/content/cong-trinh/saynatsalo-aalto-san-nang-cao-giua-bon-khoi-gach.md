@@ -39,7 +39,7 @@ Nhìn từ ngoài, mỗi cánh nhà có hai tầng. Tầng thấp nhất là c�
 
 Hai lối lên sân cho hai tâm trạng khác nhau. Một cầu thang đá granite hai vế ở phía đông mang vẻ trang trọng. Còn phía tây là những bậc cỏ viền ván gỗ, ai bước lên cũng thấy nhẹ nhàng như đang đi lên một triền đồi. Sân chỉ lát một phần, phần còn lại để cỏ mọc.
 
-Aalto từng nói tòa nhà như một cơ thể gồm những tế bào, và ông liên hệ chúng với tính chất "tế bào" của viên gạch (theo Wikipedia). Đặt vào chuyện này, cái sân là phần nhân của các tế bào ấy. Người đi vào được ôm bởi những bức tường vừa tầm vai, như trong một quảng trường nhỏ của Ý, chứ không bị một dãy nhà đồ sộ đè xuống.
+Aalto từng nói tòa nhà như một cơ thể gồm những tế bào, và ông liên hệ chúng với tính chất "tế bào" của viên gạch (theo Wikipedia). Đặt vào chuyện này, cái sân là phần nhân của các tế bào ấy. Người đi vào được ôm bởi những bức tường vừa tầm vai, như đang đứng giữa một quảng trường nhỏ của Ý.
 
 ## Căn phòng họp ở trên cao
 

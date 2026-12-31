@@ -52,7 +52,7 @@ There is another benefit. Light that enters from high up through a narrow openin
 
 Ota also records what happened later. After the revolution, many houses were divided among several families, and the people at the back had to walk through a side corridor. The houses needed more living space, so the yards were gradually built over. The ventilation and daylight that had been the tube house's strength disappeared, and people used more electricity. In summer the grid was overloaded and sometimes cut.
 
-That is why he argues for "dynamic conservation": keep the character of the space (house joined to yard, several households living around a yard) rather than only the facade. The book is also clear that the chapter was written by a Japanese researcher for an audience of engineers, so the real lives of residents get little attention.
+With those losses in mind, he argues for "dynamic conservation": keep the character of the space (house joined to yard, several households living around a yard) and do not stop at saving the facade. The book is also clear that the chapter was written by a Japanese researcher for an audience of engineers, so the real lives of residents get little attention.
 
 ## Try it yourself
 

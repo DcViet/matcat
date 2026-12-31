@@ -17,7 +17,7 @@ The story begins with counting steps. In 1929, Lillian Gilbreth, an engineer and
 
 Three years earlier in Frankfurt, the architect Margarete Schütte-Lihotzky had designed a kitchen only 1.9 m wide and 3.4 m long, and about 10,000 of them went into social housing there in the late 1920s. Part of its purpose was to cut down the steps a cook had to take. The photo at the top shows a reconstruction of that kitchen.
 
-The name "triangle" and the numbers came later. According to Wikipedia, they belong to a small-house design study at the University of Illinois between 1946 and 1949, which grouped kitchen work into three centers (cooking, preparing and washing, storing food) and measured the distances between them. The original study is hard to find, so the dates here follow that summary. What is clear is that the idea grew out of motion studies and the need to build small houses cheaply, not out of a survey of big families.
+The name "triangle" and the numbers came later. According to Wikipedia, they belong to a small-house design study at the University of Illinois between 1946 and 1949, which grouped kitchen work into three centers (cooking, preparing and washing, storing food) and measured the distances between them. The original study is hard to find, so the dates here follow that summary. What is clear is that the idea grew out of motion studies and the need to build small houses cheaply, so do not assume it was ever measured in the kitchen of a large family.
 
 ## What the books say
 
@@ -44,15 +44,15 @@ The one-wall kitchen is common in narrow city houses, and it shows the triangle 
 
 ## Where the triangle holds
 
-The triangle is right about what it set out to do: cut the walking. If all three sides are too long, the cook takes many steps and carries boiling water far. If all three are too short, the fridge, sink and range crowd each other and there is nowhere to set down washed vegetables or a pot just lifted off the heat. Ching points out that each center needs counter space beside it, and that is the part easiest to forget when you only look at the total.
+The triangle is right about what it set out to do: cut the walking. If all three sides are too long, the cook takes many steps and carries boiling water far. If all three are too short, the fridge, sink and range crowd each other and there is nowhere to set down washed vegetables or a pot just lifted off the heat. Ching points out that each center needs counter space beside it, the part most easily forgotten when you only look at the total.
 
 In L and U kitchens the triangle almost appears by itself. In a galley it still works if the aisle is wide enough, and this is where the books start saying something else: in *Human Dimension & Interior Space*, Panero and Zelnik say 122 cm is needed between two appliances when two people use them, and Adler, in the *Metric Handbook*, advises leaving at least 1000 mm in front of cooking equipment.
 
 ## Where it does not fit your household
 
-**It assumes one cook.** Current guidelines give an aisle of 42 inches (about 107 cm) for one person and 48 inches (about 122 cm) for several. Once two people are in the kitchen, a side of the triangle is no longer one person's path but a crossing of two, and the rule "keep the main route out of the triangle" is hard to keep.
+**It assumes one cook.** Current guidelines give an aisle of 42 inches (about 107 cm) for one person and 48 inches (about 122 cm) for several. Once two people are in the kitchen, their paths can easily cross along the sides of the triangle, and the rule "keep the main route out of the triangle" is hard to keep.
 
-**It measures distance, not work.** Two kitchens with identical totals can be very different if one household simmers stews and the other stir-fries every meal. In a Vietnamese kitchen I think the sink is the busiest center, not the range: greens rinsed in several waters, fish and meat prepped, bowls after every meal. The side between sink and range deserves to be short, with generous counter between them, while the fridge can stand at the edge of the room so that someone fetching water does not bump the person at the wok.
+**It measures distance, not work.** Two kitchens with identical totals can be very different if one household simmers stews and the other stir-fries every meal. In a Vietnamese kitchen I think the busiest center is the sink: greens rinsed in several waters, fish and meat prepped, bowls after every meal. The side between sink and range deserves to be short, with generous counter between them, while the fridge can stand at the edge of the room so that someone fetching water does not bump the person at the wok.
 
 **It says nothing about flame and smoke.** A wok on high heat needs distance from the walkway and a hood in the right place, which is the subject of [Open Kitchen or Split Kitchen: Choose by How Your Household Cooks](/en/bai-viet/bep-mo-hay-bep-chia-khu-chon-theo-cach-nau-cua-nha-ban/). A house with a separate wet kitchen has its three centers in two rooms, and the triangle crosses a wall.
 

@@ -51,7 +51,7 @@ UNESCO inscribed the tomb in 1993 with the Complex of Hue Monuments, under crite
 
 ## What a house owner can take away
 
-Are you weighing bare concrete against some kind of finish? Khai Dinh's tomb is no model for decoration. What it does well is show two clearly separate layers. The inner one stands up. The outer one is made to be looked at, touched and lived beside without boredom. If you leave concrete bare, the outer layer still has to be thought through, as we discussed in [Rough Concrete or Polished Concrete: Choosing a Surface for Your House](/en/bai-viet/be-tong-tho-hay-be-tong-bong/).
+Are you weighing bare concrete against some kind of finish? What Khai Dinh's tomb can teach, to my mind, is a way of thinking in two clearly separate layers. The inner one stands up. The outer one is made to be looked at, touched and lived beside without boredom. If you leave concrete bare, the outer layer still has to be thought through, as we discussed in [Rough Concrete or Polished Concrete: Choosing a Surface for Your House](/en/bai-viet/be-tong-tho-hay-be-tong-bong/).
 
 This weekend, try one small thing. Stand in front of a wall in your home, or one you often walk past, and ask: what is the core, what is the outer layer, and who chose that layer? You may find a whole tomb in miniature in your kitchen!
 

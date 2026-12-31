@@ -31,7 +31,7 @@ He also says plainly that this is laborious, handmade work, and he compares it t
 
 ## What We Touch
 
-The first point is the body of architecture. Zumthor wants a building to be "the body, not the idea of the body" (*Atmospheres*): it has skin, membrane, real weight, rather than flat planes labeled with a material name. A thick wall raises a very ordinary question: is it a real thing, or just paint on a sheet of drywall?
+The first point is the body of architecture. Zumthor wants a building to be "the body, not the idea of the body" (*Atmospheres*): it has skin, membrane, real weight. A thick wall raises a very ordinary question: is it a real thing, or just paint on a sheet of drywall?
 
 The second is material compatibility. In his view, every pair of materials has a critical distance. Too far apart and they do not speak to each other; too close and they cancel each other out. He recalls a worry: he thought cedar would be too soft beside bare concrete. At the building site he saw with his own eyes that it worked, and later he even added a darker, harder wood. The same stone sawn, ground, split or polished becomes a different object each time. His method is simple: put real material samples on a table, set them side by side, look and touch, and ask the craftsmen and the contractor as you would ask co-authors. The cover shows Saint Benedict Chapel in Graubünden (1987 to 1989), whose outer skin is nothing but small shingles laid in overlapping layers, and even from a photo you can tell it is a material chosen with care.
 
@@ -41,7 +41,7 @@ The ninth point is light on things. He has two favorite ideas: design a building
 
 These two are easy to forget because you cannot draw them. Sound first. Zumthor treats a room as a large instrument that collects, amplifies and passes on sound. The shape of the room and the choice of materials decide that sound: a plank floor laid over joists rings differently from a floor glued to concrete. Some sounds make us feel at home, like a mother cooking in the next room. He suggests imagining a building in silence, because even then it keeps a tone of its own.
 
-Then temperature, which he understands as more than a number on a thermometer. It is also what we feel by touching, by looking, even through the soles of our feet. Steel is cold, wood is warm, because materials draw heat from our bodies in different ways. He describes the Swiss pavilion at Expo 2000, built largely of wood: cool as a forest when the weather is hot, warmer than outdoors when it is cold. The lesson for someone building in a hot, humid country is not to use wood everywhere. It is to ask, for each spot where hands touch and feet stand every day, whether it will feel hot or cool.
+Then temperature, which he understands as more than a number on a thermometer. It is also what we feel by touching, by looking, even through the soles of our feet. Steel is cold, wood is warm, because materials draw heat from our bodies in different ways. He describes the Swiss pavilion at Expo 2000, built largely of wood: cool as a forest when the weather is hot, warmer than outdoors when it is cold. If you are building in a hot, humid country, go through each spot where hands touch and feet stand every day, ask whether it will feel hot or cool, and only then decide where wood belongs.
 
 The eighth point is levels of intimacy: mass and distance measured against the human body. Thick or thin doors, thick or thin walls, each changes the feeling. He points to Villa Rotonda as a large house that does not overwhelm, to say that large does not have to mean inhuman. For a house, the question is much smaller: at what ceiling height do you feel sheltered, and at what height do you feel lost?
 
@@ -53,7 +53,7 @@ The Vals baths, where he uses many of these points at once, I covered separately
 
 ## When the Room Is Not Right, Don't Fix the Surface
 
-Zumthor has a habit I find useful for homeowners: when a model already fits the place, the function and the materials but still is not beautiful, he goes back to the beginning rather than adding another layer on the outside. For him, form is a consequence of those things. Understood that way, the feeling that something is "not right" while standing in a show house or looking at a 3D render is also data, not a matter of taste to be brushed aside.
+Zumthor has a habit I find useful for homeowners: when a model already fits the place, the function and the materials but still is not beautiful, he goes all the way back to the beginning. For him, form is a consequence of those things. Understood that way, the feeling that something is "not right" while standing in a show house or looking at a 3D render is also data. Do not be quick to brush it aside as a matter of taste.
 
 Two limits are worth stating. *Atmospheres* is a talk, its language is intuition, so any use of it still needs real measurements of sound, heat and lighting. And Zumthor works with an elaborate workshop, a budget, and contractors willing to experiment alongside him, conditions not every housing project has.
 
@@ -69,6 +69,6 @@ Two limits are worth stating. *Atmospheres* is a talk, its language is intuition
 
 These seven can go into the [A Brief for the Architect: What to Write Before Drawing](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/), under how you live in the house.
 
-Tonight, try a five-minute exercise in your own home. Stand at the door, close your eyes and listen, then open them and walk slowly into the room you use most. Write down three things: where touching something feels good, which sound tells you you are at home, and where you want to stop. That is the atmosphere of your own house, and it is the first brief you can hand to a designer.
+Tonight, try a five-minute exercise in your own home. Stand at the door, close your eyes and listen, then open them and walk slowly into the room you use most. Write down three things: where touching something feels good, which sound tells you you are at home, and where you want to stop. Those three notes describe the atmosphere of your own house, and they can be the first brief you hand to a designer.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

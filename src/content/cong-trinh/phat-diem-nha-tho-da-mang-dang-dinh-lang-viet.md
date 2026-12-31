@@ -46,11 +46,11 @@ Phát Diệm chọn đường khác. Nhà thờ lớn dài 74 m, rộng 21 m, ca
 | Thứ đỡ mái | Vòm đá, sườn, cuốn bay, trụ chống ngoài | Cột và dầm gỗ lim |
 | Đá dùng ở đâu | Cả khung chịu lực | Nền, tường, vòm cửa, bàn thờ |
 | Chiều cao | Vòm khoảng 37 m | Nhà thờ lớn 15 m, phương đình 25 m |
-| Người chủ trì | Không rõ tên | Linh mục Trần Lục, không phải kiến trúc sư |
+| Người chủ trì | Không rõ tên | Một vị linh mục là cha Trần Lục |
 
 ## Mái: một bên kéo mắt lên trời, một bên xòe ra che sân
 
-Ở Chartres, phía trên vòm đá có một lớp mái dốc che mưa, và cả công trình như hướng người ta nhìn lên cao. Phát Diệm ngược lại. Wikipedia tiếng Việt viết rằng mái nhà thờ không vút lên như ngọn tháp của nhà thờ phương Tây, mà cong cổ kính như mái đình, mái chùa.
+Ở Chartres, phía trên vòm đá có một lớp mái dốc che mưa, và cả công trình như hướng người ta nhìn lên cao. Phát Diệm ngược lại. Wikipedia tiếng Việt tả mái nhà thờ cong cổ kính như mái đình, mái chùa, khác hẳn những ngọn tháp vút cao của nhà thờ phương Tây.
 
 Tấm ảnh bên trái của bìa, chụp khoảng thập niên 1920, cho thấy rõ điều ấy: mái ngói chùm xuống thấp, tầng trên chồng lên tầng dưới, giữa hai tầng là dải cửa sổ nhỏ và lan can trắng, bên dưới là hàng cửa gỗ ván đều đặn. Ngôi nhà nằm sát mặt đất, giống dãy nhà ngang của đình làng hơn là một vật cao đứng giữa trời.
 

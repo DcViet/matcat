@@ -61,7 +61,7 @@ Ngân sách hay bị viết thành một con số trơ trọi. Người nghe kh�
 
 ## Điều không muốn và những giới hạn
 
-Điều không muốn ít khi có trong bản yêu cầu, nhưng với người vẽ, đó là thứ hữu ích nhất. Và những giới hạn của đất, như đất dốc, đất hẹp, hay một bức tường cũ không muốn bỏ, cũng nên viết ra từ đầu.
+Bản yêu cầu ít khi ghi những điều bạn không muốn, dù với người vẽ, mấy dòng ấy lại hữu ích hơn cả. Và những giới hạn của đất, như đất dốc, đất hẹp, hay một bức tường cũ không muốn bỏ, cũng nên viết ra từ đầu.
 
 Frederick, khi bàn về giới hạn (mục 97-98, tr. 75-76), cho rằng giới hạn có thể là nguyên liệu. Một khu đất dốc, khó làm nhà kiểu thường, có thể mở ra một chiều đứng bằng cầu thang hay lối dốc có điểm nhấn. Một bức tường cũ xấu có thể thành khung nhìn. Viết giới hạn ra không làm mất đất. Nó cho người vẽ một điều để làm việc, thay vì một điều để tránh.
 
@@ -69,7 +69,7 @@ Frederick, khi bàn về giới hạn (mục 97-98, tr. 75-76), cho rằng giớ
 
 Nhiều người viết "tối giản", "ấm cúng", "phong cách Nhật". Các từ ấy không sai, nhưng một mình chúng không đủ để ra quyết định. Một concept tốt là một lập luận: nó nối được yêu cầu với đất, và từ đó giúp người vẽ trả lời các câu cụ thể, như cửa sổ đặt ở đâu, tường dày hay mỏng, dùng gạch hay gỗ.
 
-Bạn có thể hỏi kiến trúc sư một câu đơn giản: "Tối giản của chúng tôi là bỏ đi những gì?" Câu trả lời sẽ cho bạn biết họ đã nghĩ đến đâu. Nếu họ trả lời bằng một tấm ảnh đẹp mà không nói được điều gì bị bỏ, đó là lúc hỏi thêm.
+Bạn có thể hỏi kiến trúc sư một câu đơn giản: "Tối giản của chúng tôi là bỏ đi những gì?" Câu trả lời sẽ cho bạn biết họ đã nghĩ đến đâu. Nếu họ trả lời bằng một tấm ảnh đẹp mà không nói được điều gì bị bỏ, bạn cứ hỏi thêm.
 
 ## Cách viết: ngắn, cụ thể, để trống chỗ chưa chắc
 
@@ -83,7 +83,7 @@ Ghi ngày viết lên đầu trang. Sau này, khi gia đình thay đổi, bản 
 
 Với kiến trúc sư, bản yêu cầu rõ giúp bớt những vòng vẽ lại vì hiểu nhầm. Với chủ nhà, nó là thước đo. Khi có bản vẽ, bạn đối chiếu được từng dòng và hiểu vì sao phòng khách nằm ở chỗ đó, vì sao cầu thang vòng ra phía sau. Người làm nhà thường nhớ một cảm giác về ngôi nhà mơ ước. Tờ giấy giữ các con số, các thói quen và các điều không muốn. Hai thứ này bổ sung cho nhau.
 
-Bạn có thể thử ngay tối nay. Viết năm mục trên, mỗi mục ba đến năm câu, trong khoảng nửa giờ. Sau đó đọc to lên. Chỗ nào bạn vấp khi đọc thành tiếng thường là chỗ bạn chưa nghĩ kỹ, và đó chính là chỗ nên hỏi thêm khi gặp kiến trúc sư.
+Bạn có thể thử ngay tối nay. Viết năm mục trên, mỗi mục ba đến năm câu, trong khoảng nửa giờ. Sau đó đọc to lên. Chỗ nào bạn vấp khi đọc thành tiếng thường là chỗ bạn chưa nghĩ kỹ, nên khi gặp kiến trúc sư, bạn hãy đem nó ra hỏi thêm.
 
 **Muốn viết ra bản yêu cầu của mình?** Mình đã làm sẵn một bộ phiếu điền để bạn viết theo từng mục. [Tải 20 câu hỏi miễn phí](https://practicelab.gumroad.com/l/ckjtmr), hoặc xem [sổ làm việc đầy đủ kèm công cụ Excel](https://practicelab.gumroad.com/l/aamqc).
 

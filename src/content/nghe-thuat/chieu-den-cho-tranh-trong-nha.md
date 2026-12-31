@@ -73,7 +73,7 @@ Còn tia tử ngoại (UV)? Theo Gordon, ánh sáng ban ngày mang nhiều tia n
 
 ## Mang gì đến khi bàn với thợ điện?
 
-- Vị trí từng bức tranh, để đèn được đặt theo tranh chứ không theo lưới trần.
+- Vị trí từng bức tranh, để mỗi ngọn đèn được đặt đúng theo chỗ treo của tranh.
 - Khoảng cách từ đèn đến tường theo chiều cao trần nhà bạn.
 - Bóng có CRI từ 90, cùng một nhiệt độ màu. Ánh ấm hợp với phòng sáng vừa phải.
 - Công tắc riêng cho đèn tranh, thêm bộ chỉnh sáng nếu được, để chỉ bật khi ngắm và giảm xuống cho tranh giấy.

@@ -18,7 +18,7 @@ tags: ["bê tông", "bề mặt vật liệu", "ván khuôn", "chất cảm", "n
 
 Một cặp vợ chồng sắp xây nhà, quyết định để bê tông trần ở mặt tiền. Họ đến xưởng xem mẫu, thấy hai tấm đặt cạnh nhau. Tấm bên trái xám đều, nhẵn như đá mài. Tấm bên phải còn nguyên vân ván gỗ và vài lỗ tròn nhỏ. Anh chồng thích tấm nhẵn vì trông sạch. Chị vợ thích tấm có vân vì trông ấm. Cả hai đều chưa hỏi một câu quan trọng hơn: hai tấm này khác nhau từ lúc nào?
 
-Câu trả lời là từ lúc đổ, chứ không phải từ lúc hoàn thiện. Bài này mình viết cho người đang đứng ở chỗ hai vợ chồng kia.
+Hai tấm ấy đã khác nhau ngay từ lúc đổ bê tông, trước khi có ai bắt tay vào hoàn thiện. Bài này mình viết cho người đang đứng ở chỗ hai vợ chồng kia.
 
 ## Mặt tường là bản in ngược của cái khuôn
 

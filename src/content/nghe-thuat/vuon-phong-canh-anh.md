@@ -19,7 +19,7 @@ tags: ["vườn phong cảnh Anh", "cảnh quan", "Stowe", "Stourhead", "Repton"
 
 Bạn đứng ở cửa một khu vườn, hai tay giơ lên làm thành cái khung hình chữ nhật. Trong khung là một bãi cỏ, một cây to bên trái, xa xa có sườn đồi. Bạn đi vài chục bước, rẽ qua một khúc cong, giơ khung lên lần nữa: lần này là mặt hồ và một mái đền nhỏ. Mỗi lần giơ là một bức tranh, và không bức nào lặp lại bức nào.
 
-Cách làm vườn mà sách gọi là vườn phong cảnh Anh nhắm tới đúng cảm giác ấy. Người làm vườn không dựng một bức tranh để ta đứng ngắm từ xa. Họ dựng cả một chuỗi tranh, rồi cho đường đi dẫn người ta qua từng bức.
+Cách làm vườn mà sách gọi là vườn phong cảnh Anh nhắm tới đúng cảm giác ấy. Người làm vườn dựng cả một chuỗi tranh, rồi cho đường đi dẫn người ta qua từng bức.
 
 ## Ngược với vườn trục
 
@@ -49,9 +49,9 @@ Hàn ghi rằng các môn đồ của Capability Brown thêm mặt nước có n
 
 Ở một chương khác, Hàn nêu vài mẹo làm cho nước và không gian trông sâu hơn thật (tr. 88–98). Cây ở bờ gần trồng cao hơn bờ đối diện thì nước có vẻ sâu hơn. Dùng đồi hoặc công trình che bớt một đoạn kênh, hồ sẽ trông rộng hơn. Đảo và dải cây che bờ làm mặt nước tưởng dài ra. Màu lạnh nhìn xa thì mờ hơn màu nóng, nên cuối tầm nhìn dùng màu lạnh sẽ thấy sâu. Những mẹo này Hàn nói chung cho thiết kế cảnh quan, không riêng vườn Anh. Đặt chúng cạnh ba lớp của Kent thì nghe rất ăn khớp: cùng là cách làm cho một khoảng đất có hạn thành cảnh có chiều sâu.
 
-## Đi, chứ không đứng
+## Vừa đi vừa ngắm
 
-Hàn (tr. 86–102) còn nêu một điều hợp với kiểu vườn này: người ta nhìn cảnh từ nhiều góc, với tốc độ khác nhau. Đi nhanh thì chi tiết mờ đi, nên thiết kế phong cảnh phải tính theo con đường người ta đi, bằng chân hay bằng xe. Khu vườn Anh tính đúng như thế: tranh nằm dọc theo lối đi, không nằm ở một chỗ đứng.
+Hàn (tr. 86–102) còn nêu một điều hợp với kiểu vườn này: người ta nhìn cảnh từ nhiều góc, với tốc độ khác nhau. Đi nhanh thì chi tiết mờ đi, nên thiết kế phong cảnh phải tính theo con đường người ta đi, bằng chân hay bằng xe. Khu vườn Anh tính đúng như thế: tranh nằm rải rác dọc theo lối đi.
 
 Một cách vẽ khác cũng đến từ đây. Sách của Hàn in hình Repton vẽ phong cảnh "trước và sau" khi cải tạo, cùng một góc nhìn, hai lần vẽ. Mình đã kể về cách vẽ này ở bài [Central Park: một bức tranh phong cảnh để người ta đi vào](/nghe-thuat/central-park-buc-tranh-de-di-vao/), nơi hai ông Olmsted và Vaux mang lối làm vườn ấy sang New York.
 

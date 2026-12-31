@@ -62,13 +62,13 @@ Grant W. Reid, in *From Concept to Form in Landscape Design* (Vietnamese transla
 
 The axis garden is the first kind: you read it from the front door. The free garden holds things back and makes you walk before it shows you anything. I have written about the second kind in the English garden piece and in [Central Park: A Landscape Painting You Can Walk Into](/en/nghe-thuat/central-park-buc-tranh-de-di-vao/). Here I only want to point out that the two are not exclusive: Han has a whole category of mixed layout, and the borders between the three were never rigid.
 
-The cover is a hand-colored print after Étienne Dupérac's engraving of the Villa d'Este: the building at the top of the slope, the terraces, a round fountain, two rectangular pools, four mazes of clipped hedges, all divided evenly on either side of one straight path. It is the garden as the engraver drew it then, not quite the garden of today.
+The cover is a hand-colored print after Étienne Dupérac's engraving of the Villa d'Este: the building at the top of the slope, the terraces, a round fountain, two rectangular pools, four mazes of clipped hedges, all divided evenly on either side of one straight path. The print shows the garden as the engraver drew it then, so today's garden may look somewhat different.
 
 ## What Your Own Yard Can Borrow
 
 No one builds Versailles in front of the porch, but a few of Han's and Reid's ideas work right away for a small yard.
 
-Han calls the home garden "an outdoor room", and notes that the front yard, at the entrance, is usually laid out symmetrically (pp. 130-135). That makes sense: at the entrance people need to know at once where to go, and a straight axis from gate to door says so most clearly. Reid adds that raising or lowering part of a flat yard by a few steps gives it a third dimension (pp. 15-19). That is the Italian garden in miniature.
+Han calls the home garden "an outdoor room", and notes that the front yard, at the entrance, is usually laid out symmetrically (pp. 130-135). That makes sense: at the entrance people need to know at once where to go, and a straight axis from gate to door says so most clearly. Reid adds that raising or lowering part of a flat yard by a few steps gives it a third dimension (pp. 15-19). With those few steps, a home yard takes on something of the Italian garden, in miniature.
 
 Before you draw an axis, I think it is worth asking yourself:
 

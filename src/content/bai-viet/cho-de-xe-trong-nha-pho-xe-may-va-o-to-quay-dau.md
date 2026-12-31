@@ -52,9 +52,9 @@ Con số 4,2 m ở hàng cuối là mình cộng lại từ chính các số đo
 
 ## Lối vào dốc bao nhiêu thì gầm xe không cạ
 
-Nền nhà thường cao hơn vỉa hè, nên lối vào phải có một đoạn dốc. Với hầm ở các nhà cao tầng, con số được nhắc nhiều nhất là 15% cho dốc thẳng và 13% cho dốc cong, theo một công văn của Bộ Xây dựng năm 2017. Với đường vào nhà ở, tài liệu nước ngoài hay xem 10 đến 12% là thoải mái, còn 20% là mức trần của một bộ luật mẫu ở Mỹ, không phải mức nên dùng.
+Nền nhà thường cao hơn vỉa hè, nên lối vào phải có một đoạn dốc. Với hầm ở các nhà cao tầng, con số được nhắc nhiều nhất là 15% cho dốc thẳng và 13% cho dốc cong, theo một công văn của Bộ Xây dựng năm 2017. Với đường vào nhà ở, tài liệu nước ngoài hay xem 10 đến 12% là thoải mái, còn 20% chỉ là mức trần mà một bộ luật mẫu ở Mỹ cho phép, bạn đừng lấy đó làm đích.
 
-Mình thử tính xem vì sao 15% là hợp lý. Vios có chiều dài cơ sở 2,55 m và khoảng sáng gầm 133 mm. Khi một xe vượt qua chỗ mặt dốc gặp mặt phẳng, đỉnh gấp ấy nhô lên so với đường nối hai trục bánh một đoạn bằng nửa chiều dài cơ sở nhân sin của nửa góc dốc. Với dốc 15%, đỉnh nhô lên khoảng 9,5 cm, gầm còn dư chừng 4 cm. Với 20% thì nhô 12,6 cm, gần chạm. Với 30%, nhô 18,5 cm, và gầm xe chắc chắn cạ xuống nền. Đó là lý do lối vào cần một đoạn chuyển tiếp, thường có độ dốc bằng nửa độ dốc chính và dài khoảng 3 m, để đỉnh gấp được bo tròn.
+Mình thử tính xem vì sao 15% là hợp lý. Vios có chiều dài cơ sở 2,55 m và khoảng sáng gầm 133 mm. Khi một xe vượt qua chỗ mặt dốc gặp mặt phẳng, đỉnh gấp ấy nhô lên so với đường nối hai trục bánh một đoạn bằng nửa chiều dài cơ sở nhân sin của nửa góc dốc. Với dốc 15%, đỉnh nhô lên khoảng 9,5 cm, gầm còn dư chừng 4 cm. Với 20% thì nhô 12,6 cm, gần chạm. Với 30%, nhô 18,5 cm, và gầm xe chắc chắn cạ xuống nền. Để đỉnh gấp ấy được bo tròn, lối vào cần một đoạn chuyển tiếp, thường có độ dốc bằng nửa độ dốc chính và dài khoảng 3 m.
 
 Thử nghĩ nền nhà cao hơn vỉa hè 45 cm. Dốc 3 m thì được 15%. Nhưng chỉ chừa 1,5 m cho dốc thì thành 30%, và chiếc xe nào vào cũng phải bò. Nếu bạn thấy lô đất quá nông để làm dốc đủ dài, hãy hạ nền nhà xuống thấp hơn, đừng ép dốc.
 

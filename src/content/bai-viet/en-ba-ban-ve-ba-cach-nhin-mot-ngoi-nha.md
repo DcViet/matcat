@@ -28,7 +28,7 @@ Press the three buttons under the model one after another. Each puts the house i
 
 <iframe src="/hinh/ba-ban-ve-3d.html?lang=en" title="Interactive 3D model of a two-story house with buttons for elevation, plan, and section, and sliders that move the cutting plane" loading="lazy" style="width:100%;height:700px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
-The house in the model is 8 m wide, 10 m long, and 6.4 m tall, drawn to scale, with a 1.7 m person beside it for size. It is an illustrative house, not a real building.
+The house in the model is 8 m wide, 10 m long, and 6.4 m tall, drawn to scale, with a 1.7 m person beside it for size. It is a hypothetical house, drawn up only as an illustration.
 
 ## The Plan: Cut Across, Then Look Down
 

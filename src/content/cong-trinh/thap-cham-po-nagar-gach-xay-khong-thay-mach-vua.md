@@ -47,7 +47,7 @@ Niên đại cũng đáng nói một chút. Các bia ký năm 781 và 784 cho bi
 
 ## Vòm không có cung
 
-Trong lòng tháp, nhiều tài liệu mô tả phần mái và trần theo kiểu vòm công xôn, hay vòm giả. Khác với vòm thật gồm những viên hình nêm đẩy lực ra hai bên, vòm công xôn xếp mỗi hàng gạch nhô ra hơn hàng dưới một chút, cho đến khi hai bên gặp nhau trên đỉnh. Sức nặng đè gần như thẳng xuống, nên tường bên dưới thường phải dày và chắc. Chuyện này cũng chưa dứt khoát: một nghiên cứu về Mỹ Sơn đặt giả thuyết rằng vài ngọn tháp từng được lợp ngói chứ không xây vòm gạch, vì người ta tìm thấy nhiều mảnh ngói đất nung bên trong. Về Po Nagar, mình chưa tìm được số đo hay bản vẽ công bố để nói thêm.
+Trong lòng tháp, nhiều tài liệu mô tả phần mái và trần theo kiểu vòm công xôn, hay vòm giả. Khác với vòm thật gồm những viên hình nêm đẩy lực ra hai bên, vòm công xôn xếp mỗi hàng gạch nhô ra hơn hàng dưới một chút, cho đến khi hai bên gặp nhau trên đỉnh. Sức nặng đè gần như thẳng xuống, nên tường bên dưới thường phải dày và chắc. Chuyện này cũng chưa dứt khoát: một nghiên cứu về Mỹ Sơn đặt giả thuyết rằng vài ngọn tháp từng đội mái lợp ngói ngay chỗ ta vẫn hình dung là vòm gạch, bởi người ta tìm thấy nhiều mảnh ngói đất nung bên trong. Về Po Nagar, mình chưa tìm được số đo hay bản vẽ công bố để nói thêm.
 
 | | Vòm thật | Vòm công xôn |
 |---|---|---|

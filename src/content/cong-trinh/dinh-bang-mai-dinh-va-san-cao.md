@@ -62,7 +62,7 @@ Phép thử cuối cùng không cần thước. Bạn ngồi xuống sàn, cách
 
 Đình là nơi thờ thành hoàng, ở đây là thần Núi, thần Nước, thần Đất cùng sáu người có công lập lại làng vào thế kỷ 15, và cũng là nơi họp việc làng. Gọi là nơi cả làng ngồi chung, nhưng chỗ ngồi vẫn có thứ bậc. Gian giữa thấp nhất, lát gạch, gọi là "lòng thuyền". Sàn hai bên cao dần thành hai cấp để phân chiếu trên, chiếu dưới theo vai vế. Chỉ vài tấc chênh cao mà ai ngồi đâu đã rõ.
 
-Người thợ làng đã dùng cùng một ngôn ngữ mái và cột ấy ở nhiều nơi. Đến cuối thế kỷ 19, nó còn đi vào một công trình Công giáo là nhà thờ đá Phát Diệm. Trên Tây Nguyên, ngôi nhà chung của buôn làng lại chọn một dáng mái khác hẳn, đó là nhà rông.
+Người thợ làng đã dùng cùng một ngôn ngữ mái và cột ấy ở nhiều nơi. Đến cuối thế kỷ 19, nó còn đi vào một công trình Công giáo là nhà thờ đá Phát Diệm. Trên Tây Nguyên, nhà rông, ngôi nhà chung của buôn làng, lại chọn một dáng mái khác hẳn.
 
 ## Mang cây thước về nhà
 

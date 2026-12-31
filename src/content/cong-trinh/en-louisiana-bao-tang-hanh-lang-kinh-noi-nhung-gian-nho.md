@@ -14,7 +14,7 @@ coverAlt: "A composite of two scenes: on the left a white two-story villa with a
 coverCredit: "Jorchr (villa), CC BY 3.0; bjaglin (shore), CC BY 2.0; via Wikimedia Commons"
 tags: ["Louisiana", "museum", "Wohlert", "Jørgen Bo", "corridor", "Denmark", "garden"]
 ---
-In 1855, a courtier in charge of the Danish royal hunt, Alexander Brun, had a white villa built on the shore of the Øresund, about thirty kilometers north of Copenhagen. He married three times, and all three wives were named Louise. So the house was called Louisiana, a name that sounds like a distant land rather than a woman.
+In 1855, a courtier in charge of the Danish royal hunt, Alexander Brun, had a white villa built on the shore of the Øresund, about thirty kilometers north of Copenhagen. He married three times, and all three wives were named Louise. So the house was called Louisiana, a name that sounds like some faraway land.
 
 That name later followed the house into a new life. Almost a hundred years on, it became the name of one of the best-loved modern art museums in Europe. What I love about Louisiana is that it has almost no single block that stands out. To see why, let's simply follow the years.
 
@@ -28,13 +28,13 @@ The two he turned to next were Jørgen Bo (1919 to 1999) and Vilhelm Wohlert (19
 
 The brief sounds modest: join new parts to the old house and to the landscape around it without disturbing what is already there. The trees stay. The lawn stays.
 
-## 1956 to 1958: not one block, but gallery after gallery
+## 1956 to 1958: a museum grown gallery by gallery
 
 According to the museum, the first plan was the old villa plus a separate pavilion near the edge of the cliff above the sound. Bo and Wohlert chose another way: link the parts so a visitor feels like strolling through a garden under a roof. Construction began in mid-1956 and the museum opened in 1958.
 
 The opening wing, called the North Wing, has three galleries and a cafe looking across the water toward Sweden. Everything joins the villa through covered corridors with glass walls, set in an arc on the north side of the big lawn. Danish Design Review reports that the first corridors step gradually down along a ridge, between a stretch of water to the west and the beach to the east.
 
-On materials, the museum's page lists long whitewashed walls, exposed structure, laminated wooden ceilings and deep red tile floors. Large panes of glass open the interior to the garden. Between any two galleries there is a stretch of corridor, and that is where the eye gets to rest.
+On materials, the museum's page lists long whitewashed walls, exposed structure, laminated wooden ceilings and deep red tile floors. Large panes of glass open the interior to the garden. Between any two galleries there is a stretch of corridor that gives the eye a rest.
 
 I like to think of the route as one long room. A visitor leaves the villa, passes a glass stretch with grass and tree trunks, enters a gallery, comes back out into a corridor, and sees the trees again from another angle. This goes on until the water appears at the end of the path. The paintings stand still, but the view around you changes with every step, so a long walk does not tire you.
 

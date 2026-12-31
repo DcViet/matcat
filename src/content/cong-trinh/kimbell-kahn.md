@@ -62,11 +62,11 @@ Trong bài nói ở Pratt năm 1973 (*Essential Texts*, tr. 266), Kahn kể rằ
 
 Từ đó ông nói rằng vật chất là ánh sáng đã tiêu hao, và bóng của vật chất thuộc về ánh sáng. Cũng từ đó có câu về căn phòng tối: nó vẫn cần một khe sáng đủ để ta biết nó tối đến đâu. Khe ở đỉnh vòm Kimbell, theo cách đọc của mình, là cái khe ấy. Muốn có ánh sáng bạc dịu thì phải quyết định trước chỗ nào được tối.
 
-Cách đọc này gần với những gì Kahn làm ở Luanda, mà mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Ở đó ông dựng một bức tường rời cách cửa sổ vài bước để nắng chạm vào tường trước. Ở đây là tấm phản xạ đặt dưới khe. Cả hai đều không cho nắng đi thẳng vào mắt hay vào tranh, mà đặt giữa đường đi một bề mặt để biến nắng thành thứ ánh sáng dịu hơn. Đó là liên tưởng của mình, không phải của Kahn.
+Cách đọc này gần với những gì Kahn làm ở Luanda, mà mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Ở đó ông dựng một bức tường rời cách cửa sổ vài bước để nắng chạm vào tường trước. Ở đây là tấm phản xạ đặt dưới khe. Cả hai đều đặt giữa đường đi của nắng một bề mặt, để khi tới được mắt người hay tới tranh thì nắng đã thành thứ ánh sáng dịu hơn. Phần nối hai công trình này lại là suy nghĩ riêng của mình.
 
 ## Những điều còn chưa trọn vẹn
 
-Filler gọi Kimbell là bảo tàng nghệ thuật được yêu mến nhất, "luxe, calme et volupté" (xa hoa, tĩnh lặng, khoái cảm), mượn tên một bức tranh của Matisse. Nên nhớ đó là đánh giá của một nhà phê bình (Verdaguer cũng nghĩ tương tự), chứ không phải phán quyết chung.
+Filler gọi Kimbell là bảo tàng nghệ thuật được yêu mến nhất, "luxe, calme et volupté" (xa hoa, tĩnh lặng, khoái cảm), mượn tên một bức tranh của Matisse. Lời khen này là đánh giá riêng của một nhà phê bình (Verdaguer cũng nghĩ tương tự), nên bạn cứ đón nhận nó ở mức ấy thôi.
 
 Còn một chi tiết nhỏ đáng ngẫm. Năm 2013, bảo tàng mở thêm tòa nhà của Renzo Piano, đặt cách tòa nhà của Kahn chừng 65 yard (khoảng 60 m) về phía tây, để công trình cũ không bị che chắn. Khoảng cách ấy cho thấy người ta coi tòa nhà của Kahn như một vật cần được nhìn trọn.
 

@@ -38,7 +38,7 @@ The Josephine Baker school in La Courneuve (France) goes further. The designers 
 
 ## The courtyard and the eaves extend the classroom
 
-In the catalogue, outdoor play space is not an afterthought. It is the classroom extended, roofed and sized to a child.
+In the catalogue, outdoor play space is treated as the classroom extended, roofed and sized to a child.
 
 La Rambleta (Moncada, Spain) is a small house around a courtyard, with every room looking into the yard to stay clear of traffic noise. Hugging the Garden (Austria) has balconies and projecting roofs, so children can still play outside in the rain and still see the seasons and the weather. Matsuigaoka 2 (Japan) has deep eaves that are both a place to play and a way to adjust the sun. The Jelka and Ajda schools (Slovenia) also have roofed verandas against rain and harsh sun.
 
@@ -56,9 +56,9 @@ What they share is the loop: walk one stretch and you come back to where you beg
 
 There are two downsides to mention. Complicated forms raise costs and make supervision harder. A big shared hall, like the one at Zarja (Slovenia, 10 units for 170 children), can get noisy without quiet corners. So every loop needs somewhere for a child to retreat to.
 
-## Colour and light to play with, not to decorate
+## Colour and light for children to play with
 
-At Velez-Rubio (Spain), floor and skirting colours follow age: blue for under-ones, orange for one- to two-year-olds, green for two- to three-year-olds. Tying each colour to a state, such as relaxing or active, is the architects' interpretation, not a measured result. Even so, colour here does a clear job: it shows children the way.
+At Velez-Rubio (Spain), floor and skirting colours follow age: blue for under-ones, orange for one- to two-year-olds, green for two- to three-year-olds. Tying each colour to a state, such as relaxing or active, is the architects' own interpretation, with no measurements behind it. Even so, colour here does a clear job: it shows children the way.
 
 At the Rainbow school (Paris), classroom doors match the floor colour, while the classroom walls stay white so children can express themselves. At Kekec (Ljubljana), rotating timber slats have one bare wood face and one face painted in nine colours: they shade the sun, they are toys, and they change the look of the school. At Leimond-Nagahama (Japan), light wells of many shapes and colours in a high ceiling bring light that changes with the hour and the season, so children can chase it and play with it. Shani Hay (Israel) goes the opposite way, using only blue, white, red and wood to keep the environment calm and uncluttered.
 

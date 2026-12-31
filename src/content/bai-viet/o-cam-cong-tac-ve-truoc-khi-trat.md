@@ -1,6 +1,6 @@
 ---
 title: "Đi một vòng từ cửa tới giường rồi hãy chấm ổ cắm, công tắc"
-description: "Cầm cuộn băng keo đi từ cửa phòng tới giường, dán vào từng chỗ tay muốn với. Đó là bản vẽ điện nên có trong tay trước khi thợ trát tường."
+description: "Cầm cuộn băng keo đi từ cửa phòng tới giường, dán vào từng chỗ tay muốn với, và bạn sẽ có trong tay một bản vẽ điện trước khi thợ trát tường."
 seoTitle: "Vị trí ổ cắm, công tắc phòng ngủ: đi thử trước khi trát tường"
 date: 2027-01-11T20:00:00+07:00
 draft: false

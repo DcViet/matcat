@@ -55,7 +55,7 @@ Illustrative drawing, not an actual drawing of the building. Widths and tower he
 
 In the drawing you can see three levels shrinking and rising like a stepped pyramid. The stairs up to the inner level are very steep. One source gives about 50 to 55 degrees, another up to 70, so all I will say is that they are far steeper than any stair in a house. To reach the highest place you have to climb it under your own power.
 
-The scholar Eleanor Mannikka, in *Angkor Wat: Time, Space, and Kingship* (1996), reads the three levels as steps for the king, for the Brahmins together with the moon, and for the god Vishnu. It is one reading, not one everyone shares, but it fits what climbing feels like: the higher you go, the fewer people share your footing and the closer you are to the sky.
+The scholar Eleanor Mannikka, in *Angkor Wat: Time, Space, and Kingship* (1996), reads the three levels as steps for the king, for the Brahmins together with the moon, and for the god Vishnu. Not everyone shares this reading, but it fits what climbing feels like: the higher you go, the fewer people share your footing and the closer you are to the sky.
 
 ## Five towers and where the sun rises
 

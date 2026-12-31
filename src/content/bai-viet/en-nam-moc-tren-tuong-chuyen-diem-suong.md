@@ -28,7 +28,7 @@ Set a glass of iced water on the table on a summer afternoon. Within minutes the
 
 The *Metric Handbook* (edited by David Adler, second edition, 1999) explains this in its chapter on the thermal environment: warm air can hold more water vapor than cold air. Cool a body of humid air far enough and it can no longer hold the vapor it carries, so the vapor begins turning into water. That temperature is called the dew point. The book works a memorable example: air at 20 degrees C and 70 percent humidity has a dew point of about 15 degrees C. In that room, any surface at 15 degrees or below will get wet, and any warmer surface stays dry.
 
-So water does not gather where the air is most humid. It gathers where the surface is coldest. If you want to know where a wall will go mouldy, do not look for the damp spot. Look for the cold one.
+So water gathers on the coldest surface first, even if the moisture came from across the room. If you want to know where a wall will go mouldy, follow the cold spots.
 
 ## The Cold Spots in a Room
 
@@ -40,7 +40,7 @@ Now look back at the bedroom. The edge of the window is where glass meets metal,
 
 ## How Much Moisture Mould Needs
 
-The *Metric Handbook* gives two thresholds: mould germinates when relative humidity rises above 80 percent, and it spreads if humidity stays above 70 percent for long. That is the humidity of the thin layer of air against the wall, not the air in the middle of the room. The film of air clinging to a cold surface is always more humid than the air around you, which is why a wall can go mouldy while the meter on the desk reads a comfortable number.
+The *Metric Handbook* gives two thresholds: mould germinates when relative humidity rises above 80 percent, and it spreads if humidity stays above 70 percent for long. Both thresholds apply to the thin layer of air right against the wall. The film of air clinging to a cold surface is always more humid than the air around you, which is why a wall can go mouldy while the meter on the desk reads a comfortable number.
 
 Where does that moisture come from? The book names three sources: outdoor air; daily life, such as cooking, bathing, drying laundry and even breathing in your sleep; and water still held in the materials of a newly built house, which may take about a year to dry out. I have arranged them into a table:
 

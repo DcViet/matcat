@@ -25,7 +25,7 @@ Một nút buộc nhỏ xíu, vậy mà nó giữ một mái nhà cao có khi t�
 
 ## Nút mây không cứng, và chính vì thế nó bền
 
-Trong bài nghiên cứu về nhà sàn của người Ba Na ở Gia Lai (Tạp chí Kiến trúc, số 10 năm 2013), kiến trúc sư Nguyễn Hồng Hà ghi rằng thanh kèo và dầm được buộc bằng dây mây, kết hợp với khoét mộng để gỗ ngàm vào nhau. Đó là nhà ở thường của gia đình, chưa phải nhà rông, nhưng cách nối thì cùng một họ.
+Trong bài nghiên cứu về nhà sàn của người Ba Na ở Gia Lai (Tạp chí Kiến trúc, số 10 năm 2013), kiến trúc sư Nguyễn Hồng Hà ghi rằng thanh kèo và dầm được buộc bằng dây mây, kết hợp với khoét mộng để gỗ ngàm vào nhau. Những ngôi nhà trong nghiên cứu ấy là nhà ở thường của gia đình, song cách nối thì cùng một họ với nhà rông.
 
 Mây dẻo, còn đinh sắt thì cứng. Một số bài viết về nhà rông giải thích rằng nhờ vậy cả khung nhà có độ đàn hồi: gió bão làm nhà rung lắc mà không toạc ra. Mình nghĩ cách hiểu này hợp lý, vì khung gỗ cao như thế sẽ luôn có chút xê dịch, và một mối nối chịu được xê dịch bao giờ cũng sống lâu hơn mối nối chống lại nó. Nếu bạn đã đọc bài [Võ Trọng Nghĩa và mái vòm tre: chọn nối bằng dây, không nối bằng thép](/cong-trinh/vo-trong-nghia-tre-va-mai-nha-nhiet-doi/), bạn sẽ nhận ra cùng một ý tưởng, chỉ khác là người Tây Nguyên đã làm điều ấy từ lâu.
 
@@ -55,7 +55,7 @@ Nhà rông nằm ở giữa làng, trên khoảng đất rộng, và theo Wikipe
 
 Mái cao vì thế còn có một việc nữa, không liên quan gì đến kỹ thuật: nó là dấu hiệu của làng, thấy được từ xa giữa nương rẫy và rừng. Báo Gia Lai ghi lại một câu nói của người dân vùng này: làng không có nhà rông là làng đàn bà. Dựng một ngôi nhà rông to là cách làng tỏ cho các làng khác thấy sức mạnh của mình.
 
-Một mái nhà vừa chống gió mưa, vừa gọi cả làng về, vừa thay được từng lớp tranh sau vài năm. Với mình, đó là một kiểu thông minh mà nhiều ngôi nhà bây giờ chưa có.
+Mái nhà ấy vừa chống gió mưa, vừa gọi cả làng về, lại thay được từng lớp tranh sau vài năm, một sự khôn khéo mà mình thấy nhiều ngôi nhà bây giờ còn thiếu.
 
 ## Nếu bạn đang tính chuyện làm nhà
 

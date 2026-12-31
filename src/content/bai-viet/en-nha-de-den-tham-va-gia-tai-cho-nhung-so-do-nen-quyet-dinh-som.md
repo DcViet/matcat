@@ -23,7 +23,7 @@ It sounds like a question about someone else, but the answer is for you. In a th
 
 ## What makes a house easy to visit?
 
-In *Interior Design Illustrated* (2012), Ching and Binggeli call it *visitability*: building new houses so that people with limited mobility can live in them and visit them easily (p. 364). They note that many single-family houses have steps at every entrance, and that this is the first barrier (pp. 5, 31). Ian Chown, in the *Metric Handbook* (Adler, ed., 2nd ed., 1999, chapter 33), boils it down to three things: a level entrance, doors and corridors wide enough, and a living room and toilet on the entrance floor.
+In *Interior Design Illustrated* (2012), Ching and Binggeli call it *visitability*: building new houses so that people with limited mobility can live in them and visit them easily (p. 364). They note that steps at every entrance make many single-family houses hard to get into from the very start (pp. 5, 31). Ian Chown, in the *Metric Handbook* (Adler, ed., 2nd ed., 1999, chapter 33), boils it down to three things: a level entrance, doors and corridors wide enough, and a living room and toilet on the entrance floor.
 
 All three live inside walls, floors and the height of the plinth, so they have to be settled while you are still drawing the plan. I redrew them in one figure, using a city house 4 m wide.
 

@@ -43,7 +43,7 @@ With an open kitchen I add a habit: switch the hood on before lighting the flame
 
 ## Do I need to see the cook from the dining table?
 
-You should see the cook, though not the wok. That is why a sliding glass wall is such a good answer: the cook's face stays within everyone's view, parents can still watch small children, and the oil smoke stays on the wet side. On days when you only boil greens or make soup, slide the pane open and the two rooms become one.
+Yes. Keep the cook in view, and let the wok stay out of sight. A sliding glass wall handles this nicely: the cook's face stays within everyone's view, parents can still watch small children, and the oil smoke stays on the wet side. On days when you only boil greens or make soup, slide the pane open and the two rooms become one.
 
 
 ## How far should I walk from the fridge to the table?
@@ -60,7 +60,7 @@ At the back, outside the main block, or at the end of the rear veranda, with a d
 
 This is not a new idea. According to the Hoi An Heritage Conservation Center, rural three-bay houses often have a separate outbuilding for bedrooms, the kitchen and sometimes the toilet. Our grandparents moved the cooking out to an outbuilding long ago, before anyone called it a wet kitchen. A garden house also has an advantage a town house lacks: the smoke leaves straight into open sky, with no long duct.
 
-I add one small note. Check which way the seasonal wind blows and put the kitchen downwind of the main house, so the oil smell drifts to the garden rather than back into the living room. I discussed how to catch the breeze for a whole house in [Catching a Breeze in a Narrow House: Doors at Both Ends, or a Wind Shaft?](/en/bai-viet/gio-trong-nha-ong-hep-gieng-gio-hay-cua-doi-dien/).
+I add one small note. Check which way the seasonal wind blows and put the kitchen downwind of the main house, so the wind carries the oil smell out to the garden, away from the living room. I discussed how to catch the breeze for a whole house in [Catching a Breeze in a Narrow House: Doors at Both Ends, or a Wind Shaft?](/en/bai-viet/gio-trong-nha-ong-hep-gieng-gio-hay-cua-doi-dien/).
 
 When you write your brief, read [A Brief for the Architect: What to Write Before Drawing](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/) first, then put down these two lines plainly: what dishes your household cooks, and how many times a day. Those two lines help the designer choose between open and split better than any sample photo saved on your phone.
 

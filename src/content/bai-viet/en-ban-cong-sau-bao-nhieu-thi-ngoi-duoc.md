@@ -73,6 +73,6 @@ Drying laundry also needs a place of its own. I think one balcony should not car
 
 ## This weekend, take the tape outside
 
-Tape a table and two chairs onto your balcony floor, or onto a room of the same size if the house is not built yet. Sit, stand, carry a glass of water past. If it feels cramped, that is good news, because you have just saved yourself one slab repair. Photograph the taped plan and bring it to your meeting with the architect, and ask them to write the balcony's clear depth on the drawing.
+Tape a table and two chairs onto your balcony floor, or onto a room of the same size if the house is not built yet. Sit, stand, carry a glass of water past. If it feels cramped, be glad, because you have just saved yourself one slab repair. Photograph the taped plan and bring it to your meeting with the architect, and ask them to write the balcony's clear depth on the drawing.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

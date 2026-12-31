@@ -49,11 +49,11 @@ Chùa được công nhận là di tích lịch sử, văn hóa quốc gia trong
 
 Mình thử đọc theo hình dáng ở bức ảnh đầu bài. Cột đá chỉ chịu lực nén thẳng đứng, việc của nó là nâng. Ngay trên đỉnh cột, các đòn gỗ chồng nhau và chìa ra mỗi lúc một xa, giống như bàn tay xòe ra đỡ một cái mâm. Nhờ thế, đài rộng 3 m đứng được trên cột chỉ rộng 1,2 m: phần đài chìa ra ngoài thân cột gần một mét mỗi bên.
 
-Trên sàn đài, cột gỗ ở bốn góc đỡ phần mái. Mái ngói vươn bốn góc cong lên, trên nóc có hình hai rồng chầu mặt trăng. Chỗ này sách chỉ nêu hình dáng chứ không ghi chiều cao, nên trong sơ đồ mình vẽ ước phần hệ gỗ và mái, còn phần cột và đài thì đúng số đo.
+Trên sàn đài, cột gỗ ở bốn góc đỡ phần mái. Mái ngói vươn bốn góc cong lên, trên nóc có hình hai rồng chầu mặt trăng. Chỗ này sách mới cho biết hình dáng, còn chiều cao thì bỏ trống, nên trong sơ đồ mình vẽ ước phần hệ gỗ và mái, còn phần cột và đài thì đúng số đo.
 
 ## Chùa thời Lý có giống chùa bây giờ không?
 
-Chưa ai nói chắc được. Nhóm nghiên cứu của Trần Trọng Dương cùng Đào Xuân Ngọc và SEN Heritage lấy cột đá chùa Dạm làm chỗ tựa, vì cột ấy có sáu lỗ mộng, mỗi lỗ 17 × 17 × 34 cm. Từ đó, và từ cách đọc thư tịch, họ nghiêng về một đài hoa sen sáu cạnh trên một cột, chứ không phải đài vuông. Phương án này mới dừng ở đề xuất và mô phỏng ba chiều, chưa thấy ai dựng ngoài đời.
+Chưa ai nói chắc được. Nhóm nghiên cứu của Trần Trọng Dương cùng Đào Xuân Ngọc và SEN Heritage lấy cột đá chùa Dạm làm chỗ tựa, vì cột ấy có sáu lỗ mộng, mỗi lỗ 17 × 17 × 34 cm. Từ đó, và từ cách đọc thư tịch, họ gạt hình vuông sang một bên và nghiêng về một đài hoa sen sáu cạnh trên một cột. Phương án này mới dừng ở đề xuất và mô phỏng ba chiều, chưa thấy ai dựng ngoài đời.
 
 Cho nên khi đứng trước chùa hôm nay, bạn đang nhìn một bản đọc lại, giữ được tinh thần "một cột giữa hồ" của người xưa nhưng chưa chắc giữ được từng đường nét.
 

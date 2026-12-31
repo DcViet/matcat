@@ -39,7 +39,7 @@ Mình để ý chữ "kín" ở đây không có nghĩa là một bức tường
 
 ## Mặt riêng: mở về phía luồng tàu
 
-Phía đông nam thì ngược hẳn: mở và trong suốt, nhìn ra toàn cảnh luồng tàu và bãi tàu neo. Tầng trệt được nghĩ như một không gian liền, phòng khách, chỗ ăn và bếp hòa vào nhau rồi cùng nhìn ra sân hồ và biển. Phòng ăn còn nhô hẳn về phía trước để ăn bữa nào cũng có biển. Nhà cũng mở mặt ra con đường dạo ven bờ, chứ không quay lưng lại với nó.
+Phía đông nam thì ngược hẳn: mở và trong suốt, nhìn ra toàn cảnh luồng tàu và bãi tàu neo. Tầng trệt được nghĩ như một không gian liền, phòng khách, chỗ ăn và bếp hòa vào nhau rồi cùng nhìn ra sân hồ và biển. Phòng ăn còn nhô hẳn về phía trước để ăn bữa nào cũng có biển. Ngay cả với con đường dạo ven bờ, ngôi nhà cũng giữ một gương mặt cởi mở.
 
 ![Sơ đồ hai mặt của House 229: bảng hai cột, mặt đường đóng với tường nhám và khe kính hẹp, mặt riêng mở với kính suốt nhìn ra sân hồ; tầng hai là hộp phòng ngủ kín, bọc lam gỗ ngày tối đêm sáng](/images/house-229-sentosa-scda-hai-mat-mot-ngoi-nha.svg)
 

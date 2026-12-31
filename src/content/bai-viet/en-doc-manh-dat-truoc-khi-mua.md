@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 
 Nine o'clock on a Sunday morning, an agent walks you to a plot of land down a lane. The air is still cool, the lane is quiet, and the sun slants through the neighbor's row of areca palms. Half an hour later you are ready to say yes.
 
-The trouble is that this is only the plot at nine on a Sunday morning. There is also the plot at two in the afternoon in June, the plot after a heavy downpour, and the plot at six on a Monday evening when the whole lane comes home from work. If the finished house disappoints you, you can still change it. The sun, the low corner, the street and the neighbor stay with you for decades.
+The trouble is that you have only seen the plot at nine on a Sunday morning. There is also the plot at two in the afternoon in June, the plot after a heavy downpour, and the plot at six on a Monday evening when the whole lane comes home from work. If the finished house disappoints you, you can still change it. The sun, the low corner, the street and the neighbor stay with you for decades.
 
 ## Ching's List
 
@@ -58,7 +58,7 @@ Water is what land buyers skip most often, because on a sunny day there is none 
 
 For sloping land, Ching offers a rough marker: a slope under about 5 percent suits most outdoor activity and is easy to build on. He also advises keeping the existing landform and balancing cut and fill (sections 1.08–1.11). That figure comes from an American textbook, so treat it as a reference point only.
 
-Soil cannot be read by eye. Ching describes clay as swelling and shrinking strongly with moisture, which makes it unstable, and a high water table as weakening the ground's bearing capacity. To know for sure someone has to dig a test pit or drill, and that is an engineer's job. Your part is to ask two questions: what was here before, a rice field, a filled-in pond or long-settled residential land; and what kind of footings do the houses on both sides have, and are their walls cracked. When choosing a foundation, Ching also takes the neighboring buildings into account (section 3.02).
+Soil cannot be read by eye. Ching describes clay as swelling and shrinking strongly with moisture, which makes it unstable, and a high water table as weakening the ground's bearing capacity. To know for sure, have an engineer dig a test pit or drill. Your part is to ask two questions: what was here before, a rice field, a filled-in pond or long-settled residential land; and what kind of footings do the houses on both sides have, and are their walls cracked. When choosing a foundation, Ching also takes the neighboring buildings into account (section 3.02).
 
 ## Neighbors, the Street and the Zoning Sheet
 

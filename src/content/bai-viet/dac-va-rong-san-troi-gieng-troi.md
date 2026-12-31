@@ -56,6 +56,6 @@ Mô hình không tính được mọi thứ. Một sân trời hở thì mưa r�
 
 ## Bài tập năm phút
 
-Lấy mặt bằng một tầng nhà bạn đang ở, hoặc vẽ tay theo bước chân. Đánh dấu mọi cửa sổ, rồi đứng ở điểm xa cửa sổ nhất và đo bằng bước chân. Nếu hơn 5 m, đó là chỗ nhà cần một ô khoét, một cửa sổ trần, hay chỉ cần một bức tường kính. Thử vẽ một ô khoét 2 × 3 m vào chỗ đó và đo lại.
+Lấy mặt bằng một tầng nhà bạn đang ở, hoặc vẽ tay theo bước chân. Đánh dấu mọi cửa sổ, rồi đứng ở điểm xa cửa sổ nhất và đo bằng bước chân. Nếu hơn 5 m, chỗ ấy đang cần một ô khoét, một cửa sổ trần, hay chỉ cần một bức tường kính. Thử vẽ một ô khoét 2 × 3 m vào chỗ đó và đo lại.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

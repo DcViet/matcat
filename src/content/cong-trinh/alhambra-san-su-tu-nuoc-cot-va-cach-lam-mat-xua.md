@@ -75,7 +75,7 @@ Một sân nhỏ có nước chảy làm việc tốt hơn bạn nghĩ. Không c
 
 Điều thứ hai: hãy tính đường đi của gió trước khi tính cửa. Giếng trời trong nhà ống chính là họ hàng của gian tháp ấy: một chỗ cao để không khí nóng thoát lên, và một chỗ thấp, râm mát, cho không khí mát đi vào. Hành lang hay hiên sâu giữa hai chỗ đó là đệm cho cả hai.
 
-Và cuối cùng, hãy nhìn nước như một phần của nhà, không phải món trang trí đặt vào sau. Barragán, như mình đã kể ở bài [Nước làm im lặng cất tiếng](/nghe-thuat/nuoc-va-im-lang-san-vuon-andalus/), mang nước từ những sân vườn này về xứ ông. Còn ở Alhambra, nó đã nằm sẵn trong bản vẽ ngay từ đầu.
+Và cuối cùng, hãy nhìn nước như một phần của chính ngôi nhà. Barragán, như mình đã kể ở bài [Nước làm im lặng cất tiếng](/nghe-thuat/nuoc-va-im-lang-san-vuon-andalus/), mang nước từ những sân vườn này về xứ ông. Còn ở Alhambra, nó đã nằm sẵn trong bản vẽ ngay từ đầu.
 
 Lần tới đứng trong nhà mình vào lúc nóng nhất ngày, bạn thử lần theo hơi mát. Nó bắt đầu ở đâu, qua chỗ nào, rồi thoát ra ngả nào? Nếu bạn kể được đường đi ấy, căn nhà đã mát nhờ chính nó rồi.
 

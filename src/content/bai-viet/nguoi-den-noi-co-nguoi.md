@@ -38,11 +38,11 @@ Có một điều ít ai nghĩ tới: mắt và tai đều chỉ với được 
 
 ![Thang giác quan theo khoảng cách giữa hai người, từ 1 m đến 100 m, vẽ theo thang logarit](/images/gehl-giac-quan-khoang-cach.svg)
 
-Ở cách 70–100 m, ta chỉ nhận ra đó là đàn ông hay phụ nữ, già hay trẻ, đi dáng thế nào và đang làm gì. Đến khoảng 30 m thì thấy được nét mặt. Ở 20–25 m, ta đã đoán được tâm trạng của người kia, và theo Gehl, đó là lúc cuộc gặp gỡ bắt đầu thú vị. Trong khoảng 7 m, nói chuyện còn dễ; còn 1–3 m là khoảng cách trò chuyện bình thường. Hall chia những khoảng gần hơn thành bốn vùng: thân mật (đến 0,45 m), cá nhân (0,45–1,3 m), xã hội (1,3–3,75 m) và công cộng (trên 3,75 m).
+Ở cách 70–100 m, ta chỉ nhận ra đó là đàn ông hay phụ nữ, già hay trẻ, đi dáng thế nào và đang làm gì. Đến khoảng 30 m thì thấy được nét mặt. Ở 20–25 m, ta đã đoán được tâm trạng của người kia, và theo Gehl, cuộc gặp gỡ từ tầm này bắt đầu trở nên thú vị. Trong khoảng 7 m, nói chuyện còn dễ; còn 1–3 m là khoảng cách trò chuyện bình thường. Hall chia những khoảng gần hơn thành bốn vùng: thân mật (đến 0,45 m), cá nhân (0,45–1,3 m), xã hội (1,3–3,75 m) và công cộng (trên 3,75 m).
 
 Những cự ly ấy khớp với vài con số quen thuộc: khán phòng nhà hát xa nhất cũng chỉ khoảng 30–35 m, sân bóng khoảng 70 m. Gehl còn nhận xét thêm: không gian nhỏ thì thấy ấm, không gian lớn thì thấy lạnh.
 
-Mình thử đặt bức ảnh bìa vào thước đo này. Hai người ngồi trên ban công tầng một của căn nhà phố ấy cách vỉa hè chừng vài mét, tức nằm gọn trong tầm nói chuyện còn dễ. Đó là suy đoán của mình qua bức ảnh, không phải số đo thật.
+Mình thử đặt bức ảnh bìa vào thước đo này. Hai người ngồi trên ban công tầng một của căn nhà phố ấy cách vỉa hè chừng vài mét, tức nằm gọn trong tầm nói chuyện còn dễ. Mình chỉ nhìn ảnh mà đoán như vậy thôi, chưa hề đo đạc ngoài thực tế.
 
 ## Ba mét trước cửa nhà
 
@@ -54,7 +54,7 @@ Bộ hướng dẫn thiết kế đường phố của NACTO (2016) nói cùng �
 
 Muốn trò chuyện thì phải nghe được nhau. Phố đi bộ ồn chừng 50 dB; trên 60 dB, theo Gehl, người ta không còn nói chuyện bình thường được nữa (mục 4.5–4.6, tr. 167–185). Cách đặt ghế cũng quyết định cuộc trò chuyện có bắt đầu được không: ghế quay lưng vào nhau, hoặc đặt xa nhau, thì khó nói chuyện; ghế đặt vuông góc hay xếp thành vòng cung thì dễ mở lời, mà muốn rút ra cũng dễ.
 
-Mình thấy rõ nhất ở những quán nằm sát lòng đường đông xe máy, nơi tiếng còi bắt mọi người phải nói to lên. Đó là quan sát của mình, không phải số đo.
+Mình thấy rõ nhất ở những quán nằm sát lòng đường đông xe máy, nơi tiếng còi bắt mọi người phải nói to lên. Chuyện này mình rút ra từ những lần ngồi quan sát và chưa có số đo nào đi kèm.
 
 ## Ở lại càng lâu, người ở lại càng nhiều
 

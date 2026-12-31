@@ -32,7 +32,7 @@ The upright sheet has an obvious difficulty: it is narrow, so a far view cannot 
 
 ## A branch cutting across the sheet
 
-In the Kameido print, the foreground is a plum tree the Japanese call "reclining dragon plum" (garyūbai), its thick limbs bending like a dragon's body. Hiroshige cuts the tree at both the top and the bottom edges, so you see neither root nor crown. The tree is no longer one particular plum. It becomes a frame set close to the eye.
+In the Kameido print, the foreground is a plum tree the Japanese call "reclining dragon plum" (garyūbai), its thick limbs bending like a dragon's body. Hiroshige cuts the tree at both the top and the bottom edges, so you see neither root nor crown. That turns the plum into a frame set close to the viewer's eye.
 
 Color does the rest. The near tree is a solid grey mass, the sky behind it a red-orange, and the far orchard thin and bright. The eye travels from dark to light and from big to small, and it reads distance from those two things alone.
 
@@ -50,7 +50,7 @@ The third print, "Asakusa Ricefields and Torinomachi Festival," does the opposit
 
 In the late nineteenth century these prints reached Paris. According to the Van Gogh Museum, he copied the Kameido print in oil in autumn 1887, on a canvas of 55.6 by 46.8 centimeters, and framed it with Japanese characters copied from other prints. He kept the composition and only pushed the colors harder. He first saw the Ōhashi print in 1886 on the cover of *Paris Illustré* and copied that too, diagonal rain included.
 
-Monet collected. The Giverny house still holds 48 prints by Hiroshige, according to the Fondation Claude Monet. My guess is that what they took from him was this: a picture can start from something close to the eye, not necessarily from the horizon.
+Monet collected. The Giverny house still holds 48 prints by Hiroshige, according to the Fondation Claude Monet. My guess is that what they took from him was this: a picture can start from something close to the eye.
 
 ## For your window and your garden gate
 
@@ -71,7 +71,7 @@ A garden gate works the same way. A low crossbeam, or a tree planted off to one 
 
 ## Try it once at your own window
 
-Sit where you sit most, hold a finger or a pen about an arm's length from your eye, and slide it slowly toward the edge of the window. When the view outside suddenly pulls back and deepens, that is what Hiroshige saw. Then look in the yard for a branch, post or eave that stands in exactly that place.
+Sit where you sit most, hold a finger or a pen about an arm's length from your eye, and slide it slowly toward the edge of the window. When the view outside suddenly pulls back and deepens, you are seeing what Hiroshige saw. Then look in the yard for a branch, post or eave that stands in exactly that place.
 
 Hiroshige died in the tenth month of 1858, and his pupil Hiroshige II completed the series. The cat at the window is still sitting there, looking out over the fields.
 

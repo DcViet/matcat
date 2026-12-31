@@ -1,6 +1,6 @@
 ---
 title: "Ise Jingu: Japan's Oldest Shrine Is Not Yet Twenty Years Old"
-description: "Ise Jingu is rebuilt in full every twenty years, on two plots side by side. What gets kept is the carpenters' craft, not the old timber."
+description: "Ise Jingu is rebuilt in full every twenty years, on two plots side by side. Each rebuilding keeps the carpenters' craft alive."
 seoTitle: "Ise Jingu Rebuilt Every 20 Years: Preserving a Craft | Mặt Cắt"
 metaDescription: "Ise Jingu in Japan is rebuilt every 20 years (Shikinen Sengu) in hinoki cypress, without nails, on two adjacent plots. Keeping the craft, not the old wood."
 date: 2027-01-19T08:00:00+07:00
@@ -46,7 +46,7 @@ The old sanctuary is not thrown away. The sources differ on the details of each 
 
 In 1994 in Nara, forty-five delegates from twenty-eight countries met to discuss what makes a heritage site "authentic." The resulting Nara Document builds on the Venice Charter (1964), which allowed old fabric to be reassembled but not reconstructed. The Nara Document states that authenticity must be understood within the culture of each place. According to Wikipedia, Japan's government wanted a wider set of criteria so that its own practice of periodically dismantling and reassembling timber buildings would be recognized.
 
-I will not claim Ise is the only reason, but the spirit is clear: in some carpentry traditions, authenticity lives in the form, the method and the maker rather than in old material. Another Japanese timber building, the Katsura villa I wrote about in [Katsura Through Bruno Taut's Eyes](/en/cong-trinh/katsura-kyoto-nha-va-vuon-qua-mat-bruno-taut/), lives the opposite way: it stands still for centuries and lets time leave its marks. Both are worth respecting, since each place chooses to keep something different.
+I will not claim Ise is the only reason, but the spirit is clear: in some carpentry traditions, authenticity lives in the form, the method and the maker, so a building can be given new timber and still count as the real thing. Another Japanese timber building, the Katsura villa I wrote about in [Katsura Through Bruno Taut's Eyes](/en/cong-trinh/katsura-kyoto-nha-va-vuon-qua-mat-bruno-taut/), lives the opposite way: it stands still for centuries and lets time leave its marks. Both are worth respecting, since each place chooses to keep something different.
 
 ## Three questions for renovating an old house
 
@@ -58,6 +58,6 @@ If you are thinking about repairing a timber house or an old family home, bring 
 
 ## Try this
 
-Some day, stand in front of an old wooden door or table at home and look closely where two pieces of wood meet. Ask who made it and where they learned the trade. You may find it more precious, because the maker's hand is still in every joint, and not only because of the age of the wood.
+Some day, stand in front of an old wooden door or table at home and look closely where two pieces of wood meet. Ask who made it and where they learned the trade. You may find it more precious, because besides the age of the wood, the maker's hand is still in every joint.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

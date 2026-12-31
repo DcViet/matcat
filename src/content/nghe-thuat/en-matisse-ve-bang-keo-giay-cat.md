@@ -44,7 +44,7 @@ At home, a sheet of foam board or cardboard from a box, standing upright, is eno
 
 ## Only then, the glue
 
-The shapes are fixed to the ground once they look right. *The Snail* (1953), now in the Tate collection in Britain, is made of colored paper pasted on white paper mounted on canvas, almost 2.9 meters each way. In this one he tore the paper by hand instead of cutting it, so the ragged edges are a pleasure to look at. The pool was not fixed down until after his death in 1954, when mounters in Paris did the job. Many years later, when MoMA conserved it, the blue shapes were pinned back through their old pinholes.
+The shapes are fixed to the ground once they look right. *The Snail* (1953), now in the Tate collection in Britain, is made of colored paper pasted on white paper mounted on canvas, almost 2.9 meters each way. For this one he put the scissors aside and tore the paper by hand, so the ragged edges are a pleasure to look at. The pool was not fixed down until after his death in 1954, when mounters in Paris did the job. Many years later, when MoMA conserved it, the blue shapes were pinned back through their old pinholes.
 
 When you glue at home, take a photo first to remember the positions, lift one shape at a time, dab a few spots of glue on the back and set it down again. Do not coat the whole piece, because painted paper wrinkles easily when it gets too wet.
 

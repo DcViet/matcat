@@ -40,7 +40,7 @@ Look at the drawing and you will see that the three middle doors are square-head
 
 This gate was built less to pass through than to stand on. Vietnamese Wikipedia says the ceremony of ban soc, when the court issued the new calendar to the whole country on the first day of the twelfth lunar month, was moved to Ngo Mon in the twelfth month of Minh Mang's twenty-first year (1840). The place was also used for truyen lo, the calling out of the names of those who passed the highest examinations, and for military reviews.
 
-The king sat above and the people stood below, looking up. For that, the pavilion had to be raised, and it was raised by a firm platform rather than by its own bulk.
+The king sat above and the people stood below, looking up. For that, the pavilion had to be raised, and the job of raising it went to a firm platform underneath.
 
 ## Ngu Phung: a light pavilion on a heavy base
 

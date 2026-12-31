@@ -38,13 +38,13 @@ Căn phòng trong mô hình được vẽ đúng tỉ lệ: cửa cao 2,1 m, m�
 
 Quy tắc của Panero và Zelnik rất dễ nhớ: mặt làm việc khi đứng nên thấp hơn khuỷu tay khoảng 7,6 cm. Người cao 1,55 m có khuỷu ở khoảng 0,98 m, mặt bếp vừa tay là 0,90 m. Người cao 1,90 m có khuỷu ở khoảng 1,20 m, và mặt bếp 0,90 m làm họ cúi cả ngày. Lý do chi tiết hơn nằm ở bài [Bếp dễ nấu bắt đầu từ cùi chỏ](/bai-viet/bep-de-nau-bat-dau-tu-cui-cho/).
 
-Bé năm tuổi cao khoảng 1,1 m theo chuẩn tăng trưởng của WHO. Tay giơ thẳng lên chạm khoảng 1,38 m, trong khi đáy tủ treo thường cách mặt bếp chừng 0,5 m, tức nằm quanh 1,4 m. Bé không với được ngay cả ngăn thấp nhất. Chiều cao trung bình cũng đổi theo thời gian và nơi sống. Thanh niên 18 tuổi ở Việt Nam, theo Tổng điều tra dinh dưỡng 2019 đến 2020 của Viện Dinh dưỡng quốc gia, cao trung bình 168,1 cm với nam và 156,2 cm với nữ. Ở nhà bạn có thể không ai bằng con số ấy, và đó là lý do bài [Không có ai là người trung bình cả](/bai-viet/khong-co-nguoi-trung-binh/) khuyên đo chính người dùng.
+Bé năm tuổi cao khoảng 1,1 m theo chuẩn tăng trưởng của WHO. Tay giơ thẳng lên chạm khoảng 1,38 m, trong khi đáy tủ treo thường cách mặt bếp chừng 0,5 m, tức nằm quanh 1,4 m. Bé không với được ngay cả ngăn thấp nhất. Chiều cao trung bình cũng đổi theo thời gian và nơi sống. Thanh niên 18 tuổi ở Việt Nam, theo Tổng điều tra dinh dưỡng 2019 đến 2020 của Viện Dinh dưỡng quốc gia, cao trung bình 168,1 cm với nam và 156,2 cm với nữ. Ở nhà bạn có thể không ai bằng con số ấy, nên bạn cứ đo chính những người sẽ dùng, như bài [Không có ai là người trung bình cả](/bai-viet/khong-co-nguoi-trung-binh/) đã khuyên.
 
 ## Cửa: bề rộng nhìn ngang, chiều cao nhìn đứng
 
 Cửa cao 2,1 m đủ cho gần như mọi người đi bộ: người cao 1,9 m còn chừa 20 cm trên đầu. Bề rộng mới là chỗ cần để ý. Vai người trưởng thành rộng chừng 0,26 lần chiều cao, tức khoảng 0,44 m với người 1,7 m, nên cửa 0,7 m vẫn lọt người đi bộ.
 
-Với xe lăn thì khác. Xe rộng khoảng 0,65 m kể cả bánh, còn hai tay phải đặt lên bánh để đẩy. Cửa 0,7 m chỉ chừa mỗi bên hai ba phân. Chuẩn ADA 2010 của Mỹ yêu cầu cửa rộng thông thủy ít nhất 0,815 m (32 inch). Đó là một con số tham khảo đáng nhớ khi bạn chọn cửa phòng tắm.
+Với xe lăn thì khác. Xe rộng khoảng 0,65 m kể cả bánh, còn hai tay phải đặt lên bánh để đẩy. Cửa 0,7 m chỉ chừa mỗi bên hai ba phân. Chuẩn ADA 2010 của Mỹ yêu cầu cửa rộng thông thủy ít nhất 0,815 m (32 inch), một mốc tham khảo bạn nên nhớ khi chọn cửa phòng tắm.
 
 ## Thang: công thức cho bước chân và tay vịn cho bàn tay
 
@@ -52,7 +52,7 @@ Thang có hai số: chiều cao bậc và chiều sâu mặt bậc. Từ thế k
 
 Cùng một bậc cao 17 cm, người 1,7 m thấy nó bằng khoảng 35% chiều cao đầu gối, còn bé năm tuổi thấy nó bằng hơn một nửa. Tay vịn cao 0,9 m cao hơn khuỷu bé tới 21 cm. Quy chuẩn về công trình tiếp cận của Việt Nam (QCVN 10:2014/BXD) đặt tay vịn lối dốc ở 0,9 m, và khi làm hai tầng thì tầng thấp ở 0,7 m. Chọn bé năm tuổi trong mô hình là thấy lý do.
 
-Người ngồi xe lăn không dùng được bậc. Sáu bậc cao 17 cm nâng lên 1,02 m, và dốc 1:12, độ dốc tối đa theo chuẩn ADA, cho độ cao ấy phải dài hơn 12 m. Chỗ để đặt một lối dốc như thế cần được tính từ lúc vẽ mặt bằng chứ không phải lúc xây xong.
+Người ngồi xe lăn không dùng được bậc. Sáu bậc cao 17 cm nâng lên 1,02 m, và dốc 1:12, độ dốc tối đa theo chuẩn ADA, cho độ cao ấy phải dài hơn 12 m. Vì vậy, bạn cần chừa chỗ cho một lối dốc như thế ngay từ lúc vẽ mặt bằng.
 
 ## Trần: khoảng trống trên đầu
 

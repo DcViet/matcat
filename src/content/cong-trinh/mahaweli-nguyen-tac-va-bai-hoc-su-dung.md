@@ -7,7 +7,7 @@ architect: "Geoffrey Bawa"
 location: "Colombo, Sri Lanka"
 year: "Thiết kế 1972, hoàn thành 1978"
 cover: "/images/mahaweli-nguyen-tac-va-bai-hoc-su-dung-kondephy.jpg"
-coverAlt: "Hồ Beira ở Colombo vào ban ngày: mặt nước xanh lục, một cù lao nhỏ có cây lớn, cây cầu treo bắc ngang bên phải, và những tòa nhà cao nhìn lên trên nền trời nắng có mây. Đây là ảnh khu hồ, không phải ảnh tòa Mahaweli."
+coverAlt: "Hồ Beira ở Colombo vào ban ngày: mặt nước xanh lục, một cù lao nhỏ có cây lớn, cây cầu treo bắc ngang bên phải, và những tòa nhà cao nhìn lên trên nền trời nắng có mây. Tấm này chụp cảnh khu hồ, bạn đừng nhầm là ảnh tòa Mahaweli."
 coverCredit: "Kondephy, CC BY-SA 4.0, qua Wikimedia Commons"
 tags: ["Geoffrey Bawa", "Mahaweli", "kiến trúc nhiệt đới", "thông gió tự nhiên", "hành vi người dùng"]
 ---
@@ -25,7 +25,7 @@ Chuyện tương tự đã xảy ra ở một tòa nhà thật, với quy mô l�
 
 ## Một cao ốc tính từng đường gió
 
-Theo bài của Tan Beng Kiang và David Robson (PLEA 2006), tòa nhà này vốn là State Mortgage Bank, nay gọi là Mahaweli Building. Geoffrey Bawa thiết kế năm 1972, xây xong năm 1978, và đó là công trình cao tầng duy nhất ông từng xây. Khu đất nằm lệch giữa hồ Beira và một công viên. Những nguyên tắc chính của thiết kế:
+Theo bài của Tan Beng Kiang và David Robson (PLEA 2006), tòa nhà này vốn là State Mortgage Bank, nay gọi là Mahaweli Building. Geoffrey Bawa thiết kế tòa nhà năm 1972 và xây xong năm 1978. Trong cả sự nghiệp, ông chỉ xây đúng một công trình cao tầng này. Khu đất nằm lệch giữa hồ Beira và một công viên. Những nguyên tắc chính của thiết kế:
 
 - **Hình khối đón gió, né nắng.** Mặt chính hướng bắc nam, hình mặt bằng bắt gió mùa đông bắc và tây nam. Tòa nhà thấp và đế rộng, vì thang máy thời đó chưa đáng tin. Khi mất điện, người ta đi bộ xuống bằng cầu thang có ánh sáng tự nhiên.
 - **Gió vào ở nhiều độ cao.** Ô gió bê tông đúc sẵn nằm ngay ngưỡng cửa, sàn đua phía trên che mưa, nên gió vào được cả khi cửa đóng. Thêm cửa xoay đứng và những lỗ cao giữa văn phòng với sảnh thang cho gió đi xuyên.
@@ -52,7 +52,7 @@ Theo cùng bài báo, ngay sau khi xây xong năm 1978, những người dùng �
 
 Mình muốn nhấn vào chữ “vì” trong các dòng trên. Không ai bít lỗ gió để phá thiết kế. Họ chỉ làm điều hợp lý ở chỗ mình ngồi, và cộng lại thì tòa nhà thành một thứ khác hẳn.
 
-Dữ liệu của bài là quan sát và phỏng vấn, chứ không có đo đạc. Thêm nữa, tòa nhà đã bị sửa, nên khó coi nó là bằng chứng cho cả hai chiều: không thể bảo thiết kế gốc chạy tốt, cũng không thể bảo nó thất bại.
+Bài nghiên cứu chỉ dựa trên quan sát và phỏng vấn, chưa có số đo nào. Thêm nữa, tòa nhà đã bị sửa, nên khó coi nó là bằng chứng cho cả hai chiều: không thể bảo thiết kế gốc chạy tốt, cũng không thể bảo nó thất bại.
 
 ## Người ở cần lý do để mở cửa
 

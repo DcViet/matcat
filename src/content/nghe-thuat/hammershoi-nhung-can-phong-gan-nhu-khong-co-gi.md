@@ -30,7 +30,7 @@ Hammershøi sinh năm 1864 ở Copenhagen, cưới bà Ida Ilsted năm 1891. Kho
 
 Các nhà bán đấu giá và bảo tàng mô tả căn hộ giống nhau: những gian nhà thông nhau, ít đồ đạc, tường xám, cánh cửa sơn trắng đặc (Sotheby's, 2017). Ông có ba chỗ đứng ưa thích: phòng khách, phòng ăn, và một phòng nhỏ nhìn ra sân trong. Ba góc nhìn ấy, ông quay lại hết lần này đến lần khác (Sotheby's, bài *Room for the Imagination*).
 
-Đó mới là quyết định lớn của ông. Không đi tìm đề tài mới, không dọn đến nơi nhiều cảnh đẹp hơn, ông ở yên và nhìn kỹ một nơi cho tới khi nó nói hết.
+Không đi tìm đề tài mới, không dọn đến nơi nhiều cảnh đẹp hơn, ông ở yên và nhìn kỹ một nơi cho tới khi nó nói hết.
 
 ## Cùng một góc phòng, mỗi lần bớt một ít
 

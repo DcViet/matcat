@@ -25,7 +25,7 @@ Trên hộp bóng, chữ "soft white" hay "daylight" tùy hãng đặt tên, nê
 
 ## Mỗi phòng nên chọn khoảng bao nhiêu kelvin?
 
-Bài "Color matters when choosing light bulbs" trên Energy Trust Insider (Jaymz Rhime, 2017) gợi ý khoảng 2700 K cho phòng khách, phòng ngủ và phòng ăn, khoảng 3500 K cho bếp và chỗ làm việc, còn đèn đọc sách hay đèn bàn thì có thể sáng trắng hơn, tới 5000 K. Đây là lời khuyên tiêu dùng chứ không phải quy chuẩn, nhưng mình thấy nó khá sát với cách người ta sống trong nhà.
+Bài "Color matters when choosing light bulbs" trên Energy Trust Insider (Jaymz Rhime, 2017) gợi ý khoảng 2700 K cho phòng khách, phòng ngủ và phòng ăn, khoảng 3500 K cho bếp và chỗ làm việc, còn đèn đọc sách hay đèn bàn thì có thể sáng trắng hơn, tới 5000 K. Những con số này là lời khuyên cho người mua đèn, không mang tính bắt buộc, nhưng mình thấy chúng khá sát với cách người ta sống trong nhà.
 
 | Phòng | Khoảng gợi ý | Vì sao |
 |---|---|---|
@@ -48,7 +48,7 @@ Chuyện thứ hai, quan trọng hơn, là nhịp ngày đêm của cơ thể. N
 - Buổi tối, bắt đầu ít nhất 3 giờ trước giờ ngủ: tối đa 10 lux.
 - Lúc ngủ: tối đa 1 lux; nếu đêm phải dậy đi lại thì tối đa 10 lux.
 
-Từ đó rút ra một điều hơi ngược đời: căn phòng làm việc chỉ lờ mờ vài bóng vàng giữa ban ngày là chưa đủ cho cơ thể, dù nhìn rất ấm cúng. Còn buổi tối, màu ấm giúp ích thật, nhưng chưa đủ. Chính các tác giả viết rằng nhiều bóng LED trắng ấm 2700 đến 3000 K đã có thành phần xanh lam đủ thấp để đạt mức 10 lux khi độ rọi trong phòng chừng 30 lux; yếu tố quyết định là quang phổ của bóng chứ không phải chỉ con số kelvin. Vì thế buổi tối, ngoài việc chọn bóng ấm, bạn nên hạ độ sáng bằng dimmer và đừng để đèn chiếu thẳng vào mắt.
+Từ đó rút ra một điều hơi ngược đời: căn phòng làm việc chỉ lờ mờ vài bóng vàng giữa ban ngày là chưa đủ cho cơ thể, dù nhìn rất ấm cúng. Còn buổi tối, màu ấm giúp ích thật, nhưng chưa đủ. Chính các tác giả viết rằng nhiều bóng LED trắng ấm 2700 đến 3000 K đã có thành phần xanh lam đủ thấp để đạt mức 10 lux khi độ rọi trong phòng chừng 30 lux; yếu tố quyết định là quang phổ của bóng, còn riêng con số kelvin thì chưa nói đủ. Vì thế buổi tối, ngoài việc chọn bóng ấm, bạn nên hạ độ sáng bằng dimmer và đừng để đèn chiếu thẳng vào mắt.
 
 ## Chỉ số hoàn màu CRI là gì, và nên chọn bao nhiêu?
 

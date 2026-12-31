@@ -24,7 +24,7 @@ Người già còn thường với tay không xa bằng lúc trẻ, nhất là v
 
 ## Lối vào không bậc
 
-Ching và Binggeli nhận xét rằng nhiều nhà ở một gia đình có bậc ở mọi lối vào, và đó là rào cản đầu tiên. Trong cuốn *Metric Handbook* (Adler biên tập, 1999), Ian Chown gom lại các khuyến nghị của Anh cho nhà ở trọn đời: lối vào bằng phẳng hoặc dốc nhẹ, gờ ngưỡng cửa không quá 15 mm.
+Ching và Binggeli nhận xét rằng ở nhiều nhà một gia đình, rào cản đầu tiên là những bậc thềm nằm ngay mọi lối vào. Trong cuốn *Metric Handbook* (Adler biên tập, 1999), Ian Chown gom lại các khuyến nghị của Anh cho nhà ở trọn đời: lối vào bằng phẳng hoặc dốc nhẹ, gờ ngưỡng cửa không quá 15 mm.
 
 Ở ta, nền nhà hay tôn cao để tránh ngập, nên phải tính chuyện này ngay từ cao độ nền. Cùng cuốn sổ tay ấy khuyên dốc không quá 8%, tốt nhất là 6%. Giả sử nền cao hơn vỉa hè 45 cm, đường dốc 8% đã phải dài hơn 5,5 m. Một mảnh sân ngắn không chứa nổi, trừ khi bạn nghĩ tới nó lúc còn đang vẽ, cho dốc đi men theo hông nhà chẳng hạn. Mà cũng đừng bỏ hẳn bậc: với người chống nạng, dốc đôi khi còn khó đi hơn bậc, nên có vài bậc thấp kèm tay vịn nằm cạnh dốc thì hay.
 

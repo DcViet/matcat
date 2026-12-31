@@ -32,7 +32,7 @@ I have not seen any measurement that goes with it. It is an argument that many p
 
 The Danish architect Steen Eiler Rasmussen tells a story in the same direction in the first chapter of *Experiencing Architecture* (1959). Small children get to know the world by throwing, grasping, turning, climbing and knocking. A little older, they build a den from a blanket and two chairs. Rasmussen sees in that the seed of making a space for your own purpose.
 
-He also describes schoolboys behind the church of Santa Maria Maggiore in Rome. They use the steps and the curved wall as a ball court, playing something like squash. He writes that the boys come to understand horizontal and vertical surfaces on the slope better than many tourists with a guidebook. Rasmussen says plainly that this is his own observation, not experimental psychology.
+He also describes schoolboys behind the church of Santa Maria Maggiore in Rome. They use the steps and the curved wall as a ball court, playing something like squash. He writes that the boys come to understand horizontal and vertical surfaces on the slope better than many tourists with a guidebook. Rasmussen says plainly that this rests on his own observation and has not been tested by experimental psychology.
 
 Put the two stories side by side and one thing is shared. A chair, a blanket and a flight of steps were not made to be a den or a court. Because they have no fixed use, the child gives them one.
 

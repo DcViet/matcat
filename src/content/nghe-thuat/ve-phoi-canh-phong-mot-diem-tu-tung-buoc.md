@@ -30,7 +30,7 @@ Lấy một tờ giấy, một cây thước và cây bút chì. Mình sẽ đư
 
 **Bước 4: bốn tia qua bốn góc.** Từ điểm tụ, kẻ nhẹ bốn tia đi qua bốn góc của bức tường cuối, rồi kéo dài ra xa. Bốn tia ấy sẽ thành bốn đường giao nhau giữa các mặt của căn phòng: sàn gặp hai tường, trần gặp hai tường.
 
-**Bước 5: cắt theo khung.** Bây giờ phải quyết định dừng ở đâu. Đo từ điểm tụ đến một góc tường, rồi đặt thêm đúng một đoạn bằng chừng ấy nữa trên cùng tia. Làm vậy với cả bốn góc, nối bốn điểm mới thành một hình chữ nhật rộng 16 cm, cao 11,2 cm. Đó là khung tranh. Giữ lại phần nét trong khung, tẩy phần thừa ngoài khung: hai bức tường, sàn và trần tự hiện ra quanh bức tường cuối.
+**Bước 5: cắt theo khung.** Bây giờ phải quyết định dừng ở đâu. Đo từ điểm tụ đến một góc tường, rồi đặt thêm đúng một đoạn bằng chừng ấy nữa trên cùng tia. Làm vậy với cả bốn góc rồi nối bốn điểm mới lại, bạn được khung tranh, một hình chữ nhật rộng 16 cm, cao 11,2 cm. Giữ lại phần nét trong khung, tẩy phần thừa ngoài khung: hai bức tường, sàn và trần tự hiện ra quanh bức tường cuối.
 
 **Bước 6: người và ô sàn.** Một người cao 1,7 m đứng sát tường cuối cao 3,4 cm, và đỉnh đầu chỉ nhô khỏi đường chân trời 0,2 cm. Thử đặt thêm một người đứng giữa phòng, cách khung 2 m: bạn sẽ đo được khoảng 4,5 cm, và đỉnh đầu vẫn chỉ cao hơn đường chân trời chừng 0,3 cm. Người nào, ở xa gần ra sao, đầu cũng chạm quanh đường ấy. Nếu một cái đầu vọt lên cao hẳn hay tụt hẳn xuống thì có chỗ nào đó trong hình đang sai.
 

@@ -32,7 +32,7 @@ Với mặt đứng và mặt bằng, giới vẽ kiến trúc có sẵn một q
 
 ## Lượt thứ nhất: những mặt quay lưng lại với nắng
 
-Giờ thì bạn hỏi từng mặt tường: chỗ này có nhìn về phía mặt trời không? Mặt nào quay đi thì tô một lớp xám nhạt. Đó là **mặt khuất sáng**, tiếng Anh gọi là *shade*. Nó tối vì hướng của chính nó, chẳng phải vì bị ai che.
+Giờ thì bạn hỏi từng mặt tường: chỗ này có nhìn về phía mặt trời không? Mặt nào quay đi thì tô một lớp xám nhạt. Mặt tường ấy là **mặt khuất sáng**, tiếng Anh gọi là *shade*. Phía trước chẳng có gì che, nó tối đi chỉ vì hướng quay của chính nó.
 
 Trong hình trên, lượt này chỉ chạm vào hai nơi: vách xiên bên phải của ô cửa lồi, và nửa dưới bên phải của bụi cây. Ít vậy thôi mà ô cửa đã gập lại thành góc. Rasmussen tả đúng chuyện này trong *Experiencing Architecture* (1959): hai mặt tường trắng gặp nhau ở góc phòng, nếu sáng bằng nhau thì đường góc gần như biến mất, chỉ cần một mặt sẫm hơn là khối hiện ra.
 
@@ -58,7 +58,7 @@ Ngôi nhà đã có khối, nhưng trông vẫn như đang lơ lửng. Lúc này
 
 Marc Taro Holmes, trong *The Urban Sketcher*, dặn người học để ý **bóng tiếp xúc**: vệt tối ở nơi hai vật chạm nhau, hoặc nơi một vật đặt lên mặt đất (tr. 24 đến 29). Bạn đi một nét đậm ngay dưới mái, dưới bậu cửa sổ, dọc chân tường và dưới gốc bụi cây. Ngôi nhà ngồi xuống đất, vững vàng hẳn.
 
-Rồi bạn làm ngược lại một chút, lấy cục tẩy chấm nhẹ nhàng ở chân các mảng bóng. Sân nhà sáng nắng, và nắng ấy hắt ngược lên tường, nên phần thấp của mảng tối thường sáng hơn phần trên. Đó là **ánh phản xạ**. Có nó, mảng bóng trong trẻo hơn, khỏi đặc sệt như một miếng dán đen.
+Rồi bạn làm ngược lại một chút, lấy cục tẩy chấm nhẹ nhàng ở chân các mảng bóng. Sân nhà sáng nắng, và nắng ấy hắt ngược lên tường, nên phần thấp của mảng tối thường sáng hơn phần trên. Phần sáng thêm ấy gọi là **ánh phản xạ**. Có nó, mảng bóng trong trẻo hơn, khỏi đặc sệt như một miếng dán đen.
 
 ## Dừng tay, lùi lại và soát
 

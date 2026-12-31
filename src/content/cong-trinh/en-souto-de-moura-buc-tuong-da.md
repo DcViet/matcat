@@ -29,7 +29,7 @@ Souto de Moura was born in Porto in 1952 and studied sculpture before switching 
 
 ## Stone Is Not a Skin
 
-In *Eduardo Souto de Moura: Recent Work* (2G), stone in his hands is a theme, not a cladding. He uses local granite, heavy and "real," left rough or cut into blocks and steps. He also says plainly that he does not want to copy tradition; he wants to use stone the way ordinary building practice does.
+In *Eduardo Souto de Moura: Recent Work* (2G), stone in his hands is a theme in its own right. He uses local granite, heavy and "real," left rough or cut into blocks and steps. He also says plainly that he does not want to copy tradition; he wants to use stone the way ordinary building practice does.
 
 The work that put his name on the world map was the Braga Market (1980–84). Jacques Lucan describes two very long parallel walls, a continuous flat roof, and 32 pairs of round columns. White-painted concrete stands beside a block of dark, rough stone: two material attitudes set side by side. Lucan warns against reading it simply as "tradition versus modernity."
 
@@ -41,7 +41,7 @@ Lucan also writes a line I find worth remembering: for Souto, architecture is so
 
 ## Three Periods After Eduard Bru
 
-In an essay for the magazine 2G, Eduard Bru reads Souto de Moura in three "times," one following the other rather than cut apart. I arranged them in a table. This is Bru's arrangement, not something Souto claims for himself.
+In an essay for the magazine 2G, Eduard Bru reads Souto de Moura in three "times," each one flowing into the next. I arranged them in a table. The arrangement is Bru's, a reading of Souto made from the outside.
 
 | | What Bru sees | Works named |
 |---|---|---|

@@ -29,15 +29,15 @@ In August 1930 he left the director's chair. According to Cohen, Mies van der Ro
 
 ## Bauhaus as a Social Matter
 
-Meyer's essay is called "Bauhaus und Gesellschaft," "Bauhaus and Society." He opens with the idea that right design is a form of organizing existence. Then he writes that the Bauhaus in Dessau is not an artistic phenomenon but a social one (pp. 2-3).
+Meyer's essay is called "Bauhaus und Gesellschaft," "Bauhaus and Society." He opens with the idea that right design is a form of organizing existence. Then he sets aside the idea of the Bauhaus in Dessau as an artistic phenomenon and calls it a social one (pp. 2-3).
 
-From there, the designer's task is handed down by society, not by personal taste. He lists a great deal to be done: schools, gardens and houses for the people, hundreds of thousands of homes for ordinary families, millions of pieces of affordable furniture. The designer serves the community, so he must observe the life and spirit of the people who will use what he makes.
+From there, it is society that sets the designer's task. He lists a great deal to be done: schools, gardens and houses for the people, hundreds of thousands of homes for ordinary families, millions of pieces of affordable furniture. The designer serves the community, so he must observe the life and spirit of the people who will use what he makes.
 
 The word "people" (Volk) in the essay carries the overtones of the 1920s, so I do not read it in its later sense.
 
 ## Art Is Order
 
-Meyer does not drop the word art, he changes its meaning. For him, art is not for making things pretty and is not an emotional act; it is only order. Each age has its own kind of order: the classical age had the module of Euclidean space, the Gothic age had sharp angles, the Renaissance had the golden ratio. His own time needed a new objective order, for everyone (pp. 2-3).
+Meyer does not drop the word art, he changes its meaning. For him, art is only order. He strikes from it both the business of making things pretty and the emotional act. Each age has its own kind of order: the classical age had the module of Euclidean space, the Gothic age had sharp angles, the Renaissance had the golden ratio. His own time needed a new objective order, for everyone (pp. 2-3).
 
 Understood this way, art theory becomes a set of ordering rules that every designer needs. The "artist" is no longer a trade; it becomes a calling to arrange things tidily.
 
@@ -49,7 +49,7 @@ This part of the journal is hard to read, so I keep only the general idea. That 
 
 ## A Lamp and an Argument
 
-The word "style" was also argued over inside this very issue. Naum Gabo claimed that the Bauhaus wanted to create a style, and used the metal workshop's spherical lamp as his example: they chose the sphere and the cylinder simply because they loved them. Marianne Brandt replied that the lamp came from the curve of light, from economy, from experiment and calculation, though some feeling remained. They did not invent the light bulb; they looked for a way to use it that suited its nature, rather than copying the shape of a candle or an oil lamp.
+The word "style" was also argued over inside this very issue. Naum Gabo claimed that the Bauhaus wanted to create a style, and used the metal workshop's spherical lamp as his example: they chose the sphere and the cylinder simply because they loved them. Marianne Brandt replied that the lamp came from the curve of light, from economy, from experiment and calculation, though some feeling remained. The light bulb already existed; their job was to find a use for it that suited its nature, leaving behind the shapes of the candle and the oil lamp.
 
 Gabo answered again: the Bauhaus globe lamp copies an existing frosted bulb on the market, and adds a layer of glass that darkens it. In his view, only thinking about form, and therefore about style, produces mistakes (p. 21).
 

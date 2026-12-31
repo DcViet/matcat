@@ -63,11 +63,11 @@ In a talk at Pratt in 1973 (*Essential Texts*, p. 266), Kahn tells how he set hi
 
 From this he says that matter is spent light, and the shadow of matter belongs to light. From the same idea comes his remark about a dark room: it still needs a slit of light, enough for us to know how dark it is. The slit at the top of the Kimbell vault, as I read it, is that slit. To get soft silver light, you must first decide where it is allowed to be dark.
 
-This reading is close to what Kahn did in Luanda, which I told in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). There he set a free-standing wall a few steps from the window so the sun hits the wall first. Here it is the reflector under the slit. Neither lets the sun go straight into the eye or onto the painting. Each puts a surface in the path to turn the sun into gentler light.
+This reading is close to what Kahn did in Luanda, which I told in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). There he set a free-standing wall a few steps from the window so the sun hits the wall first. Here it is the reflector under the slit. Both put a surface in the sun's path, so that by the time it reaches an eye or a painting it has turned into gentler light.
 
 ## What is not quite settled
 
-Filler calls the Kimbell the best-loved art museum, "luxe, calme et volupté" (luxury, calm, pleasure), borrowing the title of a painting by Matisse. Remember that this is a critic's judgment (Verdaguer thinks along similar lines), not a universal verdict.
+Filler calls the Kimbell the best-loved art museum, "luxe, calme et volupté" (luxury, calm, pleasure), borrowing the title of a painting by Matisse. Bear in mind that this is one critic's judgment (Verdaguer thinks along similar lines).
 
 One small detail deserves thought. In 2013 the museum added Renzo Piano's building, set about 65 yards (roughly 60 m) to the west of Kahn's, so that the older building would not be crowded. That distance shows that people treat Kahn's building as something that deserves to be seen whole.
 

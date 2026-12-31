@@ -24,7 +24,7 @@ The world's most famous tomb does not stand in the middle of its garden. It stan
 
 That is odd, because Mughal tombs usually sit at the heart of their gardens. The Taj Mahal does not. Emperor Shah Jahan began it in 1632 to honor his wife Mumtaz Mahal, who died on 17 June 1631 giving birth to their fourteenth child. Ustad Ahmad Lahori, the court architect, led the board of designers. The tomb was finished around 1648 and the whole complex around 1653.
 
-What I find most worth learning here is not the dome. It is how they chose the position.
+What I find most worth learning here is how they chose the position.
 
 ![Scaled plan of the Taj Mahal: a charbagh garden about 296 m square split into four quarters by two canals that cross at a water tank, a riverfront terrace about 300 m long at the north end carrying the tomb, two side buildings, and a red axis running from the gate through the tank to the tomb and on to the Moonlight Garden across the river](/images/taj-mahal-khu-vuon-bon-kenh-va-ngoi-lang-o-cuoi-truc-en.svg)
 
@@ -36,7 +36,7 @@ The garden is a *charbagh*, a "four-part garden". The square layout goes back to
 
 According to Koch and Barraud's survey, each side of the garden is about 296 meters long (other sources round it to 300). The two canals cross exactly at the middle, where a raised marble tank with five fountains stands. The tank sits halfway between the gate and the tomb; the Archaeological Survey of India's garden page describes water running in channels along the walkways, driven by the drop from storage tanks set high. The flat strip of water on the north–south axis is the mirror that shows the tomb upside down. Han Tat Ngan, in *Landscape Architecture* (1999), also mentions these narrow marble-lined canals that reflect the tomb.
 
-Look at the cover photo: everything in the frame leads the eye to one point. The water strip narrows, two rows of cypress stand evenly like people waiting in line, and then comes the tomb. That is an axis, and the garden is the way they laid out the road to reach it. [Italian and French Gardens](/en/nghe-thuat/vuon-y-vuon-phap-truc-va-parterre/) tells a similar story about a garden that lines everything up on one axis.
+Look at the cover photo: everything in the frame leads the eye to one point. The water strip narrows, two rows of cypress stand evenly like people waiting in line, and then comes the tomb. The whole view hangs on one axis, and the garden is how they laid out the walk along it to the tomb. [Italian and French Gardens](/en/nghe-thuat/vuon-y-vuon-phap-truc-va-parterre/) tells a similar story about a garden that lines everything up on one axis.
 
 ## Pushing the tomb to the edge
 
@@ -62,7 +62,7 @@ At this scale a 1.7 meter person is only a small dot beside the plinth. And only
 
 One detail keeps me thinking. Right across the Yamuna, facing the tomb, lies a square garden about 300 meters on a side, called Mehtab Bagh, the "Moonlight Garden". It lines up with the Taj Mahal's axis, and on its south side an octagonal pool sits exactly where it would reflect the tomb across the river.
 
-Some scholars read the two gardens as one scheme. If you count the Moonlight Garden, the tomb stands between two gardens in a much larger plan, with the real river running through it. The Archaeological Survey of India has also suggested that the river was folded into the design as one of the "rivers of paradise". That is a reading, with no firm conclusion. But if it holds, the tomb was never pushed to the edge. The other half of the garden simply lies across the river, beyond the reach of the eye.
+Some scholars read the two gardens as one scheme. If you count the Moonlight Garden, the tomb stands between two gardens in a much larger plan, with the real river running through it. The Archaeological Survey of India has also suggested that the river was folded into the design as one of the "rivers of paradise". This reading is still open, with no firm conclusion. But if it holds, the tomb was never pushed to the edge. The other half of the garden simply lies across the river, beyond the reach of the eye.
 
 The Moonlight Garden was later damaged by floods and by people taking soil from it, and by the 1990s it was little more than a mound of sand. In 1994 the Survey excavated about 90,000 cubic meters of earth and later restored it.
 

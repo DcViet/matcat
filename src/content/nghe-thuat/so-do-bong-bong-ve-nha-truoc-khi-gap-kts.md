@@ -44,7 +44,7 @@ Trước khi xếp các vòng vào đất, nên ghi lên tờ giấy những gì
 
 ## Hai tờ giấy tốt hơn một
 
-Phương án đầu tiên thường chỉ là ngôi nhà bạn đã quen, được vẽ lại. Vì thế hãy làm thêm tờ thứ hai. Trong sách, Reid đặt hai sơ đồ của cùng một hiện trạng cạnh nhau để cân ưu nhược rồi mới chọn, và đó là bước mình thấy đáng làm theo nhất.
+Phương án đầu tiên thường chỉ là ngôi nhà bạn đã quen, được vẽ lại. Vì thế hãy làm thêm tờ thứ hai. Trong sách, Reid đặt hai sơ đồ của cùng một hiện trạng cạnh nhau để cân ưu nhược rồi mới chọn. Mình thấy bước này đáng làm theo nhất.
 
 ![Hai phương án sơ đồ bong bóng cho tầng trệt trên mảnh đất 5 × 18 m: phương án một đặt bếp ở cuối nhà, phương án hai đưa bếp vào giữa cạnh sân trong và dành phía sau cho phòng ông bà](/images/so-do-bong-bong-ve-nha-truoc-khi-gap-kts.svg)
 

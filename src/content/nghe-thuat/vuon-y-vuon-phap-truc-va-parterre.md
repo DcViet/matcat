@@ -61,13 +61,13 @@ Grant W. Reid, trong *Từ ý đến hình trong thiết kế cảnh quan* (bả
 
 Vườn trục thuộc kiểu đầu: bạn đọc nó ngay từ cửa nhà. Vườn tự do thì giấu bớt, bắt bạn đi rồi mới cho xem. Kiểu thứ hai mình đã kể ở bài vườn Anh và bài [Central Park: một bức tranh phong cảnh để người ta đi vào](/nghe-thuat/central-park-buc-tranh-de-di-vao/). Ở đây chỉ nhắc rằng hai kiểu không loại trừ nhau: Hàn có hẳn loại bố cục hỗn hợp, và ranh giới giữa ba loại vốn không cứng.
 
-Ảnh bìa là bản in tô màu theo bản khắc của Étienne Dupérac về Villa d'Este: tòa nhà ở đỉnh dốc, các tầng thềm, đài nước tròn, hai hồ chữ nhật, bốn khu mê cung cây xén, chia đều hai bên một lối đi thẳng. Đó là khu vườn như người khắc vẽ thời ấy, không hẳn khu vườn hôm nay.
+Ảnh bìa là bản in tô màu theo bản khắc của Étienne Dupérac về Villa d'Este: tòa nhà ở đỉnh dốc, các tầng thềm, đài nước tròn, hai hồ chữ nhật, bốn khu mê cung cây xén, chia đều hai bên một lối đi thẳng. Bản in cho bạn thấy khu vườn qua mắt người khắc thời ấy, nên khu vườn hôm nay có thể đã khác đi ít nhiều.
 
 ## Sân nhà mình nên mượn gì
 
 Không ai làm Versailles trước hiên nhà, nhưng vài ý của Hàn và Reid dùng được ngay cho một khoảng sân.
 
-Hàn gọi vườn nhà ở là "căn phòng ngoài trời", và ghi rằng sân trước, chỗ lối vào, thường bày cân xứng (tr. 130–135). Điều này có lý: ở lối vào, người ta cần biết ngay phải đi đâu, và một trục thẳng từ cổng tới cửa nói điều đó rõ nhất. Reid thêm rằng chỉ cần nâng hay hạ một phần sân bằng vài bậc, khoảng sân phẳng sẽ có thêm chiều thứ ba (tr. 15–19). Đó là vườn Ý thu nhỏ.
+Hàn gọi vườn nhà ở là "căn phòng ngoài trời", và ghi rằng sân trước, chỗ lối vào, thường bày cân xứng (tr. 130–135). Điều này có lý: ở lối vào, người ta cần biết ngay phải đi đâu, và một trục thẳng từ cổng tới cửa nói điều đó rõ nhất. Reid thêm rằng chỉ cần nâng hay hạ một phần sân bằng vài bậc, khoảng sân phẳng sẽ có thêm chiều thứ ba (tr. 15–19). Làm được vậy, sân nhà đã mang dáng dấp một khu vườn Ý thu nhỏ.
 
 Trước khi kẻ một đường trục, mình thấy nên tự hỏi:
 

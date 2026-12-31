@@ -47,7 +47,7 @@ Bấm "Phòng bám lưới" ở bước 4,2 m, các cột không còn vướng g
 
 Mô-đun là gì? Trong A Visual Dictionary of Architecture (Ching, 2012), mô-đun là đơn vị đo dùng để chuẩn hóa kích thước vật liệu hoặc điều tiết tỉ lệ một bố cục. Khi kích thước công trình khớp với kích thước cấu kiện qua một lưới lập kế hoạch, người ta gọi đó là phối hợp mô-đun.
 
-Mô hình trên dùng bước 0,6 m để cả 3; 3,6; 4,2; 4,8; 6 và 7,2 m đều là bội số của nó. Mình chọn thế cho tiện so sánh, không phải con số bắt buộc.
+Mô hình trên dùng bước 0,6 m để cả 3; 3,6; 4,2; 4,8; 6 và 7,2 m đều là bội số của nó. Con số ấy mình chọn cho tiện so sánh, bạn hoàn toàn có thể lấy một bước khác.
 
 Ví dụ nổi tiếng nhất mình biết là Neue Nationalgalerie ở Berlin. Theo Laura Pavia và Mario Ferrari (Ilios, 2013), Mies van der Rohe thiết kế nó theo mô-đun 1,20 m, từ lưới mặt bằng đến tấm đá lát. Trang Wikipedia về công trình ghi mái thép vuông có lưới 3,6 m, tức ba mô-đun, và nằm trên tám cột chữ thập, hai cột mỗi cạnh, không đặt ở góc. Bảo tàng khánh thành ngày 15 tháng 9 năm 1968. Ảnh bìa chụp từ trên cao, bạn thấy rõ tấm mái vuông ấy như một mặt bàn cờ lớn.
 

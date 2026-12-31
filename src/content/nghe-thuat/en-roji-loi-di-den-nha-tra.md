@@ -1,6 +1,6 @@
 ---
 title: "Roji: The Path to the Tea House"
-description: "A roji is a small Japanese garden made for walking, not for sitting and looking. From the zigzag gate to stepping stones, a water basin and a tiny crawl-in door, each stage makes you slow down, and three tea masters thought about nature in three different ways."
+description: "A roji is a small Japanese garden made to be walked through at an easy pace. From the zigzag gate to stepping stones, a water basin and a tiny crawl-in door, each stage makes you slow down, and three tea masters thought about nature in three different ways."
 date: 2026-11-18
 draft: false
 lang: "en"
@@ -53,7 +53,7 @@ Three things carry most of the roji's work.
 
 **The crawl-in door (*nijiri-guchi*).** The way into the tea house is only about 2 × 2 ft, roughly 60 cm each way. To get through, you have to bow low, almost crawl. Something I find interesting: the crawl-in door changes proportions, so when you drop into the three-mat room it feels larger. My guess is that once your body has gone low, the scale of the room shifts with it (that part is my speculation).
 
-I group these three devices together: slowing, lowering, cleansing. What is worth learning is the device, not the form. The Buddhist and Zen ritual behind them belongs to one culture, and I would not carry it unchanged into a yard in Vietnam or anywhere else. But slowing a guest at the threshold is something any house can try.
+I group these three devices together: slowing, lowering, cleansing. All three are well worth learning. The Buddhist and Zen ritual behind them belongs to one culture, and I would not carry it unchanged into a yard in Vietnam or anywhere else. But slowing a guest at the threshold is something any house can try.
 
 ## Three Tea Masters, Three Attitudes to Trees and Stones
 

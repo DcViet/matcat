@@ -18,7 +18,7 @@ But it is close to what Oscar Niemeyer (1907–2012) found when he worked with c
 
 ## What he said about the right angle
 
-In his memoirs Niemeyer wrote that he was drawn to free, sensual curves. The line is quoted so often that it sounds like a slogan. I read it as a statement of choice: he picked the curve, nobody pushed him into it.
+In his memoirs Niemeyer wrote that he was drawn to free, sensual curves. The line is quoted so often that it sounds like a slogan. I read it as a statement of choice: the curve was his own pick.
 
 He did not start out a stranger to the right angle. By his own account, his architecture was strongly shaped by Le Corbusier. He worked close beside him on the Ministry of Education and Health in Rio, and later contributed to the design of the United Nations headquarters. I told a little of Le Corbusier's story in [A House Is a Machine for Living In: The Question Before the Shape](/en/bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi/). Niemeyer learned from it, then went another way.
 
@@ -46,7 +46,7 @@ Most of the church lies below ground. You walk down first, then enter the nave, 
 
 Leaving the right angle is not free. In a beam-and-column frame each part does one job and every builder understands it. With a curved shell, a miscalculation in one place unbalances the whole sheet. You need an engineer who can compute it, formwork that can be built in a curve, and a site with a lot of patience. The Brasília cathedral took nearly twelve years from foundation to opening. I will not claim the curve caused all of that, but it shows the work was never quick.
 
-Still, builders have known curves for a long time. Look at [Brunelleschi's Florence dome](/en/cong-trinh/brunelleschi-mai-vom-khong-can-gian-giao/), or [Gaudi's hanging chain](/en/cong-trinh/gaudi-mo-hinh-day-xich/): there too the curve comes from how the material carries load. Niemeyer's difference is that he did it in reinforced concrete, which can be poured into any mold, and he added a rhythm he called sensual. I read that as the poetry in his work, not the calculation.
+Still, builders have known curves for a long time. Look at [Brunelleschi's Florence dome](/en/cong-trinh/brunelleschi-mai-vom-khong-can-gian-giao/), or [Gaudi's hanging chain](/en/cong-trinh/gaudi-mo-hinh-day-xich/): there too the curve comes from how the material carries load. Niemeyer's difference is that he did it in reinforced concrete, which can be poured into any mold, and he added a rhythm he called sensual. As I read it, that rhythm belongs to the poet in him.
 
 One more thing the biographies do not skip: after the military coup of 1964, Niemeyer left Brazil, opened an office in Paris, and returned only in 1985, when the dictatorship ended. He kept drawing those curves abroad, so the curve traveled with him.
 

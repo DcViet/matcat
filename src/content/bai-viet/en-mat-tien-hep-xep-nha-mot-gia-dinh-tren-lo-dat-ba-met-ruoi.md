@@ -18,7 +18,7 @@ English edition of the Vietnamese article of the same slug.
 (5) Uncertain: figures are British, late 1990s, from a scanned OCR copy; unclear whether Chown's "frontage" includes the walls (the article counts them); 1.6 and 1.8 m beds are common sizes in Vietnam, not from the book.
 -->
 
-Take out a tape measure and stand in the middle of your bedroom. Pull out 1.5 m across and 2.0 m along, then stick tape on the floor to make a rectangle. That is a double bed, using the size Ian Chown gives in the *Metric Handbook* (edited by David Adler, second edition, 1999). Now leave 0.4 m on each side and 0.45 m at the foot, which is the walking space the book recommends. Take a lap around your taped rectangle. Does it feel comfortable?
+Take out a tape measure and stand in the middle of your bedroom. Pull out 1.5 m across and 2.0 m along, then stick tape on the floor to make a rectangle. The rectangle matches a double bed in the size Ian Chown gives in the *Metric Handbook* (edited by David Adler, second edition, 1999). Now leave 0.4 m on each side and 0.45 m at the foot, which is the walking space the book recommends. Take a lap around your taped rectangle. Does it feel comfortable?
 
 I start with this small exercise because anyone about to build on a narrow plot runs into the same question: with only three and a half meters across, what can I fit? Answering by feel is hard. Answering with a tape measure and a few numbers is easy, and you can do it before you ever meet an architect.
 

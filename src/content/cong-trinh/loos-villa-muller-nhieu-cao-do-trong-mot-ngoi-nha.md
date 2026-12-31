@@ -1,6 +1,6 @@
 ---
 title: "Villa Müller: đi một vòng qua ngôi nhà không có hai phòng nào cùng độ cao"
-description: "Đi từ cửa vào đến phòng ngủ trong Villa Müller của Adolf Loos, bạn sẽ gặp bậc lên, bậc xuống ở gần như mọi phòng. Đó là Raumplan, và là một bài học về chiều cao trần."
+description: "Đi từ cửa vào đến phòng ngủ trong Villa Müller của Adolf Loos, bạn sẽ gặp bậc lên, bậc xuống ở gần như mọi phòng. Lối xếp không gian ấy gọi là Raumplan, rất đáng xem khi bạn tính chiều cao trần."
 date: 2026-12-24
 draft: false
 architect: "Adolf Loos (cùng Karel Lhota)"

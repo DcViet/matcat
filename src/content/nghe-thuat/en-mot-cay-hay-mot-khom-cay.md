@@ -49,7 +49,7 @@ I arranged the two ways of planting in a table so they are easy to compare:
 
 Look again at the cover, John Constable's painting of Salisbury Cathedral from the riverbank under a stormy sky. I read it with exactly these two ideas. On the left stands a large tree alone, leaning, against a patch of pale cloud. In the middle is a dense grove, and the white spire rises out of it. The tree on the left takes the lead. The grove in the middle serves as backdrop and closes the view for the spire.
 
-Grant W. Reid, in *From Concept to Form in Landscape Design* (Vietnamese translation by Ha Nhat Tan, 2006), has two terms for this in chapter 3 (pp. 82-94): focalization, which gathers the viewer's eye to one place, and enframement, which uses something near to wrap around a distant scene. The way I have applied them to the painting is mine, not Reid's.
+Grant W. Reid, in *From Concept to Form in Landscape Design* (Vietnamese translation by Ha Nhat Tan, 2006), has two terms for this in chapter 3 (pp. 82-94): focalization, which gathers the viewer's eye to one place, and enframement, which uses something near to wrap around a distant scene. Applying them to this painting is my own idea.
 
 ## Formal or Free
 

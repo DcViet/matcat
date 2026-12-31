@@ -52,7 +52,7 @@ Khi ngồi, mắt bạn thấp hơn lúc đứng. Cửa sổ đặt quá cao th�
 
 Hàn Tất Ngạn, trong *Kiến trúc cảnh quan* (1999), có một quy tắc tỉ lệ đơn giản. Khi khoảng cách từ mắt đến vật bằng hai lần chiều cao của vật, mắt thu trọn được vật đó. Muốn thấy vật cùng bầu trời và cây cỏ xung quanh thì khoảng cách cần khoảng ba lần chiều cao.
 
-Áp vào nhà ở thì thế này. Giả sử cây trước cửa cao khoảng 8 mét. Để thấy trọn cả cây cùng phần trời phía trên, bạn cần đứng cách nó chừng 24 mét. Nhà phố hiếm khi có chỗ như vậy. Cây đặt sát nhà thì từ cửa sổ bạn chỉ thấy thân và một mảng lá, không thấy trọn tán cùng trời. Con số này là để hình dung, không phải công thức để chốt kích thước. Khi làm nhà, bạn nên nhờ kiến trúc sư đo lại theo đúng mặt bằng.
+Áp vào nhà ở thì thế này. Giả sử cây trước cửa cao khoảng 8 mét. Để thấy trọn cả cây cùng phần trời phía trên, bạn cần đứng cách nó chừng 24 mét. Nhà phố hiếm khi có chỗ như vậy. Cây đặt sát nhà thì từ cửa sổ bạn chỉ thấy thân và một mảng lá, không thấy trọn tán cùng trời. Con số này chỉ nên dùng để hình dung cho dễ. Khi làm nhà, bạn nên nhờ kiến trúc sư đo lại theo đúng mặt bằng.
 
 ## Khi ngoài cửa không có cây
 

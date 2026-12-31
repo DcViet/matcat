@@ -32,7 +32,7 @@ Công trình bắt đầu từ khoảng năm 2001 theo Arquitectura Viva (các n
 
 ## Bước một: dựng khung bằng một rừng thân cây
 
-Việc đầu tiên không phải đổ bê tông mà là dựng gỗ. Người ta chở 112 thân cây vân sam từ khu rừng gần Bad Münstereifel về, rồi dựng chúng nghiêng vào nhau trên một nền bê tông, giống một chiếc lều tròn khổng lồ. Thợ mộc Markus Ressmann trông nom việc này, theo Arquitectura Viva. Cái lều gỗ ấy chính là khuôn của gian phòng bên trong: hình nó thế nào, lòng nhà sẽ thế ấy.
+Gian nhà nguyện này bắt đầu từ việc dựng gỗ. Người ta chở 112 thân cây vân sam từ khu rừng gần Bad Münstereifel về, rồi dựng chúng nghiêng vào nhau trên một nền bê tông, giống một chiếc lều tròn khổng lồ. Thợ mộc Markus Ressmann trông nom việc này, theo Arquitectura Viva. Cái lều gỗ ấy chính là khuôn của gian phòng bên trong: hình nó thế nào, lòng nhà sẽ thế ấy.
 
 ![Bốn bước làm nên nhà nguyện: dựng khung, đổ bê tông từng lớp, đốt khung, làm sàn và để hở lỗ trần](/images/bruder-klaus-zumthor-nha-nguyen-do-quanh-khung-than-cay.svg)
 
@@ -48,7 +48,7 @@ Vì vậy mặt ngoài nhà nguyện có những vân ngang mịn như thớ đ�
 
 Khi tường lên đủ cao, người ta châm lửa ngay trong lòng khối bê tông. Theo nrw-skulptur.net, đó là mùa thu năm 2006 và lửa cháy hơn ba tuần. Gỗ khô dần, co lại, tách khỏi bê tông, nên các thân cây được kéo ra bằng máy (Arquitectura Viva). Thứ để lại là một lòng nhà hình giọt nước, đen bóng, còn nguyên dấu cành và vân vỏ cây, thoảng mùi gỗ cháy.
 
-Thợ xây thường tháo ván khuôn và vứt đi. Ở đây khuôn bị đốt thành than, và vết than hóa ra lại là lớp hoàn thiện đẹp nhất của căn phòng. Mình thấy đó là chỗ Zumthor khôn ngoan: ông không cố che giấu vết quá trình làm, mà biến nó thành mặt tường.
+Thợ xây thường tháo ván khuôn và vứt đi. Ở đây khuôn bị đốt thành than, và vết than hóa ra lại là lớp hoàn thiện đẹp nhất của căn phòng. Mình thấy Zumthor khôn ngoan khi để nguyên dấu vết của quá trình làm và biến chúng thành mặt tường.
 
 ## Bước bốn: sàn chì, nút kính và một lỗ hở lên trời
 

@@ -31,7 +31,7 @@ Khổ đứng có cái khó rõ ràng: bề ngang hẹp, cảnh xa không trải
 
 ## Cành mận cắt ngang tờ giấy
 
-Ở tờ Kameido, tiền cảnh là một cây mận mà người Nhật gọi là "mận rồng nằm" (garyūbai), cành to uốn dài như thân rồng. Hiroshige cắt thân cây ở cả mép trên lẫn mép dưới của tranh, nên bạn không thấy gốc, cũng không thấy ngọn. Cành cây vì thế không còn là một cây mận cụ thể, mà thành một cái khung dựng sát mắt.
+Ở tờ Kameido, tiền cảnh là một cây mận mà người Nhật gọi là "mận rồng nằm" (garyūbai), cành to uốn dài như thân rồng. Hiroshige cắt thân cây ở cả mép trên lẫn mép dưới của tranh, nên bạn không thấy gốc, cũng không thấy ngọn. Nhờ vậy, mấy cành mận hóa thành một cái khung dựng sát mắt người xem.
 
 Màu sắc làm nên phần còn lại. Cây gần được tô mảng xám đặc, trời phía sau đỏ cam, còn vườn mận xa thì mảnh và sáng. Mắt đi từ tối sang sáng, từ to sang nhỏ, và nhận ra khoảng cách chỉ nhờ hai chuyện ấy.
 
@@ -49,7 +49,7 @@ Tờ thứ ba, "Cánh đồng lúa Asakusa và lễ hội Torinomachi", làm ng�
 
 Cuối thế kỷ XIX, những tờ tranh này sang đến Paris. Theo Bảo tàng Van Gogh, ông chép tờ Kameido bằng sơn dầu vào mùa thu năm 1887, trên tấm vải cỡ 55,6 nhân 46,8 phân, và viền ngoài bằng những ký tự Nhật chép từ các tranh khác. Ông giữ nguyên bố cục, chỉ đẩy màu lên đậm hơn. Tờ cầu Ōhashi ông thấy lần đầu năm 1886 trên bìa tạp chí *Paris Illustré*, rồi cũng đem chép, kể cả các đường chéo của mưa.
 
-Monet thì sưu tầm. Ngôi nhà ở Giverny của ông ngày nay còn giữ 48 tờ của Hiroshige, theo trang chính thức của Fondation Claude Monet. Mình đoán điều họ học được là một bức tranh có thể bắt đầu từ một mảng gần mắt, chứ không nhất thiết từ chân trời.
+Monet thì sưu tầm. Ngôi nhà ở Giverny của ông ngày nay còn giữ 48 tờ của Hiroshige, theo trang chính thức của Fondation Claude Monet. Mình đoán điều họ học được là người vẽ có thể mở đầu bức tranh ngay từ một mảng sát mắt.
 
 ## Cho ô cửa sổ và cổng vườn nhà bạn
 
@@ -70,7 +70,7 @@ Với cổng vườn thì cách nghĩ cũng vậy. Một xà ngang thấp, một
 
 ## Thử một lần với ô cửa của bạn
 
-Ngồi xuống chỗ bạn thường ngồi nhất, giơ một ngón tay hoặc cây bút ra cách mắt chừng một sải tay, rồi dịch nó dần vào mép ô cửa sổ. Khi cảnh bên ngoài bỗng lùi xa và sâu hơn, đó chính là điều Hiroshige đã thấy. Rồi tìm xem ngoài sân có cành cây, cột hay mái hiên nào đứng đúng chỗ ấy.
+Ngồi xuống chỗ bạn thường ngồi nhất, giơ một ngón tay hoặc cây bút ra cách mắt chừng một sải tay, rồi dịch nó dần vào mép ô cửa sổ. Khi cảnh bên ngoài bỗng lùi xa và sâu hơn, bạn đang thấy đúng điều Hiroshige đã thấy. Rồi tìm xem ngoài sân có cành cây, cột hay mái hiên nào đứng đúng chỗ ấy.
 
 Hiroshige mất vào tháng mười năm 1858, và loạt tranh được học trò của ông là Hiroshige II hoàn tất. Con mèo bên cửa sổ thì vẫn ngồi nguyên đó, nhìn ra cánh đồng.
 

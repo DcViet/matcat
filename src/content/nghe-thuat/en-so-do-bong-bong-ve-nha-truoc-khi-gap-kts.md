@@ -45,7 +45,7 @@ Before you fit the circles onto the lot, note on the sheet the things you cannot
 
 ## Two Sheets Are Better Than One
 
-A first layout is often just the house you already know, drawn again. So make a second one. In the book, Reid sets two schemes for the same site side by side and weighs them before choosing, and that is the step I find most worth copying.
+A first layout is often just the house you already know, drawn again. So make a second one. In the book, Reid sets two schemes for the same site side by side and weighs them before choosing. I find that step the most worth copying.
 
 ![Two bubble diagrams for the ground floor of a 5 by 18 meter lot: the first puts the kitchen at the back, the second moves it to the middle beside a courtyard and gives the rear to the grandparents' room](/images/so-do-bong-bong-ve-nha-truoc-khi-gap-kts-en.svg)
 

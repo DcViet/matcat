@@ -45,7 +45,7 @@ Theo Wikipedia, Wright muốn tranh được nhìn như đặt trên giá vẽ. 
 
 Chính chi tiết này gây ra cuộc cãi vã lớn nhất. Cuối năm 1956, hai mươi mốt họa sĩ ký chung một lá thư gửi giám đốc bảo tàng James Johnson Sweeney và hội đồng quản trị, trong đó có Willem de Kooning và Robert Motherwell. Họ phản đối việc tranh của mình bị đặt vào một không gian như thế. Nhiều người cũng lo những ô tường cong, nông, không có cửa sổ sẽ rất khó treo tranh. Wright không rút lại thiết kế.
 
-Thật ra Sweeney cũng không phải người dễ chiều ông. Ông ấy làm giám đốc từ tháng Mười năm 1952 và tin rằng kiến trúc nên phục vụ nghệ thuật, chứ không phải ngược lại. Hai người bất đồng về ánh sáng, về màu sơn, về độ cao của các bức tường. Đến đầu năm 1958, quan hệ căng đến mức ông Harry Guggenheim phải đứng giữa để chuyển lời.
+Thật ra Sweeney cũng không phải người dễ chiều ông. Ông ấy làm giám đốc từ tháng Mười năm 1952 và tin rằng việc của kiến trúc là phục vụ nghệ thuật. Hai người bất đồng về ánh sáng, về màu sơn, về độ cao của các bức tường. Đến đầu năm 1958, quan hệ căng đến mức ông Harry Guggenheim phải đứng giữa để chuyển lời.
 
 ## Ánh sáng đổ xuống từ trên cao
 
@@ -57,11 +57,11 @@ Nhưng rồi ánh sáng ban ngày không đi đến đâu cũng suôn sẻ. Theo
 
 Công trình khởi công ngày 14 tháng 8 năm 1956. Giá thành cuối cùng gấp đôi dự kiến ban đầu. Wright mất vào tháng Tư năm 1959, sáu tháng trước khi bảo tàng mở cửa. Lễ khánh thành diễn ra ngày 21 tháng 10 năm 1959.
 
-Lời khen chê lúc ấy đi hai hướng. Nhà phê bình Emily Genauer gọi đây là tòa nhà đẹp nhất nước Mỹ, còn Peggy Guggenheim, cháu gái của nhà sưu tầm, bảo nó giống một cái ga ra khổng lồ. Robert Coates đặt câu hỏi nghe rất tinh tế: ông không hỏi đây có phải nghệ thuật không, mà hỏi nó sẽ chứa nghệ thuật ra sao. Về sau, những người dựng triển lãm còn đổi cả thứ tự tham quan. Theo 99% Invisible, họ chuyển sang bố trí từ dưới lên, một phần vì các khoảng trưng bày rộng dần khi lên cao.
+Lời khen chê lúc ấy đi hai hướng. Nhà phê bình Emily Genauer gọi đây là tòa nhà đẹp nhất nước Mỹ, còn Peggy Guggenheim, cháu gái của nhà sưu tầm, bảo nó giống một cái ga ra khổng lồ. Robert Coates thì đặt một câu hỏi nghe rất tinh tế: tòa nhà ấy sẽ chứa nghệ thuật ra sao? Về sau, những người dựng triển lãm còn đổi cả thứ tự tham quan. Theo 99% Invisible, họ chuyển sang bố trí từ dưới lên, một phần vì các khoảng trưng bày rộng dần khi lên cao.
 
 ## Điều chủ nhà học được từ con dốc
 
-Mình không nghĩ bạn sẽ xây nhà theo hình xoắn ốc. Nhưng quyết định của Wright nhắc ta một điều dễ quên: lối đi trong nhà cũng là một thiết kế, chứ không phải thứ còn lại sau khi chia phòng. Ông nghĩ trước đường chân của khách, rồi để nhịp bước ấy quyết định cách treo tranh, cách đón ánh sáng, cả hình dáng của các bức tường.
+Mình không nghĩ bạn sẽ xây nhà theo hình xoắn ốc. Nhưng quyết định của Wright nhắc ta một điều dễ quên: lối đi trong nhà cũng cần được thiết kế, và nên được nghĩ tới ngay từ lúc bạn chia phòng. Ông nghĩ trước đường chân của khách, rồi để nhịp bước ấy quyết định cách treo tranh, cách đón ánh sáng, cả hình dáng của các bức tường.
 
 Cái giá cũng rõ ràng. Một lối đi quá chặt thì bớt tự do, và một thiết kế quá riêng thì có khi làm khổ chính thứ nó định chứa. Cả hai điều ấy đều đúng. Với nhà của bạn, câu nên hỏi kiến trúc sư là: lối vào dẫn tôi qua những chỗ nào, theo thứ tự nào, và khi bạn bè ghé chơi thì họ sẽ đi đường nào? Phần nói về cách một ngôi nhà tự lo ánh sáng và khí hậu, bạn có thể đọc thêm ở bài [nhà thảo nguyên của Wright](/bai-viet/wright-nha-lien-voi-dat/).
 

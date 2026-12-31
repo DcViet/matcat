@@ -24,7 +24,7 @@ There is one thing in a bathroom that hardly anyone discusses while a house is b
 
 ## The Room Around the Toilet
 
-People often read the size of a toilet in a brochure and think the job is done. According to the table in *Interior Design Illustrated* by Francis Ching and Corky Binggeli (2012), common American toilets are about 508 to 610 mm wide and reach about 559 to 737 mm out from the wall. That is only the porcelain. You still need room for your shoulders, your knees and the act of standing up.
+People often read the size of a toilet in a brochure and think the job is done. According to the table in *Interior Design Illustrated* by Francis Ching and Corky Binggeli (2012), common American toilets are about 508 to 610 mm wide and reach about 559 to 737 mm out from the wall, and those figures cover the porcelain alone. You still need room for your shoulders, your knees and the act of standing up.
 
 In *Building Construction Illustrated* (2008), Ching gives about 380 mm from the center of the toilet to the wall beside it. Panero and Zelnik suggest at least 61 cm or so of clear floor in front. With the drawing in your hand, put your ruler on those two places. If the center of the toilet is only 300 mm from a glass screen, ask about it, however tidy the plan looks.
 

@@ -51,7 +51,7 @@ Hình dạng ấy có lý do. Viên gạch mỏng mới nằm vừa lên mép v�
 | Sức nặng | Tường cũ không còn gánh nổi tường mới | Cột thép bọc bê tông và các trụ trong tường lọc |
 | Ánh sáng | Phần khai quật nằm dưới thấp, ngay dưới lối đi | Sáng mờ lọt qua tường gạch đục lỗ |
 
-Bốn hàng ấy cho thấy một nguyên tắc: bên mới không đè lên bên cũ, mà chống đỡ nó từ chỗ khác.
+Bốn hàng ấy cho thấy một nguyên tắc: bên mới tự đứng trên chỗ tựa riêng, để bên cũ khỏi phải gánh thêm.
 
 ## Tường đục lỗ: để tàn tích thở
 

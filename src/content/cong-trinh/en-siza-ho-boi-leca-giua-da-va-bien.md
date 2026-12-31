@@ -66,7 +66,7 @@ The pools were classified as a national monument in 2011, and in 2017 they were 
 
 The building has had its ordinary troubles too. About 500 square meters of copper cladding and piping were stolen, and the city spent 150,000 euros on repairs in 2004. From 2019 to 2021 a major restoration cost 1.3 million euros and touched the reinforced concrete structure, the main tank and the seawater filtration system. Siza took part and adjusted the northern section, where a restaurant had once been planned but never built. The interior timber boarding was redone with wood reclaimed from demolished buildings. The pools are open only from June to September.
 
-The restoration record says that nearly half a century of poor maintenance cracked the concrete walls, though Siza says the cracks are not a structural worry. A layer of burnt oil about half a centimeter thick, left by earlier treatments of the wood, had to be removed without damaging the grooves the years had worn into it, and that was the most time-consuming job. I take a small lesson from this: to keep a living building by the sea, you cannot add anything on top. You can only repair exactly what has failed.
+The restoration record says that nearly half a century of poor maintenance cracked the concrete walls, though Siza says the cracks are not a structural worry. The most time-consuming job was removing a layer of burnt oil about half a centimeter thick, left by earlier treatments of the wood, without damaging the grooves the years had worn into it. I take a small lesson from this: to keep a living building by the sea, you should mend exactly what is broken and leave off anything extra. You can only repair exactly what has failed.
 
 ## Try this one afternoon
 

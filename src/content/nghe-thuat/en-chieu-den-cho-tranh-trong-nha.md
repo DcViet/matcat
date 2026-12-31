@@ -67,7 +67,7 @@ And ultraviolet? According to Gordon, daylight carries the most, and fluorescent
 
 ## What should I bring to the electrician?
 
-- Where each picture will hang, so lamps follow the pictures and not a ceiling grid.
+- Where each picture will hang, so every lamp can be placed to suit its picture.
 - The distance from the wall that suits your ceiling height.
 - Bulbs with CRI 90 or higher, all one color temperature. Warm light suits rooms lit at modest levels.
 - A separate switch for the picture lamps, and a dimmer if you can, so they run only when you are looking and can go low for works on paper.

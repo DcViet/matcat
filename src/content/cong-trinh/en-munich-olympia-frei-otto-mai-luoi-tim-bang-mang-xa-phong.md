@@ -22,7 +22,7 @@ English edition of the Vietnamese article of the same slug.
 
 On 13 October 1967, a jury in Munich voted on the design for the sports grounds of the 1972 Olympic Games. According to the official Olympiapark page, seventeen of the nineteen jurors chose the scheme by the team around Günter Behnisch. What stands out is that the roof in that entry appeared as a model: a few wooden sticks for masts, and a piece of a woman's stocking draped over their tops.
 
-I'll tell this story in time order, from that stocking to a roof of steel and acrylic that covered nearly 45,000 seats of the stadium. Following the milestones, you will see why the roof's shape had to be found by experiment, instead of drawn first and calculated afterward.
+I'll tell this story in time order, from that stocking to a roof of steel and acrylic that covered nearly 45,000 seats of the stadium. Following the milestones, you will see why the roof's shape had to be found by experiment.
 
 ## 1964 and 1967: the man who built a laboratory for light roofs
 
@@ -60,7 +60,7 @@ Look at the person beside the foot of the mast in the drawing: at that scale, a 
 
 The roof was finished on this day, five weeks before the stadium opened on 26 May. The cost grew considerably: about 40 to 45 million Deutsche Mark was expected, and the result was 170.6 million. That is worth remembering for anyone planning something with no precedent: finding a shape by experiment takes more time and money than drawing a familiar one.
 
-What I find most precious is that the result still looks like a field of gentle hills, with not one line trying too hard. The cable net sags between steel masts, lifts at the hanging points, and joins into one continuous swell. The shape is beautiful because it is true to the forces, not because someone liked the look of it.
+What I find most precious is that the result still looks like a field of gentle hills, with not one line trying too hard. The cable net sags between steel masts, lifts at the hanging points, and joins into one continuous swell. The shape gets its beauty from being true to the forces.
 
 ## A side story: Gaudí hung strings too
 

@@ -26,13 +26,13 @@ Loos sinh năm 1870 ở Brno, mất năm 1933 gần Vienna. Khoảng 1893 đến
 
 Năm 1910, ông đọc ở Vienna bài nói "Ornament và tội lỗi". Bản in đầu tiên ra bằng tiếng Pháp năm 1913, còn bản tiếng Đức phải chờ đến 1929. Lập luận của ông thế này: người Papua xăm mình thì ta coi là chuyện của một nền văn hóa còn sơ khai, còn một người châu Âu hiện đại mà xăm khắp người thì ta sẽ gọi là kẻ lệch lạc. Theo Loos, văn hóa càng tiến thì trang trí càng rút khỏi đồ dùng thường ngày. Ông còn thêm một lý do rất thực tế: trang trí mau lỗi mốt, mà thợ thì mất công khắc, nên làm thứ ấy là phí sức người.
 
-Cuốn *The Fundamentals of Architecture* (AVA, 2007) tóm ý ông gọn hơn: mọi trang trí trên công trình đều thừa. Nhưng chính Loos không cực đoan đến vậy. Ông chỉ cho rằng nếu có trang trí thì nó phải hợp với vật liệu, chứ không được dán lên như một lớp áo.
+Cuốn *The Fundamentals of Architecture* (AVA, 2007) tóm ý ông gọn hơn: mọi trang trí trên công trình đều thừa. Nhưng chính Loos không cực đoan đến vậy. Ông chỉ cho rằng nếu có trang trí thì nó phải hợp với vật liệu, còn lối dán lên như khoác một lớp áo thì ông không chấp nhận.
 
 ## Ngôi nhà đối diện cung điện
 
 Nói thì dễ, dựng ra mới khó. Năm 1909, hai ông chủ hiệu may Goldman và Salatsch giao cho Loos xây một tòa nhà ở quảng trường Michaelerplatz, ngay trước cánh bắc của cung điện Hofburg. Tòa nhà xong năm 1912, người Vienna gọi là Looshaus.
 
-Tầng dưới là cửa hàng, ốp đá cẩm thạch xanh nhập từ đảo Euboea, có hàng cột. Các tầng trên là nhà ở, chỉ trát vữa phẳng và đục những ô cửa chữ nhật. Chỉ có vậy, không gờ chỉ, không phù điêu. Đó chính là lý do người ta gọi đùa nó là "ngôi nhà không lông mày", vì cửa sổ thiếu hẳn những đường gờ phía trên mà nhà thời đó nào cũng có.
+Tầng dưới là cửa hàng, ốp đá cẩm thạch xanh nhập từ đảo Euboea, có hàng cột. Các tầng trên là nhà ở, chỉ trát vữa phẳng và đục những ô cửa chữ nhật. Chỉ có vậy, không gờ chỉ, không phù điêu. Người ta gọi đùa nó là "ngôi nhà không lông mày" vì cửa sổ thiếu hẳn những đường gờ phía trên mà nhà thời đó nào cũng có.
 
 Báo chí năm 1910 làm ầm lên, có tờ chê thẳng là mặt tiền "trần trụi không đúng chỗ". Công trình chỉ được làm tiếp sau khi Loos gắn thêm những hộp hoa dưới cửa sổ và ra trước công chúng bảo vệ thiết kế của mình. Còn chuyện hoàng đế Franz Joseph khó chịu đến mức cho kéo kín rèm các cửa sổ hướng ra quảng trường thì chỉ là lời kể lại, mình không kiểm chứng được.
 
@@ -44,7 +44,7 @@ Hay nhất là xem Loos làm nhà ở. Biệt thự Müller ở khu Střešovice
 
 Vào trong thì câu chuyện đổi hẳn. Phòng công cộng ốp cẩm thạch, phòng riêng ốp gỗ, có chỗ bọc lụa. Điều đặc biệt hơn là cách ông chia không gian. Loos gọi nó là *Raumplan*, nghĩa là "mặt bằng theo khối không gian": thay vì xếp những tầng cao bằng nhau chồng lên nhau, ông cho mỗi phòng một chiều cao hợp với việc dùng nó. Phòng nào cần rộng rãi thì được nâng cao, chỗ nào cần ấm cúng thì hạ thấp xuống. Các phòng gối vào nhau qua những bậc thang, và người đi trong nhà phải leo lên xuống, quanh co, giống một con đường hơn là một dãy hành lang. Có một chỗ nền nhà nhảy lên đến 1,2 mét.
 
-Năm 1930, Loos nói rằng kiến trúc của ông không bắt đầu từ những tờ mặt bằng, mà từ những khối không gian. Ông tính căn phòng như một khối, rồi mới tính tới tờ giấy.
+Năm 1930, Loos nói rằng kiến trúc của ông bắt đầu từ những khối không gian. Ông tính căn phòng như một khối, rồi mới tính tới tờ giấy.
 
 ![Sơ đồ khái niệm so sánh hai cách chia bên trong cùng một khối hộp: bên trái là ba tầng có chiều cao bằng nhau, bên phải là các phòng có chiều cao khác nhau, gối vào nhau](/images/loos-ngoi-nha-khong-trang-tri.svg)
 
@@ -54,7 +54,7 @@ Hai hộp này chỉ để so cách chia.
 
 Câu hỏi này đáng hỏi. Trong *Learning from Las Vegas* (1972), Venturi, Scott Brown và Izenour chỉ ra rằng các kiến trúc sư Hiện đại hay nói một đằng làm một nẻo. Họ nhắc đến Loos: ông chê trang trí, nhưng vẫn dùng những hoa văn đẹp. Cuốn *Architects' Drawings* (2005) của Kendra Schank Smith cũng ghi cửa hàng Goldman & Salatsch, nhà ở Vienna như nhà Steiner, nhà Rufer, nhà Scheu đều giản dị bên ngoài mà phức tạp bên trong.
 
-Mình nghĩ cách gỡ là hiểu lại chữ "trang trí" mà Loos dùng. Thứ ông ghét là trang trí gắn vào để khoe, để theo mốt, để giả vờ sang. Còn lớp đá, mặt gỗ, độ cao của căn phòng thì không phải gắn thêm, nó là chính căn phòng. Đó là cách đọc riêng của mình, trong các sách trên không ai viết đúng như thế.
+Mình nghĩ cách gỡ là hiểu lại chữ "trang trí" mà Loos dùng. Thứ ông ghét là trang trí gắn vào để khoe, để theo mốt, để giả vờ sang. Còn lớp đá, mặt gỗ, độ cao của căn phòng thì không phải gắn thêm, nó là chính căn phòng. Cách đọc này là của riêng mình, trong các sách trên không ai viết đúng như thế.
 
 Smith kể thêm một chi tiết nhỏ: một bản phác của Loos (tr. 125) vẽ hai tháp bên mặt đứng đối xứng to hơn thật, giống một bức biếm họa. Bà đọc đó như cách ông phóng đại để nhìn rõ điều cần xét, giống như bài viết châm biếm của ông. Một người hay chế giễu như thế thì khó mà là người đi tìm sự trống trải.
 

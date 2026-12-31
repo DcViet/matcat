@@ -27,7 +27,7 @@ In *Singapore Houses* (Robert Powell, photographs by Albert Lim, 2009, pp. 18-29
 
 The owners asked for three things. The house should not be too big: a living room of about 11 by 6 meters and a dining room of 6 by 6 would do. It should not depend on air conditioning. And it should have a lift, so they could still get upstairs when they were old.
 
-I have read those three lines many times. They say nothing about how the house should look, and everything about how it should live: snug, cooled by wind, and livable into old age. According to Powell, WOHA's intention was to let the form of the house grow out of its response to the climate. Put simply, the wind drew the house first, and the rooms followed.
+I have read those three lines many times. All three are about how the house should live: snug, cooled by wind, and livable into old age. According to Powell, WOHA's intention was to let the form of the house grow out of its response to the climate. Put simply, the wind drew the house first, and the rooms followed.
 
 ## Three Wings Lined Up with the Wind
 

@@ -24,11 +24,11 @@ Hình dung một mảnh đất 60 m² ở Gò Vấp. Hai bên là nhà hàng xó
 
 ## Nhà phố hẹp vốn đã có khoảng trời
 
-Nhà ống Việt Nam đã làm điều này từ lâu. Theo Schenck, trong bài viết trên Saigoneer, mặt đứng nhà phố điển hình rộng khoảng 4 m và cao 5 tầng. Mặt đứng hẹp như thế, nên bên trong nhà phải tự xoay xở để có sáng và có gió. Sân trời trong nhà dân gian Việt Nam thường đứng ở trung tâm cả tổ hợp nhà, và đó chính là chỗ cho ánh sáng và không khí đi vào phần lõi.
+Nhà ống Việt Nam đã làm điều này từ lâu. Theo Schenck, trong bài viết trên Saigoneer, mặt đứng nhà phố điển hình rộng khoảng 4 m và cao 5 tầng. Mặt đứng hẹp như thế, nên bên trong nhà phải tự xoay xở để có sáng và có gió. Trong nhà dân gian Việt Nam, sân trời thường đứng ở trung tâm cả tổ hợp nhà để đưa ánh sáng và không khí vào phần lõi.
 
 Ở Kyoto, nhà machiya cũng vậy. Mặt tiền hẹp, nhà sâu khoảng 20 m, và người ta giữ một khu vườn nhỏ (tsubo-niwa) ngay trong nhà. Vườn ấy không đẹp để khoe, nó đang làm việc: đưa sáng xuống phía trong và kéo gió vào giữa dãy phòng.
 
-## Khoảng trời ở giữa, không phải khoảng trống
+## Khoảng trời ở giữa nhà
 
 LiBA gọi chỗ trống giữa My Home là khoảng trời. Sách có so nó với khoảng rỗng trong nhà Azuma của Tadao Ando, và chính sự so sánh này làm mình chú ý. Khoảng rỗng trong nhà Azuma là một khoảng để nhìn vào và thấy trống. Còn khoảng trời của My Home được sống cùng. Sinh hoạt trong nhà quay quanh mảnh vườn ấy, và mình hình dung buổi chiều ngồi ở hiên nhìn cây là chuyện thường ngày.
 
@@ -38,7 +38,7 @@ Mình đọc thế này: nhà trong thành phố không cần thật rộng mớ
 
 ## Gió đi qua từng tầng
 
-Sách nói rằng gió vào được từng tầng của My Home, và nhà được tách khỏi ô nhiễm ngoài phố. Hình dung thế này: cửa ra vào và cửa sổ mở về phía đường, khoảng trời ở giữa mở lên trên. Không khí nóng trong nhà bốc lên, thoát qua khoảng trời, và không khí mát hơn từ các tầng dưới được kéo vào để thay thế. Đó là cách đơn giản nhất để một ngôi nhà hẹp vẫn thở được.
+Sách nói rằng gió vào được từng tầng của My Home, và nhà được tách khỏi ô nhiễm ngoài phố. Hình dung thế này: cửa ra vào và cửa sổ mở về phía đường, khoảng trời ở giữa mở lên trên. Không khí nóng trong nhà bốc lên, thoát qua khoảng trời, và không khí mát hơn từ các tầng dưới được kéo vào để thay thế. Nhờ vòng tuần hoàn giản dị ấy, một ngôi nhà hẹp vẫn thở được.
 
 Mình nghĩ thêm một điều. Sách nhắc đến lam gỗ che cho các phòng con, để nắng chiều không rọi thẳng mà ánh sáng dịu và gió vẫn đi qua được. Ở các nhà phố hẹp khác, người ta cũng hay bố trí các tầng lệch nhau để không khí dễ đi hơn và tránh nhìn trực diện sang nhà bên.
 
@@ -48,7 +48,7 @@ Sơ đồ dưới đây vẽ lại ý đó.
 
 ## Khung cơ bản, bớt trang trí
 
-Điều làm mình chú ý thứ hai là độ tối giản. Sách mô tả nhà không có trang trí thừa, và kết cấu chỉ là khung cơ bản. Với nhà nhỏ, mình nghĩ tiền nên đi vào ánh sáng, gió và chỗ mát, chứ không đi vào lớp áo bên ngoài. Một khung chắc, cửa mở đúng hướng, lam gỗ đặt đúng mặt, có khi đáng giá hơn cả mặt tiền cầu kỳ.
+Điều làm mình chú ý thứ hai là độ tối giản. Sách mô tả nhà không có trang trí thừa, và kết cấu chỉ là khung cơ bản. Với nhà nhỏ, mình nghĩ bạn nên dồn tiền trước tiên cho ánh sáng, gió và chỗ mát. Một khung chắc, cửa mở đúng hướng, lam gỗ đặt đúng mặt, có khi đáng giá hơn cả mặt tiền cầu kỳ.
 
 ## Mật độ thiên nhiên
 

@@ -40,7 +40,7 @@ From knuckles to shoulder is the most valuable zone. Nothing here asks you to be
 
 Now for the reasons. In *Human Dimension and Interior Space* (1979, p. 38), Panero and Zelnik treat a shelf as a reach problem, and a reach problem is solved for the person with short arms: if they can get it, everyone can. Any shelf above a small person's reach they leave to things seldom used (pp. 137, 156). Why not take the middle figure and be fair to all? I went into that in [There Is No Average Person](/en/bai-viet/khong-co-nguoi-trung-binh/).
 
-Shoulder and knuckles have to do with weight. Britain's Health and Safety Executive (HSE) publishes [a lifting diagram](https://www.hse.gov.uk/pubns/indg143.pdf) divided at those same points on the body. For women, a load held close between knuckle and elbow height has a guideline of up to 16 kg. Above the shoulder that falls to 7 kg, and with the arms stretched out it falls to 3 kg. These are risk filters for workplaces, not safe limits, but they are enough to rearrange a kitchen by. The cast-iron pot, the blender and the toolbox belong at hip level, well away from the top of the cabinet.
+Shoulder and knuckles have to do with weight. Britain's Health and Safety Executive (HSE) publishes [a lifting diagram](https://www.hse.gov.uk/pubns/indg143.pdf) divided at those same points on the body. For women, a load held close between knuckle and elbow height has a guideline of up to 16 kg. Above the shoulder that falls to 7 kg, and with the arms stretched out it falls to 3 kg. These figures screen for risk at work, and staying under them does not guarantee safety. Still, they are enough to rearrange a kitchen by. The cast-iron pot, the blender and the toolbox belong at hip level, well away from the top of the cabinet.
 
 Small children have three marks of their own. Give them a hook at their shoulder height for a school bag and a toy basket near the floor, and they can put things away themselves. Medicine and cleaning chemicals are the reverse case: out of a child's reach, and locked.
 
@@ -50,7 +50,7 @@ Now take the tape measure around the house. Push each group of things together, 
 
 If you want a benchmark, Britain's Parker Morris report of 1961 [asked for 50 square feet](https://singleaspect.org.uk/pm/), about 4.65 m², of general storage in a house for four to six people, with stroller space on top of that. The *Metric Handbook* (ch. 33) keeps the spirit of it: at least 2.5 m² must be on the ground floor, the attic doesn't count, and neither do built-in closets in bedrooms.
 
-That is a British standard, and nothing binds your house to it. Still, it suggests a good question to ask of any floor plan: apart from the wardrobes, where do the vacuum cleaner, the stepladder and the cases of water go?
+Nothing binds your house to a British standard. Still, it suggests a good question to ask of any floor plan: apart from the wardrobes, where do the vacuum cleaner, the stepladder and the cases of water go?
 
 ## The storeroom door belongs on the hallway
 

@@ -27,7 +27,7 @@ Souto de Moura sinh ở Porto năm 1952, học điêu khắc rồi chuyển sang
 
 ## Đá không phải lớp ốp
 
-Trong cuốn *Eduardo Souto de Moura: Recent Work* (2G), đá trong tay ông là chủ đề chứ không phải lớp ốp. Ông dùng granit địa phương, vừa nặng vừa "thật", để thô hoặc cắt thành khối, thành bậc. Ông cũng nói rõ không muốn sao chép truyền thống: ông muốn dùng đá theo tập quán xây dựng thông thường.
+Trong cuốn *Eduardo Souto de Moura: Recent Work* (2G), đá trong tay ông là hẳn một chủ đề. Ông dùng granit địa phương, vừa nặng vừa "thật", để thô hoặc cắt thành khối, thành bậc. Ông cũng nói rõ không muốn sao chép truyền thống: ông muốn dùng đá theo tập quán xây dựng thông thường.
 
 Công trình đầu tiên đưa tên ông ra thế giới là Chợ Braga (1980–84). Jacques Lucan tả hai bức tường song song rất dài, một mái phẳng chạy liền và 32 cặp cột tròn. Bê tông sơn trắng đứng cạnh khối đá sẫm thô: hai thái độ về vật chất được đặt sát nhau. Lucan dặn đừng đọc nó đơn giản là "truyền thống đối lại hiện đại".
 
@@ -39,7 +39,7 @@ Lucan còn viết một câu mình thấy đáng nhớ: với Souto, có khi ki�
 
 ## Ba thời kỳ theo Eduard Bru
 
-Trong bài đăng ở tạp chí 2G, Eduard Bru đọc Souto de Moura qua ba "thời", nối tiếp chứ không cắt rời. Mình xếp lại thành bảng. Đây là cách sắp xếp của Bru, không phải ông Souto tự nhận.
+Trong bài đăng ở tạp chí 2G, Eduard Bru đọc Souto de Moura qua ba "thời" nối liền nhau thành một mạch. Mình xếp lại thành bảng. Cách chia ba thời này thuộc về Bru, một người đứng ngoài đọc công việc của ông Souto.
 
 | | Bru thấy gì | Công trình được nêu |
 |---|---|---|

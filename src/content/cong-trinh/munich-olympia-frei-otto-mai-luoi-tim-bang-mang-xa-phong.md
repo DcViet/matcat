@@ -20,7 +20,7 @@ tags: ["Frei Otto", "Behnisch", "mái căng", "lưới cáp", "mô hình vật l
 
 Ngày 13 tháng 10 năm 1967, một bồi thẩm đoàn ở Munich bỏ phiếu chọn thiết kế cho khu thể thao Thế vận hội 1972. Theo trang chính thức của Olympiapark, mười bảy trên mười chín thành viên đã chọn phương án của nhóm kiến trúc sư quanh Günter Behnisch. Tấm mái trong bản dự thi ấy hiện ra dưới dạng một mô hình: mấy chiếc que gỗ làm cột, và trên đầu cột phủ một mảnh tất nữ.
 
-Bài này mình kể theo thời gian, từ cái tất ấy đến tấm mái bằng thép và kính hữu cơ che gần 45.000 chỗ ngồi của sân vận động. Lần theo từng mốc, bạn sẽ thấy vì sao hình mái phải được tìm ra bằng thí nghiệm, chứ không ngồi vẽ rồi đem tính.
+Bài này mình kể theo thời gian, từ cái tất ấy đến tấm mái bằng thép và kính hữu cơ che gần 45.000 chỗ ngồi của sân vận động. Lần theo từng mốc, bạn sẽ thấy vì sao hình mái ấy phải được tìm ra bằng thí nghiệm.
 
 ## 1964 và 1967: người lập phòng thí nghiệm cho những mái nhẹ
 
@@ -58,7 +58,7 @@ Bạn nhìn người đứng cạnh chân cột trong hình: ở tỉ lệ ấy,
 
 Mái hoàn thành vào ngày này, năm tuần trước lễ khai mạc sân vận động (26 tháng 5). Chi phí phình lên đáng kể: dự kiến chừng 40 đến 45 triệu Deutsche Mark, kết quả là 170,6 triệu. Chuyện đó cho thấy một điều đáng nhớ với bất kỳ ai định làm một công trình chưa có tiền lệ: tìm hình bằng thí nghiệm cần thời gian và tiền hơn việc vẽ theo một hình quen.
 
-Phần mình thấy đáng quý nhất là kết quả vẫn trông như một cánh đồng đồi nhẹ nhàng, không một nét nào gắng gượng. Lưới cáp võng xuống giữa những cột thép, nhấc lên ở các điểm treo, rồi nối vào nhau thành những làn sóng liền mạch. Hình ấy đẹp vì nó đúng với lực, chứ không phải vì ai đó vừa mắt.
+Phần mình thấy đáng quý nhất là kết quả vẫn trông như một cánh đồng đồi nhẹ nhàng, không một nét nào gắng gượng. Lưới cáp võng xuống giữa những cột thép, nhấc lên ở các điểm treo, rồi nối vào nhau thành những làn sóng liền mạch. Vẻ đẹp của hình ấy đến từ việc nó đi đúng theo đường lực.
 
 ## Chuyện bên cạnh: Gaudí cũng treo dây
 

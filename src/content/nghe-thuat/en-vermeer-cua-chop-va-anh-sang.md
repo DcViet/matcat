@@ -30,7 +30,7 @@ The division did several jobs. On a fine day you opened the lower part to look o
 
 ## One side lit, one white wall
 
-Rasmussen observes that Vermeer often painted a room with a long window running close to the left-hand wall, light coming from one side, and a white wall behind. We never see the whole room at once; we sense it through the light bounced onto objects. He adds that each window casts a shadow of its own.
+Rasmussen observes that Vermeer often painted a room with a long window running close to the left-hand wall, light coming from one side, and a white wall behind. Our eyes catch only part of the room, and we sense the whole space through the light bounced onto objects. He adds that each window casts a shadow of its own.
 
 Look at *Officer and Laughing Girl* on the cover (c. 1657, 50.5 × 46 cm, The Frick Collection, New York). Light enters from the window at left, through an open casement. Behind the figures, a map of Holland and West Friesland hangs on the white wall. The young woman wears a yellow bodice and a blue apron, the officer a red coat. Every colour in the painting receives light from the same side, so the whole room hangs together.
 
@@ -42,7 +42,7 @@ In *Young Woman with a Water Pitcher* (c. 1662, The Metropolitan Museum of Art),
 
 Rasmussen explains it with a simple test. Put two white planes in the corner of a room and light them equally, and the corner line disappears. Make one plane just a little darker and the form appears. Light that strikes a surface head-on gives the fewest shadows, so the object looks flat. Raking light brings out every bump and hollow.
 
-He generalizes: wonderful light is not plenty of light. A good photographer tries again and again until the direction is right. People doing fine work often add more light instead of finding the right direction. That is why a room lit from one side gives the clearest form, and why Vermeer wins there. I wrote about this at more length in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); for light that comes from straight overhead, see [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/cong-trinh/pantheon-anh-sang-tu-tren/).
+He generalizes: wonderful light is not plenty of light. A good photographer tries again and again until the direction is right. People doing fine work often add more light instead of finding the right direction. So a room lit from one side gives the clearest form, and Vermeer wins in rooms like that. I wrote about this at more length in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); for light that comes from straight overhead, see [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/cong-trinh/pantheon-anh-sang-tu-tren/).
 
 Rasmussen also says that moving a window from the middle of a wall to the corner changes the whole character of the room. A window right at the side wall turns the neighbouring wall into a reflector, so a rug or a picture hung nearby glows beautifully.
 
@@ -52,7 +52,7 @@ Rasmussen sets Vermeer beside his contemporary Pieter de Hooch. In his view Verm
 
 He also tells of a trial. His group closed the shutters in a room at Charlottenborg in Copenhagen and managed to recreate both Rembrandt's light and Vermeer's. Rembrandt gathers the light on one point and leaves the rest in darkness. Vermeer lets light run along a wall. Two very different painters, then, differ in how they open and close the same thing: the window.
 
-One small warning. In Vietnam the sun climbs high and is harsh, so you shade first and think about admitting light afterwards. The good thing about a shutter is that you can adjust it, not that it opens very wide.
+One small warning. In Vietnam the sun climbs high and is harsh, so you shade first and think about admitting light afterwards. What makes a shutter good is that you can close it a little or open it further to suit the sun.
 
 ## Try it at your own window
 
@@ -63,6 +63,6 @@ You do not need a north room or leaded glass. You need one morning and one wall.
 - **Place a few objects.** A glass, a book, a plant. See where their shadows fall and which edges glow from the bounced light.
 - **Change the hour.** Look again at noon and in the afternoon. Does the colour of the same glass change?
 
-If the room starts to feel more "solid" and not merely brighter, you are looking through Vermeer's eyes. Next time you pass a window, see which way it faces.
+If the room starts to feel more "solid" once part of the light is covered, you are looking through Vermeer's eyes. Next time you pass a window, see which way it faces.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

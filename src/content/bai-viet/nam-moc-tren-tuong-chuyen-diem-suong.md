@@ -26,7 +26,7 @@ Bạn đặt một ly nước đá lên bàn giữa trưa hè. Chỉ một lúc,
 
 Cuốn *Metric Handbook* (David Adler biên tập, ấn bản thứ hai, 1999) giải thích chuyện ấy trong chương về môi trường nhiệt: không khí ấm chứa được nhiều hơi nước hơn không khí lạnh. Làm nguội một khối không khí ẩm tới một mức nào đó, nó không chứa nổi lượng hơi đang có nữa, và hơi bắt đầu thành nước. Mức ấy gọi là điểm sương. Sách tính một ví dụ dễ nhớ: không khí 20 độ C với độ ẩm 70 phần trăm có điểm sương khoảng 15 độ C. Trong phòng ấy, mặt nào lạnh tới 15 độ C hay thấp hơn sẽ ướt, mặt nào ấm hơn thì khô.
 
-Vậy nên nước không đọng ở chỗ nhiều hơi ẩm nhất, mà đọng ở chỗ lạnh nhất. Muốn biết tường sẽ mốc ở đâu, bạn đừng đi tìm chỗ ẩm, hãy đi tìm chỗ lạnh.
+Vậy nên trong một căn phòng, mặt lạnh nhất là nơi nước đọng trước tiên, kể cả khi hơi ẩm bốc lên từ một góc khác. Muốn biết tường sẽ mốc ở đâu, bạn hãy lần theo những chỗ lạnh.
 
 ## Những chỗ lạnh trong một căn phòng
 
@@ -38,7 +38,7 @@ Giờ nhìn lại căn phòng ở đầu bài. Mép khung cửa là chỗ kính 
 
 ## Mốc cần bao nhiêu ẩm
 
-*Metric Handbook* đưa hai ngưỡng: nấm mốc nảy mầm khi độ ẩm tương đối trên 80 phần trăm, và nếu độ ẩm trên 70 phần trăm kéo dài thì mốc lan rộng. Đó là độ ẩm của lớp không khí sát mặt tường, chứ không phải giữa phòng. Lớp không khí dính sát một mặt lạnh bao giờ cũng ẩm hơn không khí giữa phòng, nên tường vẫn mốc dù máy đo trên bàn báo con số dễ chịu.
+*Metric Handbook* đưa hai ngưỡng: nấm mốc nảy mầm khi độ ẩm tương đối trên 80 phần trăm, và nếu độ ẩm trên 70 phần trăm kéo dài thì mốc lan rộng. Cả hai ngưỡng ấy đều tính cho lớp không khí nằm sát mặt tường. Lớp không khí dính sát một mặt lạnh bao giờ cũng ẩm hơn không khí giữa phòng, nên tường vẫn mốc dù máy đo trên bàn báo con số dễ chịu.
 
 Hơi ẩm ấy từ đâu tới? Sách kể ba nguồn: không khí ngoài trời; sinh hoạt hằng ngày như nấu nướng, tắm giặt, phơi đồ và cả hơi thở lúc ngủ; và nước còn nằm trong vật liệu của ngôi nhà mới xây, có thể mất khoảng một năm mới khô hết. Mình sắp lại thành một bảng:
 

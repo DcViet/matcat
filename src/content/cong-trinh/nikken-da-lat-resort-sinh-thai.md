@@ -21,11 +21,11 @@ tags: ["resort", "Nikken Sekkei", "Đà Lạt", "quy hoạch", "địa hình", "
 
 Giả sử bạn được giao một khu đồi hơn hai trăm hecta ở Đà Lạt để làm nơi nghỉ dưỡng. Việc đầu tiên nhiều người nghĩ tới có lẽ là kẻ một trục đường chính, xếp các phòng thẳng hàng cho dễ quản lý, rồi mới tính công suất máy lạnh. Đồ án quy hoạch khu nghỉ dưỡng sinh thái của Nikken Sekkei làm theo thứ tự ngược lại. Họ đọc đất trước, rồi mới quyết định nhà đứng ở đâu.
 
-Ảnh bìa là một hồ ở Đà Lạt, không phải chính khu đất trong đồ án. Mình chọn ảnh này vì nó cho thấy đúng thứ đồ án cố giữ: mặt nước, rừng thông và sườn đồi nằm cạnh nhau.
+Ảnh bìa chỉ mang tính minh họa: đó chỉ là một hồ ở Đà Lạt, còn khu đất của đồ án nằm ở chỗ khác. Mình chọn ảnh này vì nó cho thấy đúng thứ đồ án cố giữ: mặt nước, rừng thông và sườn đồi nằm cạnh nhau.
 
 ## Đọc đất trước: đồi, thung lũng và độ dốc
 
-Thuyết minh quy hoạch chi tiết tỉ lệ 1/2000 đi theo một trình tự rõ ràng: điều tra hiện trạng, xác định tiến độ, đưa ra ý tưởng, rồi mới vẽ quy hoạch sử dụng đất. Khu được nói đến rộng 221,45 ha, nằm trên vùng đồi và thung lũng xen kẽ, cao khoảng 1.400 đến 1.600 mét. Phần đất ấy được chia thành ba vùng theo độ dốc: rất dốc, dốc và thoải. Đọc tới đây bạn sẽ thấy nơi này không phải một tờ giấy trắng để kẻ lưới. Nó có sườn, có lòng chảo, có chỗ nước đọng.
+Thuyết minh quy hoạch chi tiết tỉ lệ 1/2000 đi theo một trình tự rõ ràng: điều tra hiện trạng, xác định tiến độ, đưa ra ý tưởng, rồi mới vẽ quy hoạch sử dụng đất. Khu được nói đến rộng 221,45 ha, nằm trên vùng đồi và thung lũng xen kẽ, cao khoảng 1.400 đến 1.600 mét. Phần đất ấy được chia thành ba vùng theo độ dốc: rất dốc, dốc và thoải. Đọc tới đây bạn sẽ thấy khu đất này đã có hình hài riêng của nó: có sườn, có lòng chảo, có chỗ nước đọng.
 
 Francis Ching, trong chương 1 của *Building Construction Illustrated* (2008), liệt kê những thứ nên khảo sát trước khi đặt nhà: độ dốc và loại nền, đường thoát nước, mạch nước ngầm, chỗ ngập và chỗ xói, cây và nước đáng giữ, đường đi của mặt trời, hướng gió và mưa, cùng tầm nhìn đáng giữ hay cần tránh. Danh sách này đọc như một việc phải làm xong trước khi cầm bút vẽ khối. Đồ án Đà Lạt cũng xoay quanh đúng những thứ ấy: độ dốc, mặt nước và rừng cây.
 
@@ -44,7 +44,7 @@ Phần chỉ tiêu mẫu của thuyết minh cho thấy đồ án giữ mật đ
 | Biệt thự | 3 | 10–15% | 0,3–0,45 |
 | Bungalow | 3, cao không quá 12 m | 10–20% | 0,3–0,6 |
 
-Mật độ 10% nghĩa là cứ 100 m² đất thì khoảng 10 m² là mái nhà. Chín mươi mét vuông còn lại dành cho cây, lối đi, vườn và mặt nước. Hệ số sử dụng đất 0,3 nghĩa là tổng diện tích sàn chỉ bằng 0,3 lần diện tích đất. Hai con số này cùng nói một điều: khoảng trống giữa các khối là thứ đồ án chủ động giữ lại, chứ không phải phần đất thừa sau khi xếp nhà.
+Mật độ 10% nghĩa là cứ 100 m² đất thì khoảng 10 m² là mái nhà. Chín mươi mét vuông còn lại dành cho cây, lối đi, vườn và mặt nước. Hệ số sử dụng đất 0,3 nghĩa là tổng diện tích sàn chỉ bằng 0,3 lần diện tích đất. Hai con số này cùng nói một điều: đồ án chủ động giữ lại khoảng trống giữa các khối.
 
 Thuyết minh còn dặn gỗ là vật liệu chủ đạo, gam màu trầm đến trung bình, phủ xanh bằng cây thường xanh, và chỗ đỗ xe cũng được che bằng cây. Mấy chi tiết này nghe nhỏ, nhưng chúng giữ cho khối nhà không chói lên nền rừng.
 
@@ -66,7 +66,7 @@ Nhìn lại ba vùng dốc ở trên, bạn sẽ thấy vì sao cách này hợp
 
 ## Điều còn chưa chắc
 
-Cần nói rõ đây là đồ án quy hoạch. Mình chưa tìm được tài liệu công khai nào xác nhận khu này đã xây đến đâu, hay diện tích cuối cùng có giữ đúng 221,45 ha hay không. Năm 2009 là năm đồ án được trình bày, không phải năm khu đi vào hoạt động. Vì vậy hãy đọc bài này như cách đọc một đồ án, chứ đừng coi là đánh giá về một khu nghỉ dưỡng đã hoàn thành.
+Cần nói rõ đây là đồ án quy hoạch. Mình chưa tìm được tài liệu công khai nào xác nhận khu này đã xây đến đâu, hay diện tích cuối cùng có giữ đúng 221,45 ha hay không. Mốc 2009 chỉ cho biết lúc đồ án được trình bày. Bạn hãy đọc bài này như cách đọc một đồ án nhé, mình chưa đủ căn cứ để đánh giá nó như một khu nghỉ dưỡng đã hoàn thành.
 
 ## Thử đọc đất của bạn trước
 

@@ -38,7 +38,7 @@ The building in the model has one bay, each story 3.3 m high and 4 m deep, with 
 
 ## Three Ways for the Load to Get Down
 
-**Bearing walls.** The slab rests directly on the walls, and the walls carry the load down to strip footings. This is how brick and stone houses work. The wall both shelters and supports, so the plan is divided along the walls. Ching adds something you can see in the model: an opening in a wall must redistribute the load around the hole, and the force goes around both sides of the window instead of through the empty space. That is why cutting a large new opening in a bearing wall is something to be calculated, not something for a Saturday morning.
+**Bearing walls.** The slab rests directly on the walls, and the walls carry the load down to strip footings. This is how brick and stone houses work. The wall both shelters and supports, so the plan is divided along the walls. Ching adds something you can see in the model: an opening in a wall must redistribute the load around the hole, and the force goes around both sides of the window instead of through the empty space. So a large new opening in a bearing wall has to be calculated carefully before anyone picks up a hammer.
 
 **Concrete frame.** Columns, beams, and slabs form a basket. The slab rests on beams, the beams on columns, the columns on footings. Walls only divide rooms and keep out sun and rain; they carry nothing. According to The Fundamentals of Architecture (AVA, 2007), the frame is what makes the free plan possible: Le Corbusier drew the Dom-ino frame, a set of slabs, columns, and one staircase, precisely so walls could be placed anywhere.
 
@@ -55,7 +55,7 @@ Two exponents in that formula are worth remembering above everything else:
 
 Drag the "Span" and "Beam depth" sliders in the model and you will see the floor curve, with the "times the reference" figure jumping along. The reference is a concrete beam with a 4 m span, 30 cm deep and 20 cm wide. At an 8 m span with a 20 cm deep beam, the model gives 54 times. The drawing exaggerates the sag a great deal so you can see it; the number is the thing to read, and it is only for comparison.
 
-Switch to the timber frame and the relative sag jumps, because wood is less stiff than concrete. In the model I set the stiffness of timber at one third of concrete to keep the comparison simple, so a timber beam has to be much deeper to sag as little as a concrete one. That is why timber beams so often look tall and heavy.
+Switch to the timber frame and the relative sag jumps, because wood is less stiff than concrete. In the model I set the stiffness of timber at one third of concrete to keep the comparison simple, so a timber beam has to be much deeper to sag as little as a concrete one. Hence the tall, heavy timber beams you see so often.
 
 Ching also gives a caution worth repeating: the choice of foundation depends on the type of load, the soil and groundwater, the terrain, and neighboring buildings. For anything other than a single-family house on good soil, a geotechnical engineer should investigate. At the bottom of the load's road there is always soil, and soil differs from plot to plot.
 

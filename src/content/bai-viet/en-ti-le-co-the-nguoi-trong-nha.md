@@ -54,7 +54,7 @@ A stair has two numbers: the riser height and the tread depth. In the 17th centu
 
 With the same 17 cm riser, a 1.7 m adult sees it as about 35% of their knee height, while a five-year-old sees more than half. A 0.9 m handrail sits 21 cm above the child's elbow. Vietnam's accessibility regulation (QCVN 10:2014/BXD) sets ramp handrails at 0.9 m and, when there are two, the lower one at 0.7 m. Choose the five-year-old in the model and you can see why.
 
-A wheelchair user cannot use steps. Six 17 cm risers add up to 1.02 m, and a 1:12 ramp, the maximum slope in the ADA Standards, needs more than 12 m of length for that height. Room for such a ramp has to be planned when the plan is drawn, not after the house is built.
+A wheelchair user cannot use steps. Six 17 cm risers add up to 1.02 m, and a 1:12 ramp, the maximum slope in the ADA Standards, needs more than 12 m of length for that height. So room for that ramp has to be set aside while the house is still on paper.
 
 ## The Ceiling: Space Above the Head
 

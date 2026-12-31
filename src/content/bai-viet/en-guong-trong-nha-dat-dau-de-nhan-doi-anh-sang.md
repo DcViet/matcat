@@ -31,7 +31,7 @@ Plan B is different. The mirror hangs on the side wall near the window, so slant
 
 **The entry.** The space by the front door is often tight and dim. A full-height mirror beside the door lets you check your clothes on the way out and widens the passage visually. Avoid hanging it straight opposite the front door; it throws the visitor's own gaze back at them.
 
-**Bathrooms.** Here the mirror needs lights on both sides of the face, not just one overhead, so the eye sockets are not left in shadow. Side lighting also avoids the veiling reflections Gordon describes (pp. 35 to 41) off glass and glossy counters. If the room has a small vent window, a mirror beside it spreads the light on both sides of the basin.
+**Bathrooms.** Here the mirror needs lights on both sides of the face, because a single overhead light leaves the eye sockets in shadow. Side lighting also avoids the veiling reflections Gordon describes (pp. 35 to 41) off glass and glossy counters. If the room has a small vent window, a mirror beside it spreads the light on both sides of the basin.
 
 **Bedrooms.** A full-length mirror next to the wardrobe is the most sensible spot. I would avoid a mirror facing the bed. Many families avoid it for feng shui reasons, which I will not discuss here; the practical reason is enough. At night, headlights sweeping across the curtain, a phone screen, or your own shape in the glass can wake you or give you a start.
 
@@ -43,7 +43,7 @@ One more thing: a mirror doubles what you would rather not double, such as an un
 
 ## How high to hang it
 
-Decorators usually put the center of the mirror at standing eye level, about 1.45 to 1.5 m from the floor. Above a console or low cabinet, leave 10 to 20 cm between the tabletop and the mirror's lower edge. This is common practice, not a standard, so do not treat it as law.
+Decorators usually put the center of the mirror at standing eye level, about 1.45 to 1.5 m from the floor. Above a console or low cabinet, leave 10 to 20 cm between the tabletop and the mirror's lower edge. Since this is only common practice, do not treat it as law.
 
 Plans C and D in the diagram show why. A 1.7 m person has eyes at about 1.58 m. A mirror centered at 1.5 m shows you your face, because the ray from your eye to the glass and back also follows the law of reflection. The same person facing a mirror hung high, with its lower edge at 1.75 m, meets blank wall at eye level, and looking up they only see the ceiling. If children or older relatives live in the house, think about their heights too.
 
@@ -51,6 +51,6 @@ Plans C and D in the diagram show why. A 1.7 m person has eyes at about 1.58 m. 
 
 Before you drill, here is a cheap test. On a sunny day, take a small mirror, or borrow a makeup mirror. Stand at each spot you are considering, tilt the glass slightly, and watch where the patch of light lands on the walls. Ask someone to stand where you usually sit and tell you whether they get dazzled. Then look into the mirror and ask whether what you see is worth doubling.
 
-When the patch lands in the corner that used to be dark, and the view in the glass is sky or leaves rather than a pile of laundry, mark the spot in pencil. For more certainty, repeat at two other times of day. When all three tries look good, call the carpenter.
+When the patch lands in the corner that used to be dark, and the view in the glass is sky or leaves, with the laundry out of frame, mark the spot in pencil. For more certainty, repeat at two other times of day. When all three tries look good, call the carpenter.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

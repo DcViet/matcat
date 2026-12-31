@@ -22,11 +22,11 @@ Nó giống thật. Theo Nara National Research Institute for Cultural Propertie
 
 ## Ngọn núi ở giữa thế giới
 
-Giữa vũ trụ của Phật giáo và Hindu giáo có một ngọn núi tên Meru, người Nhật gọi là Shumi-sen. Đó là trục của thế giới. Quanh núi là bảy dãy núi vàng, ngoài cùng còn một vòng núi sắt. Trong cuốn *Japanese Gardens: Right Angle and Natural Form* (Taschen, 2003, tr. 21 đến 25), Günter Nitschke kể rằng khi mang hình ảnh ấy vào vườn, người Nhật thường chỉ dùng một tảng đá cao, rồi vây quanh nó những tảng nhỏ hơn.
+Giữa vũ trụ của Phật giáo và Hindu giáo có một ngọn núi làm trục cho cả thế giới, tên là Meru, người Nhật gọi là Shumi-sen. Quanh núi là bảy dãy núi vàng, ngoài cùng còn một vòng núi sắt. Trong cuốn *Japanese Gardens: Right Angle and Natural Form* (Taschen, 2003, tr. 21 đến 25), Günter Nitschke kể rằng khi mang hình ảnh ấy vào vườn, người Nhật thường chỉ dùng một tảng đá cao, rồi vây quanh nó những tảng nhỏ hơn.
 
 Hãy nghĩ đến phép rút gọn này: cả một vũ trụ thu lại bằng vài hòn đá nằm trong một khoảng sân. Mình thấy cách làm ấy có sức nặng riêng. Khi cái lớn nhất được nén vào cái nhỏ nhất, người ngắm phải tự bù phần còn thiếu bằng trí tưởng tượng.
 
-Nitschke còn cho rằng Mirror Lake ở Kinkaku-ji có thể đọc như một minh họa cho vũ trụ Meru. Đây là một cách đọc, không phải điều ai cũng thừa nhận.
+Nitschke còn cho rằng Mirror Lake ở Kinkaku-ji có thể đọc như một minh họa cho vũ trụ Meru. Có điều cách đọc này chưa được tất cả mọi người thừa nhận.
 
 ## Hòn đảo nằm trên lưng rùa
 
@@ -56,7 +56,7 @@ Bài [Vườn Heian](/nghe-thuat/vuon-heian-ao-di-thuyen/) kể kỹ hơn về n
 
 ![Núi Meru, đảo Bồng Lai và Tịnh độ Amida dồn thành khuôn bộ ba đá; hai cách xếp trong Sakutei-ki: trải ngang và dựng đứng như tam tôn](/images/nui-meru-dao-bong-lai-va-bo-ba-da-trong-vuon-nhat.svg)
 
-Có một điều đáng cẩn thận. Tài liệu của Viện nghiên cứu Nara chỉ nói khuôn bộ ba mô phỏng bố cục tượng thờ, chứ không gán hòn đá nào là vị nào. Cho nên khi bạn nghe một hướng dẫn viên bảo "đây là Phật, đây là hai vị bồ tát", hãy hiểu đó là cách đọc của riêng người ấy.
+Có một điều đáng cẩn thận. Tài liệu của Viện nghiên cứu Nara chỉ nói khuôn bộ ba mô phỏng bố cục tượng thờ, còn hòn đá nào ứng với vị nào thì tài liệu bỏ ngỏ. Cho nên khi bạn nghe một hướng dẫn viên bảo "đây là Phật, đây là hai vị bồ tát", hãy hiểu đó là cách đọc của riêng người ấy.
 
 Nitschke còn đi xa hơn một bước. Ông cho rằng khuôn bộ ba là một mẫu thẩm mỹ cổ hơn các biểu tượng tôn giáo, và những biểu tượng ấy được gắn lên sau. Cũng xin nhắc rằng bộ ba còn xuất hiện ở những nơi chẳng dính gì đến chùa: trong ikebana với ba nhánh trời, đất, người (ten, chi, jin), và trên sân khấu Noh. Đây là giả thuyết của ông, và mình thấy nó đáng để nghĩ. Con mắt người dường như thích một nhóm lẻ có một điểm nhấn, và tôn giáo chỉ việc mượn cái khuôn ấy.
 

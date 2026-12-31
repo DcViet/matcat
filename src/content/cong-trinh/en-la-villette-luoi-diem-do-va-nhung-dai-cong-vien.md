@@ -72,7 +72,7 @@ OMA's way suits a yard. Find something already there to use as a ruler, such as 
 
 Tschumi's way suits the things buried in walls. Set outlets, taps, drains, and hooks at an even rhythm, including in places you have no use for yet. When you later move in a desk or shift a second kitchen to the porch, there is already a point to connect to. I wrote more about this in [A Room That Can Change Its Role: A Flexible House for Different Stages of Life](/en/bai-viet/phong-doi-vai-nha-linh-hoat/).
 
-Whichever way you lean, settle the stairs, the vertical pipes, and the main route early, and settle them carefully. Then leave at least one place on the plan without a name. If your architect asks what it is for, say you don't know yet. That is a respectable answer.
+Whichever way you lean, settle the stairs, the vertical pipes, and the main route early, and settle them carefully. Then leave at least one place on the plan without a name. If your architect asks what it is for, feel free to say you don't know yet.
 
 When you next sit down with the family wish list, take two sheets of tracing paper and lay them over the same site plan. On one you may only place points; on the other you may only rule strips. Put them side by side and you will see which way your house leans. It may turn out to need both!
 

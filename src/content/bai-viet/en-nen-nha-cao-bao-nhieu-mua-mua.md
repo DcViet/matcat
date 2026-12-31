@@ -59,7 +59,7 @@ If your lot will not let you raise the floor as far as you would like, you still
 
 The rain stops, the water falls a finger's width at a time, and a thin line of silt stays on the wall. Do not wipe it off yet. Photograph it, measure from the sidewalk up to the line, and write down the date. After a few rainy seasons you will hold information that no map draws for your own front door.
 
-A soaked wall base stays damp long after the yard has dried, and that is when [water finds the gaps](/en/bai-viet/chong-tham-nhung-cho-nuoc-tim-ra-truoc/). Ching separates dampproofing, used when water is not pressing against a wall, from waterproofing, used when the wall sits near or below the water table. In low-lying areas, have an engineer look at this along with [the soil and foundations](/en/bai-viet/mong-nha-hoi-dat-truoc-khi-chon-mong/).
+A soaked wall base stays damp long after the yard has dried, leaving plenty of time in which [water finds the gaps](/en/bai-viet/chong-tham-nhung-cho-nuoc-tim-ra-truoc/). Ching separates dampproofing, used when water is not pressing against a wall, from waterproofing, used when the wall sits near or below the water table. In low-lying areas, have an engineer look at this along with [the soil and foundations](/en/bai-viet/mong-nha-hoi-dat-truoc-khi-chon-mong/).
 
 ## Before You Sign the Drawings
 

@@ -45,7 +45,7 @@ The shape has a reason. A thin brick settles onto the jagged broken edge of an o
 | Weight | The old walls can no longer carry the new ones | Steel columns sheathed in concrete and piers inside the filter wall |
 | Light | The excavation lies low, just beneath the walkway | Soft light seeping through perforated brick |
 
-Those four rows show one principle: the new does not press down on the old, it holds itself up from somewhere else.
+Those four rows show one principle: the new stands on supports of its own, so the old has nothing extra to bear.
 
 ## A perforated wall that lets the ruins breathe
 

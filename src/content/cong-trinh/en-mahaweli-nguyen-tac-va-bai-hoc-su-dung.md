@@ -8,7 +8,7 @@ architect: "Geoffrey Bawa"
 location: "Colombo, Sri Lanka"
 year: "Designed 1972, completed 1978"
 cover: "/images/mahaweli-nguyen-tac-va-bai-hoc-su-dung-kondephy.jpg"
-coverAlt: "Beira Lake in Colombo by day: green water, a small island with a large tree, a cable-stayed footbridge on the right, and tall buildings rising against a sunny sky with clouds. This is a photo of the lake area, not of the Mahaweli Building."
+coverAlt: "Beira Lake in Colombo by day: green water, a small island with a large tree, a cable-stayed footbridge on the right, and tall buildings rising against a sunny sky with clouds. This photo shows the lake area, so please don't take it for a picture of the Mahaweli Building."
 coverCredit: "Kondephy, CC BY-SA 4.0, via Wikimedia Commons"
 tags: ["Geoffrey Bawa", "Mahaweli", "tropical architecture", "natural ventilation", "occupant behavior"]
 ---
@@ -54,7 +54,7 @@ Around 2005, the authors recorded the following:
 
 I want to stress the word "because" in those lines. Nobody boarded up a vent to wreck the design. Each person did the sensible thing from where they sat, and added together, the building turned into something else.
 
-The data in the paper are observations and interviews, not measurements. The building has also been altered, so it is hard to treat as evidence in either direction: you cannot say the original design worked, and you cannot say it failed.
+The paper rests on observations and interviews alone, with no measurements. The building has also been altered, so it is hard to treat as evidence in either direction: you cannot say the original design worked, and you cannot say it failed.
 
 ## Occupants Need a Reason to Open the Window
 

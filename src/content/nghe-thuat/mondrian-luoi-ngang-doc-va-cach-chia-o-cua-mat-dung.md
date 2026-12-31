@@ -51,7 +51,7 @@ Con số làm mình ngạc nhiên nhất là chuyện ô đỏ chiếm hơn mộ
 
 ## Cân bằng mà không chia đều
 
-Nếu cắt bức tranh thành chín ô vuông bằng nhau, ta được một tấm lưới nhàm chán. Mondrian làm điều ngược lại. Theo một bài nghiên cứu đăng trên tạp chí *Cogent Arts & Humanities* (2018), ông cắt khung tranh thành những mảng lớn nhỏ không bằng nhau, và coi sự cân bằng đến từ chỗ các mảng ấy "ngang giá" chứ không giống nhau về kích cỡ hay màu sắc. Một ô vàng bé tí ở góc vẫn đứng ngang hàng được với mảng đỏ khổng lồ, nhờ vị trí của nó và hai đường đen nhỏ vây quanh.
+Nếu cắt bức tranh thành chín ô vuông bằng nhau, ta được một tấm lưới nhàm chán. Mondrian làm điều ngược lại. Theo một bài nghiên cứu đăng trên tạp chí *Cogent Arts & Humanities* (2018), ông cắt khung tranh thành những mảng lớn nhỏ không bằng nhau, và coi sự cân bằng đến từ chỗ các mảng ấy "ngang giá" với nhau, dù kích cỡ và màu sắc khác hẳn. Một ô vàng bé tí ở góc vẫn đứng ngang hàng được với mảng đỏ khổng lồ, nhờ vị trí của nó và hai đường đen nhỏ vây quanh.
 
 Mình nghĩ đây là bài học dùng được cho người làm nhà. Mặt tiền nào chia đều từng ô cửa bằng nhau thường gọn gàng nhưng hơi đơn điệu. Mặt tiền có một mảng tường lớn, vài ô cửa nhỏ ngả về một phía lại có nhịp riêng, giống cách Mondrian đặt ô vàng sát mép. Nhà nào muốn vậy thì mảng tường lớn phải được chăm chút kỹ: màu, vật liệu, độ nhám, cái bóng đổ lên nó lúc chiều.
 

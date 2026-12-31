@@ -58,7 +58,7 @@ I draw three lessons, all my own:
 2. **Give the light a direction.** A high window at the side sends light across the table and lets the form of things show. Light straight on flattens everything.
 3. **Keep some darkness on purpose.** The part of the room that does not need light is where the eye rests. Use dimmers, or separate circuits, so that in the evening you can draw the room in around one corner. The article on [Hammershøi](/en/nghe-thuat/hammershoi-nhung-can-phong-gan-nhu-khong-co-gi/) shows a gentler way of leaving a room empty.
 
-A caution so nothing is misread: kitchens, stairs and bathrooms still need enough light to be safe. Rembrandt's darkness is for the corners where you sit a long time, not for places you hurry through.
+A caution so nothing is misread: kitchens, stairs and bathrooms still need enough light to be safe. Save Rembrandt's darkness for the corners where you settle in for a long while.
 
 ## Try it with one lamp
 

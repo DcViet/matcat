@@ -28,13 +28,13 @@ Loos was born in 1870 in Brno and died in 1933 near Vienna. From about 1893 to 1
 
 In 1910 he gave a lecture in Vienna called "Ornament and Crime." It first appeared in print in French in 1913, and the German version had to wait until 1929. His argument goes like this: when a Papuan covers his body in tattoos, we call it the habit of a young culture, but if a modern European did the same we would call him deviant. In Loos's view, the further a culture advances, the more ornament drains out of everyday things. He added a very practical reason too: ornament goes out of fashion quickly, and craftsmen spend hours carving it, so making it wastes human effort.
 
-*The Fundamentals of Architecture* (AVA, 2007) sums him up more bluntly: all ornament on a building is superfluous. Loos himself was not that extreme. He held only that if there is ornament, it should suit the material, not be stuck on like a coat.
+*The Fundamentals of Architecture* (AVA, 2007) sums him up more bluntly: all ornament on a building is superfluous. Loos himself was not that extreme. He held only that if there is ornament, it should suit the material. Ornament pasted on like a coat was what he refused.
 
 ## The House Across from the Palace
 
 Saying it is easy; building it is hard. In 1909 the owners of a tailoring firm, Goldman and Salatsch, hired Loos to build on Michaelerplatz, right in front of the north wing of the Hofburg. It was finished in 1912, and Vienna called it the Looshaus.
 
-The lower floors were shops, clad in green marble from the island of Euboea, with a row of columns. The upper floors were apartments, simply rendered in plaster and punched with rectangular windows. That was all: no moldings, no reliefs. This is why people jokingly called it the "house without eyebrows," because the windows lacked the molded brows above them that every house of the time had.
+The lower floors were shops, clad in green marble from the island of Euboea, with a row of columns. The upper floors were apartments, simply rendered in plaster and punched with rectangular windows. That was all: no moldings, no reliefs. People jokingly called it the "house without eyebrows," because the windows lacked the molded brows above them that every house of the time had.
 
 The press made a fuss in 1910, and one paper called the facade bare in the wrong place. Work went on only after Loos added flower boxes under the windows and defended his design at a public meeting. As for Emperor Franz Joseph, who supposedly disliked it so much that he had the curtains drawn on the palace windows facing the square, that is only a story people repeat, and I could not verify it.
 
@@ -46,7 +46,7 @@ The best place to see Loos is in his houses. Villa Müller in the Střešovice d
 
 Step inside and the story changes. Public rooms are faced in marble, private rooms in wood, with some silk surfaces. More unusual is how he divided the space. Loos called it *Raumplan*, "room plan" or "spatial plan": instead of stacking floors of equal height, he gave each room the height that suited its use. A room that needs to feel generous is raised, a spot that needs to feel snug is lowered. The rooms overlap one another across short flights of steps, so you climb and turn through the house, more like walking a path than a corridor. In one place the floor jumps 1.2 meters.
 
-In 1930 Loos said his architecture did not start from floor plans but from volumes of space. He thought of a room as a block first, and only then as lines on paper.
+In 1930 Loos said his architecture started from volumes of space. He thought of a room as a block first, and only then as lines on paper.
 
 ![Conceptual diagram comparing two ways to divide the inside of the same box: on the left three floors of equal height, on the right rooms of different heights fitting into one another](/images/loos-ngoi-nha-khong-trang-tri-en.svg)
 

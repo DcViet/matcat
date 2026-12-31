@@ -1,7 +1,7 @@
 ---
 title: "The Vals Baths: A Block of Stone Woven from Thin Slabs"
-description: "A reading of Peter Zumthor's best-known building through Thinking Architecture: he began from memory, from a quarry and from questions, not from a picture of a bathhouse."
-metaDescription: "Through Thinking Architecture, a reading of Zumthor's best-known building, which began from memory and a quarry, not a picture of a bathhouse."
+description: "A reading of Peter Zumthor's best-known building through Thinking Architecture: he began from memory, from a quarry and from questions, and the shape of the bathhouse came later."
+metaDescription: "Through Thinking Architecture, a reading of Zumthor's best-known building, which grew out of memory, a quarry and a few questions."
 date: 2026-11-10
 draft: false
 lang: "en"
@@ -18,15 +18,15 @@ tags: ["Peter Zumthor", "Thinking Architecture", "materials", "stone", "light"]
 
 Years later he wrote that memories like these are the deepest store of material he has when he designs. The line is in *Thinking Architecture*, a slim book of five essays written between 1988 and 1996. The book appeared almost at the same time as the building that made him famous: the thermal baths in Vals, a village in an Alpine valley.
 
-Read the book and look at the building side by side and one thing becomes clear. Vals did not start from a picture of a bathhouse. It started from a few questions, and from a trip to a quarry.
+Read the book and look at the building side by side and one thing becomes clear. What got Vals going was a few questions and a trip to a quarry.
 
 ## The carpenter who became an architect
 
 Zumthor was born in Basel in 1943. He trained as a cabinetmaker first, and only then studied design in Basel and at Pratt Institute. He worked for the monument preservation office of the canton of Graubünden, and in 1979 he opened his own office in the village of Haldenstein.
 
-His carpentry roots show up all through the book. He tells of his first cabinet, whose back he finished as carefully as its front even though nobody would ever see it. He tells of a cabinet door that fit so tightly that closing it let out only a faint sigh of air. For him, construction is the core of the craft, not a step that follows design.
+His carpentry roots show up all through the book. He tells of his first cabinet, whose back he finished as carefully as its front even though nobody would ever see it. He tells of a cabinet door that fit so tightly that closing it let out only a faint sigh of air. For him, the core of the craft lies right there in construction.
 
-## Starting from questions, not from images
+## The questions came first
 
 One essay in the book is called "The hard core of beauty." Its point, roughly: do not try to make a building moving. Stay close to what you have to do, to the place and to what the building is for. If you are precise enough, the feeling comes by itself.
 
@@ -98,7 +98,7 @@ I like Zumthor, so I owe it to you to be clear about where to be careful.
 
 ## What to take away
 
-- **Keep a notebook of memories.** Write down the places that once made you comfortable and try to name why: the light, the smell, the sound of footsteps, the height of a windowsill. That is your own store of material.
+- **Keep a notebook of memories.** Write down the places that once made you comfortable and try to name why: the light, the smell, the sound of footsteps, the height of a windowsill. Over time it becomes your own store of material.
 - **Visit the "quarry" before you fix on an idea.** Before deciding on a solution, go and see what is already there: materials, skills, budget. A good answer sometimes sits in the pile of thin slabs we were about to ignore.
 - **Stop the drawing at the right moment.** When the atmosphere you are looking for has appeared, stop. Ask yourself where you are looking from.
 - **Build the back of the cabinet too.** The places nobody sees still decide how the whole feels.

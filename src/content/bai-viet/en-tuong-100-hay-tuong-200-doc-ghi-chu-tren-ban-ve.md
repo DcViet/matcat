@@ -35,7 +35,7 @@ Dimensions in the drawing come from common manufacturer sizes; the 1.7 m figure 
 
 ## Which walls carry load, and which only divide?
 
-In a Vietnamese townhouse built on a reinforced concrete frame, floor and roof loads travel down through beams and columns to the foundation. That frame is designed to the concrete standard (TCVN 5574). Both T100 and T200 sit between the columns and beams and do two jobs only: separate rooms and keep out sun and rain. T200 is the usual choice for outer walls and T100 for interior partitions, but that is habit, not law.
+In a Vietnamese townhouse built on a reinforced concrete frame, floor and roof loads travel down through beams and columns to the foundation. That frame is designed to the concrete standard (TCVN 5574). Both T100 and T200 sit between the columns and beams and do two jobs only: separate rooms and keep out sun and rain. T200 is the usual choice for outer walls and T100 for interior partitions, a custom that no law requires.
 
 A truly load-bearing wall is another matter. In *Building Construction Illustrated* (2008), Francis Ching gives a minimum of about 205 mm for load-bearing masonry under the American code, with horizontal bond beams at the top, at floors and over openings. He notes these are the book's numbers and should be checked locally. For you, the lesson is simple: do not cut or remove any stretch of wall before asking for the structural drawings. Even a "partition only" wall leans on columns and beams at its ends.
 

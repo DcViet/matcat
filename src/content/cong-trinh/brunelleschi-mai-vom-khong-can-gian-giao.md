@@ -21,7 +21,7 @@ tags: ["Brunelleschi", "mái vòm", "Florence", "Phục hưng", "kết cấu"]
 
 Thử xếp một cổng vòm bằng những khối gỗ của trẻ con. Hai bên xếp lên khá dễ. Đến khối ở giữa thì bạn phải dùng tay giữ, hoặc kê một cái khung bên dưới, vì khi chưa có khối chốt thì các khối còn lại chưa tựa vào nhau được.
 
-Giờ hãy phóng cái cổng ấy lên rộng hơn bốn mươi mét, đặt ở độ cao 55 mét, rồi khép kín cả vòng tròn. Chẳng khung gỗ nào đỡ nổi, và đó chính là bài toán mà Filippo Brunelleschi nhận ở Florence.
+Giờ hãy phóng cái cổng ấy lên rộng hơn bốn mươi mét, đặt ở độ cao 55 mét, rồi khép kín cả vòng tròn. Chẳng khung gỗ nào đỡ nổi. Filippo Brunelleschi đã nhận đúng bài toán ấy ở Florence.
 
 <figure style="margin:1.5rem auto;">
 <a href="https://www.youtube.com/watch?v=TJRoq2PtPb8" target="_blank" rel="noopener" style="display:block;position:relative;">

@@ -40,7 +40,7 @@ Hơn khá xa. Mái bạt tối màu khoảng 0,20 đến 0,28, cây rậm khoả
 
 Có hai điều nên biết trước khi ưng ý với lam. Lam cố định rẻ nhưng không đổi theo ngày và theo mùa, còn loại di động hiệu quả nhất thì cần người hoặc máy điều khiển (Gordon). Và che ngoài vẫn có thể còn chói từ bầu trời mây sáng hoặc nền đất (mục 6.02).
 
-Với mái đua thì Gordon và Akl nhắc một điều khá hay: mái đua cố định che theo mùa của mặt trời, chứ không theo mùa của cái nóng. Hai tác giả viết cho khí hậu ôn đới Bắc bán cầu, nơi ngày mặt trời cao nhất là 21/6 còn những ngày nóng nhất rơi vào cuối tháng Bảy đến giữa tháng Tám. Xứ mình khác, nhưng lý lẽ vẫn dùng được: bạn nên hỏi kiến trúc sư xem mái đua đang được tính cho tháng nào.
+Với mái đua thì Gordon và Akl nhắc một điều khá hay: mái đua cố định che nắng theo mùa của mặt trời, mà mùa ấy lại lệch với mùa của cái nóng. Hai tác giả viết cho khí hậu ôn đới Bắc bán cầu, nơi ngày mặt trời cao nhất là 21/6 còn những ngày nóng nhất rơi vào cuối tháng Bảy đến giữa tháng Tám. Xứ mình khác, nhưng lý lẽ vẫn dùng được: bạn nên hỏi kiến trúc sư xem mái đua đang được tính cho tháng nào.
 
 ## Có nên mua kính đặc biệt không?
 

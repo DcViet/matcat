@@ -59,7 +59,7 @@ The house has volume now, but it still seems to float. This is the time to take 
 
 In *The Urban Sketcher*, Marc Taro Holmes tells learners to watch for the **contact shadow**: the dark mark where two things touch, or where something rests on the ground (pp. 24–29). Run a dark line right under the eaves, beneath the window sill, along the base of the walls and under the shrub. The house sits down on the ground.
 
-Then do a little of the opposite. Dab an eraser gently at the foot of the shadows. The yard is sunny, and it throws light back up the wall, so the lower part of a shadow is often paler than the upper part. That is **reflected light**. With it, the shadow has air inside; without it, the shadow looks like a black sticker.
+Then do a little of the opposite. Dab an eraser gently at the foot of the shadows. The yard is sunny, and it throws light back up the wall, so the lower part of a shadow is often paler than the upper part. This brightening is called **reflected light**. With it, the shadow has air inside; without it, the shadow looks like a black sticker.
 
 ## Stop, Step Back and Check
 

@@ -63,7 +63,7 @@ Còn quy chuẩn thì sao? Quy chuẩn quy hoạch xây dựng QCVN 01:2021/BXD 
 
 ## Vật liệu, và chuyện gió
 
-Hàng rào đặc là một tấm buồm cắm xuống đất. Gió mùa bão ép lên cả mặt rào, nên trụ và móng phải được tính cho gió chứ không chỉ cho trọng lượng. Có một nghiên cứu mô phỏng số năm 2001 của Lee và Lim cho thấy rào có khoảng 30 đến 50% là khe hở làm giảm áp suất và độ xoáy sau rào tốt hơn rào kín. Điều này khớp với kinh nghiệm quen thuộc: lam gỗ, song sắt, lưới thép thoáng mà vẫn chắn nắng một phần, và gió đi qua nhà không bị dội ngược. Bài [thông gió chéo hay thông gió chênh nhiệt cho nhà phố](/bai-viet/thong-gio-cheo-hay-thong-gio-chenh-nhiet-cho-nha-pho/) nói kỹ vì sao đường gió quan trọng, và rào đặc cao ngay sát cửa đón gió là một cách làm hỏng đường ấy.
+Hàng rào đặc là một tấm buồm cắm xuống đất. Gió mùa bão ép lên cả mặt rào, nên khi tính trụ và móng, ngoài trọng lượng của rào còn phải kể cả sức gió. Có một nghiên cứu mô phỏng số năm 2001 của Lee và Lim cho thấy rào có khoảng 30 đến 50% là khe hở làm giảm áp suất và độ xoáy sau rào tốt hơn rào kín. Điều này khớp với kinh nghiệm quen thuộc: lam gỗ, song sắt, lưới thép thoáng mà vẫn chắn nắng một phần, và gió đi qua nhà không bị dội ngược. Bài [thông gió chéo hay thông gió chênh nhiệt cho nhà phố](/bai-viet/thong-gio-cheo-hay-thong-gio-chenh-nhiet-cho-nha-pho/) nói kỹ vì sao đường gió quan trọng, và rào đặc cao ngay sát cửa đón gió là một cách làm hỏng đường ấy.
 
 Vài lựa chọn thường gặp:
 

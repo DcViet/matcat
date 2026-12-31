@@ -32,7 +32,7 @@ Flashing là lớp kim loại mỏng, hoặc một vật liệu không thấm, l
 
 Watts còn nói một chuyện ít người để ý: bitum kiểu truyền thống chỉ gập được tối đa 45 độ trong một lần, nên ở chân tường cần đặt thêm một cái nêm để màng lên tường bằng hai lần gập nhẹ. Bitum pha cao su và gia cường gập được tới 90 độ (tr. 390–409). Một góc vuông nhìn thì đơn giản, nhưng với tấm màng thì đó là chỗ dễ nứt nhất.
 
-Ảnh bìa không phải mái phẳng, mà là tấm chì quanh một ống khói trên mái ngói ở Trimingham, nước Anh. Mình chọn nó vì thấy rõ cả hai tầng: phần chì trải ra ôm lên mái, phần chì bẻ lên thân ống, mép trên cắt bậc theo từng hàng gạch. Ching gọi kiểu cắt bậc ấy là flashing bậc thang, dùng cho tường đá và tường xây.
+Ảnh bìa chụp tấm chì quanh một ống khói trên mái ngói ở Trimingham, nước Anh. Mình chọn nó vì thấy rõ cả hai tầng: phần chì trải ra ôm lên mái, phần chì bẻ lên thân ống, mép trên cắt bậc theo từng hàng gạch. Ching gọi kiểu cắt bậc ấy là flashing bậc thang, dùng cho tường đá và tường xây.
 
 ## Ống xuyên mái và chân lan can
 
@@ -65,7 +65,7 @@ Bạn có thể mang danh sách này theo khi ngồi với kiến trúc sư, k�
 - Chỗ nào chỉ dựa vào một lớp trám? Nếu lớp ấy hở thì nước đi đâu?
 - Ai kiểm tra từng chỗ nối, và kiểm lúc nào, trước khi lát gạch che mất?
 
-Mọi con số trong bài đến từ sách viết cho nước Anh và nước Mỹ. Mình đưa ra để bạn có mốc mà hỏi, không để đem áp thẳng cho nhà mình. Với riêng câu cuối, mình thấy nên xin thợ chụp ảnh từng chỗ nối trước khi lớp lát phủ lên, vì sau đó không còn dịp nhìn nữa.
+Mọi con số trong bài đến từ sách viết cho nước Anh và nước Mỹ. Bạn hãy coi chúng là mốc để hỏi thợ, và kiểm lại cho hợp với điều kiện ở nhà mình trước khi áp dụng. Với riêng câu cuối, mình thấy nên xin thợ chụp ảnh từng chỗ nối trước khi lớp lát phủ lên, vì sau đó không còn dịp nhìn nữa.
 
 Lần tới có cơn mưa, bạn thử đứng ở cửa lên sân thượng nhà mình, nhìn dọc chân tường chắn và quanh mỗi cái ống. Rồi mở bản vẽ chi tiết ra, tìm xem bốn chỗ trong hình có được vẽ riêng chưa.
 

@@ -61,7 +61,7 @@ Năm 1934, bài của Cherne và Nelson lần đầu bàn chuyện điều hòa 
 
 Đèn huỳnh quang (ống Lumiline, 1938) tỏa ít nhiệt hơn bóng thường. Khi gặp điều hòa, nó cho phép chiếu sáng thêm bằng điện cho cả những vùng sâu, xa cửa sổ. Mặt bằng cả tầng hình chữ nhật, dịch vụ gom ở giữa, trở nên khả thi, và George Bailey (1949) tính rằng chỉ tốn thêm khoảng 8 phần trăm. Những phiến kính của trụ sở Liên Hợp Quốc và Lever House, theo Banham, là chỗ lăng kính của Le Corbusier gặp công nghệ của Carrier (chương 9 và 10).
 
-Điều hòa vào nhà ở chậm hơn, vì ngành bán linh kiện chứ không bán cả bộ. Khoảng 1946 đến 1951 mới có hộp đóng gói cắm điện, và năm 1952 doanh số ở Mỹ đạt 250 triệu đô la.
+Điều hòa vào nhà ở chậm hơn, vì lúc ấy ngành này còn bán rời từng linh kiện. Khoảng 1946 đến 1951 mới có hộp đóng gói cắm điện, và năm 1952 doanh số ở Mỹ đạt 250 triệu đô la.
 
 ## Cái giá phải trả cho vỏ nhà
 

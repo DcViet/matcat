@@ -53,7 +53,7 @@ Cửa sổ ở góc tầng trên cũng thuộc ý đó. Khi mở, khung cửa xo
 
 ## Màu và đường thẳng
 
-Nhìn mặt nhà từ ngoài, bạn thấy ngay đây không phải khối đặc. Nó giống nhiều tấm phẳng và nhiều thanh thẳng đặt cạnh nhau, tựa như đang trượt qua nhau. Nhờ vậy ban công nhô ra được nhiều chỗ. Các mảng tường quét trắng và nhiều sắc xám, khung cửa sơn đen, còn những thanh mảnh thì mang màu cơ bản: đỏ, vàng, xanh. Cột vàng trong ảnh dưới đây là một ví dụ.
+Nhìn mặt nhà từ ngoài, bạn thấy ngay nó giống nhiều tấm phẳng và nhiều thanh thẳng đặt cạnh nhau, tựa như đang trượt qua nhau. Nhờ vậy ban công nhô ra được nhiều chỗ. Các mảng tường quét trắng và nhiều sắc xám, khung cửa sơn đen, còn những thanh mảnh thì mang màu cơ bản: đỏ, vàng, xanh. Cột vàng trong ảnh dưới đây là một ví dụ.
 
 ![Ngôi nhà nhìn từ góc phố: khối trắng và xám có ban công nhô ra, khung cửa đen, một cột vàng đứng sát mặt nhà, bên cạnh là dãy nhà gạch nâu.](/images/rietveld-schroder-nha-co-tuong-di-dong-frm-tokyo.jpg)
 

@@ -32,7 +32,7 @@ Công trình đầu tiên đáng kể là ngôi nhà của chính ông. Vợ ch�
 
 Chan phục hồi mặt tiền đúng như cũ. Phía sau lớp vỏ ấy, ông mở tầng trệt thành một khoảng liền: tiếp khách, sinh hoạt, ăn và bếp mở. Giữa phòng khách và chỗ ăn là một giếng trời cao, dưới đáy có hồ đá, và một tấm đá granite đục búa bắc ngang qua hồ. Cầu thang thép và gỗ chengal đi lên các phòng riêng, còn gian áp mái thành một xưởng rộng. Những ô thoáng gỗ chạm vớt lại từ một ngôi nhà bị phá được đặt cạnh kính cường lực và thép không gỉ, cũ ra cũ, mới ra mới.
 
-## Giếng sáng là một khối, không phải chỗ thừa
+## Giếng sáng được thiết kế như một căn phòng
 
 Điều mình thấy đáng học nhất ở Koon Seng Road nằm ở cách Chan nghĩ về giếng trời. Ông coi giếng sáng và giếng gió là "khối dương" (positive volumes): một khối có thật, được thiết kế như một căn phòng. Với ông, làm nhà phố là khoét bớt bên trong cái vỏ cố định để ánh sáng và gió đi xuống.
 

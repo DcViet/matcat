@@ -59,7 +59,7 @@ Nhìn vậy, "nhà" không dừng ở bức tường. Nó gồm khối gỗ có 
 
 Trong bộ slide hội thảo "Từ mái nhà tranh đến Ngân hà đô thị Nam Bộ" của KTS. Lý Thái Sơn (128 trang), phần sơn thủy học đô thị (tr. 55–66) đặt "sơn" ngang với khối, công trình, cái đặc, còn "thủy" ngang với khoảng trống, mặt nước, cảnh quan, cái rỗng. Ông so cách nhìn này với figure-ground của phương Tây. Ở phần về Nam Bộ (tr. 83–100), ông đọc cả đồng bằng như một mặt cắt sơn thủy: miền Đông cao hơn, nền phù sa cổ, hệ sông Đồng Nai; miền Tây thấp hơn, phù sa mới, sông Tiền và sông Hậu.
 
-Phần diễn giải theo vận khí trong slide là niềm tin văn hóa, mình không dùng làm căn cứ. Nhưng riêng cặp "đặc và rỗng" thì dùng được, và nó khớp với những ngôi nhà ở trên. Ở cỡ nhỏ, khối nhà là sơn, còn sân, vườn và rạch là thủy. Ở cỡ lớn, các đô thị là những khối đặc nằm giữa sông ngòi, ruộng vườn, và slide gọi chuỗi đô thị nối nhau ấy là "ngân hà đô thị" (megalopolis). Đó là cách đọc của mình: ngôi nhà cổ là một ngân hà thu nhỏ, và đồng bằng cũng là một cái nhà lớn, mà chỗ nào đặc, chỗ nào rỗng đều có lý do.
+Phần diễn giải theo vận khí trong slide là niềm tin văn hóa, mình không dùng làm căn cứ. Nhưng riêng cặp "đặc và rỗng" thì dùng được, và nó khớp với những ngôi nhà ở trên. Ở cỡ nhỏ, khối nhà là sơn, còn sân, vườn và rạch là thủy. Ở cỡ lớn, các đô thị là những khối đặc nằm giữa sông ngòi, ruộng vườn, và slide gọi chuỗi đô thị nối nhau ấy là "ngân hà đô thị" (megalopolis). Mình thì đọc ra thế này: ngôi nhà cổ là một ngân hà thu nhỏ, đồng bằng cũng là một cái nhà lớn, và chỗ nào đặc, chỗ nào rỗng đều có lý do.
 
 ## Nhà cổ đang mất dần
 

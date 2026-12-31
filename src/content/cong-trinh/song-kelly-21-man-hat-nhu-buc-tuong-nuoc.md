@@ -60,6 +60,6 @@ Với nhà mình, rèm hạt không thay được mọi vách. Nó không cách 
 
 Căn hộ liền bếp ở đầu bài là một chỗ như thế: một hàng rèm nhẹ giữa lối vào và góc ngồi, chừa một khe ở bên cho người đi qua. Một tiệm bán đồ nhỏ có thể đặt hai hàng so le thay cho quầy chắn, để khách đi vòng qua kệ hàng thay vì lao thẳng ra quầy thu tiền. Một quán cà phê hẹp ngang, giống nhiều quán trong nhà ống, dùng rèm hạt hay rèm tre chia khu ngồi mà vẫn thấy được quầy pha chế từ cửa.
 
-Cuối tuần này, bạn thử treo tạm một hàng rèm, hay vài sợi dây xâu hạt, bằng móc dán ở chỗ định xây vách. Sống với nó vài hôm, xem mình và khách có tự đi vòng đúng chỗ khe hở không. Nếu có, đó là lúc cái tường chưa cần xây.
+Cuối tuần này, bạn thử treo tạm một hàng rèm, hay vài sợi dây xâu hạt, bằng móc dán ở chỗ định xây vách. Sống với nó vài hôm, xem mình và khách có tự đi vòng đúng chỗ khe hở không. Nếu có thì bạn cứ thong thả, bức tường ấy chưa cần xây đâu.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

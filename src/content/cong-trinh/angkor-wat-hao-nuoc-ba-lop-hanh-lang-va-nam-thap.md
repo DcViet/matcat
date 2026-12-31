@@ -55,7 +55,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Nhìn hình, bạn thấy ba lớp thu nhỏ dần, nâng cao dần, như một chiếc kim tự tháp bậc. Cầu thang lên lớp trong rất dốc. Có nguồn ghi góc khoảng 50 đến 55 độ, nguồn khác ghi tới 70 độ, nên mình chỉ giữ điều chắc chắn: dốc hơn hẳn mọi cầu thang trong nhà ở. Muốn vào nơi cao nhất, ta phải tự leo lên bằng sức mình.
 
-Nhà nghiên cứu Eleanor Mannikka, trong cuốn *Angkor Wat: Time, Space, and Kingship* (1996), đọc ba lớp hành lang như ba bậc dành cho nhà vua, cho giới tu sĩ Bà-la-môn cùng mặt trăng, và cho thần Vishnu. Đó là một cách đọc, không phải điều ai cũng thống nhất, nhưng nó khớp với cảm giác khi leo: càng lên cao, chỗ đứng càng ít người, càng gần trời.
+Nhà nghiên cứu Eleanor Mannikka, trong cuốn *Angkor Wat: Time, Space, and Kingship* (1996), đọc ba lớp hành lang như ba bậc dành cho nhà vua, cho giới tu sĩ Bà-la-môn cùng mặt trăng, và cho thần Vishnu. Cách đọc này chưa được mọi người đồng tình, nhưng nó khớp với cảm giác khi leo: càng lên cao, chỗ đứng càng ít người, càng gần trời.
 
 ## Năm tháp và chỗ mặt trời mọc
 

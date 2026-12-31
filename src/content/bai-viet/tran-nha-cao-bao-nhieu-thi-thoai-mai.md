@@ -23,7 +23,7 @@ Ta bắt đầu từ cái sàn. Quy chuẩn QCVN 04:2021/BXD (mục 2.2.10, dàn
 
 "Thông thủy" nghĩa là đo từ mặt sàn đã lát xong đến mặt trần đã hoàn thiện. Vì vậy trần treo hay lớp vữa dày hơn dự tính đều ăn vào con số này, và chiều cao ghi trên bản vẽ nên là số sau khi đóng trần.
 
-Hai văn bản cho hai con số khác nhau, và chính điều đó cho thấy đây là mức thấp nhất được phép, không phải mức nên chọn. QCVN 04 viết cho nhà chung cư, nên với nhà riêng lẻ bạn chỉ dùng làm tham khảo. Bản sửa đổi 01:2026 có hiệu lực từ 15/12/2026, mình chưa rõ nó có đổi mục này không, nên bạn hỏi kiến trúc sư xem họ áp văn bản nào cho công trình của mình.
+Hai văn bản cho hai con số khác nhau, cho thấy đây chỉ là những mức thấp nhất được phép, bạn đừng lấy đó làm đích khi chọn chiều cao. QCVN 04 viết cho nhà chung cư, nên với nhà riêng lẻ bạn chỉ dùng làm tham khảo. Bản sửa đổi 01:2026 có hiệu lực từ 15/12/2026, mình chưa rõ nó có đổi mục này không, nên bạn hỏi kiến trúc sư xem họ áp văn bản nào cho công trình của mình.
 
 ![Bốn mức trần tối thiểu đặt cạnh người cao 1,7 m, cùng một tỉ lệ](/images/tran-nha-cao-bao-nhieu-thi-thoai-mai.svg)
 

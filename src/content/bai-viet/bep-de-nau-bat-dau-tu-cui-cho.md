@@ -1,6 +1,6 @@
 ---
 title: "Bếp dễ nấu bắt đầu từ cùi chỏ người nấu"
-description: "Chiều cao mặt bếp, chỗ đặt chậu rửa, lối đi giữa hai dãy tủ hay ngăn tủ trên cùng đều nên đo theo người nấu chính chứ không chép từ catalogue. Một bảng kích thước kèm cách tự đo ở nhà, và mấy điều về nước, điện, thông gió mà chủ nhà nên biết trước khi đóng tủ."
+description: "Chiều cao mặt bếp, chỗ đặt chậu rửa, lối đi giữa hai dãy tủ hay ngăn tủ trên cùng đều nên đo theo chính người thường đứng nấu trong nhà. Một bảng kích thước kèm cách tự đo ở nhà, và mấy điều về nước, điện, thông gió mà chủ nhà nên biết trước khi đóng tủ."
 date: 2026-12-02
 draft: false
 cover: "/images/bep-de-nau-bat-dau-tu-cui-cho-vermeer.jpg"
@@ -44,7 +44,7 @@ Ching nối ba trung tâm tủ lạnh, chậu rửa, bếp nấu thành một ta
 
 Khoảng trống giữa hai dãy tủ phải chứa đủ ba thứ: cánh cửa tủ mở ra, ngăn kéo kéo ra, và thân người to nhất nhà. Panero và Zelnik cho rằng khi hai thiết bị đối diện được dùng cùng lúc, khoảng giữa chúng nên đủ 122 cm. Nếu bếp chỉ một người nấu và không cần người khác đi qua, lối có thể hẹp hơn. Máy rửa bát cũng cần chỗ cho cánh cửa đổ xuống và cho người đứng xếp bát.
 
-Tủ trên thì ngược lại, đó là bài toán với tới. Ching ghi đáy tủ treo cao hơn mặt bàn ít nhất 455 mm. Còn ngăn cao nhất, theo Panero và Zelnik, tính theo tầm với khi đứng của người thấp nhất nhà. Thế nào cũng có ngăn cao mà người nhỏ không với tới và ngăn thấp mà người cao phải cúi, nên hai ông coi tủ có kệ chỉnh được là lời giải hợp lý. Đồ dùng hằng ngày để trong tầm với, ngăn trên cùng để đồ cả năm mới lấy một lần. Phía trên bếp nấu còn một chuyện nữa: người nấu phải nhìn thấy các họng lửa phía sau, nên máy hút mùi không được treo thấp quá.
+Còn tủ trên thì ngược lại, cái khó của nó nằm ở tầm với. Ching ghi đáy tủ treo cao hơn mặt bàn ít nhất 455 mm. Còn ngăn cao nhất, theo Panero và Zelnik, tính theo tầm với khi đứng của người thấp nhất nhà. Thế nào cũng có ngăn cao mà người nhỏ không với tới và ngăn thấp mà người cao phải cúi, nên hai ông coi tủ có kệ chỉnh được là lời giải hợp lý. Đồ dùng hằng ngày để trong tầm với, ngăn trên cùng để đồ cả năm mới lấy một lần. Phía trên bếp nấu còn một chuyện nữa: người nấu phải nhìn thấy các họng lửa phía sau, nên máy hút mùi không được treo thấp quá.
 
 ## Bảng kích thước để mang theo khi đi xem tủ
 
@@ -72,7 +72,7 @@ Còn điện thì Ching ghi ít nhất hai mạch riêng cho các thiết bị n
 
 ## Thử trước khi đóng tủ
 
-Ảnh bìa là bức *Cô hầu rót sữa* của [Vermeer](/nghe-thuat/vermeer-cua-chop-va-anh-sang/). Bạn để ý xem: chiếc bàn chỉ cao tới hông cô, hai cùi chỏ cô ở ngay trên miệng bát, và việc rót sữa trông nhẹ nhàng như không. Đó là một mặt bàn vừa với người đang làm việc trên nó.
+Ảnh bìa là bức *Cô hầu rót sữa* của [Vermeer](/nghe-thuat/vermeer-cua-chop-va-anh-sang/). Bạn để ý xem: chiếc bàn chỉ cao tới hông cô, hai cùi chỏ cô ở ngay trên miệng bát, và việc rót sữa trông nhẹ nhàng như không. Chiếc bàn ấy cao vừa vặn với người đang làm việc bên nó.
 
 Panero và Zelnik dặn đừng áp con số nào khi chưa hiểu nó sinh ra để làm gì, và với đồ cần thoải mái thì nên làm mẫu to bằng thật. Trước khi gọi thợ đóng tủ, bạn thử một buổi tối thế này: lấy thước dây đo cùi chỏ của người nấu chính, chồng sách lên bàn ăn cho tới đúng chiều cao vừa tính, rồi thái một rổ rau trên đó. Nếu vai bạn thấy nhẹ, con số ấy là của bạn.
 

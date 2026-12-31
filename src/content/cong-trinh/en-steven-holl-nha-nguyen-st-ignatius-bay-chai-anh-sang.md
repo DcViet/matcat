@@ -45,7 +45,7 @@ When a cloud crosses the sun, the color fades and returns, as if the room were b
 
 Holl first meant to use stone, the familiar material of churches. The budget did not allow it. The historian Robert McCarter writes that this limit led to building the outer walls as tilt-up concrete: the panels are cast lying flat on the site and then raised upright. Holl had been interested in the method for years, ever since a visit to Rudolf Schindler's house on Kings Road.
 
-The change turned out to suit the original idea. Holl imagined the wall panels as giant stone fragments that could interlock. The tan color is mixed right into the concrete, so no further skin is needed. Every panel has its own size and shape, and windows are left where two panels meet, so the joints become part of the form instead of seams to hide.
+The change turned out to suit the original idea. Holl imagined the wall panels as giant stone fragments that could interlock. The tan color is mixed right into the concrete, so no further skin is needed. Every panel has its own size and shape, and windows are left where two panels meet, so the joints are left in view as part of the form.
 
 ## August 1996: two days with a crane
 

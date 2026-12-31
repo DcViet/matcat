@@ -59,7 +59,7 @@ The Lyon catalogue also suggests a way to split three contrasting names: Ando is
 
 Two cautions. My main source is Amery's text, written for the prize's own exhibition, so its tone leans toward praise. Second, I am working only from books and a catalogue, so I cannot say how these buildings look today.
 
-If I had to say what makes Piano Piano, I think it is not any one material or joint, but the habit of asking before drawing.
+If I had to say what makes Piano Piano, I would pick his habit of asking before drawing.
 
 Try a small experiment. Pick an object in your home, a chair, a door, a step, and ask it: who made you, how, and why from this material and not another? The answer might change how you see the whole room.
 

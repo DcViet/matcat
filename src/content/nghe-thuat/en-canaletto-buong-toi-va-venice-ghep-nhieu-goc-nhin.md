@@ -46,7 +46,7 @@ A small calculation shows the reason. Picture a row of facades 140 m long. Ching
 
 ![Two stations joined into one row of facades, with the dome drawn taller](/images/canaletto-buong-toi-va-venice-ghep-nhieu-goc-nhin-en.svg)
 
-Each frame is correct in perspective. Only the combined picture has no real standpoint, and that is exactly where perspective allows a graceful lie. A well-made seam goes unnoticed. In Venice, as Steen Eiler Rasmussen wrote in *Experiencing Architecture* (1959), the water reflects light so shadows are never solid black, and the colored surfaces melt into each other, which makes a seam even easier to hide (see also [color on the walls of a house, from Venice to Pessac](/en/nghe-thuat/mau-tuong-tu-venice-den-pessac/)).
+Each frame is correct in perspective. Only the combined picture has no real standpoint, which leaves perspective room for a graceful lie. A well-made seam goes unnoticed. In Venice, as Steen Eiler Rasmussen wrote in *Experiencing Architecture* (1959), the water reflects light so shadows are never solid black, and the colored surfaces melt into each other, which makes a seam even easier to hide (see also [color on the walls of a house, from Venice to Pessac](/en/nghe-thuat/mau-tuong-tu-venice-den-pessac/)).
 
 ## What to take home
 

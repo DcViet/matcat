@@ -50,7 +50,7 @@ This is the part I find most fascinating. Following Banham's description, the ai
 
 ![Diagram of the path of the air: intake, wet coir screens, fans and heating coils, brick duct under the corridor, into the wards above head height and out at the foot of the walls](/images/benh-vien-belfast-thong-gio-truoc-khi-co-dieu-hoa-en.svg)
 
-The cleverest detail is the humidity. In winter, outside air is cold and dry, and heating it makes it drier still. But the colder the weather, the thicker the soot, so the coir screens had to be sprayed with more water, and the moisture added to the air rose along with it, automatically. Later on, the nurses read wet-bulb and dry-bulb thermometers every morning and evening to adjust the spray. For Banham, that is air conditioning in exactly the sense Stuart Cramer defined in 1906: controlling both temperature and humidity, not simply blowing air around.
+The cleverest detail is the humidity. In winter, outside air is cold and dry, and heating it makes it drier still. But the colder the weather, the thicker the soot, so the coir screens had to be sprayed with more water, and the moisture added to the air rose along with it, automatically. Later on, the nurses read wet-bulb and dry-bulb thermometers every morning and evening to adjust the spray. For Banham, that is air conditioning in exactly the sense Stuart Cramer defined in 1906: controlling both temperature and humidity.
 
 ## The healthy lived differently
 

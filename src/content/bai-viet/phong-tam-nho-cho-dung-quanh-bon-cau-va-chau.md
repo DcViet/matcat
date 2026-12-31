@@ -22,7 +22,7 @@ Cuốn *Human Dimension and Interior Space* của Julius Panero và Martin Zelni
 
 ## Quanh bồn cầu cần những khoảng nào
 
-Người ta hay đọc cỡ bồn cầu trong tờ quảng cáo rồi nghĩ thế là xong. Theo bảng trong cuốn *Interior Design Illustrated* của Francis Ching và Corky Binggeli (2012), bồn cầu thông dụng ở Mỹ rộng khoảng 508 đến 610 mm, nhô ra khỏi tường chừng 559 đến 737 mm. Đó mới là phần sứ. Người dùng còn cần chỗ cho vai, cho hai đầu gối và cho lúc đứng lên.
+Người ta hay đọc cỡ bồn cầu trong tờ quảng cáo rồi nghĩ thế là xong. Theo bảng trong cuốn *Interior Design Illustrated* của Francis Ching và Corky Binggeli (2012), bồn cầu thông dụng ở Mỹ rộng khoảng 508 đến 610 mm, nhô ra khỏi tường chừng 559 đến 737 mm, và mấy số ấy mới chỉ tính phần sứ. Người dùng còn cần chỗ cho vai, cho hai đầu gối và cho lúc đứng lên.
 
 Ching, trong *Building Construction Illustrated* (2008), lấy mốc khoảng 380 mm từ tim bồn cầu đến bức tường bên cạnh. Panero và Zelnik đề nghị phía trước bồn nên trống tối thiểu cỡ 61 cm. Khi cầm bản vẽ trên tay, bạn thử đặt thước ở hai chỗ ấy. Nếu tim bồn chỉ cách vách kính có ba tấc thì nên hỏi lại, dù hình vẽ trông vẫn gọn gàng.
 

@@ -31,7 +31,7 @@ Estimates of the Colosseum's capacity are still disputed, from 50,000 to 80,000 
 - According to the SFPE fire-protection handbook (Nelson and Mowrer), the most people that can pass through a door is about 1.3 per second for every metre of usable width. That gives about 5 people per second.
 - 660 people divided by 5 per second is about 130 seconds. Just over two minutes.
 
-That figure covers the doorway alone. In reality it would be slower, because stairs and corridors lie beyond the door. Still, it shows that each gate carried a load it could handle. Wikipedia says spectators could leave within only a few minutes; the fifteen-minute figure you see online is a modern estimate, not an ancient record.
+That figure covers the doorway alone. In reality it would be slower, because stairs and corridors lie beyond the door. Still, it shows that each gate carried a load it could handle. Wikipedia says spectators could leave within only a few minutes; the fifteen-minute figure you see online is only a modern estimate.
 
 ![Plan of the Colosseum drawn to scale, with 80 ground-floor arches, one block of seats highlighted, and the calculation for one gate](/images/colosseum-80-loi-vao-cho-nam-muoi-nghin-nguoi-en.svg)
 

@@ -73,7 +73,7 @@ Tùy việc bạn làm. Luật Xây dựng số 135/2025/QH15, tại điểm h k
 
 ## Cái cũ thì nên giữ hay xóa?
 
-Mình nghiêng về phía giữ, nhưng giữ để dùng tiếp chứ không để trưng bày. [Eduardo Souto de Moura](/cong-trinh/souto-de-moura-buc-tuong-da/) từng nhận một tu viện đổ nát ở Bồ Đào Nha, Santa Maria do Bouro, để cùng Humberto Vieira chuyển thành khách sạn (1989–1997). Ông không muốn chống đỡ phế tích chỉ để người ta ngắm. Ông dùng đá sẵn có để làm một công trình mới, thêm vào đó vật liệu và công năng của thời mình. Trả lời phỏng vấn trong tập *Recent Work* (2G, tr. 127–128), ông coi can thiệp của mình chỉ là một lớp thêm vào chuỗi thời gian đã có.
+Mình nghiêng về phía giữ, miễn là thứ giữ lại còn được đem ra dùng tiếp. [Eduardo Souto de Moura](/cong-trinh/souto-de-moura-buc-tuong-da/) từng nhận một tu viện đổ nát ở Bồ Đào Nha, Santa Maria do Bouro, để cùng Humberto Vieira chuyển thành khách sạn (1989–1997). Ông không muốn chống đỡ phế tích chỉ để người ta ngắm. Ông dùng đá sẵn có để làm một công trình mới, thêm vào đó vật liệu và công năng của thời mình. Trả lời phỏng vấn trong tập *Recent Work* (2G, tr. 127–128), ông coi can thiệp của mình chỉ là một lớp thêm vào chuỗi thời gian đã có.
 
 Nghĩ như thế thì việc sửa một căn nhà phố cũng bớt nặng nề hẳn. Người chủ trước đã thêm một lớp, giờ đến lượt bạn. Dầm mới cứ để thấy là dầm mới. Mảng gạch cũ còn lành thì cứ để nó ở lại. [Hai căn nhà cũ ở Singapore](/cong-trinh/dalvey-neil-road-nha-pho-cu-o-kieu-moi/) là những ví dụ thật để bạn xem thêm.
 

@@ -32,7 +32,7 @@ Hình trên mình vẽ lại ví dụ đó, và cả bài này chỉ xoay quanh 
 
 ## Venice: những tấm thảm treo ngoài tường
 
-Rasmussen gọi Venice là một thành phố "ảo", nơi trời, nước và nhà cửa tan vào nhau. Kiến trúc ở đó gây ấn tượng bằng mảng phẳng và màu, không bằng khối nặng.
+Rasmussen gọi Venice là một thành phố "ảo", nơi trời, nước và nhà cửa tan vào nhau. Kiến trúc nơi đây gây ấn tượng nhờ những mảng phẳng và màu sắc.
 
 Ông kể ngày lễ hội, người Venice đem thảm ra treo ở khung cửa sổ. Dãy Procuratie Vecchie bên quảng trường San Marco (ông ghi là dựng khoảng năm 1500, dài khoảng 150 m) có hàng vòm ở dưới và hai tầng cửa sổ ở trên. Khi thảm phủ kín, cả mặt nhà hóa thành một dãy mảng màu. Ở cung điện Danieli, mỗi ô cửa cung nhọn kiểu Gothic nằm gọn trong một khung chữ nhật, nên nhìn giống tấm thảm cầu nguyện treo ngoài tường hơn là một cái lỗ khoét vào tường.
 

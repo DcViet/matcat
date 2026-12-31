@@ -21,7 +21,7 @@ tags: ["Álvaro Siza", "nhà thờ", "ánh sáng", "cửa sổ", "tầm mắt", 
 
 Cánh cửa chính của nhà thờ Santa Maria cao mười mét, nhưng ngày thường hầu như không ai đi qua nó. Người ta bước vào bằng một ô cửa kính nhỏ ở chân tháp bên phải. Còn cánh cửa lớn đứng đó, hẹp và thẳng như một nhát dao, để cả tòa nhà ra dáng một nhà thờ.
 
-Đó là cách Álvaro Siza mở đầu một công trình mà ông thiết kế trong khoảng 1990 đến 1996 ở Marco de Canaveses, một thị trấn trên sườn đồi phía bắc Bồ Đào Nha. Mình muốn kể bài này bắt đầu từ chi tiết ấy, rồi đi dần vào trong.
+Với cánh cửa ấy, Álvaro Siza mở đầu một công trình mà ông thiết kế trong khoảng 1990 đến 1996 ở Marco de Canaveses, một thị trấn trên sườn đồi phía bắc Bồ Đào Nha. Mình muốn kể bài này bắt đầu từ chi tiết ấy, rồi đi dần vào trong.
 
 ## Cửa lớn để nhìn, cửa nhỏ để đi
 
@@ -58,7 +58,7 @@ Khi mấy mươi người cùng ngồi xuống để nghe lễ, ai cũng có đ�
 
 ## Vì sao tách vai như thế
 
-Trong cuộc phỏng vấn của Dominique Machabert (1999), Siza nói rằng ở Marco de Canaveses và Aveiro, phong cảnh là sợi dây dẫn xuyên suốt mọi điều bất ngờ. Ông cũng thừa nhận mình không đi tìm một hình thức lý tưởng, và đó là nỗi ám ảnh ông cần tự giải phóng. Nhà thờ này cho thấy ý ấy rất rõ. Ông không cố làm một ô cửa vừa lấy sáng vừa lấy cảnh, vì ô cửa như vậy thường làm hỏng cả hai. Ông chia việc: ô này lo ánh sáng, ô kia lo phong cảnh.
+Trong cuộc phỏng vấn của Dominique Machabert (1999), Siza nói rằng ở Marco de Canaveses và Aveiro, phong cảnh là sợi dây dẫn xuyên suốt mọi điều bất ngờ. Ông cũng thừa nhận mình không đi tìm một hình thức lý tưởng, vì ông thấy cần phải tự thoát ra khỏi nỗi ám ảnh ấy. Nhà thờ này cho thấy ý ấy rất rõ. Ông không cố làm một ô cửa vừa lấy sáng vừa lấy cảnh, vì ô cửa như vậy thường làm hỏng cả hai. Ông chia việc: ô này lo ánh sáng, ô kia lo phong cảnh.
 
 Nếu bạn từng đọc bài [Nhà thờ Ánh sáng: căn phòng tối chỉ chừa một khe sáng](/cong-trinh/nha-tho-anh-sang-ando/), bạn sẽ thấy Ando đi một đường khác. Ở đó chỉ còn một khe thập tự, ánh sáng là tất cả. Siza để cả hai, một khe lấy sáng và một khe lấy cảnh, nên căn phòng vừa tĩnh vừa mở.
 

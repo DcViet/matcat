@@ -37,7 +37,7 @@ Illustrative drawing, not an actual drawing of the building. Dimensions come fro
 
 The living room is 4.80 m high, double the other rooms, which are only 2.26 m. That 2.26 is no accident: it is the height of the raised arm of the "standard man" in the Modulor system, which Le Corbusier built from the golden section, a man 1.83 m tall. In the drawing, you can see that the 0.28 m left over between 4.80 and two times 2.26 is the thickness of the floor.
 
-Steen Eiler Rasmussen, in *Experiencing Architecture* (1959, chapter V), does not hold back. He argues that to keep costs down the rooms were squeezed low and narrow, and the result is unconvincing. In his view what gives the building its power is not the Modulor but scale: the giant column bases as tall as four people standing on each other's shoulders, and the sculpted forms on the roof.
+Steen Eiler Rasmussen, in *Experiencing Architecture* (1959, chapter V), does not hold back. He argues that to keep costs down the rooms were squeezed low and narrow, and the result is unconvincing. In his view what gives the building its power is scale: the giant column bases as tall as four people standing on each other's shoulders, and the sculpted forms on the roof. He gives the Modulor no credit for it.
 
 I find that remark worth remembering if you are building a house. We easily believe that the right numbers produce a beautiful room. Maybe so, but when you step into a room, what do you feel first: the measurements, or the height above your head?
 

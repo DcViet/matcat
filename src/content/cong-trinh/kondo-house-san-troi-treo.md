@@ -23,7 +23,7 @@ Hình dung một căn nhà ống kẹp giữa hai nhà hàng xóm, mặt tiền 
 
 Ở Setagaya, Tokyo, Makiko Tsukada gặp đúng cảnh ấy khi thiết kế Kondo House (hoàn thành năm 2008). Cách bà trả lời là đóng kín ngôi nhà với bên ngoài, rồi để ánh sáng chảy vào từ trên xuống, qua hai khoảng sân trời nằm ngay trong lòng nhà.
 
-Ngôi nhà này ở Tokyo, không ở Singapore. Nhưng cái cách nó dùng khoảng trống giữa nhà thì rất gần với những gì các kiến trúc sư Singapore làm, nên mình cho nó đứng cạnh họ trong bài.
+Riêng ngôi nhà này thì nằm tận Tokyo. Nhưng cái cách nó dùng khoảng trống giữa nhà thì rất gần với những gì các kiến trúc sư Singapore làm, nên mình cho nó đứng cạnh họ trong bài.
 
 ## Một cái hộp kín, bên trong không cột
 
@@ -56,7 +56,7 @@ Thêm hai cầu thang cho phép đi vòng quanh thay vì ra vào một lối, c�
 | Tiếng ồn | Vào thẳng nhà | Nhà quay lưng với phố |
 | Cái giá | Rẻ, quen thuộc | Mất một phần diện tích sàn, tốn công che mưa |
 
-Bảng này do mình sắp, không phải bảng có sẵn trong sách.
+Bảng này là mình tự sắp lấy.
 
 ## Cùng một ý, ở vùng nóng
 

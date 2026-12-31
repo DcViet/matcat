@@ -23,7 +23,7 @@ We start at the floor. The national code QCVN 04:2021/BXD (item 2.2.10, written 
 
 "Clear height" is measured from the finished floor to the finished ceiling. So a suspended ceiling or a thicker layer of plaster than planned eats into this number, and the height on your drawings should be the one after the ceiling is up.
 
-Two documents, two different numbers, and that alone says these are the lowest heights permitted, not heights to aim for. QCVN 04 was written for apartment buildings, so for a single house you can treat it only as a reference. Amendment 01:2026 took effect on 15 December 2026, and I am not sure whether it changes this item, so ask your architect which document applies to your project.
+Two documents give two different numbers, which shows these are only minimum heights, so aim higher when you choose your own. QCVN 04 was written for apartment buildings, so for a single house you can treat it only as a reference. Amendment 01:2026 took effect on 15 December 2026, and I am not sure whether it changes this item, so ask your architect which document applies to your project.
 
 ![Four minimum ceiling heights next to a 1.7 m person, all at the same scale](/images/tran-nha-cao-bao-nhieu-thi-thoai-mai-en.svg)
 

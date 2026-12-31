@@ -15,7 +15,7 @@ tags: ["Keo Pagoda", "bell tower", "ironwood", "wood joinery", "Northern Vietnam
 
 Step outside with a tape measure, or if you don't have one, just use your stride. An adult's step is about seven tenths of a meter. Walk twelve steps in one direction, turn a right angle and walk twelve more, then close the shape. You have just marked out the ground floor of the bell tower at Keo Pagoda, about eight and a half meters by almost nine.
 
-Now step inside and mark a second rectangle, each side about eight strides long. Then a smaller one, about five strides. The rectangles nest like boxes stacked on top of one another, and this is how builders raised a timber tower in Keo Village, Thai Binh, almost four hundred years ago.
+Now step inside and mark a second rectangle, each side about eight strides long. Then a smaller one, about five strides. Almost four hundred years ago, builders raised a timber tower in Keo Village, Thai Binh, in just this way, with rectangles nested like boxes stacked on top of one another.
 
 ## Rectangles that keep shrinking
 
@@ -38,7 +38,7 @@ The height depends on who you ask. News reports usually say 11.04 m, while the p
 
 Now take a piece of string exactly 2.1 m long, the circumference of one main post. Wrap it around yourself and open your arms. A person of average height has an arm span of about 1.7 m, so you can't reach all the way around. The pagoda's page lists the posts at 65 cm in diameter, shaped like an ear of millet so they taper as they rise, and all four stand 8.7 m tall.
 
-But no single log runs 8.7 m. On the same page, levels one and two use one unbroken timber 6.04 m long, and a 2.65 m upper section is stacked on its head, where the top level begins. Each post stands on a stone footing carved with lotus petals, 0.45 m high, rather than being buried in the ground.
+But no single log runs 8.7 m. On the same page, levels one and two use one unbroken timber 6.04 m long, and a 2.65 m upper section is stacked on its head, where the top level begins. Each post simply rests on top of a stone footing carved with lotus petals, 0.45 m high.
 
 Around the four main posts stand twelve outer posts, each 2.5 m tall and 46 cm in diameter. Four main posts plus twelve outer posts make sixteen. Picture a grid of four by four: the middle four are the main posts, the ring around them the outer ones. On levels two and three the outer posts no longer rest on the ground. They sit on the ends of crossbeams and are joined by mortise and tenon to the beams of each level.
 
@@ -50,7 +50,7 @@ And the joints? According to the newspaper Dan Viet (2023), they are grouped in 
 
 ## Why has ironwood stood for nearly four hundred years?
 
-I don't think there is one reason. I think four things hold each other up.
+I think the answer is four things holding each other up.
 
 **The wood.** Ironwood is heavy, hard and tough. A genome study of the species (Wen and colleagues, BMC Genetics, 2023) describes the wood of the genus Erythrophleum as dense, heavy and tough, rich in alkaloid compounds. Many wood references add that it resists termites well but dislikes long soaking. I haven't found any test of this particular tower, so I'm only speaking about the species in general.
 

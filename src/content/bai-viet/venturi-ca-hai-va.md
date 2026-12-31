@@ -22,7 +22,7 @@ Nhưng cái câu "chọn một đi" thì ai cũng từng nghe, và có một th�
 
 ## Hoặc-hoặc là thói quen của một thời
 
-Cuốn sách ấy tên *Complexity and Contradiction in Architecture* (Bảo tàng MoMA, 1966). Venturi nhìn kiến trúc Hiện đại chính thống và thấy nó làm việc theo kiểu "hoặc": cái che nắng chỉ để che nắng, cột ít khi kiêm vách, mỗi chức năng được tách thành một cánh nhà riêng. Ngay cả "không gian chảy" cũng là chảy từ trong ra ngoài, chứ không phải vừa trong vừa ngoài cùng lúc (tr. 23-32).
+Cuốn sách ấy tên *Complexity and Contradiction in Architecture* (Bảo tàng MoMA, 1966). Venturi nhìn kiến trúc Hiện đại chính thống và thấy nó làm việc theo kiểu "hoặc": cái che nắng chỉ để che nắng, cột ít khi kiêm vách, mỗi chức năng được tách thành một cánh nhà riêng. Ngay cả "không gian chảy" cũng mới chỉ chảy từ trong ra ngoài, bên trong và bên ngoài vẫn là hai phía riêng (tr. 23-32).
 
 Ông trích câu của [Louis Kahn](/cong-trinh/kimbell-kahn/), người thầy gần nhất của ông: kiến trúc phải có không gian xấu cũng như không gian tốt. Cái sai ở một bộ phận có khi lại đúng ở toàn thể.
 
@@ -40,7 +40,7 @@ Ví dụ này gần với một khái niệm khác trong sách, "cấu kiện ha
 
 Trong chương 3, Venturi dùng chữ *mơ hồ*, mượn từ thơ và hội họa (ông nhắc Eliot, Empson, và Josef Albers). Ông hỏi bằng chữ "hay?". Mặt bằng biệt thự Savoye vuông hay không vuông? Cái trụ áp tường ở Palazzo di Propaganda Fide là trụ nổi hay là phần tường lõm vào? Một tòa nhà là một khối bị cắt đôi hay hai khối ghép lại? (tr. 20-22)
 
-Có thể ví dụ đơn giản hơn. Nhà bạn có cái bậc thềm trước cửa: đó là bậc để bước lên, mà cũng là chỗ ngồi hóng mát buổi chiều. Cái hay là không ai phải chọn: bậc vẫn là bậc, ghế vẫn là ghế, và người ta nhận ra cả hai cùng lúc.
+Có thể ví dụ đơn giản hơn. Cái bậc thềm trước cửa nhà bạn vừa là bậc để bước lên, vừa là chỗ ngồi hóng mát buổi chiều. Cái hay là không ai phải chọn: bậc vẫn là bậc, ghế vẫn là ghế, và người ta nhận ra cả hai cùng lúc.
 
 Nhưng Venturi không cổ vũ mơ hồ bừa bãi. Ông nhắc lại lời Empson rằng có mơ hồ tốt và mơ hồ xấu. Xấu là khi nó cho thấy người làm đang nghĩ lộn xộn. Tốt là khi nó sinh ra "căng thẳng", cái làm người xem phải dừng lại nhìn.
 
@@ -58,11 +58,11 @@ Có người sẽ hỏi: giữ nhiều thứ trái nhau thế thì nhà thành c
 
 Ông có một nhận xét lạ về số lượng. Một bộ phận, hay thật nhiều bộ phận, thì mắt dễ đọc thành một khối. Bộ ba là số phổ biến nhất cho cảm giác thống nhất hoành tráng. Cái khó nằm ở số hai, và ở mức đa dạng trung bình. Theo Venturi, kiến trúc Hiện đại đã đàn áp số hai, trong khi truyền thống đầy ví dụ: cửa Gothic, tranh Madonna và Hài nhi, và cả ngân hàng của Sullivan ở Columbus (Wisconsin), chia đôi mà vẫn là một.
 
-Với ông, thống nhất ở đây là thống nhất "chỉ vừa đủ giữ" những thứ đang kéo nhau đi hai hướng, chứ không phải thống nhất dễ dàng của chỗ nào cũng giống chỗ nào.
+Với ông, thống nhất ở đây khó hơn nhiều so với chuyện làm cho chỗ nào cũng giống chỗ nào: nó "chỉ vừa đủ giữ" những thứ đang kéo nhau đi hai hướng.
 
 ## Đọc với một cái đầu tỉnh táo
 
-Mình giữ vài điều khi đọc Venturi. Ông tự nói sách của mình thiên về Mannerism, Baroque, Rococo, nên các ví dụ chọn để chứng minh luận điểm, chứ không phải bản khảo sát công bằng. Cuốn sách không dùng chữ "hậu hiện đại"; gắn nhãn ấy là cách đọc của người đời sau. Và trong lời tựa bản 1977, tác giả thừa nhận có người ủng hộ đã hiểu sai ý ông, hoặc thổi lên đến mức nhại.
+Mình giữ vài điều khi đọc Venturi. Ông tự nói sách của mình thiên về Mannerism, Baroque, Rococo, nên các ví dụ được chọn ra để chứng minh luận điểm, và cuốn sách không nhằm khảo sát cho công bằng. Cuốn sách không dùng chữ "hậu hiện đại"; gắn nhãn ấy là cách đọc của người đời sau. Và trong lời tựa bản 1977, tác giả thừa nhận có người ủng hộ đã hiểu sai ý ông, hoặc thổi lên đến mức nhại.
 
 Ông cũng tự phân biệt "phức tạp thật" với "phức tạp giả". Nên "cả hai" không thể là cớ cho cái gì cũng được. Ở bài [Con vịt và cái nhà che có biển hiệu](/bai-viet/con-vit-va-nha-che-co-bien-hieu/), mình kể cuốn sách thứ hai của Venturi cùng các cộng sự, nói về chuyện biểu tượng và biển hiệu.
 

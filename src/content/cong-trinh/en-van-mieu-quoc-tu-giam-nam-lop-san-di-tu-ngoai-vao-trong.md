@@ -41,7 +41,7 @@ Illustrative drawing, not an actual drawing of the building. Layout, gate order 
 
 The third gate is unlike the first two. It is a square pavilion with eight roofs, Khuê Văn Các, built in 1805 by Governor Nguyễn Văn Thành. Below stand four brick piers, each one meter on a side, on a base about 6.8 meters across. "Khuê" is the name of the star that stands for literature, and the pavilion was once used to judge the best essays by candidates who had passed the metropolitan exam. Today it is a symbol of Hanoi.
 
-What I love is where it sits. Only now do you meet a building with a character of its own, and it stands in the wall rather than in the middle of a courtyard. A threshold has been turned into a view. The two side gates beside it, Bi Văn and Súc Văn, connect with the side gates of the Great Middle Gate, so whichever way you walk, you arrive in the third courtyard in one go.
+What I love is where it sits. Only now do you meet a building with a character of its own, and it is set right into the wall, where you step from one courtyard into the next. A threshold has been turned into a view. The two side gates beside it, Bi Văn and Súc Văn, connect with the side gates of the Great Middle Gate, so whichever way you walk, you arrive in the third courtyard in one go.
 
 ## Courtyard three: the well, the sky, and the stone turtles
 

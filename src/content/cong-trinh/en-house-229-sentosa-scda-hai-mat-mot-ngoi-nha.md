@@ -42,7 +42,7 @@ What I notice is that "closed" here does not mean a plain wall. Rough masonry me
 
 ## The private side: open to the shipping lanes
 
-The southeast side is the opposite: open and transparent, with a panoramic view of the shipping lanes and the anchorage. The ground floor is conceived as a single open space, where the living room, dining area and kitchen run together and look onto the courtyard and the sea. The dining room even projects forward, so every meal comes with a view. The house also offers an open face to the coastal path rather than turning its back on it.
+The southeast side is the opposite: open and transparent, with a panoramic view of the shipping lanes and the anchorage. The ground floor is conceived as a single open space, where the living room, dining area and kitchen run together and look onto the courtyard and the sea. The dining room even projects forward, so every meal comes with a view. The house also offers an open face to the coastal path.
 
 ![Diagram of the two faces of House 229: a two-column table, with the street side closed (rough masonry and narrow slots) and the private side open (full glazing onto the pool court); the upper floor is a closed box of bedrooms wrapped in timber louvres, dark by day and glowing at night](/images/house-229-sentosa-scda-hai-mat-mot-ngoi-nha-en.svg)
 

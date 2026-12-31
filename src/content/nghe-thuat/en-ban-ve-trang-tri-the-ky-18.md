@@ -51,7 +51,7 @@ A drawing does not stop at the client. It moves from the first sketch to a finis
 
 Femke Speelberg and Furio Rinaldi wrote about a rare case in Metropolitan Museum Journal number 50 (2015). The drawing shows an altar with a tabernacle for the Pantheon in Rome, which was then the church of Santa Maria ad Martyres, commissioned by the Virtuosi. It has three elevations and a plan, measured in Florentine braccia. The handwriting on the sheet helped the authors confirm who drew it. The author turned out to be the sculptor Vincenzo de' Rossi, and the sheet shows him thinking like an architect: proportion, columns, a platform and a gable all appear on paper before they appear in a church.
 
-The diagram below is how I arrange these sheets into a sequence. The order of the stages follows how I read them, not a fixed order from any one book.
+The diagram below is how I arrange these sheets into a sequence. The order of the stages follows how I read them, so feel free to arrange them your own way.
 
 ![Four stages of an eighteenth-century drawing: first sketch, presentation sheet for the client, working drawing for the craftsman, and print for wider circulation](/images/ban-ve-trang-tri-the-ky-18-en.svg)
 
@@ -67,6 +67,6 @@ In [Loos and Giving Up Ornament: A House Is Beautiful Because It Doesn't Show Of
 
 For someone about to build, the practical lesson is this. When you ask an architect for a sketch, ask what it is for: for you to choose, for the builder to follow, or to test an idea. A sketch that fits its purpose causes less argument than a beautiful one nobody knows how to use. You can also add three lines to your own brief: what the room is for, where the light comes from, and which parts you need to see with exact measurements.
 
-Next time you pass a wall with a moulding, a curved door frame or a decorated staircase, try drawing it on a sheet of paper, using only the measurements you guess and a few words. When you finish, compare it with the real thing by eye, and you will see what you missed. That is the exercise the eighteenth-century draughtsmen did every day.
+Next time you pass a wall with a moulding, a curved door frame or a decorated staircase, try drawing it on a sheet of paper, using only the measurements you guess and a few words. When you finish, compare it with the real thing by eye, and you will see what you missed. Eighteenth-century draughtsmen did this exercise every day.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

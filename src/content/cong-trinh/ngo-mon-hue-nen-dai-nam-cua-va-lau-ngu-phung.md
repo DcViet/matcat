@@ -47,7 +47,7 @@ Bạn nhìn hình sẽ thấy ba cửa giữa vuông vức, còn hai cửa Dịc
 
 Cái cổng này không để đi qua nhiều bằng để đứng trên. Wikipedia tiếng Việt kể rằng lễ ban sóc, tức ngày triều đình ban lịch cho cả nước vào mồng một tháng chạp, được chuyển ra Ngọ Môn từ tháng Chạp năm Minh Mạng thứ 21 (1840). Nơi này còn là chỗ truyền lô, tức xướng tên người đỗ đại khoa, và là chỗ duyệt binh.
 
-Vua ngự trên lầu, người đứng dưới sân ngước lên. Muốn vậy, ngôi lầu phải được nâng cao, nhưng chỉ nâng bằng một nền đài vững chắc chứ không bằng sự đồ sộ của chính nó.
+Vua ngự trên lầu, người đứng dưới sân ngước lên. Muốn vậy, ngôi lầu phải được nâng cao, và việc nâng cao ấy được giao hẳn cho một nền đài vững chắc bên dưới.
 
 ## Lầu Ngũ Phụng: nhẹ nhàng đặt trên nền nặng nề
 

@@ -25,7 +25,7 @@ Nhà thờ Ánh sáng với khe chữ thập là chuyện quen, mình đã kể 
 
 ## Mắt chúng ta đo sáng bằng độ chênh
 
-Gary Gordon, trong *Interior Lighting for Designers* (2003), viết rằng ta thấy bằng độ tương phản chứ không bằng lượng ánh sáng. Phòng sáng đều thì độ chênh thấp, giống một ngày nhiều mây, dễ làm người ta mệt và buồn. Phòng có chỗ sáng chỗ tối thì giống ngày nắng: mắt biết nhìn vào đâu, và những thứ ở tiền cảnh tách khỏi hậu cảnh. Gordon kể lại thí nghiệm của Flynn, trong đó thứ ánh sáng không đều, dồn xuống từng chỗ, được người xem đánh giá thân thiện hơn ánh sáng đều. Số thí nghiệm trong sách không nhiều, nên đây là một giả thuyết thiết kế hơn là một định luật.
+Gary Gordon, trong *Interior Lighting for Designers* (2003), viết rằng mắt ta thấy được mọi thứ là nhờ chỗ sáng chỗ tối chênh nhau. Phòng sáng đều thì độ chênh thấp, giống một ngày nhiều mây, dễ làm người ta mệt và buồn. Phòng có chỗ sáng chỗ tối thì giống ngày nắng: mắt biết nhìn vào đâu, và những thứ ở tiền cảnh tách khỏi hậu cảnh. Gordon kể lại thí nghiệm của Flynn, trong đó thứ ánh sáng không đều, dồn xuống từng chỗ, được người xem đánh giá thân thiện hơn ánh sáng đều. Số thí nghiệm trong sách không nhiều, nên đây là một giả thuyết thiết kế hơn là một định luật.
 
 Ando có vẻ hiểu điều này bằng tay nghề. Tom Heneghan, trong lời mở đầu cuốn *The Colours of Light* (Richard Pare, 1996), nhận xét thành phần hữu hình chính của kiến trúc Ando là bức tường, một bức tường câm, trơn và vì thế biểu cảm. Thiên nhiên ở đây không để trang trí mà là vật liệu: ánh sáng, gió. Tường càng im lặng, một vệt sáng càng có chỗ để nổi lên.
 
@@ -63,7 +63,7 @@ Còn hai công trình khác của Ando mà mình đã kể trước đây thì �
 
 Trong *Architecture: Form, Space & Order* (ấn bản 4, 2015, tr. 186 đến 189), Francis Ching nhắc rằng vị trí và hướng của một lỗ mở nhiều khi quan trọng hơn kích thước của nó. Ông cũng cảnh báo rằng một ô cửa nằm lọt giữa bức tường kín dễ thành một chấm sáng trên nền tối, và nếu độ tương phản quá lớn thì nó chói. Cách giảm là cho ánh sáng vào từ ít nhất hai hướng.
 
-Ando đứng ở phía ngược lại: ông cố ý để lại một chấm sáng, nhưng ở những căn phòng ông kiểm soát hết, từ độ nhẵn của bê tông đến lúc nắng đi qua. Ở xứ mình thì cần dè dặt hơn, vì một khe hẹp đón nắng tây rất dễ thành một điểm nóng. Có lẽ điều đem về nhà được là một thói quen nhìn, chứ không phải một hình thức. Kahn cũng từng gặp bài toán nắng gắt và đã chọn lối khác, mình có kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Ando đứng ở phía ngược lại: ông cố ý để lại một chấm sáng, nhưng ở những căn phòng ông kiểm soát hết, từ độ nhẵn của bê tông đến lúc nắng đi qua. Ở xứ mình thì cần dè dặt hơn, vì một khe hẹp đón nắng tây rất dễ thành một điểm nóng. Có lẽ thứ bạn đem về nhà được là thói quen để ý xem nắng đi qua căn phòng ra sao. Kahn cũng từng gặp bài toán nắng gắt và đã chọn lối khác, mình có kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 Nếu bạn đang chuẩn bị xây nhà, ba câu này đáng mang theo tới buổi gặp kiến trúc sư:
 

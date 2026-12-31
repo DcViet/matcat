@@ -18,11 +18,11 @@ tags: ["nhà ba gian", "Hội An", "phòng lồi", "hiên", "nhà ở truyền t
 
 Giả sử một ngày trong ngôi nhà ấy bắt đầu ở gian giữa. Trời còn chưa sáng hẳn, có người đứng trước bàn thờ thắp nén hương, sau lưng là bộ bàn ghế gỗ dùng để tiếp khách. Gian này nhỏ nhất nhà, hai bên có vách gạch ôm lấy, nên cảm giác trang nghiêm đến rất tự nhiên.
 
-Đó là cách mình muốn kể về một kiểu nhà rất quen ở Hội An mà ít ai gọi tên: nhà ba gian có phòng lồi. Mình kể theo giờ giấc trong ngày, vì cách nhanh nhất để hiểu một mặt bằng là xem mỗi gian làm việc gì, vào lúc nào.
+Mình muốn theo lối ấy để kể bạn nghe về một kiểu nhà rất quen ở Hội An mà ít ai gọi tên: nhà ba gian có phòng lồi. Mình kể theo giờ giấc trong ngày, vì cách nhanh nhất để hiểu một mặt bằng là xem mỗi gian làm việc gì, vào lúc nào.
 
 ## Trước hết, đây là nhà gì?
 
-Theo tác giả Trần Thanh Hoàng Phúc, trong bài đăng ngày 24/03/2026 trên trang của Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An, "phòng lồi" là cách gọi dân dã chứ không phải tên của một loại hình nhà ở chính thức. Kiểu nhà này tiến hóa từ nhà ba gian, có lẽ xuất hiện quanh thập niên 1970 và phổ biến nhất trong hai thập niên 1980, 1990. Nhiều nhà còn ghi năm xây ngay trên dầm mặt tiền, dưới máng nước, thường vào khoảng sau 1985 đến 1990.
+Theo tác giả Trần Thanh Hoàng Phúc, trong bài đăng ngày 24/03/2026 trên trang của Trung tâm Bảo tồn Di sản Văn hóa Thế giới Hội An, "phòng lồi" là cách gọi dân dã, chưa có tên trong các loại hình nhà ở chính thức. Kiểu nhà này tiến hóa từ nhà ba gian, có lẽ xuất hiện quanh thập niên 1970 và phổ biến nhất trong hai thập niên 1980, 1990. Nhiều nhà còn ghi năm xây ngay trên dầm mặt tiền, dưới máng nước, thường vào khoảng sau 1985 đến 1990.
 
 Đặc điểm dễ nhận nhất nằm ở mặt bằng: một trong hai gian bên nhô ra phía trước, ba gian vẫn còn nguyên, nhưng cả ngôi nhà thành hình chữ L. Gian nhô ra rộng hơn gian bên kia, còn gian giữa là gian nhỏ nhất. Nhìn mặt trước, ngôi nhà vì thế lệch đi một cách rất dễ thương, không đối xứng như những ngôi nhà ba gian ta quen thấy.
 

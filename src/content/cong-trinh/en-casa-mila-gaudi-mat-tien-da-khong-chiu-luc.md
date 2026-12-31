@@ -45,7 +45,7 @@ A stone skin outside, a row of brick ribs above, a set of columns within. Each p
 
 This is the part I find closest to anyone planning a house. When walls do not carry floors, partitions are just partitions. Wikipedia stresses that interior walls can be added or removed without affecting the building's stability. Metalocus says each floor was divided into four parts, each with a view of the front. Sources put the number of flats at around twenty, each shaped differently, arranged around two courtyards and spread over nine levels from basement to attic.
 
-The idea feels familiar from two earlier pieces. At Mies's [Barcelona Pavilion](/en/cong-trinh/mies-barcelona-tuong-tach-roi/) the wall steps away from the column and roams free; at Rietveld's [Schröder House](/en/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/) walls slide because they carry nothing. Gaudí gave his apartment plans the same room to breathe, only inside a stone body full of sculpture instead of clean white planes.
+The idea feels familiar from two earlier pieces. At Mies's [Barcelona Pavilion](/en/cong-trinh/mies-barcelona-tuong-tach-roi/) the wall steps away from the column and roams free; at Rietveld's [Schröder House](/en/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/) walls slide because they carry nothing. Gaudí gave his apartment plans the same room to breathe, only inside a stone body full of sculpture.
 
 Gothic cathedrals chose another path: [Chartres pushes its stone out into flying buttresses](/en/cong-trinh/nha-tho-gothic-tuong-gan-nhu-toan-kinh/) to make room for glass. Casa Milà pushes the carrying into columns, so the outer stone can afford to bend.
 

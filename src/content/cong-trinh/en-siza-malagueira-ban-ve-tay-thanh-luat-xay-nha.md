@@ -47,7 +47,7 @@ The sheet presents two house types on a lot of about 8 × 12 m, which is 96 m².
 
 Another sheet, from the *Case 1954-2004* slides (compiled by an Italian slide author in 2012), shows "evolutionary" houses numbered T1 to T5. The plans are in red on cream paper, with a legend for living room, kitchen, bathroom, bedrooms, extra rooms and storage, plus a table of areas for each type. The idea is clear: a house can grow step by step without breaking the order of the whole. The stepped roofs and continuous white walls stay fixed so that each household has something to lean on while it changes.
 
-The same slides list nine recurring points in Siza's housing, such as house and garden, house and street, a "filter" between outside and inside, and thresholds. That is the slide author's reading, not a theory Siza stated, and he himself once said he had no underlying theory.
+The same slides list nine recurring points in Siza's housing, such as house and garden, house and street, a "filter" between outside and inside, and thresholds. The nine points come from the slide author's own reading, and Siza himself once said he had no underlying theory.
 
 ## How far does a drawn rule hold?
 

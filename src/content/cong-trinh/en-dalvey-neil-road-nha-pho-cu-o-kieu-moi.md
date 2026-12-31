@@ -5,7 +5,7 @@ metaDescription: "Two old Singapore houses reworked for modern life: keep the st
 date: 2026-12-15
 draft: false
 cover: "/images/dalvey-neil-road-nha-pho-cu-o-kieu-moi-lannuzel.jpg"
-coverAlt: "Three adjoining two-storey shophouses on Neil Road in Singapore, painted yellow, pale blue and red, with arched windows, timber shutters and a covered walkway in front. This is a row of shophouses on the same road, not number 153."
+coverAlt: "Three adjoining two-storey shophouses on Neil Road in Singapore, painted yellow, pale blue and red, with arched windows, timber shutters and a covered walkway in front. This is another row of shophouses on the same road as number 153."
 coverCredit: "Nicolas Lannuzel, Shophouses along Neil Road (2012), CC BY-SA 2.0, via Wikimedia Commons"
 lang: "en"
 architect: "Soo Chan, SCDA Architects"
@@ -35,11 +35,11 @@ One house had rotting timber, the other a stripped front. Same brief for both: k
 
 ## Keep: even the inconvenient
 
-At Dalvey, SCDA kept the timber structure and the simple spatial qualities of the original. My favorite detail is the slope. The old floor tilts 70 mm from front to back, and they left it. According to the book, leveling it would have put unwanted stress on the structure, so they accepted the cost: when the windows were replaced, they had to be made slightly "tilted" to fit. They did not alter the house to suit the window; they made the window to suit the house.
+At Dalvey, SCDA kept the timber structure and the simple spatial qualities of the original. My favorite detail is the slope. The old floor tilts 70 mm from front to back, and they left it. According to the book, leveling it would have put unwanted stress on the structure, so they accepted the cost: when the windows were replaced, they had to be made slightly "tilted" to fit.
 
-At Neil Road, what was kept is the shell of the terrace house and its face. The book says a great deal of time and effort went into identifying and restoring the details and shape of the original facade, precisely because the plaster decoration was gone. A stripped front can only be restored by hunting for evidence of its old appearance, not by guessing what looks nice.
+At Neil Road, what was kept is the shell of the terrace house and its face. The book says a great deal of time and effort went into identifying and restoring the details and shape of the original facade, precisely because the plaster decoration was gone. Restoring a stripped front means hunting for evidence of how it once looked.
 
-## Remove: what came later, not what was original
+## Remove: what came later
 
 Both "removals" targeted things that arrived afterward. At Dalvey, SCDA took out the illogical interior partitions that had piled up over the years, letting the original house breathe again. At Neil Road, they demolished the one-storey service block at the back, exactly where room was needed for new space.
 
@@ -49,7 +49,7 @@ Telling the bones of a house from the layers added by successive repairs is, I t
 
 Both houses gained floor area. At Dalvey they dug a habitable basement to its full height, wrapped by a half-enclosed walkway; the book calls it an intimate space. Next to it came a one-storey wing holding parking and a kitchen, in a modern language that does not overpower the old house. The main house itself was refined with a light touch, with an exterior stair down to the pool courtyard.
 
-Neil Road was harder: one shell for two families. They built a three-storey extension where the old store had been and added a mezzanine inside the original shophouse. The first family lives on the ground floor of the old house, in the extension, and on the extension's second floor. The second lives on the old house's upper floor, the mezzanine and the third floor of the extension. The two homes interlock in section rather than splitting the plan in half, and the book says this succeeded in producing two separate dwellings. A footbridge crosses a reflecting pool along a party wall, and a narrow linear skylight brings daylight to the rear home.
+Neil Road was harder: one shell for two families. They built a three-storey extension where the old store had been and added a mezzanine inside the original shophouse. The first family lives on the ground floor of the old house, in the extension, and on the extension's second floor. The second lives on the old house's upper floor, the mezzanine and the third floor of the extension. Seen in section, the two homes interlock, one family's floors fitting around the other's, and the book says this succeeded in producing two separate dwellings. A footbridge crosses a reflecting pool along a party wall, and a narrow linear skylight brings daylight to the rear home.
 
 ![A grid of keep, remove and add for the two houses: Dalvey Estate House keeps its timber frame and 70 mm slope, removes later partitions, adds a basement and a one-storey wing; 153 Neil Road keeps the shophouse shell and facade, removes the rear store, adds a three-storey extension and a mezzanine](/images/dalvey-neil-road-nha-pho-cu-o-kieu-moi-en.svg)
 
@@ -59,7 +59,7 @@ The figure sorts what the book describes for the two houses into three moves: ke
 
 From these two houses I took a few questions an owner should ask, and put to the architect, before anyone picks up a hammer.
 
-1. **Was this wall here from the start, or added later?** Dalvey removed partitions that had piled up over time, not the bones of the house. Ask the elders in the family, look for old photos, tap the wall to hear whether it is brick or board.
+1. **Was this wall here from the start, or added later?** Dalvey removed partitions that had piled up over time and left the bones of the house alone. Ask the elders in the family, look for old photos, tap the wall to hear whether it is brick or board.
 2. **What is crooked but still right?** A floor tilted 70 mm bothers anyone who likes things square, but according to the book, flattening it would also have put extra stress on the house. Is there something like that in yours?
 3. **What do you need to add, and where should it go?** At Dalvey the new space sits below the floor and in a separate wing; at Neil Road it sits at the back, where the old store was demolished. Both chose places that hurt the old house least, and the Dalvey wing speaks a modern language rather than pretending to be old.
 4. **What traces of the old face remain?** Neil Road lost its plaster but was restored through research. Old photos, neighbors along the same row, marks on the wall are all evidence.

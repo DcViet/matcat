@@ -32,7 +32,7 @@ Theo Powell (sách, trang 12 đến 13), Soo Chan, tên đầy đủ là Chan So
 
 Betsky nói rõ chữ ấy không chỉ một thứ bay bổng. Ông kể qua ba ngôi nhà.
 
-Ở Fifth Avenue House, sân trong là một hồ cây dày, người ta đi vòng quanh nó qua những căn phòng mà tường, có chỗ, bắt đầu từ tầng hai như đang treo trên cột gỗ. Phòng ngủ và phòng làm việc vút lên dưới trần dốc, cao hơn các lam gỗ. Ở East Coast House, ánh sáng chạy dọc tường để các bức tường hiện ra như những mặt phẳng. Nhưng đúng lúc bạn tưởng ông đang chạy theo hiệu ứng không trọng lượng, một thanh dầm nối trần với tường sau, cùng chiếc cầu thang xoắn ốc nhét vào một khe nhỏ, kéo cảm giác kết cấu trở lại. Betsky viết đại ý: không gian ấy không phải một loft trừu tượng, cũng không phải một căn phòng có hình tượng, mà là lơ lửng. Ở Sennett House, ông dựng hai phiên bản của cùng một ngôi nhà đặt cạnh nhau, vì nhà chứa hai gia đình. Ngồi ở phòng khách bên này, bạn nhìn sang đúng một không gian giống hệt.
+Ở Fifth Avenue House, sân trong là một hồ cây dày, người ta đi vòng quanh nó qua những căn phòng mà tường, có chỗ, bắt đầu từ tầng hai như đang treo trên cột gỗ. Phòng ngủ và phòng làm việc vút lên dưới trần dốc, cao hơn các lam gỗ. Ở East Coast House, ánh sáng chạy dọc tường để các bức tường hiện ra như những mặt phẳng. Nhưng đúng lúc bạn tưởng ông đang chạy theo hiệu ứng không trọng lượng, một thanh dầm nối trần với tường sau, cùng chiếc cầu thang xoắn ốc nhét vào một khe nhỏ, kéo cảm giác kết cấu trở lại. Theo đại ý của Betsky, không gian ấy cho cảm giác lơ lửng, đứng ngoài cả kiểu loft trừu tượng lẫn kiểu căn phòng có hình tượng. Ở Sennett House, ông dựng hai phiên bản của cùng một ngôi nhà đặt cạnh nhau, vì nhà chứa hai gia đình. Ngồi ở phòng khách bên này, bạn nhìn sang đúng một không gian giống hệt.
 
 Vậy lơ lửng là khi bạn không đọc ra được quan hệ giữa các phần: cái nào đỡ cái nào, đâu là khối chính, đâu là phần thêm vào. Nhà nhẹ về mắt, nhưng kết cấu vẫn có mặt, chỉ không phô ra.
 
@@ -58,7 +58,7 @@ Sách có sự tham gia của chính kiến trúc sư, nên giọng thiên về 
 
 ## Mang về nhà mình
 
-Không cần mái đồng hay cột gỗ. Ý đáng mang về nằm ở cách nhìn: nhà trông nặng hay nhẹ phần lớn nhờ ba chỗ, là mái, các mặt tường và chỗ tường chạm đất. Với nhà phố, nhà vườn, kể cả căn hộ có ban công và lam che, đó là ba chỗ bạn có thể hỏi kiến trúc sư: mái dày hay mỏng, chìa ra bao nhiêu? Mỗi mặt tường có cần cùng một vật liệu không? Chân tường chạm đất bằng một khối đặc, hay có chỗ thụt vào, có bóng đổ?
+Không cần mái đồng hay cột gỗ. Ý đáng mang về nằm ở cách nhìn: nhà trông nặng hay nhẹ phần lớn nhờ ba chỗ, là mái, các mặt tường và chỗ tường chạm đất. Với nhà phố, nhà vườn, kể cả căn hộ có ban công và lam che, bạn đều có thể hỏi kiến trúc sư về cả ba chỗ ấy: mái dày hay mỏng, chìa ra bao nhiêu? Mỗi mặt tường có cần cùng một vật liệu không? Chân tường chạm đất bằng một khối đặc, hay có chỗ thụt vào, có bóng đổ?
 
 Cuối tuần này bạn thử chụp mặt tiền nhà mình, hoặc một ngôi nhà bạn thích. Rồi kẻ lên ảnh ba nét: một nét dưới mái, một nét ở giữa các mặt tường, một nét ở chân tường. Xem nét nào làm nhà nặng nề nhất, và thử tưởng tượng nét ấy mỏng đi một nửa...
 

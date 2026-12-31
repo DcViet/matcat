@@ -57,7 +57,7 @@ Hai công trình trong sách cho thấy cách xử lý ở phía ngoài kính. �
 
 ## Ở nhà thì cân thế nào
 
-- Tranh giấy, màu nước, ảnh in: treo ở tường trong nhà, hoặc tường vuông góc với cửa sổ, nơi tia nắng qua ô cửa chạy ngang chứ không đập vào.
+- Tranh giấy, màu nước, ảnh in: treo ở tường trong nhà, hoặc tường vuông góc với cửa sổ, nơi tia nắng qua ô cửa chỉ lướt ngang qua mặt tranh.
 - Che ở ngoài trước, rồi mới đến rèm. Mái hiên, lam, ban công giữ cho nắng thấp không vào được phòng. Chuyện chặn nắng ở lớp kính và rèm mình có bàn ở bài [Cửa kính và rèm](/bai-viet/cua-kinh-va-rem-che-nang-hay-chan-nong-truoc-khi-vao-nha/).
 - Màng lọc cực tím cho kính là việc nên làm với tranh quý, nhưng vẫn kèm rèm voan cho những giờ nắng gắt.
 - Ánh sáng đẹp không nhất thiết là nhiều. Bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nói về điều ấy.

@@ -27,7 +27,7 @@ At the center of the Buddhist and Hindu universe stands a mountain called Meru, 
 
 Think about what that reduction does: a whole universe shrunk into a few stones in a courtyard. I find real weight in the move. When the largest thing is pressed into the smallest space, the viewer has to make up the difference with imagination.
 
-Nitschke also suggests that the Mirror Lake at Kinkaku-ji can be read as an illustration of the Meru cosmos. That is one reading, not something everyone accepts.
+Nitschke also suggests that the Mirror Lake at Kinkaku-ji can be read as an illustration of the Meru cosmos. Not everyone accepts this reading, though.
 
 ## An island on a turtle's back
 

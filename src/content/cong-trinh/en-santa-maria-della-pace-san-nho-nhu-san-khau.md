@@ -42,7 +42,7 @@ After the bright square you slip back into shade under the porch before going th
 
 ## A front built like layers of scenery
 
-Rasmussen compares Cortona's facade to stage scenery: several layers set at angles, one in front of another, so that a person in the square can never gather the whole thing into a single view. The upper part is a composition of slanting corners and curves, and even the pediment is interrupted instead of running in one unbroken line.
+Rasmussen compares Cortona's facade to stage scenery: several layers set at angles, one in front of another, so that a person in the square can never gather the whole thing into a single view. The upper part is a composition of slanting corners and curves, and even the pediment is broken into separate pieces.
 
 The photo at the top gives you some idea. The round porch comes closest to you. The body of the church sits back behind it. The two side wings curve and recede farther still, like the wings of a theater. Stand a little to the left and you catch one angle. Move right and it slips out of sight while another appears. To understand this front you have to walk, and once you are willing to walk, you are already part of the performance!
 

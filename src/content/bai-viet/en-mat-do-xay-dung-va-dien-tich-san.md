@@ -38,7 +38,7 @@ The model below lets you choose one of four plots and drag the sliders for the n
 
 QCVN 01:2021/BXD has a table of maximum net building coverage for plots of individual houses, which means townhouses, villas, and detached houses. According to the table, a plot of up to 90 m² may be built on to a maximum of 100% of its area, a 100 m² plot 90%, 200 m² 70%, 300 m² 60%, 500 m² 50%, and 1,000 m² and above 40%. The larger the plot, the more of it must stay open.
 
-In the model, choose the 5 × 20 m plot, set all the setbacks to zero, and go up to four floors: the readout will say the 90% limit is exceeded. I use this to illustrate the concept, not for you to look up the law. Real rules vary by locality: the detailed plan, setbacks, maximum height, and the way floor area is counted may differ from the table above. To know what your own plot allows, ask the local construction authority.
+In the model, choose the 5 × 20 m plot, set all the setbacks to zero, and go up to four floors: the readout will say the 90% limit is exceeded. The limit in the model is only there to illustrate the idea. Real rules vary by locality: the detailed plan, setbacks, maximum height, and the way floor area is counted may differ from the table above. To know what your own plot allows, ask the local construction authority.
 
 ## Same Floor Area: Tall Tube or Low and Wide
 
@@ -55,7 +55,7 @@ High coverage means little open ground is left, and that open ground is where a 
 ## Three Questions to Ask Before Drawing
 
 1. What percentage of this plot may be built on, how many floors high, and how far must the house stand back? Get the numbers from the authority.
-2. How many square meters of floor area do I need to live comfortably? This should come from your brief, as in [A Brief for the Architect: What to Write Before Drawing](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/), not from the height of the neighbor's house.
+2. How many square meters of floor area do I need to live comfortably? This should come from your brief, as in [A Brief for the Architect: What to Write Before Drawing](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/). How tall the neighbor built tells you little about what your own household needs.
 3. How much floor area am I willing to give up for open space?
 
 ## A Five-Minute Exercise

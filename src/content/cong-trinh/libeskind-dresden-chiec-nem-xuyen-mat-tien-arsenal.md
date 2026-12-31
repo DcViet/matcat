@@ -19,7 +19,7 @@ tags: ["Daniel Libeskind", "bảo tàng", "Dresden", "nhà cũ nhà mới", "ký
 (5) Chưa chắc: hướng của trục nêm (bảo tàng nói trục nhìn hướng về nơi máy bay Anh thả pháo sáng đánh dấu, Studio Libeskind nói hướng về vùng bom cháy bắt đầu, một số nguồn nói hướng tây nam); năm xong arsenal (1876 đến 1879 tùy nguồn); chiều cao arsenal không đối chiếu được nên sơ đồ không vẽ.
 -->
 
-Trên trang giới thiệu kiến trúc của bảo tàng quân sự ở Dresden có một con số lẻ mà mình đọc đi đọc lại: 40,1 độ. Không phải 40, cũng không phải 45. Một phần mười độ thì mắt người không phân biệt nổi, nên nó nằm đó không phải để ai cầm thước đo. Nó nằm đó để nói rằng góc này đã được cân nhắc đến từng chữ số.
+Trên trang giới thiệu kiến trúc của bảo tàng quân sự ở Dresden có một con số lẻ mà mình đọc đi đọc lại: 40,1 độ. Không phải 40, cũng không phải 45. Một phần mười độ thì mắt người không phân biệt nổi. Con số lẻ ấy được ghi ra để nói rằng góc này đã được cân nhắc đến từng chữ số.
 
 ## Một góc mang theo một đêm
 

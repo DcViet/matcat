@@ -34,15 +34,15 @@ Nhìn lại con phố buổi sáng, bạn sẽ thấy chỗ bị lấn không h�
 
 Điều đáng nhớ nhất của cuốn sách là cách đổi thước đo. Lâu nay, người làm đường thường hỏi trong một giờ có bao nhiêu xe qua được đoạn này. NACTO muốn hỏi khác đi. Sách đề nghị đánh giá mỗi dự án theo năm kết quả: sức khỏe và an toàn, chất lượng sống, bền vững môi trường, bền vững kinh tế và công bằng xã hội (tr. 6-7).
 
-Đổi thước đo thì phép tính cũng đổi theo. Sách có một ví dụ minh họa: một mặt cắt thiên về ô tô đặt cạnh một mặt cắt cân bằng hơn cho người đi bộ, xe đạp và xe buýt. Tính theo số người mỗi giờ, mặt cắt sau chở được khoảng 30.100 người, còn mặt cắt trước khoảng 12.300 người (tr. 14-15). Con số này dựa trên giả định giờ cao điểm, không phải quy luật cho mọi tuyến. Nhưng cách nghĩ thì đáng giữ: đường để chở người, không chỉ để chứa xe.
+Đổi thước đo thì phép tính cũng đổi theo. Sách có một ví dụ minh họa: một mặt cắt thiên về ô tô đặt cạnh một mặt cắt cân bằng hơn cho người đi bộ, xe đạp và xe buýt. Tính theo số người mỗi giờ, mặt cắt sau chở được khoảng 30.100 người, còn mặt cắt trước khoảng 12.300 người (tr. 14-15). Con số này dựa trên giả định giờ cao điểm, nên sang tuyến khác có thể ra kết quả khác. Nhưng cách nghĩ thì đáng giữ: thước đo của một con đường là số người nó chở được.
 
 ## Tốc độ là chỗ dễ chọn sai nhất
 
 Về an toàn, sách đi từ một lập luận giản dị. Cơ thể người chỉ chịu được một mức lực nhất định, nên khi có va chạm thì hậu quả phải đủ nhẹ để người ta sống sót. Gánh nặng đó vì vậy nằm ở cách thiết kế con đường, không thể chỉ trông vào việc người đi đường cẩn thận (tr. 10-11). Sách coi tốc độ là yếu tố quan trọng nhất và khuyên đường đô thị không nên vượt khoảng 40 km/h.
 
-Ở phần tốc độ thiết kế, sách nói rõ hơn. Đó là tốc độ mục tiêu mà con đường được xây để dẫn người lái đi, chứ không phải tốc độ tối đa có thể đạt. Làn rộng và đường cong thoải thì xe sẽ chạy nhanh dù biển báo ghi gì. Sách gợi ý một thang: phố chia sẻ khoảng 10 km/h, phố ở cho trẻ chơi khoảng 20 km/h, phố chính khu phố khoảng 30 km/h, và 40 km/h khi đã có lối qua đường có đèn và làn xe đạp tách riêng (tr. 177-179). Sách cũng nêu mỗi km/h tăng thêm làm nguy cơ va chạm tăng khoảng 3%, nguy cơ tử vong tăng khoảng 4 đến 5%. Đây là số của sách, bạn cần đối chiếu với quy chuẩn Việt Nam trước khi dùng.
+Ở phần tốc độ thiết kế, sách nói rõ hơn. Theo sách, đây là tốc độ mục tiêu: con đường được xây sao cho người lái tự đi theo mức ấy, dù chiếc xe còn chạy nhanh hơn được. Làn rộng và đường cong thoải thì xe sẽ chạy nhanh dù biển báo ghi gì. Sách gợi ý một thang: phố chia sẻ khoảng 10 km/h, phố ở cho trẻ chơi khoảng 20 km/h, phố chính khu phố khoảng 30 km/h, và 40 km/h khi đã có lối qua đường có đèn và làn xe đạp tách riêng (tr. 177-179). Sách cũng nêu mỗi km/h tăng thêm làm nguy cơ va chạm tăng khoảng 3%, nguy cơ tử vong tăng khoảng 4 đến 5%. Đây là số của sách, bạn cần đối chiếu với quy chuẩn Việt Nam trước khi dùng.
 
-Hình dung một con hẻm rộng bốn mét, hai bên là nhà ở, và mặt đường lát đá. Nếu xe chạy vào đây như đường lớn, người đi bộ phải nép vào tường. Nhưng nếu đặt vài chậu cây sát mép và lát mặt đường cho người ta muốn đi chậm, xe sẽ chậm lại mà không cần ai dựng thêm biển. Theo mình, đó là cách hình dạng con đường dẫn người lái, thay vì nhờ lời nhắc.
+Hình dung một con hẻm rộng bốn mét, hai bên là nhà ở, và mặt đường lát đá. Nếu xe chạy vào đây như đường lớn, người đi bộ phải nép vào tường. Nhưng nếu đặt vài chậu cây sát mép và lát mặt đường cho người ta muốn đi chậm, xe sẽ chậm lại mà không cần ai dựng thêm biển.
 
 ## Khi chỗ hẹp thì xếp thứ tự
 

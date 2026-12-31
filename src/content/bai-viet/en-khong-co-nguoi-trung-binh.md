@@ -36,7 +36,7 @@ Anthropometry is the measuring of the human body. To make those measurements usa
 
 Since nobody can make one object that fits everyone, designers usually drop the two far ends and aim at the middle 90%.
 
-Two things are easy to get wrong. A percentile belongs to one measurement, not to one person: someone whose height is at the 50th percentile may have leg length at the 40th and reach at the 55th. And "the 95th percentile person" is just an imaginary dummy, the same as the average person. The book has a figure of three real people, and the line joining each one's percentiles zigzags up and down from one measurement to the next.
+Two things are easy to get wrong. A percentile describes one measurement at a time, so the same person can land at different levels: someone whose height is at the 50th percentile may have leg length at the 40th and reach at the 55th. And "the 95th percentile person" is just an imaginary dummy, the same as the average person. The book has a figure of three real people, and the line joining each one's percentiles zigzags up and down from one measurement to the next.
 
 ## Size Reach for Short People, Clearance for Tall People
 

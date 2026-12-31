@@ -6,7 +6,7 @@ date: 2026-12-11
 draft: false
 lang: "en"
 cover: "/images/sandalwood-nha-pho-cu-canh-chung-cu-moi-tabledreamer.jpg"
-coverAlt: "A row of two-story Peranakan shophouses in Joo Chiat, Singapore, each painted a different pastel color, with wooden shutters, tiled roofs, low front walls and iron gates. This is a row of the same type, in the same eastern Peranakan district, not Sandalwood itself."
+coverAlt: "A row of two-story Peranakan shophouses in Joo Chiat, Singapore, each painted a different pastel color, with wooden shutters, tiled roofs, low front walls and iron gates. This is a different row of the same type, in the same eastern Peranakan district as Sandalwood."
 coverCredit: "Tabledreamer, CC BY-SA 4.0, via Wikimedia Commons"
 architect: "Soo Chan, SCDA Architects"
 location: "Tembeling Road, in the old Peranakan district of eastern Singapore"

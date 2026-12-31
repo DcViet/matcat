@@ -24,7 +24,7 @@ Hammershøi was born in Copenhagen in 1864 and married Ida Ilsted in 1891. Aroun
 
 Auction houses and museums describe the place in much the same way: connecting rooms, sparsely furnished, grey walls, solid white-painted doors (Sotheby's, 2017). He had three favourite places to stand: the drawing room, the dining room, and a small room looking onto the inner courtyard. Those three views he returned to again and again (Sotheby's, *Room for the Imagination*).
 
-That was the real decision. He did not go looking for new subjects, or move somewhere with prettier views. He stayed put and kept looking at one place until it had nothing left to say.
+He did not go looking for new subjects, or move somewhere with prettier views. He stayed put and kept looking at one place until it had nothing left to say.
 
 ## The same corner, a little less each time
 

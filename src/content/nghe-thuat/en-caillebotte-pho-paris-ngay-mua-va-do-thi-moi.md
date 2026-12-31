@@ -21,7 +21,7 @@ Step back, though, and the stones fall into rows. The near rows are large and lo
 
 First, this is not an imagined street. According to the museum's material on the work, Caillebotte stood on the sidewalk of rue de Turin and looked toward what is now place de Dublin, in Paris's 8th arrondissement. Rue de Moscou opens on the left, rue Clapeyron sits in the middle, and the northern stretch of rue de Turin runs off to the right. The spot was a short walk from his home. The painting appeared at the third Impressionist exhibition in April 1877, and, as the French Wikipedia article on place de Dublin notes, the buildings in it are still there today.
 
-That is what makes the picture interesting to me: a city that had just been remade, painted as an ordinary scene from the artist's own neighborhood. It shows Paris right after the great years of construction.
+The picture interests me because a city that had just been remade appears as an ordinary scene from the artist's own neighborhood. It shows Paris right after the great years of construction.
 
 ## This street has rules
 
@@ -43,7 +43,7 @@ Then comes the dark green lamppost near the middle of the frame, cutting the pai
 
 ## Pedestrians have a place
 
-One more detail I treasure. In the painting the sidewalk and the roadway are clearly separate. The couple walks on the raised sidewalk on the right, while anyone who needs to cross steps down onto the stones and threads between the carriages. It sounds obvious, but in a crowded city it is a kind of breathing: everyone has a path, and in the rain there is still somewhere to put your feet. The article [Streets Are for More Than Cars: How NACTO Looks at the Roadway](/en/bai-viet/duong-pho-khong-chi-de-xe-chay/) goes further into how dividing the roadway shapes the way people live on a street.
+One more detail I treasure. In the painting the sidewalk and the roadway are clearly separate. The couple walks on the raised sidewalk on the right, while anyone who needs to cross steps down onto the stones and threads between the carriages. It sounds obvious, but a crowded city breathes through a split like this: everyone has a path, and in the rain there is still somewhere to put your feet. The article [Streets Are for More Than Cars: How NACTO Looks at the Roadway](/en/bai-viet/duong-pho-khong-chi-de-xe-chay/) goes further into how dividing the roadway shapes the way people live on a street.
 
 In his review of the exhibition on 19 April 1877, Émile Zola praised the passersby in the painting for their fine truthfulness, and called the painter a young man of great courage. Looking back now, I still think he was right: a street with no main character, only strangers walking beside one another.
 
@@ -51,7 +51,7 @@ In his review of the exhibition on 19 April 1877, Émile Zola praised the passer
 
 If you are planning to build on a city street, the painting leaves three lessons you can use right away.
 
-- **Your house is one stone in a row.** A good facade is not the one that stands out most on the street. It fits in with its two neighbors: similar height, nearby rhythm of openings, a roofline that connects.
+- **Your house is one stone in a row.** A good facade keeps in step with its two neighbors: similar height, nearby rhythm of openings, a roofline that connects.
 - **Ask about the rules before the drawings.** Every plot has its own building line and maximum height. Ask your architect for those numbers in the very first meeting, because both the shape of the front and the light that enters the house come from them.
 - **Leave room for people passing by.** An awning, a step, a small setback in front of the door is enough to make your stretch of sidewalk kinder. For a house that chose to squeeze into an old street, see [Maison de Verre: A Glass-Block House Wedged into an Old Paris Street](/en/cong-trinh/maison-de-verre-chareau-nha-gach-kinh-chen-giua-phu-do-cu/).
 

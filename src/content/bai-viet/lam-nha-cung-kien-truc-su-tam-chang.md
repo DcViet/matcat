@@ -20,7 +20,7 @@ Hình dung một gia đình đi làm nhà. Họ gặp kiến trúc sư hai lần
 
 Làm nhà hay làm nội thất đều đi qua một chuỗi chặng. Bạn không cần biết vẽ. Nhưng nếu biết mình đang ở chặng nào và đang được hỏi điều gì, cuộc làm việc nhẹ nhàng hơn nhiều. Bài này đi qua tám chặng ấy và nói chủ nhà nên làm gì ở mỗi chặng.
 
-## Một vòng quay, không phải một đường thẳng
+## Thiết kế đi theo vòng lặp
 
 Francis Ching, trong *A Visual Dictionary of Architecture* (2012, tr. 60–61), mô tả quy trình thiết kế là hoạt động có chủ đích để biến một tình huống hiện có thành trạng thái ta muốn có. Ông chia nó thành bảy pha: nhận ra vấn đề và lập chương trình; thu thập, phân tích thông tin; tìm ràng buộc và đưa ra phương án; thử và chỉnh phương án theo mục tiêu; chọn và triển khai; trình bày đề xuất; rồi đo xem giải pháp có đạt mục tiêu không. Ông nhấn mạnh đây là một vòng lặp. Có phản hồi thì được quay về pha trước để sửa.
 
@@ -51,7 +51,7 @@ Việc của bạn ở chặng này nhỏ mà quan trọng: kiểm xem ý chính
 
 Bạn cũng nên xin kiến trúc sư nói ý chính của nhà trong một câu. Nói được một câu thì cả nhà nhớ được. Ba tháng sau, khi thợ hỏi "chỗ này bỏ được không", bạn có cái để đối chiếu. Cách đọc một ý chính như một lập luận, mình đã kể ở bài [Bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/).
 
-## Phản hồi bằng việc, không bằng giải pháp
+## Phản hồi bằng cách kể việc đang vướng
 
 Khi xem phương án ở chặng bốn, phản xạ tự nhiên là chỉ tay: "thêm cửa sổ ở đây", "dời cầu thang sang kia". Nói theo cách khác sẽ có ích hơn: nói việc đang bị vướng. "Buổi chiều ngồi chỗ này tối quá, con khó đọc sách" cho kiến trúc sư nhiều lựa chọn hơn "thêm cửa sổ", vì họ có thể mở cửa sổ, đổi chỗ bàn hoặc lấy sáng từ trên xuống. Frederick khuyên tìm hiểu hoạt động thật trước khi vẽ hình. Phản hồi của chủ nhà là cách tiếp tục tìm hiểu hoạt động ấy.
 

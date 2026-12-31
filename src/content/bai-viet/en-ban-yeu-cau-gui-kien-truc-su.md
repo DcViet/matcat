@@ -71,7 +71,7 @@ Frederick, writing about constraints (items 97-98, pp. 75-76), argues that a con
 
 Many people write "minimal," "warm," or "Japanese style." These words are not wrong, but on their own they do not settle any decision. A good concept is an argument. It connects the brief to the site, and it helps the designer answer concrete questions: where the window goes, whether the walls are thick or thin, whether the floor is stone or timber.
 
-You can ask the architect one simple question: "When we say minimal, what are we leaving out?" The answer will show how far they have thought it through. If the reply is a beautiful photograph with nothing said about what goes, that is the moment to ask more.
+You can ask the architect one simple question: "When we say minimal, what are we leaving out?" The answer will show how far they have thought it through. If the reply is a beautiful photograph with nothing said about what goes, keep asking.
 
 ## How to Write It: Short, Specific, Honest About Gaps
 
@@ -85,7 +85,7 @@ Put the date at the top. When the family changes, an old brief will show what yo
 
 For the architect, a clear brief means fewer rounds of redrawing caused by misunderstanding. For the homeowner, it is a measure. When the drawings arrive, you can check each line against what you wrote and understand why the living room sits where it does, and why the stair turns toward the back. People tend to remember a feeling about the house they want. A sheet of paper keeps the numbers, the habits, and the things to avoid. Each one supports the other.
 
-You can try it tonight. Write the five parts above, three to five sentences each, in about half an hour. Then read it aloud. Wherever you stumble, you have probably not thought the point through yet, and that is the place to ask more when you meet the architect.
+You can try it tonight. Write the five parts above, three to five sentences each, in about half an hour. Then read it aloud. Wherever you stumble, you have probably not thought the point through yet, so raise it when you meet the architect.
 
 **Want to write your own brief?** I made a set of fill-in sheets that take you through it part by part. [Get the free 20 questions](https://practicelab.gumroad.com/l/ckjtmr), or see the [full workbook with Excel tools](https://practicelab.gumroad.com/l/aamqc).
 

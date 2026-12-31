@@ -70,7 +70,7 @@ Hume's point: taste is personal, but some people taste more finely than others. 
 
 Kant, writing in 1790, noticed something very ordinary in the way we speak. When we like a dish, we say "I like this dish" and don't bother arguing if you don't. But before a sunset we say "how beautiful", not "beautiful to me". And if the person beside us shrugs, we feel slightly let down, as if they were missing something.
 
-For Kant, this is exactly what is peculiar about judgments of beauty. They start from our own feeling and cannot be proved by any rule, yet we speak as if everyone ought to agree. He also held that this liking must be disinterested: we find a painting beautiful not because it is expensive, because it belongs to a friend, or because it matches the sofa in the living room.
+Kant saw in this the peculiar mark of judgments of beauty. They start from our own feeling and cannot be proved by any rule, yet we speak as if everyone ought to agree. He also held that this liking must be disinterested: we find a painting beautiful not because it is expensive, because it belongs to a friend, or because it matches the sofa in the living room.
 
 ### In context
 

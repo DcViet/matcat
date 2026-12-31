@@ -26,7 +26,7 @@ According to the Fondation Claude Monet, when he moved in the garden around the 
 
 Monet did what most homeowners would hesitate to do. He had the boxwood removed and the spruce cut down, even though his wife Alice wanted to keep them. In their place he set up metal arches for climbing plants, which still stand. The apple trees gave way to Japanese cherry and apricot. The ground filled with flowers: daffodils, tulips, irises, Oriental poppies, peonies, and along the central path fragrant roses and nasturtiums.
 
-In the left half of the garden, the Fondation says, he planted rectangular beds each of a single color, "like colors on a palette." What I like about this is that the gardener is thinking like a painter. Color is not mixed bloom by bloom. It is laid down in patches, so that from a distance the eye reads a whole patch as one brushstroke.
+In the left half of the garden, the Fondation says, he planted rectangular beds each of a single color, "like colors on a palette." What I like about this is that the gardener is thinking like a painter. Color is laid down in patches, so that from a distance the eye reads a whole patch as one brushstroke.
 
 ## The decision of 1893
 

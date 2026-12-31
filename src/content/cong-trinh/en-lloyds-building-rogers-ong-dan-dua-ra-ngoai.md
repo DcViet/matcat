@@ -55,7 +55,7 @@ So who wins? I think both ways pay, just in different places. A core in the midd
 
 ## Taking it home
 
-A house does not need a tower sixty meters tall, but the idea travels. Many townhouses keep a "servant" strip along one side wall, stacking toilets and vertical pipes from the ground floor up, so the middle of the house stays open. That is no accident. It keeps drains running straight with few bends, and it gives you wide floors to change your mind on later.
+A house does not need a tower sixty meters tall, but the idea travels. Many townhouses keep a "servant" strip along one side wall, stacking toilets and vertical pipes from the ground floor up, so the middle of the house stays open. The payoff is clear: drains run straight with few bends, and you get wide floors to change your mind on later.
 
 If you are looking at an architect's drawing, ask just one question: which walls hold pipes, and which walls are free?
 

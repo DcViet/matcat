@@ -30,7 +30,7 @@ What lies under the tile decides how long the floor lasts. A shower needs a wate
 
 ## Why does tile feel cool underfoot while wood feels warm?
 
-Tile draws heat out of your skin faster than wood does, even when both are at the same temperature. A team at Aalto University (*Energy and Buildings*, 2019) had 24 people touch samples with their fingers. Pine at 20°C felt as cold as ceramic tile at 22.8°C. Oak fell in between, much closer to pine. They tested hands, not feet, so read it as a direction rather than a figure for your own soles.
+Tile draws heat out of your skin faster than wood does, even when both are at the same temperature. A team at Aalto University (*Energy and Buildings*, 2019) had 24 people touch samples with their fingers. Pine at 20°C felt as cold as ceramic tile at 22.8°C. Oak fell in between, much closer to pine. Their test involved fingers only, so for your own soles, read it as a general direction.
 
 In a hot country, the coolness of tile and stone is a gift in summer. On a winter morning in northern Vietnam, the same quality makes you curl your toes. That is why bedrooms, reading corners and places where a baby crawls suit wood better, or a rug laid on top.
 

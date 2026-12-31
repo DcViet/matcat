@@ -49,7 +49,7 @@ The part I find most clever lies at the outer edge. In front of the main rooms o
 
 Inside, the rooms are divided by *shoji* and *fusuma*. Slide the panels open and two rooms become one; close them and they are two again (I wrote about that sheet of paper in [Shoji: A Sheet of Paper That Turns Harsh Sun into Gentle Light](/en/nghe-thuat/shoji-tam-giay-bien-nang-thanh-anh-sang-diu/)). The house stretches and shrinks to fit each party, each moonlit night.
 
-The way the three blocks stand next to each other has a name of its own: *gankō*, geese in flight. Each block steps back from the one before, touches it at a corner, and has a face turned to the pond. As a result, from almost every room you can see the garden, not just from the best one. Across the pond lie scattered teahouses such as the Shōkintei, thatched, with a floor of about 56 square meters, and the Geppa-rō, with a floor of about 26. They are small and modest, and they give people a reason to step out of the main house.
+The way the three blocks stand next to each other has a name of its own: *gankō*, geese in flight. Each block steps back from the one before, touches it at a corner, and has a face turned to the pond. As a result, you can see the garden from almost every room. Across the pond lie scattered teahouses such as the Shōkintei, thatched, with a floor of about 56 square meters, and the Geppa-rō, with a floor of about 26. They are small and modest, and they give people a reason to step out of the main house.
 
 ## What Taut saw at Katsura
 
@@ -57,7 +57,7 @@ Many people remember Taut as the man who praised simplicity. But in Botond Bogna
 
 Perhaps that is why Katsura still has lessons for people building today. According to Bognar, the bamboo veranda deck of Katsura was the idea behind Kuma's Water/Glass house, and Kuma generally recognized the value of Japanese tradition through Taut's eyes, an outsider's, before he recognized it through the eyes of his own countrymen. You can read more about how he turned that recognition into material in [Kengo Kuma and the Art of Making Buildings Lighter](/en/cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe/).
 
-Taut stayed in Japan three more years, then moved to Istanbul, where he died in 1938. The only work of his still standing in Japan is the extension of the Hyuga villa in Atami (1936). But the way of seeing he left behind for Katsura stayed: look at a house by how it connects to the ground, to trees, to the path for walking, not by its facade.
+Taut stayed in Japan three more years, then moved to Istanbul, where he died in 1938. The only work of his still standing in Japan is the extension of the Hyuga villa in Atami (1936). But the way of seeing he left behind for Katsura stayed: to understand a house, watch how it connects to the ground, to the trees and to the strolling path.
 
 ## Three things to try at home
 

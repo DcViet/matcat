@@ -30,11 +30,11 @@ That small episode caught my attention, because the official record of the early
 
 In 1896 the headmaster, Francis Newbery, drew up the brief for a competition to design a new school, based on guidance from the Department of Science and Art in South Kensington. It was blunt. The main studios had to face north. The head of each studio window had to sit at least three quarters of the room's depth above the floor. Windows had to be free of small panes. The money available was just £14,000, so this had to be a plain building. The University of Glasgow catalogue says the brief fixed the size of the huge studio windows, while the shortage of money ruled out any elaborate ornament.
 
-Honeyman & Keppie won the competition in January 1897. So where does the designer's share lie? I think it lies in one choice: not hiding those constraints, but letting them make the whole front.
+Honeyman & Keppie won the competition in January 1897. So where does the designer's share lie? I think it lies in one choice: letting those very constraints make the whole front.
 
 ## Why north
 
-At the latitude of Glasgow, the sun stays to the south almost all year, so a wall facing north almost never takes direct sun. For someone drawing, that is precious. In an 1895 handbook on art schools, Richard Hatton, headmaster of the Newcastle School of Art, wrote that it is distinctly inconvenient for classroom windows to admit direct sunlight, and that the building is best faced north or east. North light is even and changes slowly, with few hard shadows, so a model, a still life or a face keeps its shape when a cloud goes by.
+At the latitude of Glasgow, the sun stays to the south almost all year, so a wall facing north almost never takes direct sun. For someone drawing, a wall like that is precious. In an 1895 handbook on art schools, Richard Hatton, headmaster of the Newcastle School of Art, wrote that it is distinctly inconvenient for classroom windows to admit direct sunlight, and that the building is best faced north or east. North light is even and changes slowly, with few hard shadows, so a model, a still life or a face keeps its shape when a cloud goes by.
 
 Ranald Lawrence, in a 2014 study in *Construction History*, measured the light in the first-floor studios and found some impressive numbers. Near the windows the daylight factor reaches 12 percent; at the back of the room it never falls below 4 percent; the average is about 8. He adds that in those days Glasgow's sky was often dimmed by coal smoke, so the real light was probably weaker. Lawrence gives the studio windows as 22 ft tall, about 6.7 m, glazed with large sheets of plate glass. That glass was so expensive that the art schools in Manchester and Birmingham, built earlier, had not used it.
 
@@ -46,7 +46,7 @@ Illustrative drawing, not an actual drawing of the building. The measured facts 
 
 Seen from Renfrew Street, the north front is a flat sheet of sandstone with deeper eaves than usual and almost no pattern. The catalogue says the wall is eased only by the rounded edges of the windows and a slight swelling around the first-floor lintels. The one decoration is the wrought-iron brackets under the first-floor windows. They had a real job: at first they held the planks for window cleaners to stand on. A decoration that works for its living, set against plain stone, looks tidy and makes sense.
 
-The windows are not the tall, narrow kind you might expect. The studio windows are tall and wide. The truly tall and narrow ones are in the board room in the south-east wing, a pair of curved bay windows at each end, where the curve of the glass runs on into the paneled recess. Mackintosh used the same device a few years later in the drawing room of his House for an Art Lover. The entrance block in the middle is closer to a terraced house: a bay window on one side, the door on the other, reached by steps that swell and narrow between S-shaped walls.
+On this face, the studio windows are tall and wide. The tall, narrow windows you might be picturing are in the board room in the south-east wing, a pair of curved bay windows at each end, where the curve of the glass runs on into the paneled recess. Mackintosh used the same device a few years later in the drawing room of his House for an Art Lover. The entrance block in the middle is closer to a terraced house: a bay window on one side, the door on the other, reached by steps that swell and narrow between S-shaped walls.
 
 ## With more freedom: a timber library inside a stone shell
 
@@ -66,7 +66,7 @@ In July 2026 the school's board announced that it cannot rebuild the building as
 
 ## Take it home
 
-What I like best about this school is how its designer took a tight brief: he did not try to escape it, he made the constraint into beauty. Your own house is the same. A small plot, an awkward sun, a modest budget are all briefs of that kind.
+What I like best about this school is how its designer took a tight brief: he turned the constraint itself into beauty. Your own house is the same. A small plot, an awkward sun, a modest budget are all briefs of that kind.
 
 As for the north, be careful carrying it home. Glasgow sits at roughly 56 degrees north, and the sun is always to the south. In Saigon, from about April to August, the midday sun stands slightly north of overhead, so a north wall gets sun too, especially in the morning and late afternoon. If you want a steady-lit workroom, find out when it gets sun first, as in the post on [measuring your house's orientation with a phone compass](/en/bai-viet/huong-nha-va-nang-chieu-do-truoc-khi-chon/). For more on how one wall takes light from one side, see [Vermeer's window on the left](/en/nghe-thuat/vermeer-cua-so-ben-trai-va-anh-sang-tren-tuong/) or [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 

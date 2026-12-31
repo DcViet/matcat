@@ -19,7 +19,7 @@ Stand at the roundabout in front of the Opera House one afternoon and look up at
 
 The Palais Garnier in Paris broke ground in August 1861, designed by Charles Garnier, and opened on 5 January 1875. The Hanoi Opera House started on 7 June 1901 and opened on 9 December 1911, so construction took ten years, shorter than in Paris. It was drawn by two French architects, Broyer and Victorin Harlay. François Lagisquet then revised the drawings during construction, and Harlay supervised the site. Sources spell the second name both "Harlay" and "Harley."
 
-One caution: some Vietnamese articles insist it is "an independent creation," not a copy. I think the two statements can both hold. The familiar frame of a French opera house was borrowed, while each particular was reworked for Hanoi.
+One caution: some Vietnamese articles reject the idea of a copy and insist it is "an independent creation." I think the two statements can both hold. The familiar frame of a French opera house was borrowed, while each particular was reworked for Hanoi.
 
 ![Two opera houses side by side: heights at one scale, and seat counts](/images/nha-hat-lon-ha-noi-mo-phong-garnier-o-pho-co-en.svg)
 
@@ -53,7 +53,7 @@ Finally, the building is still in use because people looked after it. When the r
 
 ## Taking it home
 
-The Opera House stands in the French quarter, not among the Old Quarter's tube houses, and that mismatch is what makes it interesting to me. In the same years, the tube houses of the Old Quarter handled heat and damp in a very different way, as I describe in [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). If you are curious how the French later rethought sun and rain in this country, read [Ernest Hebrard and a Different Way to See the Indochinese Style](/en/cong-trinh/ernest-hebrard-phong-cach-dong-duong/).
+The Opera House stands in the French quarter, a world apart from the Old Quarter's tube houses, and that mismatch is what makes it interesting to me. In the same years, the tube houses of the Old Quarter handled heat and damp in a very different way, as I describe in [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). If you are curious how the French later rethought sun and rain in this country, read [Ernest Hebrard and a Different Way to See the Indochinese Style](/en/cong-trinh/ernest-hebrard-phong-cach-dong-duong/).
 
 The lesson I take for people building a house is not in the columns. It is that bringing home a ready-made model means changing its size, its materials, how it sheds water. Try it one afternoon: go to the roundabout, look up at the loggia and columns, then ask how far the eaves of your own house shelter you from rain and sun.
 

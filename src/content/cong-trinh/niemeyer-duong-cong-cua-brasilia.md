@@ -25,7 +25,7 @@ Nhưng nó gần với điều Oscar Niemeyer (1907–2012) nhận ra khi làm v
 
 ## Ông nói gì về góc vuông
 
-Trong hồi ký, Niemeyer viết rằng ông bị hút về những đường cong tự do và gợi cảm. Câu ấy được trích nhiều đến mức dễ nghe như khẩu hiệu. Mình đọc nó như một lời khai: ông chọn đường cong, chứ không phải bị ép vào đó.
+Trong hồi ký, Niemeyer viết rằng ông bị hút về những đường cong tự do và gợi cảm. Câu ấy được trích nhiều đến mức dễ nghe như khẩu hiệu. Mình đọc nó như một lời khai rằng chính ông đã chọn đường cong.
 
 Ông đâu xuất phát từ chỗ xa lạ với góc vuông. Theo tiểu sử, Niemeyer từng nói kiến trúc của mình chịu ảnh hưởng mạnh của Le Corbusier. Ông làm việc sát bên ông ấy ở tòa nhà Bộ Giáo dục và Y tế ở Rio, rồi sau đó cùng góp ý tưởng cho trụ sở Liên Hợp Quốc. Về Le Corbusier, mình đã kể một ít ở bài [Ngôi nhà là cỗ máy để ở](/bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi/). Niemeyer học từ đó rồi đi hướng khác.
 
@@ -53,7 +53,7 @@ Phần lớn nhà thờ nằm dưới đất. Bạn đi xuống rồi mới bư�
 
 Bỏ góc vuông không miễn phí. Ở khung dầm cột, mỗi bộ phận làm một việc, thợ nào cũng hiểu. Với vỏ cong, nếu tính sai một chỗ thì cả tấm mất cân bằng. Cần một kỹ sư tính được, một ván khuôn cong làm được, và một công trường có đủ kiên nhẫn. Nhà thờ Brasília mất gần mười hai năm từ lúc đặt móng đến lúc mở cửa. Mình không dám nói mười hai năm đó là do đường cong, nhưng nó cho thấy việc này chẳng nhanh.
 
-Nhưng cái cong cũng quen thuộc với người xây từ lâu. Hãy nhìn [mái vòm Florence của Brunelleschi](/cong-trinh/brunelleschi-mai-vom-khong-can-gian-giao/), hay [sợi dây xích treo ngược của Gaudí](/cong-trinh/gaudi-mo-hinh-day-xich/): ở đó hình cong cũng đến từ cách vật liệu chịu lực. Niemeyer khác ở chỗ ông làm điều ấy bằng bê tông cốt thép, thứ vật liệu đổ được vào bất kỳ khuôn nào, và ông thêm vào một nhịp điệu mà ông gọi là gợi cảm. Mình đọc đó là phần thơ của ông, không phải phần tính toán.
+Nhưng cái cong cũng quen thuộc với người xây từ lâu. Hãy nhìn [mái vòm Florence của Brunelleschi](/cong-trinh/brunelleschi-mai-vom-khong-can-gian-giao/), hay [sợi dây xích treo ngược của Gaudí](/cong-trinh/gaudi-mo-hinh-day-xich/): ở đó hình cong cũng đến từ cách vật liệu chịu lực. Niemeyer khác ở chỗ ông làm điều ấy bằng bê tông cốt thép, thứ vật liệu đổ được vào bất kỳ khuôn nào, và ông thêm vào một nhịp điệu mà ông gọi là gợi cảm. Theo cách mình đọc, cái nhịp điệu ấy thuộc về phần thơ trong con người ông.
 
 Còn một điều nữa mà tiểu sử không bỏ qua: sau cuộc đảo chính quân sự năm 1964, Niemeyer rời Brazil, mở văn phòng ở Paris và chỉ về nước năm 1985, khi chế độ độc tài kết thúc. Ông vẫn vẽ những đường cong ấy ở xứ người, nên đường cong theo ông đi qua nhiều nơi.
 

@@ -24,7 +24,7 @@ Mình muốn đi theo thời gian, bắt đầu từ sợi dây, để xem mỗi
 
 ## Trước năm 794: một sợi dây, một hòn đá, một bãi cuội
 
-Nitschke tìm gốc của vườn trong các thánh địa Thần đạo sơ khai (tr. 13 đến 20). Ông để ý đến chữ *shime*, nghĩa là cách thắt buộc, dùng dây cỏ đánh dấu một vùng đất, như sợi *shime-nawa* ở đền. Từ đó ông suy ra chữ *shima*, vừa là "đảo" vừa là "vườn": vườn là một mảnh thiên nhiên được buộc ranh khỏi vùng hoang dã. Đó là giả thuyết riêng của ông, nhưng hình ảnh thì dễ nhớ.
+Nitschke tìm gốc của vườn trong các thánh địa Thần đạo sơ khai (tr. 13 đến 20). Ông để ý đến chữ *shime*, nghĩa là cách thắt buộc, dùng dây cỏ đánh dấu một vùng đất, như sợi *shime-nawa* ở đền. Từ đó ông suy ra chữ *shima*, vừa là "đảo" vừa là "vườn": vườn là một mảnh thiên nhiên được buộc ranh khỏi vùng hoang dã. Cách suy chữ này là giả thuyết riêng của ông, dù hình ảnh mà nó gợi ra thì rất dễ nhớ.
 
 Ranh giới ấy bao lấy đá. *Iwakura* nghĩa là "ghế đá", *iwasaka* là "ranh đá"; thuở đầu có thể chúng chỉ là mốc giữ đất, về sau thành nơi thần ngự. Bên sông có *shiki no himorogi*, một khoảng rải cuội có dây ràng quanh, chỗ thần "hiện". Ở Ise, ruộng thần nằm dưới chân núi có nước chảy xuống, đối diện cổng torii. Gộp lại, bạn sẽ thấy đủ cả năm thứ ngay từ đầu: dây, đá, cuội, nước, núi.
 
@@ -54,7 +54,7 @@ Nitschke không mấy mặn mà với thời này. Ông cho rằng phần lớn 
 
 ## Từ Meiji đến nay: vườn của ý nghĩ
 
-Sau Meiji, nhiều vườn cổ bị biến thành công viên, tri thức làm vườn mai một. Đến năm 1940, Shigemori làm vườn khô ở Tofuku-ji với bốn mặt vườn: một tảng đá đứng làm núi Horai, bảy hòn đá xếp hình Bắc Đẩu, và những ô vuông 6 × 6 feet xen cây xén với cát. Sau chiến tranh, nguyên mẫu thứ năm xuất hiện, mà Nitschke gọi là *mindscape*: vườn không còn là bản sao phong cảnh, mà là ý nghĩ được chiếu lên thiên nhiên. Đá đẽo và cả cây bằng kim loại cũng vào vườn. Ông còn đoán rằng nguyên mẫu thứ sáu sẽ là sự hợp nhất giữa kiến trúc và cảnh quan, như ở đền nước Honpukuji của Tadao Ando (1992).
+Sau Meiji, nhiều vườn cổ bị biến thành công viên, tri thức làm vườn mai một. Đến năm 1940, Shigemori làm vườn khô ở Tofuku-ji với bốn mặt vườn: một tảng đá đứng làm núi Horai, bảy hòn đá xếp hình Bắc Đẩu, và những ô vuông 6 × 6 feet xen cây xén với cát. Sau chiến tranh, nguyên mẫu thứ năm xuất hiện, mà Nitschke gọi là *mindscape*: lúc này khu vườn trở thành một ý nghĩ được chiếu lên thiên nhiên. Đá đẽo và cả cây bằng kim loại cũng vào vườn. Ông còn đoán rằng nguyên mẫu thứ sáu sẽ là sự hợp nhất giữa kiến trúc và cảnh quan, như ở đền nước Honpukuji của Tadao Ando (1992).
 
 ## Mang sợi dây về sân nhà
 

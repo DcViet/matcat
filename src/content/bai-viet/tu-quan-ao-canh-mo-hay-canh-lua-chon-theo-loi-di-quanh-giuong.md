@@ -55,7 +55,7 @@ Chỗ cánh lùa dễ bị bỏ qua là chuyện này. Hai tấm 1,1 m chồng l
 
 Thân tủ sâu bao nhiêu thì chỗ treo áo rộng bấy nhiêu. Smith ghi tủ quần áo trong nhà dưỡng lão sâu ít nhất 550 mm. Mình để ý thấy con số ấy trùng với bề rộng tối đa của cánh xoay (550 mm), và chuyện này đáng nhớ: cánh quét ra phòng một đoạn bằng bề rộng của nó, nên bề rộng cánh và bề sâu thân tủ nên tính cùng lúc, đừng chốt tách rời.
 
-Cánh lùa cũng có cái giá của nó, nằm ở phụ kiện chứ không ở chỗ đứng. Sách khuyên ray ba bánh xe, tấm chắn kín, và đèn trong tủ (Nutsch, tr. 67-70), tức những thứ nhỏ quyết định tủ trượt êm hay kẹt. Chi tiết cánh ở chương sau cũng đáng đọc: bản lề lộ ra ngoài thì nhấn khung viền, bản lề ẩn thì mặt tủ liền mạch, cánh kính khung nhôm mỏng thì nhẹ mắt hơn (ch. 24, tr. 71-73). Mấy chuyện này khiến hai kiểu cánh nhìn rất khác trong phòng, chứ không chỉ khác lúc mở.
+Cánh lùa được lợi chỗ đứng, còn cái giá phải trả thì dồn vào phụ kiện. Sách khuyên ray ba bánh xe, tấm chắn kín, và đèn trong tủ (Nutsch, tr. 67-70), tức những thứ nhỏ quyết định tủ trượt êm hay kẹt. Chi tiết cánh ở chương sau cũng đáng đọc: bản lề lộ ra ngoài thì nhấn khung viền, bản lề ẩn thì mặt tủ liền mạch, cánh kính khung nhôm mỏng thì nhẹ mắt hơn (ch. 24, tr. 71-73). Vì mấy chi tiết này, hai kiểu cánh ngay lúc đóng kín đã nhìn rất khác nhau trong phòng.
 
 ## Điểm thứ tư: cái giường ở ngay đó
 
@@ -72,6 +72,6 @@ Phòng ngủ là nơi tủ và giường tranh nhau cùng một khoảng trống
 
 Phòng còn rộng, tủ nằm ở tường bên, bạn muốn nhìn thấy cả tủ khi mở: cánh xoay là chọn lựa tốt, và cánh cao đến trần cho cảm giác phòng cao hơn. Phòng hẹp, tủ phải nằm ở cuối giường, hoặc nhà có người đi lại khó khăn cần lối đi rộng: cánh lùa hay cánh xếp đáng cân nhắc hơn. Có thể nhà bạn sẽ chọn lẫn: một nửa cánh xoay cho phần treo dài, một nửa cánh lùa cho phần còn lại.
 
-Điều mình mong bạn mang theo là câu hỏi, không phải đáp án. Khi kiến trúc sư đưa bản vẽ tủ, hãy hỏi: cánh mở hết thì trước tủ còn bao nhiêu, và ai đang đứng ở đó? Nếu muốn thử bằng tay, cách dán băng keo lên sàn đã nằm trong bài [Phòng ngủ cần chừa bao nhiêu quanh cái giường](/bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong/). Người dùng tủ nào cũng không phải "người trung bình", chuyện này mình có nói ở bài [Không có ai là người trung bình cả](/bai-viet/khong-co-nguoi-trung-binh/), và những câu hỏi như thế này rất hợp để ghi vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/).
+Đọc xong bài, mình mong bạn mang theo được một câu hỏi để dùng khi cần. Khi kiến trúc sư đưa bản vẽ tủ, hãy hỏi: cánh mở hết thì trước tủ còn bao nhiêu, và ai đang đứng ở đó? Nếu muốn thử bằng tay, cách dán băng keo lên sàn đã nằm trong bài [Phòng ngủ cần chừa bao nhiêu quanh cái giường](/bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong/). Người dùng tủ nào cũng không phải "người trung bình", chuyện này mình có nói ở bài [Không có ai là người trung bình cả](/bai-viet/khong-co-nguoi-trung-binh/), và những câu hỏi như thế này rất hợp để ghi vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/).
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

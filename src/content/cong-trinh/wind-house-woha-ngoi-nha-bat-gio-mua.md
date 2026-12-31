@@ -26,7 +26,7 @@ Trong cuốn *Singapore Houses* (Robert Powell, ảnh Albert Lim, 2009, tr. 18 �
 
 Chủ nhà xin ba điều. Nhà đừng quá to, phòng khách chừng 11 x 6 m, phòng ăn 6 x 6 m là đủ. Nhà đừng dựa vào máy lạnh. Và nhà phải có thang máy, để về già còn lên xuống được.
 
-Mình đọc đi đọc lại ba dòng này. Chúng không nói nhà trông thế nào, mà nói nhà sẽ sống thế nào: vừa vặn, mát bằng gió, và ở được đến lúc già. Theo Powell, ý đồ của WOHA là để hình dáng ngôi nhà lớn lên từ chính cách ứng xử với khí hậu. Nói cho dễ hiểu, gió vẽ nhà trước, rồi phòng ốc mới theo sau.
+Mình đọc đi đọc lại ba dòng này. Cả ba dòng đều dành cho chuyện ngôi nhà sẽ sống ra sao: vừa vặn, mát bằng gió, và ở được đến lúc già. Theo Powell, ý đồ của WOHA là để hình dáng ngôi nhà lớn lên từ chính cách ứng xử với khí hậu. Nói cho dễ hiểu, gió vẽ nhà trước, rồi phòng ốc mới theo sau.
 
 ## Ba lớp nhà xếp theo hướng gió
 

@@ -59,7 +59,7 @@ I like this detail of Rasmussen's because it reminds us that a beautiful elevati
 
 ## Adding up, and the price of reaching out
 
-Frederick sorts architectural form into four kinds: additive, subtractive, shaped and abstract (item 56, p. 49). The book illustrates them with four buildings, Fallingwater among them, but it does not make clear which kind it assigns to each. Here is my own reading: the parts are added to one another, a core on one side and floors on the other, and nobody carved a big block away. That is my thinking, not the book's conclusion.
+Frederick sorts architectural form into four kinds: additive, subtractive, shaped and abstract (item 56, p. 49). The book illustrates them with four buildings, Fallingwater among them, but it does not make clear which kind it assigns to each. Here is my own reading: the house is additive, put together from parts, with a core on one side and floors on the other. The book draws no such conclusion, so take this as my own inference.
 
 Reaching out far comes at a price, and the house paid it. According to accounts of the restoration, as soon as the formwork came off, the first-floor terrace sagged about 4.4 cm (1.75 inches). By the late 1980s the ends of the cantilevers had dropped about 18 cm (7 inches). In 1997 a temporary steel beam was placed under the terrace. From late 2001 into early 2002, engineers added external cables to the concrete beams (post-tensioning) to hold them. Monitoring since then has recorded no further sag, but the old sag has not gone back to where it was.
 
@@ -69,7 +69,7 @@ I think this gives a gentler way to look at the famous photograph. That effortle
 
 A weekend house beside a waterfall in Pennsylvania is hard to bring to a city street. But the pair of counterweights travels well. A balcony, an awning or a loggia that juts out from the face of a house is a "reaching out." Wright's question, as I read it, is: what in the house holds it back? A solid wall? A column? A heavy kitchen block?
 
-If you would like to see someone else set a building among rock and water in a very different way, read [Siza at Leça: A Swimming Pool That Sits Still Between Rock and Sea](/en/cong-trinh/siza-ho-boi-leca-giua-da-va-bien/). And if you want to see Wright from another angle, not through the eye but through a thermometer, there is [Wright's Prairie Houses: A Living Room That Manages Its Own Climate](/en/bai-viet/wright-nha-lien-voi-dat/).
+If you would like to see someone else set a building among rock and water in a very different way, read [Siza at Leça: A Swimming Pool That Sits Still Between Rock and Sea](/en/cong-trinh/siza-ho-boi-leca-giua-da-va-bien/). And if you want to see Wright from another angle, this time through a thermometer, there is [Wright's Prairie Houses: A Living Room That Manages Its Own Climate](/en/bai-viet/wright-nha-lien-voi-dat/).
 
 Try this one afternoon: stand in front of your home, or a house you pass often, and find what is "reaching out" and what is "holding back." Then look closely at how the two differ: rough or smooth, upright or flat, heavy or light.
 

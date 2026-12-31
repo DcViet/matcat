@@ -75,7 +75,7 @@ If you plan to cut a bearing wall, open a slab or turn a home into a shop, don't
 
 ## Should the old parts stay or go?
 
-I lean toward keeping them, but for use and not for display. [Eduardo Souto de Moura](/en/cong-trinh/souto-de-moura-buc-tuong-da/) once took on a ruined monastery in Portugal, Santa Maria do Bouro, and turned it into a hotel with Humberto Vieira (1989–1997). He didn't want to shore up the ruins only for people to admire. He used the stones that were there to make a new building, and added the materials and functions of his own time. In an interview in *Recent Work* (2G, pp. 127–128), he treats his intervention as one more layer in a long sequence of time.
+I lean toward keeping them, as long as what is kept goes on being used. [Eduardo Souto de Moura](/en/cong-trinh/souto-de-moura-buc-tuong-da/) once took on a ruined monastery in Portugal, Santa Maria do Bouro, and turned it into a hotel with Humberto Vieira (1989–1997). He didn't want to shore up the ruins only for people to admire. He used the stones that were there to make a new building, and added the materials and functions of his own time. In an interview in *Recent Work* (2G, pp. 127–128), he treats his intervention as one more layer in a long sequence of time.
 
 Seen that way, renovating a townhouse feels less heavy. The previous owner added a layer, and now it is your turn. Let the new beam look like a new beam. Let the sound old brickwork stay. [Two old houses in Singapore](/en/cong-trinh/dalvey-neil-road-nha-pho-cu-o-kieu-moi/) are real examples if you want to see more.
 

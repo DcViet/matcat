@@ -13,7 +13,7 @@ location: "Ho Chi Minh City (Saigon), Vietnam"
 year: "1877 to 1880; spires added in 1895"
 ---
 
-The detail people repeat most about Saigon's Notre-Dame is that its red bricks were shipped whole from Marseille. I think the opposite: it is the least reliable fact about the building. Some sources say Marseille, some say Toulouse, and when you follow the trail, the thing you can see with your own eyes that carries Marseille's name is the roof tile, not the brick.
+The detail people repeat most about Saigon's Notre-Dame is that its red bricks were shipped whole from Marseille. I think the opposite: it is the least reliable fact about the building. Some sources say Marseille, some say Toulouse, and when you follow the trail, the thing carrying Marseille's name that you can see with your own eyes turns out to be the roof tile.
 
 That may sound like nitpicking. But if you are planning a house, this teaches a lot: how imported material behaves in tropical sun and rain, which parts of a building hold up, and which parts need looking after.
 
@@ -68,6 +68,6 @@ If you plan a bare brick wall, the lessons here are fairly plain:
 
 ## Next time you pass the square
 
-When you stand in front of the church, look up at the roof tiles and at the joint where the brick towers meet the grey spires. That is where a building over a hundred years old needs the most care, and where tiles marked Marseille or Saigon can still tell their own story.
+When you stand in front of the church, look up at the roof tiles and at the joint where the brick towers meet the grey spires. A building over a hundred years old needs the most care in those places, and the tiles marked Marseille or Saigon up there can still tell their own story.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

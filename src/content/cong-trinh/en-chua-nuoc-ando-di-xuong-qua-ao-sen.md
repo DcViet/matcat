@@ -47,7 +47,7 @@ This isn't special to temples. In his introduction to *The Colours of Light* (Ri
 
 At the end of the curved wall you turn a corner. For the first time, a sheet of water brightens in front of you: an oval pond thick with lotus. The Society of Architectural Historians, in a report from a field trip, gives the pond's long axis as 41 meters; other sources say about 40 by 30 meters, so I will only say it is a fairly large pond for a temple yard.
 
-Japanese temples usually have heavy, upswept roofs that reach out over the veranda. Ando drops that entirely and puts a sheet of water where the roof would be. The lotus is tied to the Buddha. According to his office's own introduction to the project, he wanted to answer tradition through its spirit rather than copy its old shapes. You are standing in front of a pond, not a temple. So where is the temple?
+Japanese temples usually have heavy, upswept roofs that reach out over the veranda. Ando drops that entirely and puts a sheet of water where the roof would be. The lotus is tied to the Buddha. According to his office's own introduction to the project, he wanted to answer tradition through its spirit, in an entirely new form. When you get there, all you see in front of you is a pond. So where is the temple?
 
 ## The stair that cuts the pond in two
 

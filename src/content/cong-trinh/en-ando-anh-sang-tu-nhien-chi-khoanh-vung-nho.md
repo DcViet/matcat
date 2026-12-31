@@ -19,7 +19,7 @@ The Church of the Light and its cross-shaped slit is the familiar story, and I t
 
 ## The eye measures brightness by difference
 
-In *Interior Lighting for Designers* (2003), Gary Gordon writes that we see through contrast, not through the quantity of light. An evenly lit room has low contrast, like a cloudy day, and tends to tire and sadden people. A room with bright and dark parts feels like a sunny day: the eye knows where to look, and foreground separates from background. Gordon recounts Flynn's experiments, in which uneven light, concentrated on particular spots, was judged friendlier than even light. The book rests on a modest number of experiments, so treat this as a design hypothesis rather than a law.
+In *Interior Lighting for Designers* (2003), Gary Gordon writes that what lets us see is the contrast between light and dark. An evenly lit room has low contrast, like a cloudy day, and tends to tire and sadden people. A room with bright and dark parts feels like a sunny day: the eye knows where to look, and foreground separates from background. Gordon recounts Flynn's experiments, in which uneven light, concentrated on particular spots, was judged friendlier than even light. The book rests on a modest number of experiments, so treat this as a design hypothesis rather than a law.
 
 Ando seems to understand this through craft. In his introduction to *The Colours of Light* (Richard Pare, 1996), Tom Heneghan observes that the main visible element of Ando's architecture is the wall: a mute wall, smooth, and therefore expressive. Nature here is not decoration but material, meaning light and wind. The quieter the wall, the more room a single streak of light has to stand out.
 
@@ -57,7 +57,7 @@ Two other Ando buildings I have written about go another way. At the [Sumiyoshi 
 
 In *Architecture: Form, Space & Order* (4th ed., 2015, pp. 186 to 189), Francis Ching points out that the position and orientation of an opening can matter more than its size. He also warns that a window set alone in a closed wall easily becomes a bright spot against a dark ground, and if the contrast is too great it glares. The remedy is to let light in from at least two directions.
 
-Ando stands on the opposite side: he leaves the bright spot on purpose, but in rooms he controls completely, from the smoothness of the concrete to the hour the sun passes through. Where we live, more caution is needed, because a narrow gap facing the western sun easily turns into a hot spot. What travels home may be a habit of looking rather than a form. Kahn ran into the problem of harsh sun too and chose a different answer, which I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Ando stands on the opposite side: he leaves the bright spot on purpose, but in rooms he controls completely, from the smoothness of the concrete to the hour the sun passes through. Where we live, more caution is needed, because a narrow gap facing the western sun easily turns into a hot spot. What travels home may be the habit of watching how the sun moves through a room. Kahn ran into the problem of harsh sun too and chose a different answer, which I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 If you are preparing to build, these three questions are worth bringing to the first meeting with your architect:
 

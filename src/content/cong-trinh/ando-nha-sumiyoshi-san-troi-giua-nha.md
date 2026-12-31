@@ -43,7 +43,7 @@ Một phần ba ngôi nhà chật như thế được để ngoài trời. Theo 
 
 Lý do đầu tiên rất thực tế. Một căn nhà bị ép giữa hai vách thì hai cạnh dài gần như không mở được cửa. Mặt phố lại đã bịt. Muốn các phòng có nắng và gió, chỉ còn cách lấy từ trên xuống, và cái sân làm đúng việc đó: cả bốn phòng đều mở cửa kính nhìn vào nó.
 
-Lý do thứ hai là điều Ando theo đuổi. Ông gọi những ngôi nhà của mình là "thiết bị chiếm lấy thiên nhiên" (Heneghan dẫn). Thiên nhiên ở đây không phải chậu cây hay hòn non bộ, vì ông hầu như không trồng gì. Nó là nắng, gió và mưa, được ông coi như vật liệu xây nhà, ngang với bê tông. Bốn bức tường phẳng và lặng làm nền, nên một vệt nắng đổi chỗ hay một cơn mưa đổ xuống đều thấy rõ mồn một.
+Lý do thứ hai là điều Ando theo đuổi. Ông gọi những ngôi nhà của mình là "thiết bị chiếm lấy thiên nhiên" (Heneghan dẫn). Thiên nhiên ở đây là nắng, gió và mưa, được ông coi như vật liệu xây nhà, ngang với bê tông, còn cây cối thì ông hầu như không trồng. Bốn bức tường phẳng và lặng làm nền, nên một vệt nắng đổi chỗ hay một cơn mưa đổ xuống đều thấy rõ mồn một.
 
 Heneghan cũng lưu ý rằng Ando không tìm sự hòa thuận êm ái với thiên nhiên. Ông muốn con người và thiên nhiên đối mặt nhau, có phần căng thẳng. Đi ngang sân dưới mưa chính là một lần đối mặt như thế, mỗi ngày vài lượt, muốn hay không. Nếu ở [Nhà thờ Ánh sáng](/cong-trinh/nha-tho-anh-sang-ando/) bạn chỉ cần ngồi yên mà nhìn ánh sáng, thì ở đây thời tiết chạm thẳng vào vai áo.
 
@@ -56,7 +56,7 @@ Heneghan cũng lưu ý rằng Ando không tìm sự hòa thuận êm ái với t
 | Đi qua sân mới tới phòng khác | Ngày mưa phải che chắn, đêm đông lạnh buốt | Người ở biết hôm nay trời ra sao mà không cần mở điện thoại |
 | Bê tông để trần | Nóng lạnh truyền vào nhà dễ hơn tường có lớp cách nhiệt | Một nền phẳng lặng cho nắng và bóng đổ |
 
-Năm 1979, ngôi nhà nhận giải của Viện Kiến trúc Nhật Bản. Ban xét giải không lờ đi chỗ khó: họ nhắc rằng người ở phải băng qua sân cả trong ngày mưa, và đó là một nỗi bất an trong sinh hoạt. Họ vẫn đánh giá cao, một phần vì sau khi nhà hoàn thành, phía kiến trúc sư tiếp tục quay lại chăm sóc định kỳ.
+Năm 1979, ngôi nhà nhận giải của Viện Kiến trúc Nhật Bản. Ban xét giải không lờ đi chỗ khó: họ nhắc rằng chuyện phải băng qua sân cả trong ngày mưa là một nỗi bất an trong sinh hoạt của người ở. Họ vẫn đánh giá cao, một phần vì sau khi nhà hoàn thành, phía kiến trúc sư tiếp tục quay lại chăm sóc định kỳ.
 
 Còn người trong cuộc thì sao? Gần nửa thế kỷ sau, hồ sơ của tỉnh ghi rằng chủ nhà ban đầu vẫn đang sống ở đó, và người ấy nói đời mình không thể không có ngôi nhà này. Một người tự tìm đến vì đồng ý với ý tưởng, rồi ở lại ngần ấy năm, là kiểu chủ nhà khá hiếm. Mình nghĩ cái sân ấy chạy được là nhờ có người chịu sống cùng nó.
 

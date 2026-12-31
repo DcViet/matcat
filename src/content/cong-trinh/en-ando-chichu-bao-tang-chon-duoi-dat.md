@@ -22,7 +22,7 @@ tags: ["Tadao Ando", "museum", "natural light", "concrete", "Naoshima", "Japan"]
 (5) Uncertain: no original drawings, so the section is illustrative and not to scale; floor area is reported between 2,500 and 2,700 square meters (the article uses 2,573); Monet painting sizes come from Wikipedia; no dimensions exist for the triangular court; the cover shows the entrance because photography inside is not allowed.
 -->
 
-The plan of Chichu Art Museum contains a triangle. It is an open-air court paved with broken stone, with a stair and a ramp running around its walls. That sounds small, but imagine standing at the bottom and looking up: the sky is no longer the familiar rectangle of a window. It is a pointed shape, and it brightens and darkens with the hour. From one court like this, you can work your way back to the whole building.
+The plan of Chichu Art Museum contains a triangle. It is an open-air court paved with broken stone, with a stair and a ramp running around its walls. That sounds small, but imagine standing at the bottom and looking up: the sky shows up as a pointed shape, quite unlike the rectangle of a window, and it brightens and darkens with the hour. From one court like this, you can work your way back to the whole building.
 
 Chichu (Japanese for "in the earth") stands on Naoshima island in Kagawa Prefecture and was designed by Tadao Ando. Construction began in April 2002, and the museum opened on July 18, 2004. It belongs to the Fukutake Foundation and to the art program Benesse runs on the island.
 

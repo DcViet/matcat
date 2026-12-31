@@ -24,7 +24,7 @@ According to Hàn Tất Ngạn, water and trees lower the temperature and raise 
 
 Bay and Ong, in *Tropical Sustainable Architecture* (2006), offer a more specific number from Bedok Court in Singapore. The porches in front of the units there were about 0.4 to 2.5 degrees cooler when they had trees than when they did not, depending on the floor and the season (pp. 59–80). That number belongs to one housing estate, so you would need to measure your own site. The more useful finding is that in a half-open space, sun affects how hot you feel more than wind does. So with a yard and a porch, the first job is to block the sun, and only then to think about catching the breeze. You can read my earlier piece, [A Window onto a Tree](/en/bai-viet/cua-so-nhin-ra-cay-thien-nhien-trong-nha/), on how a window can bring a tree's shade indoors. This piece steps one step further out, into the yard.
 
-Water can also sit higher up inside the house. The *Uncommon Singapore Houses* section of the D+A Magazine Annual (2013) describes a house with a pond on the second floor, and a light-and-ventilation well about 30 meters long that holds a koi pond of roughly 60 square meters. The water there cools the house, and it also sits on the path the air takes. It is not there only to look at.
+Water can also sit higher up inside the house. The *Uncommon Singapore Houses* section of the D+A Magazine Annual (2013) describes a house with a pond on the second floor, and a light-and-ventilation well about 30 meters long that holds a koi pond of roughly 60 square meters. Beyond being something to look at, the water there cools the house and sits on the path the air takes.
 
 ## Lanes, walls and roofs: the hot spots people overlook
 

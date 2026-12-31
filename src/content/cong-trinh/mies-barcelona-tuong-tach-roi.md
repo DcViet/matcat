@@ -60,7 +60,7 @@ Rasmussen, trong *Trải nghiệm kiến trúc* (1959), nhận xét rằng ở c
 
 ## Với nhà của bạn
 
-Bảng sau là ý của mình, không phải của Mies.
+Bảng sau ghi lại suy nghĩ của riêng mình.
 
 | Mở thoáng hợp khi | Cần vách kín khi |
 |---|---|
@@ -69,7 +69,7 @@ Bảng sau là ý của mình, không phải của Mies.
 | Cha mẹ muốn thấy con chơi từ chỗ đang làm việc | Phòng làm việc phải họp hay gọi điện |
 | Đồ đạc ít, nhìn thoáng đã đẹp | Nhà có điều hòa: phòng càng thông, máy càng phải gánh nhiều |
 
-Có những lối giữa chừng: vách trượt, như ở [nhà Schröder của Rietveld](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/), một cái tủ đứng làm vách, hay cửa kính trượt để đóng khi chiên cá và mở khi ăn cơm. Mies cũng làm một căn phòng trống không có cột ở giữa ở Berlin, trong [Neue Nationalgalerie](/cong-trinh/neue-nationalgalerie-mies/), nhưng đó là chuyện khác: một phòng lớn cho nhiều việc, chứ không phải những bức tường biết đứng riêng.
+Có những lối giữa chừng: vách trượt, như ở [nhà Schröder của Rietveld](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/), một cái tủ đứng làm vách, hay cửa kính trượt để đóng khi chiên cá và mở khi ăn cơm. Mies cũng làm một căn phòng trống không có cột ở giữa ở Berlin, trong [Neue Nationalgalerie](/cong-trinh/neue-nationalgalerie-mies/), nhưng ở đó ông đi một hướng khác, để một phòng lớn duy nhất gánh nhiều việc.
 
 Còn một chuyện cần hỏi kỹ sư trước khi gạch bỏ bất kỳ vách nào: bức tường đó có đang gánh mái hay gánh sàn không? Ở nhiều nhà phố, hai bức tường bên là tường chung. Nếu bạn muốn nhà ít vách, hãy đưa điều đó vào [bản yêu cầu gửi kiến trúc sư](/bai-viet/ban-yeu-cau-gui-kien-truc-su/): phòng nào cần đóng được, phòng nào chỉ cần ngăn tầm nhìn.
 

@@ -36,7 +36,7 @@ Nhà thờ chỉ có một gian chữ nhật rộng chừng 16 mét, dài khoả
 
 Hai bức tường bên cao 7 mét và dày vỏn vẹn 30 cm, gồm hai lớp gạch đặc kẹp một lớp vữa chống thấm, trong mạch có luồn những sợi thép 3 mm. Cao như thế mà mỏng như thế, một bức tường phẳng sẽ rất dễ lung lay trước gió và trước sức đẩy của mái.
 
-Dieste giữ chân tường thẳng tắp. Càng lên cao tường càng uốn, đến đỉnh thì thành một đường sóng ghép từ những cung parabol, lượn ra rồi lại lượn vào, sáu lần dọc theo chiều dài nhà. Từ các nhịp mái đo được, có thể tính ra đỉnh tường nhô ra hay thụt vào chừng 1,4 mét so với chân. Như vậy, một bức tường dày 30 cm choán ở trên cao một bề sâu hơn 3 mét, gấp khoảng mười lần thân nó. Đó chính là nếp gấp của tờ giấy.
+Dieste giữ chân tường thẳng tắp. Càng lên cao tường càng uốn, đến đỉnh thì thành một đường sóng ghép từ những cung parabol, lượn ra rồi lại lượn vào, sáu lần dọc theo chiều dài nhà. Từ các nhịp mái đo được, có thể tính ra đỉnh tường nhô ra hay thụt vào chừng 1,4 mét so với chân. Như vậy, một bức tường dày 30 cm choán ở trên cao một bề sâu hơn 3 mét, gấp khoảng mười lần thân nó. Tờ giấy gấp nếp ở đầu bài cũng đứng được nhờ đúng cái bề sâu ấy.
 
 ![Hai mặt cắt ngang và một góc nhìn bức tường bên của nhà thờ Atlántida: chân tường thẳng, đỉnh tường lượn sóng, mái vồng cao ở chỗ tường ngả ra và gần phẳng ở chỗ tường ngả vào](/images/dieste-nha-tho-atlantida-tuong-gach-luon.svg)
 

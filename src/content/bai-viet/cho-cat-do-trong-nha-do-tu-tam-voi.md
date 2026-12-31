@@ -48,7 +48,7 @@ Từ khớp ngón tay tới vai là vùng quý nhất. Lấy đồ ở đây ch�
 
 Giờ mới tới lý do. Panero và Zelnik, trong *Human Dimension and Interior Space* (1979, tr. 38), coi kệ tủ là bài toán với tới, mà bài toán ấy thì tính theo người tay ngắn: họ lấy được thì ai cũng lấy được. Kệ nào cao hơn tầm với của người nhỏ, hai ông dành cho đồ ít dùng (tr. 137, 156). Vì sao không lấy số ở giữa, mình đã kể ở bài [Không có ai là người trung bình cả](/bai-viet/khong-co-nguoi-trung-binh/).
 
-Còn vai và khớp ngón tay thì liên quan tới sức nặng. Cơ quan an toàn lao động Anh (HSE) có [một hình hướng dẫn nâng đồ](https://www.hse.gov.uk/pubns/indg143.pdf) chia theo đúng những mốc ấy trên cơ thể. Với phụ nữ, đồ ôm sát người ở khoảng từ khớp ngón tay tới khuỷu tay được gợi ý tới 16 kg. Đưa lên quá vai thì chỉ còn 7 kg, và nếu phải vươn tay ra xa thì còn 3 kg. Đó là mốc sàng lọc rủi ro ở nơi làm việc, không phải giới hạn an toàn, nhưng đủ để ta xếp lại nhà bếp: nồi gang, máy xay, hộp đồ nghề nên nằm ngang hông, đừng cất trên nóc tủ.
+Còn vai và khớp ngón tay thì liên quan tới sức nặng. Cơ quan an toàn lao động Anh (HSE) có [một hình hướng dẫn nâng đồ](https://www.hse.gov.uk/pubns/indg143.pdf) chia theo đúng những mốc ấy trên cơ thể. Với phụ nữ, đồ ôm sát người ở khoảng từ khớp ngón tay tới khuỷu tay được gợi ý tới 16 kg. Đưa lên quá vai thì chỉ còn 7 kg, và nếu phải vươn tay ra xa thì còn 3 kg. Các mốc ấy dùng để sàng lọc rủi ro ở nơi làm việc, và nâng trong mốc cũng chưa chắc đã an toàn. Dù vậy, chúng đủ để ta xếp lại nhà bếp: nồi gang, máy xay, hộp đồ nghề nên nằm ngang hông, đừng cất trên nóc tủ.
 
 Trẻ nhỏ thì có ba vạch của riêng mình. Một chiếc móc ngang vai bé, một giỏ đồ chơi sát sàn, và bé tự cất đồ được. Thuốc men, hóa chất thì ngược lại, phải nằm ngoài tầm với của bé và có khóa.
 
@@ -58,7 +58,7 @@ Bây giờ mang thước dây đi một vòng quanh nhà. Mỗi nhóm đồ, b�
 
 Muốn có một mốc để đối chiếu thì báo cáo Parker Morris của Anh, năm 1961, [yêu cầu 50 foot vuông](https://singleaspect.org.uk/pm/), khoảng 4,65 m², chỗ chứa chung cho nhà bốn tới sáu người, chưa kể chỗ để xe nôi. *Metric Handbook* (ch. 33) giữ lại tinh thần ấy: ít nhất 2,5 m² phải nằm ở tầng trệt, gác mái không được tính, tủ âm tường trong phòng ngủ cũng không được tính.
 
-Đó là chuẩn của Anh, chẳng ràng buộc gì nhà bạn, nhưng gợi một câu nên hỏi khi cầm bản vẽ: ngoài mấy tủ quần áo ra, cả nhà còn chỗ nào để máy hút bụi, thang nhôm và thùng nước suối?
+Chuẩn ấy của Anh chẳng ràng buộc gì nhà bạn, có điều nó gợi một câu nên hỏi khi cầm bản vẽ: ngoài mấy tủ quần áo ra, cả nhà còn chỗ nào để máy hút bụi, thang nhôm và thùng nước suối?
 
 ## Cửa kho nên mở ra lối đi chung
 

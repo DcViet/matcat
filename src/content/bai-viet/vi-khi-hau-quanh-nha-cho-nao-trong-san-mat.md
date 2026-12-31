@@ -30,7 +30,7 @@ Theo Hàn Tất Ngạn, mặt nước và cây xanh làm giảm nhiệt và tăn
 
 Bay và Ong, trong *Tropical Sustainable Architecture* (2006), có một con số cụ thể hơn, lấy từ khu nhà Bedok Court ở Singapore. Hiên trước các căn ở đó có cây thì mát hơn hiên không cây khoảng 0,4 đến 2,5 độ, tùy tầng và mùa (tr. 59–80). Đây là số đo của một khu nhà cụ thể, nên đem sang nhà mình thì phải tự đo lại. Điều đáng nhớ hơn là nghiên cứu này cho thấy trong không gian bán mở, nắng ảnh hưởng đến cảm giác nóng mạnh hơn gió. Vì vậy với sân và hiên, việc đầu tiên là che nắng, rồi mới tính đến chuyện đón gió. Bài [Cửa sổ nhìn ra cây](/bai-viet/cua-so-nhin-ra-cay-thien-nhien-trong-nha/) đã nói chuyện cửa sổ đón bóng cây vào trong nhà. Bài này lùi ra thêm một bước, tới tận sân.
 
-Mặt nước thì có thể đặt cao lên trong nhà. Tuyển tập *Uncommon Singapore Houses* của D+A Magazine (2013) giới thiệu một căn nhà có ao ở tầng hai, và một giếng sáng và thông gió dài khoảng 30 m có ao cá koi, mặt nước rộng khoảng 60 m². Nước đặt ở đó vừa làm mát vừa là đường đi của gió, chứ không chỉ để ngắm.
+Mặt nước thì có thể đặt cao lên trong nhà. Tuyển tập *Uncommon Singapore Houses* của D+A Magazine (2013) giới thiệu một căn nhà có ao ở tầng hai, và một giếng sáng và thông gió dài khoảng 30 m có ao cá koi, mặt nước rộng khoảng 60 m². Ngoài chuyện để ngắm, nước đặt ở đó còn làm mát và nằm ngay trên đường đi của gió.
 
 ## Hẻm, tường và mái: những chỗ nóng ít ai để ý
 

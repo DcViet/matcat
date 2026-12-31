@@ -32,9 +32,9 @@ Sách nêu hai tỉ lệ thường dùng. Thứ nhất là 1 : 1,414 của khổ
 
 ![Ba khung cùng tỉ lệ: hình vuông 800 mm, khung tỉ lệ vàng 1 294 × 800 mm và khung khổ DIN 1 131 × 800 mm, có thanh tỉ lệ 200 mm](/images/chia-mat-phang-va-ti-le-vang-trong-do-go.svg)
 
-Cạnh 800 mm nhân với 1,618 cho ra 1 294 mm. Lấy khung vàng trừ đi một hình vuông, phần còn lại là một chữ nhật 800 × 494 mm, và nó cũng là chữ nhật vàng. Tỉ lệ vàng cứ chia nhỏ như vậy mãi, và đó là lý do nó hay được nhắc khi nói về sự cân đối.
+Cạnh 800 mm nhân với 1,618 cho ra 1 294 mm. Lấy khung vàng trừ đi một hình vuông, phần còn lại là một chữ nhật 800 × 494 mm, và nó cũng là chữ nhật vàng. Tỉ lệ vàng chia nhỏ như vậy được mãi, nên người ta hay nhắc tới nó khi bàn về sự cân đối.
 
-Nutsch áp cách chia này lên thân và chân ghế, lên tủ búp-phê, lên cả cửa tủ. Sách cũng nhắc Pythagoras với những quãng âm, rồi tới Le Corbusier với hệ Modulor, lấy người cao 1,83 m và tầm với 2,26 m làm chuẩn. Panero, trong cuốn *Human Dimension and Interior Space* (1979), còn kể rằng tỉ số giữa chiều cao người với độ cao rốn xấp xỉ 1,618. Mình để điều này lại như một chuyện thú vị, không phải là căn cứ để chia tủ.
+Nutsch áp cách chia này lên thân và chân ghế, lên tủ búp-phê, lên cả cửa tủ. Sách cũng nhắc Pythagoras với những quãng âm, rồi tới Le Corbusier với hệ Modulor, lấy người cao 1,83 m và tầm với 2,26 m làm chuẩn. Panero, trong cuốn *Human Dimension and Interior Space* (1979), còn kể rằng tỉ số giữa chiều cao người với độ cao rốn xấp xỉ 1,618. Con số này mình thấy thú vị, nhưng chưa đủ để mình dựa vào mà chia một cái tủ.
 
 ## Số đo trên giấy và mắt người
 
@@ -44,7 +44,7 @@ Nutsch tự thừa nhận ông chưa chắc sự cân bằng toán học ảnh h
 
 Nutsch dành hai chương cho màu và chất liệu. Ông đi qua bánh xe màu 12 màu, các cặp tương phản như nóng với lạnh, sáng với tối. Ông nói gỗ thì ấm và sống động, kim loại thì lạnh, còn thủy tinh đứng ở giữa. Ông còn so việc chọn vật liệu với hòa âm trong nhạc giao hưởng: một chi tiết quá nổi lên là một nốt lạc cả bản.
 
-Sách cũng gán cảm xúc cho từng màu, như vàng thì vui, đỏ thì nóng. Nutsch tự ghi đó là cách nhìn theo văn hóa phương Tây, không phải kết quả của thí nghiệm nào, nên bạn đọc để tham khảo thôi. Phần về ánh sáng thì rõ hơn. Theo sách, ánh sáng có sắc lạnh làm màu tươi hơn, còn ánh sáng có sắc đỏ làm màu ấm và nâu hơn. Vì vậy một mặt gỗ dưới đèn sắc ấm và dưới đèn sắc lạnh sẽ không trông như cùng một màu.
+Sách cũng gán cảm xúc cho từng màu, như vàng thì vui, đỏ thì nóng. Nutsch tự ghi rằng đây là cách nhìn theo văn hóa phương Tây, chưa có thí nghiệm nào đứng sau, nên bạn đọc để tham khảo thôi. Phần về ánh sáng thì rõ hơn. Theo sách, ánh sáng có sắc lạnh làm màu tươi hơn, còn ánh sáng có sắc đỏ làm màu ấm và nâu hơn. Vì vậy một mặt gỗ dưới đèn sắc ấm và dưới đèn sắc lạnh sẽ không trông như cùng một màu.
 
 ## Tay nắm và mép
 
@@ -54,7 +54,7 @@ Nutsch viết rằng tay nắm và ổ khóa là chi tiết đập vào mắt đ
 
 Mình nghĩ câu trả lời nằm trong chữ hòa âm mà Nutsch dùng. Một bộ tủ yên thường có một hệ tỉ lệ cho mọi cánh, một kiểu viền lặp lại, một kiểu tay nắm, và màu chạy theo một bảng chung. Bộ tủ rối thì thường có đủ thứ cùng lúc: cánh cao cánh thấp, mỗi cánh một khổ, viền chỗ đậm chỗ nhạt, tay nắm ba kiểu, màu nhảy từ gỗ sẫm sang kim loại bóng.
 
-Kết cấu cũng quyết định cách đọc mặt trước. Nutsch phân biệt tủ khung, tủ panen và tủ tấm, mỗi loại cho một cách đọc riêng. Chiếc tủ hai tầng trong ảnh bìa là ví dụ dễ thấy. Nó đặt trong Cung điện São Lourenço ở Funchal, đảo Madeira. Mỗi cánh là một khung panen nổi lên, có đường gờ nhỏ viền quanh, và hai tầng dùng chung kiểu viền. Mắt đọc cả khối như một nhịp lặp đều, chứ không thấy một dãy cửa rời rạc.
+Kết cấu cũng quyết định cách đọc mặt trước. Nutsch phân biệt tủ khung, tủ panen và tủ tấm, mỗi loại cho một cách đọc riêng. Chiếc tủ hai tầng trong ảnh bìa là ví dụ dễ thấy. Nó đặt trong Cung điện São Lourenço ở Funchal, đảo Madeira. Mỗi cánh là một khung panen nổi lên, có đường gờ nhỏ viền quanh, và hai tầng dùng chung kiểu viền. Mắt đọc cả khối như một nhịp lặp đều, cánh này nối sang cánh kia liền mạch.
 
 ## Thử đếm lại bộ tủ trong nhà
 

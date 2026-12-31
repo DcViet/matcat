@@ -26,7 +26,7 @@ But the problem in it, how to set the new beside the old so both can stand, is e
 
 Scarpa (1906–78) was an Italian architect. I file him under late modernism, with an interest in context. His way of working fits in one sentence: place contemporary architecture carefully inside an existing setting, using forms and materials that are recognizable but that add to what is already there, and respect the routes, the movement, and the views. The example *The Fundamentals of Architecture* (AVA, 2007) gives is Castelvecchio in Verona. The castle can still be read as a castle, yet it has become a museum with a contemporary sculpture garden.
 
-The castle was built by the Scaligeri in the mid-14th century (1354 to 1356) and later became a military post under Napoleon. Scarpa turned it into a museum in several phases, roughly 1959 to 1973 (sources give slightly different dates). One famous detail is the equestrian statue of Cangrande I, set on a projecting concrete bracket where the castle's wings meet. This piece does not walk you through the rooms. It uses the castle as a place to ask a few questions. The cover is the outer curtain wall, the "old" that he had to set the new beside.
+The castle was built by the Scaligeri in the mid-14th century (1354 to 1356) and later became a military post under Napoleon. Scarpa turned it into a museum in several phases, roughly 1959 to 1973 (sources give slightly different dates). One famous detail is the equestrian statue of Cangrande I, set on a projecting concrete bracket where the castle's wings meet. In this piece I use the castle as a place to ask a few questions. The cover is the outer curtain wall, the "old" that he had to set the new beside.
 
 ## Giving an Old Building a New Job
 

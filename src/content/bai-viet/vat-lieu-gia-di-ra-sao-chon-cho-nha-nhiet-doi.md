@@ -20,7 +20,7 @@ Hãy nhìn viên gạch nằm ở chân bậc thềm của một ngôi nhà đã
 
 ## Một viên gạch, rồi cả ngôi nhà
 
-Ở xứ nóng ẩm, thứ làm vật liệu già đi nhanh nhất không phải là nắng mà là nước: nước mưa, hơi ẩm trong không khí, nước đọng lại ở chỗ không khô được. Nghiên cứu về sinh vật bám trên ngói gốm của Romani và cộng sự (2021, tạp chí *Microorganisms*) nói rõ rằng nước ở dạng lỏng là điều kiện thiết yếu cho rêu tảo phát triển, nơi nào ẩm và râm thì tảo lên trước. Gỗ cũng vậy: trong *Building Construction Illustrated* (2008), Francis Ching ghi rằng gỗ giữ được độ ẩm dưới khoảng 20% thì thường không mục.
+Ở xứ nóng ẩm, thứ làm vật liệu già đi nhanh nhất là nước: nước mưa, hơi ẩm trong không khí, nước đọng lại ở chỗ không khô được. Nghiên cứu về sinh vật bám trên ngói gốm của Romani và cộng sự (2021, tạp chí *Microorganisms*) nói rõ rằng nước ở dạng lỏng là điều kiện thiết yếu cho rêu tảo phát triển, nơi nào ẩm và râm thì tảo lên trước. Gỗ cũng vậy: trong *Building Construction Illustrated* (2008), Francis Ching ghi rằng gỗ giữ được độ ẩm dưới khoảng 20% thì thường không mục.
 
 Vì thế khi chọn vật liệu, câu nên hỏi là: ở chỗ này, nước sẽ đi đâu và ở lại bao lâu? Sơ đồ dưới đây đi qua bốn loại vật liệu quen thuộc, từ lúc mới xây đến năm mươi năm sau.
 
@@ -30,7 +30,7 @@ Số đo lấy từ sách và nghiên cứu ghi ở chân hình; còn mốc năm
 
 ## Gỗ: xám đi thì không sao, ẩm lâu mới đáng lo
 
-Gỗ để ngoài trời sẽ chuyển từ nâu sang xám bạc, đó là chuyện bình thường. Cuốn *Residential Skin and Details* nhắc đến một nhà ở đảo Fire Island, nơi tấm ốp gỗ tuyết tùng chuyển dần sang màu xám bạc theo năm tháng. Theo các nghiên cứu của Forest Products Laboratory (Mỹ), trích lại số ước tính của Browne (1960), bề mặt gỗ mềm ngoài trời mòn trung bình khoảng 6 mm mỗi thế kỷ. Số này đo ở khí hậu ôn đới, xứ mình mưa nắng gắt hơn nên chỉ lấy làm mốc: tấm ván ốp dày 20 mm không biến mất trong đời một ngôi nhà, nó chỉ đổi màu và rạn thớ.
+Gỗ để ngoài trời chuyển dần từ nâu sang xám bạc là chuyện bình thường. Cuốn *Residential Skin and Details* nhắc đến một nhà ở đảo Fire Island, nơi tấm ốp gỗ tuyết tùng chuyển dần sang màu xám bạc theo năm tháng. Theo các nghiên cứu của Forest Products Laboratory (Mỹ), trích lại số ước tính của Browne (1960), bề mặt gỗ mềm ngoài trời mòn trung bình khoảng 6 mm mỗi thế kỷ. Số này đo ở khí hậu ôn đới, xứ mình mưa nắng gắt hơn nên chỉ lấy làm mốc: tấm ván ốp dày 20 mm không biến mất trong đời một ngôi nhà, nó chỉ đổi màu và rạn thớ.
 
 Chuyện đáng lo là chỗ gỗ không khô được: mặt dưới ván, mối nối ngửa lên trời, chân cột chạm đất. Mình đã nói kỹ về mối nối trong bài [Gỗ trong nhà](/bai-viet/go-trong-nha-chon-go-va-moi-noi/).
 

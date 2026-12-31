@@ -52,7 +52,7 @@ What surprised me most is that the red cell takes up more than half of the canva
 
 ## Balance without equal shares
 
-Cut the painting into nine equal squares and you get a dull checkerboard. Mondrian did the opposite. According to a study in *Cogent Arts & Humanities* (2018), he cut the canvas into planes of very different sizes and treated balance as a matter of equivalence, not of sameness in size or color. A tiny yellow cell in the corner can stand on equal terms with a huge red plane, thanks to its position and the two small black lines around it.
+Cut the painting into nine equal squares and you get a dull checkerboard. Mondrian did the opposite. According to a study in *Cogent Arts & Humanities* (2018), he cut the canvas into planes of very different sizes and treated balance as a matter of equivalence, however much size and color differ. A tiny yellow cell in the corner can stand on equal terms with a huge red plane, thanks to its position and the two small black lines around it.
 
 I think this is a lesson house builders can use. A facade with every opening the same size is tidy but a little monotonous. A facade with one large wall and a few small openings leaning to one side has a rhythm of its own, the way Mondrian pushes the yellow cell to the edge. If you want that, the large wall has to be looked after carefully: its color, its material, its roughness, the shadow that falls across it in the late afternoon.
 

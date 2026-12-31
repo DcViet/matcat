@@ -54,7 +54,7 @@ The corner window upstairs follows the same idea. When it opens, the frames swin
 
 ## Color and Straight Lines
 
-Look at the house from outside and you see at once that it is not a solid block. It looks like many flat planes and thin bars set beside each other, as if sliding past one another. That is how it manages so many projecting balconies. The wall planes are painted white and several grays, the window frames are black, and the slim bars carry the primary colors: red, yellow, blue. The yellow post in the photo below is one example.
+Seen from outside, the house at once looks like many flat planes and thin bars set beside each other, as if sliding past one another. That is how it manages so many projecting balconies. The wall planes are painted white and several grays, the window frames are black, and the slim bars carry the primary colors: red, yellow, blue. The yellow post in the photo below is one example.
 
 ![The house seen from the street corner: white and gray volumes with projecting balconies, black window frames, a yellow post standing against the facade, and a row of brown brick houses beside it.](/images/rietveld-schroder-nha-co-tuong-di-dong-frm-tokyo.jpg)
 

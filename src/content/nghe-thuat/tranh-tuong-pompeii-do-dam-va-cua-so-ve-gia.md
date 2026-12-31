@@ -44,7 +44,7 @@ Cả bốn kiểu đều hình thành trước khi núi Vesuvius phun năm 79, v
 
 ## "Đỏ Pompeii" không phải một loại bột màu
 
-Nói đến Pompeii là nói đến màu đỏ sậm, nhưng cái tên ấy chỉ một vùng màu, không phải một loại bột màu. Theo các nghiên cứu về chất liệu, thợ Pompeii dùng đất đỏ (rubrica), sinopia và chu sa (cinnabar), có khi vẽ chồng nhiều lớp. Chu sa là loại đắt nhất. Một nghiên cứu về Nhà Ariadne còn thấy đất đỏ ở phần cũ nhất của ngôi nhà, còn các lần trang trí sau dùng chu sa, nghĩa là màu đậm vừa là chuyện thẩm mỹ, vừa là một lời khoe của cải.
+Nói đến Pompeii là nói đến màu đỏ sậm, nhưng cái tên ấy gọi chung cả một vùng màu, làm ra từ vài thứ bột khác nhau. Theo các nghiên cứu về chất liệu, thợ Pompeii dùng đất đỏ (rubrica), sinopia và chu sa (cinnabar), có khi vẽ chồng nhiều lớp. Chu sa là loại đắt nhất. Một nghiên cứu về Nhà Ariadne còn thấy đất đỏ ở phần cũ nhất của ngôi nhà, còn các lần trang trí sau dùng chu sa, nghĩa là màu đậm vừa là chuyện thẩm mỹ, vừa là một lời khoe của cải.
 
 Có hai điều khiến chúng ta không nên coi sắc đỏ hiện nay là sắc đỏ người Pompeii từng thấy. Trước hết, nhóm của Sergio Omarini (Hội đồng nghiên cứu quốc gia Ý, Florence) cho rằng nhiều mảng tường đỏ trước kia là đất vàng, và lửa của trận phun núi năm 79 đã nung chúng đỏ lên: đất vàng nung quá khoảng 700 độ C thì chuyển sang đỏ. Mặt khác, chu sa có thể sẫm lại theo thời gian trong môi trường chôn vùi (một nghiên cứu của Pérez-Diez và cộng sự, năm 2021, bàn về chuyện này). Ở Villa of the Mysteries, lớp phủ bảo quản đời sau cũng làm nền đỏ trông sậm hơn bột màu gốc. Giả thuyết đất vàng nung thành đỏ vẫn còn đang được bàn, nên mình chỉ nêu như một khả năng.
 

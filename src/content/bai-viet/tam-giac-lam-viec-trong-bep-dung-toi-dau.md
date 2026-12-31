@@ -24,7 +24,7 @@ Chuyện bắt đầu từ việc đếm bước chân. Năm 1929, Lillian Gilbr
 
 Trước đó ba năm, ở Frankfurt, kiến trúc sư Margarete Schütte-Lihotzky đã thiết kế một gian bếp chỉ rộng 1,9 m và dài 3,4 m, và khoảng 10.000 căn như thế được dựng trong các khu nhà ở xã hội cuối thập niên 1920. Một phần mục đích của nó là bớt số bước người nấu phải đi. Tấm ảnh đầu bài chụp bản dựng lại của gian bếp ấy.
 
-Cái tên "tam giác" và những con số thì đến muộn hơn. Theo Wikipedia, nó thuộc về một nghiên cứu thiết kế nhà nhỏ của Đại học Illinois trong những năm 1946 đến 1949: gom công việc bếp vào ba trung tâm là nấu, chuẩn bị và rửa, cất thực phẩm, rồi đo khoảng cách giữa chúng. Tài liệu gốc của nghiên cứu ấy khó tìm, nên các mốc năm ở đây theo bài tổng hợp đó. Cách nghĩ này sinh ra từ đo thao tác và từ nhu cầu xây nhà nhỏ cho rẻ, không phải từ cuộc khảo sát gia đình đông người.
+Cái tên "tam giác" và những con số thì đến muộn hơn. Theo Wikipedia, nó thuộc về một nghiên cứu thiết kế nhà nhỏ của Đại học Illinois trong những năm 1946 đến 1949: gom công việc bếp vào ba trung tâm là nấu, chuẩn bị và rửa, cất thực phẩm, rồi đo khoảng cách giữa chúng. Tài liệu gốc của nghiên cứu ấy khó tìm, nên các mốc năm ở đây theo bài tổng hợp đó. Gốc của cách nghĩ này nằm ở việc đo thao tác và ở nhu cầu xây những căn nhà nhỏ cho rẻ, nên bạn đừng vội nghĩ nó đã được đo trên bếp của một nhà đông người.
 
 ## Các sách ghi những con số nào
 
@@ -51,17 +51,17 @@ Bếp một dãy là trường hợp hay gặp trong nhà phố hẹp, và nó c
 
 ## Chỗ tam giác đúng
 
-Tam giác đúng ở điều nó nhắm tới ban đầu: bớt đi vòng. Gian bếp mà ba cạnh đều quá dài thì người nấu bước nhiều, mang nồi nước sôi đi xa. Gian bếp mà ba cạnh quá ngắn thì tủ lạnh, chậu và bếp chen nhau, không còn chỗ đặt rau vừa rửa hay nồi vừa nhấc xuống. Ching nhắc rằng mỗi trung tâm cần một khoảng mặt bàn bên cạnh, và đó là phần dễ bị quên nhất khi chỉ nhìn con số tổng.
+Tam giác đúng ở điều nó nhắm tới ban đầu: bớt đi vòng. Gian bếp mà ba cạnh đều quá dài thì người nấu bước nhiều, mang nồi nước sôi đi xa. Gian bếp mà ba cạnh quá ngắn thì tủ lạnh, chậu và bếp chen nhau, không còn chỗ đặt rau vừa rửa hay nồi vừa nhấc xuống. Ching nhắc rằng mỗi trung tâm cần một khoảng mặt bàn bên cạnh. Khi chỉ nhìn con số tổng, người ta dễ quên khoảng ấy hơn cả.
 
 Với bếp chữ L và chữ U, tam giác gần như tự hiện ra. Với kiểu hai dãy, nó vẫn dùng tốt nếu lối đi đủ rộng, và đây là chỗ các sách bắt đầu nói chuyện khác: Panero và Zelnik trong *Human Dimension & Interior Space* cho rằng cần 122 cm giữa hai thiết bị nếu hai người cùng dùng, còn Adler trong *Metric Handbook* khuyên chừa ít nhất 1000 mm trước thiết bị bếp.
 
 ## Chỗ tam giác chưa vừa với bếp nhà mình
 
-**Nó giả định một người nấu.** Các hướng dẫn hiện nay ghi lối đi 42 inch (khoảng 107 cm) cho một người và 48 inch (khoảng 122 cm) cho nhiều người. Khi hai người cùng vào bếp, cạnh tam giác không còn là đường đi của một người nữa, mà là đường giao nhau của hai người, và quy tắc "đừng để lối chính cắt ngang" khó giữ.
+**Nó giả định một người nấu.** Các hướng dẫn hiện nay ghi lối đi 42 inch (khoảng 107 cm) cho một người và 48 inch (khoảng 122 cm) cho nhiều người. Khi hai người cùng vào bếp, đường đi của người này dễ cắt qua đường của người kia ngay trên các cạnh tam giác, và quy tắc "đừng để lối chính cắt ngang" khó giữ.
 
-**Nó đo khoảng cách, không đo việc làm.** Hai gian bếp có tổng ba cạnh y hệt nhau vẫn có thể khác hẳn nhau, nếu một nhà nấu món hầm còn nhà kia xào nấu mỗi bữa. Ở bếp Việt, mình nghĩ chậu rửa mới là trung tâm bận nhất, chứ không phải bếp: rau rửa nhiều nước, cá thịt sơ chế, chén bát sau mỗi bữa. Cạnh chậu và bếp nên được ưu tiên ngắn, kèm mặt bàn rộng ở giữa, còn tủ lạnh có thể đứng ở mép gian bếp để người đến lấy nước không đụng vào người đang xào.
+**Nó đo khoảng cách, không đo việc làm.** Hai gian bếp có tổng ba cạnh y hệt nhau vẫn có thể khác hẳn nhau, nếu một nhà nấu món hầm còn nhà kia xào nấu mỗi bữa. Ở bếp Việt, mình nghĩ trung tâm bận rộn nhất là chậu rửa: rau rửa nhiều nước, cá thịt sơ chế, chén bát sau mỗi bữa. Cạnh chậu và bếp nên được ưu tiên ngắn, kèm mặt bàn rộng ở giữa, còn tủ lạnh có thể đứng ở mép gian bếp để người đến lấy nước không đụng vào người đang xào.
 
-**Nó không nói gì về lửa và khói.** Nồi xào lửa lớn cần chỗ cách xa lối đi và có máy hút mùi đúng chỗ, và đó là chuyện của bài [bếp mở hay bếp chia khu](/bai-viet/bep-mo-hay-bep-chia-khu-chon-theo-cach-nau-cua-nha-ban/). Nhà có bếp ướt tách riêng bếp khô thì ba trung tâm nằm ở hai gian, và tam giác cắt qua một bức tường.
+**Nó không nói gì về lửa và khói.** Nồi xào lửa lớn cần chỗ cách xa lối đi và có máy hút mùi đúng chỗ, phần này mình bàn ở bài [bếp mở hay bếp chia khu](/bai-viet/bep-mo-hay-bep-chia-khu-chon-theo-cach-nau-cua-nha-ban/). Nhà có bếp ướt tách riêng bếp khô thì ba trung tâm nằm ở hai gian, và tam giác cắt qua một bức tường.
 
 **Nó không biết người nấu cao bao nhiêu.** Cạnh dài hay ngắn chưa nói được chuyện lưng có phải khom hay không. Phần ấy nằm ở chiều cao mặt bàn, mình đã đo từng bước trong bài [mặt bếp cao bao nhiêu thì lưng bạn không phải khom](/bai-viet/chieu-cao-mat-bep-do-theo-khuyu-tay/).
 

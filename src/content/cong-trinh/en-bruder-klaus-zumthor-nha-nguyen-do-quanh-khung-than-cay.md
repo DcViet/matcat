@@ -26,7 +26,7 @@ Work began around 2001 according to Arquitectura Viva (other sources count from 
 
 ## Step one: raise a frame from a forest of trunks
 
-The first job was not concrete but timber. Workers brought 112 spruce trunks from a forest near Bad Münstereifel and stood them leaning together on a concrete base, like an enormous tepee. The carpenter Markus Ressmann oversaw this, says Arquitectura Viva. That tent of wood was the mold for the room inside: whatever shape it took, the room would take too.
+The chapel itself began with timber. Workers brought 112 spruce trunks from a forest near Bad Münstereifel and stood them leaning together on a concrete base, like an enormous tepee. The carpenter Markus Ressmann oversaw this, says Arquitectura Viva. That tent of wood was the mold for the room inside: whatever shape it took, the room would take too.
 
 ![Four steps that made the chapel: raising the frame, pouring concrete in layers, burning the frame, making the floor and leaving the roof open](/images/bruder-klaus-zumthor-nha-nguyen-do-quanh-khung-than-cay-en.svg)
 
@@ -42,7 +42,7 @@ So the outer wall carries fine horizontal lines, like the grain of sedimentary s
 
 Once the walls were tall enough, a fire was lit inside the concrete. According to nrw-skulptur.net this was in autumn 2006, and it burned for more than three weeks. The wood dried, shrank and pulled away from the concrete, so the trunks could be drawn out by machine (Arquitectura Viva). What remained was a teardrop-shaped room, black and glossy, still printed with branch marks and bark, with a faint smell of burned wood.
 
-Builders usually strip their formwork and throw it away. Here the formwork was burned to charcoal, and the charcoal turned out to be the room's best finish. I find that the wise part of Zumthor's move: he does not hide the traces of making, he turns them into the wall.
+Builders usually strip their formwork and throw it away. Here the formwork was burned to charcoal, and the charcoal turned out to be the room's best finish. I find Zumthor's move a wise one: he keeps the traces of making and turns them into the wall.
 
 ## Step four: a lead floor, glass plugs and a hole to the sky
 

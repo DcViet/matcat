@@ -39,7 +39,7 @@ That is why the book says a light color only helps while it stays clean, and tha
 
 Probably yes. The *Metric Handbook* (section 4.03) folds two things into one figure called the solar heat factor: the share of sun striking the outer surface that gets through to the inside. It is roughly the roof's U-value times its absorptance, divided by 20 (times 100 for a percentage). The book sets a mark: below 4%, the ceiling runs no more than about 5 degrees C above the air temperature.
 
-Let me try a lightweight roof with a U-value of 1.1, the maximum the book allows for that type. If the surface absorbs 90%, like bitumen, the factor comes to nearly 5%, over the mark. If white paint absorbs 30%, the factor drops to about 1.7%, with room to spare. Light color helps a great deal, but it works alongside insulation and does not replace it. For the choice between pitched and flat, see [Pitched or Flat](/en/bai-viet/mai-doc-hay-mai-bang-chon-mai-cho-nha/).
+Let me try a lightweight roof with a U-value of 1.1, the maximum the book allows for that type. If the surface absorbs 90%, like bitumen, the factor comes to nearly 5%, over the mark. If white paint absorbs 30%, the factor drops to about 1.7%, with room to spare. Light color helps a great deal, but the roof still needs its insulation alongside. For the choice between pitched and flat, see [Pitched or Flat](/en/bai-viet/mai-doc-hay-mai-bang-chon-mai-cho-nha/).
 
 ## What about the walls? White all round?
 

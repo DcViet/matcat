@@ -40,11 +40,11 @@ Stone is still there, and plenty of it. According to Vietnam Law Newspaper (2018
 | What holds up the roof | Stone vault, ribs, flying arches, outer buttresses | Ironwood posts and beams |
 | Where stone is used | The whole load-bearing frame | Foundations, walls, doorway arches, altar |
 | Height | Vault about 37 m | Main church 15 m, bell tower 25 m |
-| Who led the work | Name unknown | Father Trần Lục, not an architect |
+| Who led the work | Name unknown | A priest, Father Trần Lục |
 
 ## The roof: one pulls the eye skyward, the other spreads out over the yard
 
-At Chartres a steep roof covers the stone vault, and the whole building seems to turn people's eyes upward. Phát Diệm does the opposite. Vietnamese Wikipedia says the roof does not shoot up like the spire of a Western church but curves in an old-fashioned way, like the roof of a communal house or a pagoda.
+At Chartres a steep roof covers the stone vault, and the whole building seems to turn people's eyes upward. Phát Diệm does the opposite. Vietnamese Wikipedia describes a roof that curves in an old-fashioned way, like that of a communal house or a pagoda, quite unlike the soaring spires of Western churches.
 
 The photo on the left of the cover, taken around the 1920s, shows it clearly: tiled eaves reaching low, the upper tier stacked over the lower, a strip of small windows and a white balustrade between them, and a regular row of timber panel doors below. The building lies close to the ground, more like the side range of a village hall than something tall standing alone in the sky.
 

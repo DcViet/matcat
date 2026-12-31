@@ -51,7 +51,7 @@ Mỗi khi có đám mây đi ngang mặt trời, quầng màu nhạt đi rồi �
 
 Lúc đầu Holl định ốp đá, thứ vật liệu quen thuộc của nhà thờ. Kinh phí không cho phép. Nhà nghiên cứu Robert McCarter kể rằng chính giới hạn ấy đưa đến quyết định làm tường ngoài theo kiểu *tilt-up*, tức là đúc tấm bê tông nằm phẳng ngay trên công trường rồi dựng đứng lên. Holl vốn để ý đến lối làm này từ nhiều năm trước, sau một lần ghé thăm ngôi nhà ở đường Kings Road của Rudolf Schindler.
 
-Thay đổi ấy hóa ra hợp với ý ban đầu. Holl hình dung các tấm tường như những tảng đá khổng lồ có thể cài răng vào nhau. Màu vàng nâu được trộn thẳng vào bê tông nên không cần thêm lớp áo nào. Mỗi tấm một cỡ một dáng, và cửa sổ được chừa ngay ở chỗ hai tấm khớp nhau, nhờ vậy mạch ghép thành một phần của hình khối chứ không còn là đường nối phải giấu đi.
+Thay đổi ấy hóa ra hợp với ý ban đầu. Holl hình dung các tấm tường như những tảng đá khổng lồ có thể cài răng vào nhau. Màu vàng nâu được trộn thẳng vào bê tông nên không cần thêm lớp áo nào. Mỗi tấm một cỡ một dáng, và cửa sổ được chừa ngay ở chỗ hai tấm khớp nhau, nhờ vậy mạch ghép được phơi ra và trở thành một phần của hình khối.
 
 ## Tháng 8 năm 1996: hai ngày cần cẩu
 

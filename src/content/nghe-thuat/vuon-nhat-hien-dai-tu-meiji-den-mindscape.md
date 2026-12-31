@@ -49,7 +49,7 @@ Nitschke nhắc đến Isamu Noguchi bên cạnh Tange. Noguchi để đá đẽ
 
 ## Mindscape: vườn là ý nghĩ chiếu lên thiên nhiên
 
-Nitschke gọi nguyên mẫu mới là mindscape. Nghe thì giống chữ phong cảnh (landscape), nhưng nghĩa khác hẳn. Vườn không còn là một cảnh để ngắm. Nó là ý nghĩ của người làm vườn được chiếu lên thiên nhiên, như một tấm phim được chiếu lên màn. Hòn đá không được chọn vì nó giống núi, mà vì người làm vườn muốn nói điều gì đó về núi, về thời gian, hay về chính mình.
+Nitschke gọi nguyên mẫu mới là mindscape. Nghe thì giống chữ phong cảnh (landscape), nhưng nghĩa khác hẳn. Ở đây, ý nghĩ của người làm vườn được chiếu lên thiên nhiên, như một tấm phim được chiếu lên màn. Một hòn đá được chọn khi người làm vườn muốn gửi vào nó điều gì đó về núi, về thời gian, hay về chính mình.
 
 Theo mình, đây là khác biệt lớn nhất giữa vườn cổ và vườn hiện đại. Vườn cổ hỏi bạn có thấy núi không. Vườn hiện đại hỏi bạn đang nghĩ gì khi đứng trước khoảng xanh này.
 

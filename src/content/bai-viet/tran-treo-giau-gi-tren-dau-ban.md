@@ -52,7 +52,7 @@ Phòng tắm còn thêm một chuyện nữa. Ching ghi rằng trát thạch cao
 
 Không phải ai cũng chịu giấu. Banham kể ở chương 11 (tr. 234) một nhóm công trình từ đầu thập niên 1960 để lộ hẳn dịch vụ: nhà máy Olivetti ở Argentina của Marco Zanuso, nơi dầm bê tông rỗng làm ống phân phối khí và máy điều hòa kẹp ngoài dầm cho dễ thấy dễ bảo dưỡng; hay Queen Elizabeth Hall ở Luân Đôn (1967), với ống cấp nối qua không trung. Louis Kahn, ở Richards Laboratories (1961), đặt dịch vụ vào những tháp riêng, và có câu nói rất thẳng: "tôi ghét ống, nên phải cho chúng chỗ riêng". Dù vậy, Banham ghi lại rằng phòng thí nghiệm ấy dùng không dễ, vì nơi làm việc cần trần phẳng, kín tiếng và sạch.
 
-Hai lối ấy dạy mình một điều: giấu hay phô, ống vẫn phải có chỗ, và chỗ ấy phải được nghĩ từ nét vẽ đầu tiên. Metric Handbook nói gần như vậy, rằng phân phối ống dẫn có thể quyết định cả ý đồ thiết kế. Trần treo chỉ là cách giấu thuận mắt nhất, chứ không phải cách miễn phí.
+Hai lối ấy dạy mình một điều: giấu hay phô, ống vẫn phải có chỗ, và chỗ ấy phải được nghĩ từ nét vẽ đầu tiên. Metric Handbook nói gần như vậy, rằng phân phối ống dẫn có thể quyết định cả ý đồ thiết kế. Trần treo giấu ống thuận mắt nhất, nhưng vẻ gọn gàng ấy vẫn có cái giá của nó.
 
 ## Mang theo mấy câu này khi gặp kiến trúc sư
 

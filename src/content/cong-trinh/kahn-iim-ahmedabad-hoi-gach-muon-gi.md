@@ -66,7 +66,7 @@ Từ câu chuyện của Kahn, mình xin gửi người sắp làm nhà ba đi�
 
 **Một là, khi gạch đang làm việc thật, hãy để nó được lộ diện.** Nếu bức tường gạch nhà bạn đang đỡ sàn hay đỡ mái, phô nó ra là cách thành thật nhất. Kengo Kuma từng chê lối dán những tấm đá mỏng lên bê tông rồi giấu nhẹm phía sau, và gạch ốp cũng rất dễ sa vào thói quen ấy. Bạn có thể ghé bài [Souto de Moura: bức tường đá cứ để là đá](/cong-trinh/souto-de-moura-buc-tuong-da/) để xem cách nghĩ ấy với đá.
 
-**Hai là, hỏi xem vật liệu sẽ làm việc gì rồi hãy quyết định cách xây.** Muốn mở cửa trên tường gạch thì phải có lanh tô hoặc vòm, đó là phép tắc lâu đời của nghề xây. Điều đáng hỏi là mình chọn bên nào, và vì sao. Có khi câu trả lời vẫn là dầm bê tông, và như thế cũng chẳng sao, miễn là bạn hiểu rõ điều mình đang chọn.
+**Hai là, hỏi xem vật liệu sẽ làm việc gì rồi hãy quyết định cách xây.** Từ lâu, nghề xây đã có phép tắc: muốn mở cửa trên tường gạch thì phải có lanh tô hoặc vòm. Điều đáng hỏi là mình chọn bên nào, và vì sao. Có khi câu trả lời vẫn là dầm bê tông, và như thế cũng chẳng sao, miễn là bạn hiểu rõ điều mình đang chọn.
 
 **Ba là, hãy để khí hậu và tay nghề địa phương cùng góp lời.** Ở Ahmedabad, ông xoay các khối nhà đón gió, khoét những lỗ mở lớn trên mặt tường để sàng lọc nắng gió. Ngôi nhà nào ở xứ nhiệt đới cũng nên bắt đầu từ câu hỏi nắng sẽ rọi vào đâu, gió sẽ đi lối nào. Mình đã kể kỹ hơn trong bài [Chống nóng bằng vỏ nhà](/bai-viet/chong-nong-bang-vo-nha/).
 

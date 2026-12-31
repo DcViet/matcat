@@ -48,7 +48,7 @@ Một lớp vỏ đá bên ngoài, một hàng xương gạch bên trên, một 
 
 Đây là phần mình thấy gần gũi nhất với người sắp làm nhà. Khi tường không gánh sàn, thì tường ngăn chỉ còn là tường ngăn. Wikipedia nhấn mạnh rằng các bức tường bên trong có thể thêm hay bớt mà không ảnh hưởng đến sự vững chắc của tòa nhà. Metalocus kể mỗi tầng được chia thành bốn phần, và phần nào cũng có tầm nhìn ra mặt tiền. Các nguồn cho biết tòa nhà có khoảng hai chục căn hộ, mỗi căn một dáng riêng, quanh hai sân trong, trải trên chín tầng từ hầm đến gác mái.
 
-Cách nghĩ này quen thuộc với hai bài mình đã viết. Ở [Barcelona Pavilion](/cong-trinh/mies-barcelona-tuong-tach-roi/) của Mies, bức tường rời khỏi cột để tự do đi lại; ở [nhà Schröder](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/) của Rietveld, tường trượt được vì nó không gánh gì. Gaudí cũng cho mặt bằng căn hộ được thở như vậy, chỉ khác là ông làm điều đó trong một khối đá đầy chất điêu khắc chứ không phải những mặt phẳng trắng gọn gàng.
+Cách nghĩ này quen thuộc với hai bài mình đã viết. Ở [Barcelona Pavilion](/cong-trinh/mies-barcelona-tuong-tach-roi/) của Mies, bức tường rời khỏi cột để tự do đi lại; ở [nhà Schröder](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/) của Rietveld, tường trượt được vì nó không gánh gì. Gaudí cũng cho mặt bằng căn hộ được thở như vậy, chỉ khác là ông làm điều đó bên trong một khối đá đầy chất điêu khắc.
 
 Nhà thờ Gothic thì chọn một đường khác: [Chartres đẩy đá ra thành trụ bay](/cong-trinh/nha-tho-gothic-tuong-gan-nhu-toan-kinh/) để nhường tường cho kính. Casa Milà thì dồn việc gánh vào cột, để lớp đá ngoài được nhẹ nhõm mà uốn.
 

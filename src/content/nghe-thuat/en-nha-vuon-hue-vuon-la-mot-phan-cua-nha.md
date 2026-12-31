@@ -1,6 +1,6 @@
 ---
 title: "The Hue Garden House: The Garden Is Part of the Home"
-description: "Walk from the plant fence through the gate and screen wall to the timber main house to see how a Hue garden house is arranged, and why people treated the garden as a place to live, not just to look at."
+description: "Walk from the plant fence through the gate and screen wall to the timber main house to see how a Hue garden house is arranged, and why people treated the garden as a place for everyday living."
 metaDescription: "How a Hue garden house is arranged, from plant fence and gate to timber main house, and why the garden was a place to live in, not only to look at."
 date: 2026-11-23
 draft: false
@@ -19,7 +19,7 @@ So I want to read a garden house the way a guest would, walking in from the outs
 
 ## Four kinds of owners
 
-VnExpress sorts Hue gardens by who owns them: palace gardens, tomb gardens, temple gardens and family gardens. This post is about the last kind. According to the paper, about 2,800 garden houses remain in Huế, more than 1,000 of them over 200 years old, clustered in Phú Xuân, An Cựu, Vỹ Dạ, Tây Lộc and Thuận Thành. The numbers differ between sources: a Saigon Giải Phóng article, quoting the city's culture official, puts it at around 4,000 garden houses, 705 of them rường houses. I only use these figures to show the scale: thousands of gardens, not a handful of houses.
+VnExpress sorts Hue gardens by who owns them: palace gardens, tomb gardens, temple gardens and family gardens. This post is about the last kind. According to the paper, about 2,800 garden houses remain in Huế, more than 1,000 of them over 200 years old, clustered in Phú Xuân, An Cựu, Vỹ Dạ, Tây Lộc and Thuận Thành. The numbers differ between sources: a Saigon Giải Phóng article, quoting the city's culture official, puts it at around 4,000 garden houses, 705 of them rường houses. I only use these figures to give a sense of scale: Huế still has gardens like these by the thousand.
 
 ## From the outside in: plant fence, gate, screen wall
 
@@ -41,7 +41,7 @@ The way I read this layout, each part of the garden has its own job. The part ne
 
 The main house is a carved timber rường house used for ancestor worship, with a separate side house for the family's daily life. Home and shrine are kept apart, so two houses stand in the garden, each with its own work.
 
-The study summary above lists three bays with two side bays as the most common form. The frame is made of columns, rafters and purlins joined with wooden mortises and pegs; columns stand on stone bases against damp, and the pitched roof is tiled. Because the frame is joined by mortise, parts can be taken apart and replaced. I add one thought: a timber house raised on stone with a low roof blends easily into the plants around it, rather than pressing down on the garden.
+The study summary above lists three bays with two side bays as the most common form. The frame is made of columns, rafters and purlins joined with wooden mortises and pegs; columns stand on stone bases against damp, and the pitched roof is tiled. Because the frame is joined by mortise, parts can be taken apart and replaced. I add one thought: a timber house raised on stone with a low roof blends easily into the plants around it and sits modestly in the garden.
 
 ## The garden as a way of living
 

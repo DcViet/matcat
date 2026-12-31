@@ -27,7 +27,7 @@ Hình dung bạn bước qua cổng một ngôi nhà ở Singapore vào giữa t
 
 Cuốn sách của Powell chọn 26 ngôi nhà tư nhân xây ở Singapore trong thập niên đầu thế kỷ 21, và xếp Kerry Hill cùng Sonny Chan vào nhóm "bậc thầy", đứng trước một thế hệ trẻ hơn như WOHA hay Chan Soo Khian. Hill tốt nghiệp Đại học Tây Úc năm 1968, rời Perth sang Hồng Kông năm 1971 để làm cho hãng Palmer and Turner. Năm 2006, ông nhận Huy chương Vàng của Viện Kiến trúc sư Hoàng gia Úc.
 
-Cũng nên nhớ bối cảnh. Theo Powell, chỉ khoảng 5% dân số Singapore sống trong nhà có đất, còn phần đông ở nhà ở công cộng. Những ngôi nhà trong sách đều thuộc về người khá giả, và giọng sách khá tán dương. Phong cách của Hill lại gắn với kinh nghiệm làm khu nghỉ dưỡng, nên cảnh quan được chăm chút rất kỹ, và chính ông thừa nhận mình ngưỡng mộ Geoffrey Bawa. Mình đọc ngôi nhà này để học cách sắp xếp, chứ không phải để học sự xa xỉ.
+Cũng nên nhớ bối cảnh. Theo Powell, chỉ khoảng 5% dân số Singapore sống trong nhà có đất, còn phần đông ở nhà ở công cộng. Những ngôi nhà trong sách đều thuộc về người khá giả, và giọng sách khá tán dương. Phong cách của Hill lại gắn với kinh nghiệm làm khu nghỉ dưỡng, nên cảnh quan được chăm chút rất kỹ, và chính ông thừa nhận mình ngưỡng mộ Geoffrey Bawa. Biết vậy rồi, mình đọc ngôi nhà này chủ yếu để học cách sắp xếp.
 
 ## Ba lớp song song chạy theo hướng đông tây
 
@@ -51,7 +51,7 @@ Hướng nhà cũng được tính kỹ. Hai đầu hồi hẹp quay về phía 
 
 Chữ "trung sảnh nhiệt đới" là của kiến trúc sư Tay Kheng Soon, một trong những người đặt nền cho lối nghĩ về nhà nhiệt đới ở Singapore. Ở xứ lạnh, trung sảnh thường là một khoảng không lớn nằm giữa tòa nhà, đóng kín và được sưởi hay làm mát bằng máy. Tay Kheng Soon đề nghị làm ngược lại: một khoảng cao hai tầng nằm ở rìa nhà, mở hông, để gió tự nhiên đi qua.
 
-Garlick Avenue làm đúng như thế. Trung sảnh có những thanh lam gỗ dựng đứng, phía trên là giàn kính để ánh sáng rơi xuống, một bên giáp bể bơi lát màu xám xanh, nối liền với ao ở lối vào. Một khoảng cao như thế thường để khí nóng bốc lên và thoát ra, nhường chỗ cho làn gió mát hơn lùa vào từ phía mặt nước. Mình thấy cách đặt này khôn ngoan ở chỗ khoảng cao không bị nhốt giữa các phòng, mà đứng ở mép nhà, có một mặt luôn mở ra ngoài trời.
+Garlick Avenue làm đúng như thế. Trung sảnh có những thanh lam gỗ dựng đứng, phía trên là giàn kính để ánh sáng rơi xuống, một bên giáp bể bơi lát màu xám xanh, nối liền với ao ở lối vào. Một khoảng cao như thế thường để khí nóng bốc lên và thoát ra, nhường chỗ cho làn gió mát hơn lùa vào từ phía mặt nước. Mình thấy cách đặt này khôn ngoan ở chỗ khoảng cao được đưa ra đứng ở mép nhà, nhờ vậy nó luôn có một mặt mở ra ngoài trời.
 
 ## Mở hai phía, như lời Bawa dặn
 

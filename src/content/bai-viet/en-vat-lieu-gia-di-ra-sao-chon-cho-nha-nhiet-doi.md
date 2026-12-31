@@ -21,7 +21,7 @@ Look at the brick at the foot of the front step of a house that has been lived i
 
 ## One brick, then the whole house
 
-In a hot, humid climate, what ages materials fastest is not sun but water: rain, moisture in the air, water that lingers where nothing dries. A study of organisms growing on ceramic roof tiles by Romani and colleagues (2021, *Microorganisms*) states that liquid water is essential for microbial growth, and that algae take hold first on wet, shaded surfaces. Wood is the same: in *Building Construction Illustrated* (2008), Francis Ching notes that timber kept below about 20% moisture content generally does not rot.
+In a hot, humid climate, what ages materials fastest is water: rain, moisture in the air, water that lingers where nothing dries. A study of organisms growing on ceramic roof tiles by Romani and colleagues (2021, *Microorganisms*) states that liquid water is essential for microbial growth, and that algae take hold first on wet, shaded surfaces. Wood is the same: in *Building Construction Illustrated* (2008), Francis Ching notes that timber kept below about 20% moisture content generally does not rot.
 
 So when choosing materials, the question to ask is this: where will water go at this spot, and how long will it stay? The diagram below follows four familiar materials, from the day they are built to fifty years later.
 
@@ -31,7 +31,7 @@ The measurements come from books and studies named at the foot of the diagram; r
 
 ## Timber: turning gray is fine, staying damp is the worry
 
-Timber left outdoors turns from brown to silver gray, and that is normal. *Residential Skin and Details* mentions a house on Fire Island whose cedar cladding shifts toward silver gray over the years. According to Forest Products Laboratory research (US), citing an estimate by Browne (1960), the surface of outdoor softwood wears away at about 6 mm per century. That figure was measured in a temperate climate and our rain and sun are harsher, so treat it only as a yardstick: a 20 mm cladding board does not vanish within the life of a house, it just changes color and checks along the grain.
+It is normal for timber left outdoors to turn from brown to silver gray. *Residential Skin and Details* mentions a house on Fire Island whose cedar cladding shifts toward silver gray over the years. According to Forest Products Laboratory research (US), citing an estimate by Browne (1960), the surface of outdoor softwood wears away at about 6 mm per century. That figure was measured in a temperate climate and our rain and sun are harsher, so treat it only as a yardstick: a 20 mm cladding board does not vanish within the life of a house, it just changes color and checks along the grain.
 
 The real worry is wood that cannot dry: the underside of a board, a joint that faces up at the sky, a post that touches the ground. I wrote about joints in [Wood in the House: Choosing the Species Is Not Enough, Look at Where Two Pieces Meet](/en/bai-viet/go-trong-nha-chon-go-va-moi-noi/).
 

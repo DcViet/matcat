@@ -47,7 +47,7 @@ On the platform floor, timber posts at the four corners carry the roof. The tile
 
 ## Did the Lý pagoda look like this one?
 
-Nobody can say for sure. Trần Trọng Dương's team, with Đào Xuân Ngọc and SEN Heritage, took the stone pillar of Chùa Dạm as a reference, since it has six mortise holes, each 17 × 17 × 34 cm. From that, and from reading the texts, they lean toward a six-sided lotus pavilion on one pillar, not a square platform. This is still a proposal and a 3D simulation; I have not seen it built.
+Nobody can say for sure. Trần Trọng Dương's team, with Đào Xuân Ngọc and SEN Heritage, took the stone pillar of Chùa Dạm as a reference, since it has six mortise holes, each 17 × 17 × 34 cm. From that, and from reading the texts, they set the square platform aside and lean toward a six-sided lotus pavilion on one pillar. This is still a proposal and a 3D simulation; I have not seen it built.
 
 So when you stand in front of the pagoda today, you are looking at a reading of the old one. It keeps the idea of "one pillar in a pond" but perhaps not every line.
 

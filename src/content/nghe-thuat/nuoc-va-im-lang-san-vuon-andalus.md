@@ -25,9 +25,9 @@ Câu ấy của Luis Barragán. Trong diễn từ nhận giải Pritzker năm 19
 
 Alhambra là cung thành của triều Nasrid ở Granada, dựng chủ yếu trong thế kỷ 13 và 14. Sách *Al-Andalus: The Art of Islamic Spain* (catalogue triển lãm của bảo tàng Met, 1992) có riêng một bài về vườn Alhambra, của D. Fairchild Ruggles. Theo sách, vườn Alhambra gắn với nước, sân, bóng mát và tầm nhìn, và trong cách đọc kiến trúc ở đây, ánh sáng, nước, bóng râm đều là vật liệu. Sân trong có hồ.
 
-Hai sân nổi tiếng nhất là Sân Mirto và Sân Sư tử. Sân Mirto hoàn thành dưới thời Yusuf I (1333 đến 1354) và được Muhammad V tu bổ về sau. Sân Sư tử do Muhammad V cho làm, trong khoảng 1362 đến 1391. Sách xem đó là đỉnh cao tinh tế của cả cung. Người ta cũng không bước thẳng vào sân. Tuyến đi thường là: vào Mexuar, qua cung Comares, rồi mới tới Sân Sư tử. Sân vì vậy là chỗ người ta đến sau một chuỗi không gian, chứ không phải chỗ đứng ngay ở cửa.
+Hai sân nổi tiếng nhất là Sân Mirto và Sân Sư tử. Sân Mirto hoàn thành dưới thời Yusuf I (1333 đến 1354) và được Muhammad V tu bổ về sau. Sân Sư tử do Muhammad V cho làm, trong khoảng 1362 đến 1391. Sách xem đó là đỉnh cao tinh tế của cả cung. Người ta cũng không bước thẳng vào sân. Tuyến đi thường là: vào Mexuar, qua cung Comares, rồi mới tới Sân Sư tử. Cái sân vì thế chỉ hiện ra ở cuối một chuỗi không gian.
 
-Chỗ này mình chỉ đọc theo ví dụ ở đầu bài: một mặt hồ lặng và một tia nước nhỏ làm cái im lặng của sân hiện ra rõ hơn. Đó là cách mình hiểu, không phải điều sách nói.
+Chỗ này mình chỉ đọc theo ví dụ ở đầu bài: một mặt hồ lặng và một tia nước nhỏ làm cái im lặng của sân hiện ra rõ hơn. Trong sách không có ý này, mình tự hiểu ra như vậy.
 
 ## Barragán mang nước về từ hai nơi
 

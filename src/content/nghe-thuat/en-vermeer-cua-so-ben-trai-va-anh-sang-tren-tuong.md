@@ -36,7 +36,7 @@ In the second, the wall behind the woman is a purplish grey. A small patch of li
 
 ## Point three: where is the table in relation to the window?
 
-Both tables sit toward the window. The maid's is crowded with bread, a stoneware jug and baskets, all inside the bright zone. The other table stands under the curtain, a deep blue cloth in front, the jewelry box open with pearls and gold. Both tables are places where light is put to work, not places to store things.
+Both tables sit toward the window. The maid's is crowded with bread, a stoneware jug and baskets, all inside the bright zone. The other table stands under the curtain, a deep blue cloth in front, the jewelry box open with pearls and gold. On both tables, the light has work to do.
 
 ## Point four: the dark has a job too
 

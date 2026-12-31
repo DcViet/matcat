@@ -1,6 +1,6 @@
 ---
 title: "Measure Your Light Well with a Tape and a Plumb Line: How Wide Is Wide Enough?"
-description: "Brightness depends on proportion, not square meters. Take three measurements with a tape and a plumb line to see if your light well is wide enough."
+description: "How bright a light well is depends on how many times taller it is than it is wide. Take three measurements with a tape and a plumb line to see if your light well is wide enough."
 date: 2027-01-26T20:00:00+07:00
 draft: false
 lang: "en"
@@ -12,7 +12,7 @@ First, measure the width. A light well is usually a rectangle, so it has two sid
 
 Now you have your numbers. Let's see what they say about your house.
 
-## Light travels down a well by angle, not by square meter
+## The angle of visible sky decides the light on each floor
 
 People often ask the architect how many square meters the light well needs. That question is a little incomplete. A long, narrow shaft has a small area, but from the floor below, the sky looks like a thin crack. The better question is how many times taller than wide the well is, and how many degrees of sky you see from the window on each floor.
 

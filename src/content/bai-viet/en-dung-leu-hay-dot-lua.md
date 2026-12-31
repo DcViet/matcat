@@ -23,9 +23,9 @@ Picture a rented room on a rooftop, under a tin roof. In summer the tenant runs 
 
 In chapter 2 of *The Architecture of the Well-Tempered Environment* (1969, the chapter starts on p. 18), Banham tells a fable. A tribe stops to camp, with a pile of fallen wood at hand. Build a windbreak with the wood, or light a fire?
 
-Those are two ways to make a place livable: a structural solution (walls, roof, tent) and a solution that uses energy (fire, lamps, fans). Structure is a large investment made once, energy is a continuing expense. But structure alone cannot warm you when it is freezing, nor help you see when it is dark, so fire and lamps still cost some energy every day.
+The question sets out two ways to make a place livable: a structural solution (walls, roof, tent) and a solution that uses energy (fire, lamps, fans). Structure is a large investment made once, energy is a continuing expense. But structure alone cannot warm you when it is freezing, nor help you see when it is dark, so fire and lamps still cost some energy every day.
 
-I should say right away that the tent and the campfire are only an ideal diagram, not archaeological evidence. It is a frame for asking questions. Through that frame I see the tin-roofed room as the campfire: you do not pay once for the shell, you pay the electric bill every month.
+I should say right away that the tent and the campfire are only an ideal diagram, and I do not offer them as archaeological evidence. It is a frame for asking questions. Through that frame I see the tin-roofed room as the campfire: money is saved on the shell up front, and then the electric bill comes every month.
 
 ## Three ways to live with a climate
 
@@ -37,7 +37,7 @@ Also in chapter 2, Banham divides things into three modes.
 
 **Regenerative.** Using energy directly: furnace, lamp, air conditioner. Banham takes 1882 as the marker, when electricity entered everyday life.
 
-According to the book, what decides between the selective mode (humid climates) and the conservative mode (dry climates) is humidity, not latitude or temperature. When humidity goes beyond a certain level, pre-technological methods are no longer enough, and only energy can handle it. That is where the regenerative mode comes in. When it is too humid, every method loses, so the wealthy leave, like the British in India going up to Simla.
+According to the book, what decides between the selective mode (humid climates) and the conservative mode (dry climates) is humidity. Latitude and temperature do not settle it. When humidity goes beyond a certain level, pre-technological methods are no longer enough, and only energy can handle it, so the regenerative mode takes over. When it is too humid, every method loses, so the wealthy leave, like the British in India going up to Simla.
 
 ![Sections of three kinds of house after Banham: thick heat-storing walls in a dry climate, a raised house with a big roof in a humid one, and a sealed room running an air conditioner](/images/dung-leu-ba-cach-song-cung-khi-hau-en.svg)
 

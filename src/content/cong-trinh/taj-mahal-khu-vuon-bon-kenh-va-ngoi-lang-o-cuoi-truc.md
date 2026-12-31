@@ -23,7 +23,7 @@ Ngôi lăng nổi tiếng nhất thế giới không nằm giữa khu vườn c�
 
 Điều ấy nghe lạ, vì các lăng của triều Mughal thường đặt ở tâm khu vườn. Taj Mahal thì khác. Hoàng đế Shah Jahan khởi công năm 1632 để tưởng nhớ hoàng hậu Mumtaz Mahal, người mất ngày 17 tháng 6 năm 1631 khi sinh đứa con thứ mười bốn. Ustad Ahmad Lahori, kiến trúc sư của triều đình, đứng đầu hội đồng thiết kế. Lăng xong khoảng năm 1648, cả quần thể xong khoảng năm 1653.
 
-Mình thấy chỗ đáng học nhất ở đây không phải mái vòm. Đó là cách họ chọn vị trí.
+Mình thấy ở đây chỗ đáng học nhất là cách họ chọn vị trí.
 
 ![Mặt bằng Taj Mahal vẽ theo tỉ lệ: vườn char bagh vuông khoảng 296 m chia bốn phần tư bằng hai kênh cắt nhau ở bể nước, thềm ven sông dài khoảng 300 m ở đầu bắc mang lăng, hai nhà phụ hai bên, một trục nét đỏ chạy từ cổng qua bể nước tới lăng rồi sang vườn Trăng bên kia sông](/images/taj-mahal-khu-vuon-bon-kenh-va-ngoi-lang-o-cuoi-truc.svg)
 
@@ -35,7 +35,7 @@ Khu vườn là một dạng *char bagh*, nghĩa là vườn bốn phần. Hình
 
 Theo khảo sát của Koch và Barraud, mỗi cạnh vườn dài khoảng 296 mét (nguồn khác làm tròn thành 300 mét). Hai kênh cắt nhau đúng giữa vườn, nơi có một bể nước đá hoa nâng cao với năm vòi phun. Bể đứng đúng nửa đường từ cổng tới lăng; theo trang vườn của Cục Khảo cổ Ấn Độ, nước chảy trong các kênh dọc lối đi, nhờ sức nước từ các bể chứa đặt cao. Dải nước phẳng nằm trên trục Bắc – Nam chính là mặt gương, để ngôi lăng hiện ngược xuống đó. Hàn Tất Ngạn trong cuốn *Kiến trúc cảnh quan* (1999) cũng nhắc tới những kênh hẹp lát đá hoa soi bóng lăng này.
 
-Bạn thử nhìn ảnh bìa: mọi thứ trong khung đều dẫn mắt về một điểm. Dải nước thu hẹp dần, hai hàng cây bách đứng đều như hai hàng người đứng chờ, rồi đến lăng. Đó là một trục, và khu vườn là cái cách người ta bày ra con đường để đi tới nó. Bài [Vườn Ý và vườn Pháp](/nghe-thuat/vuon-y-vuon-phap-truc-va-parterre/) cũng kể về cách một khu vườn xếp mọi thứ theo trục như thế.
+Bạn thử nhìn ảnh bìa: mọi thứ trong khung đều dẫn mắt về một điểm. Dải nước thu hẹp dần, hai hàng cây bách đứng đều như hai hàng người đứng chờ, rồi đến lăng. Cả khung hình xếp theo một trục, còn khu vườn là cách người ta bày ra con đường để bạn đi dọc trục ấy tới lăng. Bài [Vườn Ý và vườn Pháp](/nghe-thuat/vuon-y-vuon-phap-truc-va-parterre/) cũng kể về cách một khu vườn xếp mọi thứ theo trục như thế.
 
 ## Đẩy lăng ra mép đất
 
@@ -61,7 +61,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Có một chi tiết làm mình nghĩ mãi. Ngay bên kia sông Yamuna, đối diện lăng, có một khu vườn vuông khoảng 300 mét mỗi cạnh, gọi là Mehtab Bagh, nghĩa là "vườn Trăng". Nó nằm thẳng hàng với trục của Taj Mahal, và ở phía nam có một ao tám cạnh nằm đúng chỗ để soi ngôi lăng bên kia sông.
 
-Một số học giả đọc hai khu vườn này như một thể thống nhất. Nếu tính cả vườn Trăng, thì ngôi lăng lại nằm giữa hai khu vườn trong một mặt bằng lớn hơn nhiều, với dòng sông thật chảy ngang qua. Cục Khảo cổ Ấn Độ cũng đưa ra giả thuyết rằng con sông được đưa vào thiết kế như một trong những "dòng sông của thiên đường". Đó là một cách đọc, chưa có kết luận dứt khoát. Nhưng nếu đúng, thì lăng chưa bao giờ bị đẩy ra rìa. Chỉ là nửa còn lại của khu vườn nằm bên kia sông, xa hơn tầm mắt thôi.
+Một số học giả đọc hai khu vườn này như một thể thống nhất. Nếu tính cả vườn Trăng, thì ngôi lăng lại nằm giữa hai khu vườn trong một mặt bằng lớn hơn nhiều, với dòng sông thật chảy ngang qua. Cục Khảo cổ Ấn Độ cũng đưa ra giả thuyết rằng con sông được đưa vào thiết kế như một trong những "dòng sông của thiên đường". Cách đọc này còn để ngỏ, chưa đi tới kết luận dứt khoát. Nhưng nếu đúng, thì lăng chưa bao giờ bị đẩy ra rìa. Chỉ là nửa còn lại của khu vườn nằm bên kia sông, xa hơn tầm mắt thôi.
 
 Vườn Trăng sau này bị lũ và người lấy đất làm hỏng, đến thập niên 1990 gần như chỉ còn một gò cát. Cục Khảo cổ Ấn Độ đào lên khoảng 90.000 mét khối đất năm 1994 rồi phục dựng.
 

@@ -28,7 +28,7 @@ Nhà nguyện Notre-Dame-du-Haut đứng trên một ngọn đồi ở Ronchamp,
 
 Theo Wikipedia, bức tường nam bắt đầu như một mũi nhọn ở đầu phía đông, rồi dày dần, uốn cong và đạt khoảng ba mét ở phía tây. Con số này nên hiểu là ước chừng, vì các tài liệu ghi chênh nhau. Điều ai cũng thống nhất là nó dày, dày hơn hẳn một bức tường chắn mưa thông thường.
 
-Maria Akl, trong *Light and Architecture* (2011, tr. 10–14), tả ánh sáng ở đây vào từ nhiều hướng: qua các ô cửa nhiều cỡ khác nhau trên bức tường nam dày, và qua ba tháp sáng nhô khỏi mái như những ống bắt gió. Ánh sáng ấy dội trên những bề mặt nhiều chất cảm và đi qua kính màu, nên căn phòng có chất thơ và có tinh thần. Với Akl, ánh sáng ở Ronchamp không phục vụ một công năng nào, mà là trung tâm của ý tưởng.
+Maria Akl, trong *Light and Architecture* (2011, tr. 10–14), tả ánh sáng ở đây vào từ nhiều hướng: qua các ô cửa nhiều cỡ khác nhau trên bức tường nam dày, và qua ba tháp sáng nhô khỏi mái như những ống bắt gió. Ánh sáng ấy dội trên những bề mặt nhiều chất cảm và đi qua kính màu, nên căn phòng có chất thơ và có tinh thần. Với Akl, ánh sáng ở Ronchamp có mặt vì chính nó, và nằm ngay trung tâm của ý tưởng.
 
 ![Hình hai khung: mặt bằng nhà nguyện Ronchamp với bức tường nam dày dần về phía tây và các ô cửa loe vào trong; bên dưới là mặt cắt ngang qua tường ấy, so một cửa kính lớn trên tường mỏng với các ô cửa nhỏ loe, kính đặt ở độ sâu khác nhau, tia sáng tạo đốm màu trong phòng](/images/ronchamp-mai-vom-nhu-chiec-vo-so-va-nhung-o-cua-nho.svg)
 
@@ -36,7 +36,7 @@ Maria Akl, trong *Light and Architecture* (2011, tr. 10–14), tả ánh sáng �
 
 Bạn thử so hai hình ở trên. Bên trái là cửa kính lớn trên bức tường mỏng. Ánh sáng đi thẳng một đường vào phòng, tạo một mảng chói ở sàn, còn phần còn lại thì phẳng. Mắt ta chỉ kịp thấy "có nắng" rồi quen ngay.
 
-Bên phải là ô cửa nhỏ trên bức tường dày. Ánh sáng chui qua một miệng hẹp, rồi đập vào hai mặt vát. Các mặt vát ấy trở thành nguồn sáng thứ hai, mềm hơn và rộng hơn miệng cửa. Tường càng dày, mặt vát càng dài, và ánh sáng càng có thời gian để đổi dáng. Wikipedia còn ghi rằng mặt kính ở Ronchamp được đặt ở những độ sâu so le, và hay mang màu đỏ, xanh lá, vàng. Nên khi đứng trong phòng, bạn nhìn thấy cả một bức tường vát đang phát sáng, chứ không chỉ một ô kính.
+Bên phải là ô cửa nhỏ trên bức tường dày. Ánh sáng chui qua một miệng hẹp, rồi đập vào hai mặt vát. Các mặt vát ấy trở thành nguồn sáng thứ hai, mềm hơn và rộng hơn miệng cửa. Tường càng dày, mặt vát càng dài, và ánh sáng càng có thời gian để đổi dáng. Wikipedia còn ghi rằng mặt kính ở Ronchamp được đặt ở những độ sâu so le, và hay mang màu đỏ, xanh lá, vàng. Nên khi đứng trong phòng, bạn thấy ánh sáng loang ra khỏi ô kính và làm cả bức tường vát cùng phát sáng.
 
 Cái hay còn nằm ở chỗ bức tường nam này không gánh mái. Theo Wikipedia, cột bê tông mới là thứ đỡ mái, còn tường được tự do uốn lượn và khoét. Vì vậy Le Corbusier có thể cho các ô cửa to nhỏ, nghiêng ngả theo ý muốn.
 
@@ -44,7 +44,7 @@ Cái hay còn nằm ở chỗ bức tường nam này không gánh mái. Theo Wi
 
 Nhìn xa hơn ô cửa, bạn sẽ thấy cùng một cách nghĩ ở mái. Mái là hai lớp vỏ bê tông, cách nhau khoảng 2,1 mét, mặt dưới còn nguyên vân ván khuôn. Vì cột đỡ mái, giữa mái và tường chỉ còn một dải sáng hẹp, nên mái trông như đang lơ lửng. Ông từng kể rằng hình mái gợi từ một chiếc vỏ cua nhặt được ở Mỹ; người đời thì hay ví nó với cánh buồm căng gió.
 
-Ở đây ánh sáng cũng đi theo kiểu ô cửa: qua một khe hẹp, rồi chạy trên một mặt cong. Cái mái cong giúp ánh sáng trườn đi chứ không rơi thẳng xuống.
+Ở đây ánh sáng cũng đi theo kiểu ô cửa: qua một khe hẹp, rồi chạy trên một mặt cong. Nhờ cái mái cong, ánh sáng có đường mà trườn đi từ tốn.
 
 Le Corbusier cũng không tin chỉ trí nhớ và đầu óc là đủ. Theo Kendra Schank Smith (*Architects' Drawings*, 2005, tr. 181), trong cuốn sổ phác tháng 2 năm 1951 ông vẽ nhà nguyện bằng những nét xước tròn lồi, tả mặt bằng mái và mặt đứng, rồi ghi chữ ngay bên cạnh. Ông buộc hình phải đi cùng chữ. Mình nghĩ cách ấy hợp với một công trình mà mọi đường cong đều được ông nghĩ kỹ, rồi mới làm thật.
 

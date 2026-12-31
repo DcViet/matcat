@@ -33,7 +33,7 @@ Aalto từng nói rằng những chi tiết nhỏ xíu có thể làm vơi bớt
 
 ## Căn phòng nhìn từ gối
 
-Catalogue triển lãm Aalto ở Bảo tàng Nghệ thuật Hiện đại New York (1938) tả phòng bệnh Paimio như một căn phòng tính theo người nằm, chứ không theo người đứng. Từ chỗ nằm, thứ bạn nhìn thấy nhiều nhất là trần. Vì vậy trần được sơn một màu xanh lục tối dịu cho mắt nghỉ. Đèn đặt ngoài tầm nhìn của bệnh nhân, chiếu gián tiếp từ phía sau đầu để khỏi chói. Hơi ấm cũng không thổi bừa: theo Architect Magazine, các tấm sưởi phẳng gắn trên trần và hướng về phía chân giường.
+Catalogue triển lãm Aalto ở Bảo tàng Nghệ thuật Hiện đại New York (1938) tả phòng bệnh Paimio như một căn phòng lấy người đang nằm làm chuẩn để tính. Từ chỗ nằm, thứ bạn nhìn thấy nhiều nhất là trần. Vì vậy trần được sơn một màu xanh lục tối dịu cho mắt nghỉ. Đèn đặt ngoài tầm nhìn của bệnh nhân, chiếu gián tiếp từ phía sau đầu để khỏi chói. Hơi ấm cũng không thổi bừa: theo Architect Magazine, các tấm sưởi phẳng gắn trên trần và hướng về phía chân giường.
 
 ![Mặt cắt khái niệm một phòng bệnh Paimio nhìn từ chỗ người nằm: trần xanh lục tối, đèn khuất sau đầu, tấm sưởi trên trần hướng về chân, nắng sớm tới giường, tủ gắn tường nhấc khỏi sàn; bên dưới là hai lòng bồn rửa so sánh](/images/paimio-aalto-benh-vien-thiet-ke-cho-nguoi-nam.svg)
 
@@ -53,7 +53,7 @@ Cái ghế Paimio cũng sinh ra từ đây, vào khoảng 1931 và 1932 theo b�
 
 Rồi thuốc kháng sinh đến, bệnh lao chữa được. Từ đầu thập niên 1960, viện lao dần chuyển thành bệnh viện đa khoa, và các ban công phơi nắng bị bịt lại thành không gian trong nhà. Từ năm 2014, tòa nhà chính cùng vài nhà ở nhân viên được dùng làm nơi phục hồi cho trẻ em. Một phòng bệnh đã được phục dựng đúng như thuở đầu vào năm 2022.
 
-Vậy thì thiết kế chữa bệnh được đến đâu? Mình nghĩ câu trả lời trung thực là: nó không chữa được lao, thuốc mới làm được việc đó. Nhưng nó quyết định một ngày nằm giường dễ thở hay khó thở. Có tiếng nước làm bạn giật mình không, ánh đèn có chiếu thẳng vào mắt không, đôi chân có lạnh không, và bạn có phải tự thấy mình đang làm phiền người bên cạnh không. Đó là những điều thuốc không lo được, và tới nay vẫn đúng ở bất cứ bệnh viện nào. Nếu bạn muốn xem một bệnh viện khác giải bài toán không khí theo cách riêng, có bài [bệnh viện Hoàng gia Victoria ở Belfast](/cong-trinh/benh-vien-belfast-thong-gio-truoc-khi-co-dieu-hoa/). Còn chuyện giường ngủ trong nhà mình thì mình có bàn ở bài [Phòng ngủ cần chừa bao nhiêu quanh cái giường](/bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong/).
+Vậy thì thiết kế chữa bệnh được đến đâu? Mình nghĩ câu trả lời trung thực là: nó không chữa được lao, thuốc mới làm được việc đó. Nhưng nó quyết định một ngày nằm giường dễ thở hay khó thở. Có tiếng nước làm bạn giật mình không, ánh đèn có chiếu thẳng vào mắt không, đôi chân có lạnh không, và bạn có phải tự thấy mình đang làm phiền người bên cạnh không. Thuốc men không lo được mấy chuyện ấy, và bệnh viện nào ngày nay cũng vẫn gặp chúng. Nếu bạn muốn xem một bệnh viện khác giải bài toán không khí theo cách riêng, có bài [bệnh viện Hoàng gia Victoria ở Belfast](/cong-trinh/benh-vien-belfast-thong-gio-truoc-khi-co-dieu-hoa/). Còn chuyện giường ngủ trong nhà mình thì mình có bàn ở bài [Phòng ngủ cần chừa bao nhiêu quanh cái giường](/bai-viet/phong-ngu-chua-bao-nhieu-quanh-giuong/).
 
 Lần tới vào thăm một người thân đang yếu, bạn thử ngồi xuống mép giường và ngước nhìn trần nhà từ chỗ họ nằm. Rồi nghe xem vòi nước trong phòng kêu ra sao. Có khi chỉ một cái nhìn ấy cũng đủ để biết căn phòng đang đối xử với họ thế nào.
 

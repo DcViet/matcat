@@ -26,7 +26,7 @@ Người làm vườn Nhật đã biến chuyện ấy thành một kỹ thuật
 
 Theo Günter Nitschke trong cuốn *Japanese Gardens* (Taschen, 2003), *shakkei* nghĩa đen là "nắm bắt sống". Đó là cách đưa phong cảnh xa vào thiết kế vườn: một dãy núi, một quả đồi, một cánh đồng, một cổng chùa, một ngọn tháp. Nitschke xếp nó vào thời Edo (1603–1868), lúc các kiểu vườn cũ đã thành khuôn mẫu và người ta cần thêm thủ pháp mới (tr. 168–196).
 
-Hai chữ Hán 借景 người Nhật dùng vốn gốc Trung Hoa. Cuốn sách về làm vườn *Viên dã* (*Yuanye*, 1635) dành chương cuối cho việc "tá cảnh", và chia cảnh mượn thành bốn loại: cảnh xa như núi và hồ, cảnh gần như nhà cửa bên cạnh, cảnh trên cao như mây và sao, cảnh dưới thấp như đá và ao. Nghĩa là mượn cảnh đâu phải chuyện riêng của núi non. Ngọn cây nhà hàng xóm trong ví dụ trên cũng là một kiểu "cảnh gần".
+Hai chữ Hán 借景 người Nhật dùng vốn gốc Trung Hoa. Cuốn sách về làm vườn *Viên dã* (*Yuanye*, 1635) dành chương cuối cho việc "tá cảnh", và chia cảnh mượn thành bốn loại: cảnh xa như núi và hồ, cảnh gần như nhà cửa bên cạnh, cảnh trên cao như mây và sao, cảnh dưới thấp như đá và ao. Nghĩa là ngoài núi non, ta còn cả một kho cảnh gần xa cao thấp để mượn. Ngọn cây nhà hàng xóm trong ví dụ trên cũng là một kiểu "cảnh gần".
 
 ## Bốn mặt phẳng lùi dần
 
@@ -51,7 +51,7 @@ Một trường hợp khác ở Ninna-ji, nơi tháp năm tầng được kéo v
 
 ## Cái giá của việc mượn
 
-Cảnh mượn không thuộc về mình. Đó là điểm yếu của shakkei, và Entsū-ji cho thấy rõ điều này. Theo trang du lịch của thành phố Kyoto, tầm nhìn núi Hiei từ khu vườn ngày một hẹp lại vì nhà cửa mọc quanh chùa, và có tin một tòa chung cư sắp được xây ngay trước vườn.
+Điểm yếu của shakkei là cảnh mượn không thuộc về mình, và Entsū-ji cho thấy rõ điều này. Theo trang du lịch của thành phố Kyoto, tầm nhìn núi Hiei từ khu vườn ngày một hẹp lại vì nhà cửa mọc quanh chùa, và có tin một tòa chung cư sắp được xây ngay trước vườn.
 
 Ảnh bìa chụp ở Entsū-ji, hướng về núi Hiei: giữa người xem và núi là bức tường vữa, mái nhà dân, vài cây trơ cành. Núi vẫn còn đó. Nhưng bạn thử hình dung một khung nhìn mà giữa mình và núi không chỉ có hàng cây, và sẽ thấy việc giữ cảnh mượn khó đến đâu.
 

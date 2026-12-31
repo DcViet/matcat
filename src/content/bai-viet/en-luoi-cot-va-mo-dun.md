@@ -49,7 +49,7 @@ Press "Rooms snap to grid" at 4.2 m and the columns no longer stand in rooms, an
 
 What is a module? In A Visual Dictionary of Architecture (Ching, 2012), a module is a unit of measure used to standardize the dimensions of building materials or to regulate the proportions of a composition. When a building's dimensions match the dimensions of its components through a planning grid, that is called modular coordination.
 
-The model uses a 0.6 m step so that 3, 3.6, 4.2, 4.8, 6, and 7.2 m are all multiples of it. I chose it for easy comparison; it is not a required number.
+The model uses a 0.6 m step so that 3, 3.6, 4.2, 4.8, 6, and 7.2 m are all multiples of it. I picked it to make comparison easy, and you are free to use a different step.
 
 The most famous example I know is the Neue Nationalgalerie in Berlin. According to Laura Pavia and Mario Ferrari (Ilios, 2013), Mies van der Rohe designed it on a 1.20 m module, from the plan grid to the stone paving. The Wikipedia page on the building gives the square steel roof a 3.6 m grid, three modules, resting on eight cruciform columns, two on each side and none at the corners. The museum opened on September 15, 1968. The cover photo is taken from above, and you can see that square roof like one big chessboard tile.
 

@@ -39,7 +39,7 @@ Trong *Người phụ nữ cầm cân* (khổ nhỏ hơn một chút, 42,5 × 38
 
 ## Điểm thứ ba: bàn đặt ở đâu so với cửa sổ?
 
-Cả hai bàn đều nằm về phía cửa sổ. Bàn của cô hầu chất đầy bánh mì, bình gốm và rổ, tất cả nằm trọn trong vùng sáng. Bàn của người phụ nữ cầm cân đặt dưới tấm rèm, có tấm vải xanh đậm phủ phía trước, hộp trang sức mở ra với hạt ngọc và vàng lấp lánh. Hai bàn đều là nơi ánh sáng được dùng đến, không phải chỗ để cất đồ.
+Cả hai bàn đều nằm về phía cửa sổ. Bàn của cô hầu chất đầy bánh mì, bình gốm và rổ, tất cả nằm trọn trong vùng sáng. Bàn của người phụ nữ cầm cân đặt dưới tấm rèm, có tấm vải xanh đậm phủ phía trước, hộp trang sức mở ra với hạt ngọc và vàng lấp lánh. Trên cả hai mặt bàn, ánh sáng đều có việc để làm.
 
 ## Điểm thứ tư: phần tối cũng có việc của nó
 

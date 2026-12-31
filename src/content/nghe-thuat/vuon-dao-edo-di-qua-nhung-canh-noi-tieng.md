@@ -53,7 +53,7 @@ Koishikawa Korakuen nằm giữa Tokyo, vốn là vườn trong dinh của dòng
 
 Trong hơn bảy hecta ấy, hồ lớn ở giữa gợi hồ Biwa, một dòng nước mang tên sông Ōi ở Kyoto, con đê đá nhắc Tây Hồ ở Hàng Châu, còn chiếc cầu vòm Engetsu soi xuống nước thì khép thành một vầng trăng tròn. Cảnh Nhật và cảnh Trung Hoa nằm cách nhau vài phút đi bộ, và không ai thấy thế là lạ.
 
-Ở Takamatsu, vườn Ritsurin được các lãnh chúa bồi đắp qua nhiều đời, đến năm 1745 thì hoàn thành, với sáu cái hồ và mười ba quả đồi đắp. Sau lưng chúng là núi Shiun. Ngọn núi này không ai đắp, nó được kéo vào làm nền. Đó là *shakkei*, mà mình đã kể kỹ trong bài [Mượn cảnh](/nghe-thuat/shakkei-muon-canh/). Theo Nitschke, vườn thời Edo dùng cách ấy ở gần như mọi nơi, trừ vườn trà. Vườn trà thì [giữ mắt người đi ở gần](/nghe-thuat/roji-loi-di-den-nha-tra/), nơi từng viên đá dưới chân.
+Ở Takamatsu, vườn Ritsurin được các lãnh chúa bồi đắp qua nhiều đời, đến năm 1745 thì hoàn thành, với sáu cái hồ và mười ba quả đồi đắp. Sau lưng chúng là núi Shiun. Ngọn núi này không ai đắp, nó được kéo vào làm nền. Cách mượn cảnh xa như thế gọi là *shakkei*, mình đã kể kỹ trong bài [Mượn cảnh](/nghe-thuat/shakkei-muon-canh/). Theo Nitschke, vườn thời Edo dùng cách ấy ở gần như mọi nơi, trừ vườn trà. Vườn trà thì [giữ mắt người đi ở gần](/nghe-thuat/roji-loi-di-den-nha-tra/), nơi từng viên đá dưới chân.
 
 ## Chỗ Nitschke không khen
 

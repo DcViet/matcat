@@ -38,7 +38,7 @@ Nếu đã đọc bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-
 
 ## Khoảng trống trên kệ, trên tường
 
-Trở lại cái kệ. Mỗi món đồ đặt xuống là đồng thời cắt ra một mảng trống bên cạnh. Khi năm sáu món đứng cách đều nhau, các mảng hở đều chằn chặn, mắt không biết đâu là nhóm, đâu là chỗ nghỉ. Khi bạn dồn vài món sát lại thành một cụm và chừa hẳn một đoạn rộng rãi bên cạnh, mắt đọc ra ngay một hình và một nền. Đó chính là quy luật gần nhau trong danh sách của Ching.
+Trở lại cái kệ. Mỗi món đồ đặt xuống là đồng thời cắt ra một mảng trống bên cạnh. Khi năm sáu món đứng cách đều nhau, các mảng hở đều chằn chặn, mắt không biết đâu là nhóm, đâu là chỗ nghỉ. Khi bạn dồn vài món sát lại thành một cụm và chừa hẳn một đoạn rộng rãi bên cạnh, mắt đọc ra ngay một hình và một nền. Quy luật gần nhau trong danh sách của Ching đang làm việc ngay trên cái kệ nhà bạn.
 
 Một mẹo mình hay dùng là chụp cái kệ lại, chuyển ảnh sang đen trắng rồi nheo mắt. Chi tiết men gốm hay chữ gáy sách mờ đi, còn lại mảng đồ và mảng tường. Mảng trống nào bé tí, nhọn hoắt, kẹp giữa hai món thì thử đẩy hai món ấy cho chạm hẳn vào nhau, hoặc tách chúng ra xa.
 

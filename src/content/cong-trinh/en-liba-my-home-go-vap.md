@@ -25,11 +25,11 @@ My Home, by the Vietnamese firm LiBA, answers that puzzle. In its monograph of 2
 
 ## Narrow houses already had an opening
 
-Vietnamese tube houses solved this long ago. In Schenck's account, published on Saigoneer, a typical shophouse front is about 4 m wide and five storeys tall. A front that narrow forces the interior to find its own light and air. In traditional Vietnamese houses, the open courtyard often sits at the centre of the whole group of rooms, and that is where light and air reach the core of the house.
+Vietnamese tube houses solved this long ago. In Schenck's account, published on Saigoneer, a typical shophouse front is about 4 m wide and five storeys tall. A front that narrow forces the interior to find its own light and air. In traditional Vietnamese houses, the open courtyard often sits at the centre of the whole group of rooms, bringing light and air into the core of the house.
 
 Kyoto's machiya work the same way. The street front is narrow, the house runs about 20 m deep, and a small garden, the tsubo-niwa, sits inside the house. That garden does not exist to be admired. It works: it sends light into the deep part of the house and draws air through the line of rooms.
 
-## An open sky, not an empty void
+## The patch of sky in the middle
 
 LiBA calls the open space at the middle of My Home a patch of sky. The monograph sets it beside the empty void in Tadao Ando's Azuma house, and that comparison caught my attention. The void in Ando's house is a space to look into and feel empty. The sky in My Home is a space to live with. Daily life in the house turns around that garden.
 
@@ -39,7 +39,7 @@ In Osaka, Ando's Sumiyoshi house sits on a plot of less than 60 m² and gives up
 
 ## Wind moves through every floor
 
-The book says that wind reaches every floor of My Home, and that the house is kept apart from the pollution outside. Picture it this way: the doors and windows face the street, and the sky patch in the middle opens upward. Warm air inside the house rises, leaves through the top of the patch, and cooler air from the lower floors is drawn in to replace it. That is the simplest way a narrow house can keep breathing.
+The book says that wind reaches every floor of My Home, and that the house is kept apart from the pollution outside. Picture it this way: the doors and windows face the street, and the sky patch in the middle opens upward. Warm air inside the house rises, leaves through the top of the patch, and cooler air from the lower floors is drawn in to replace it. With a loop as simple as this, a narrow house can keep breathing.
 
 I want to add one thing. The book mentions timber louvres that shade the children's rooms on the west side, so that the afternoon sun does not strike directly while the light stays soft and the breeze still gets through. In other narrow houses, floors are often staggered so that air moves more easily and the house does not stare straight into the neighbour's windows.
 
@@ -49,7 +49,7 @@ The diagram below sets out that idea. It is a conceptual diagram, not a drawing 
 
 ## A plain frame, no ornament
 
-The second thing that caught my attention is how plain the house is. The book describes it without decoration, with a basic frame structure. For a small house, I think the money belongs in light, wind and cool corners, not in an elaborate outer skin. A sound frame, doors that open in the right direction, and timber louvres on the correct face may be worth more than a showy facade.
+The second thing that caught my attention is how plain the house is. The book describes it without decoration, with a basic frame structure. For a small house, I think the money should go first to light, wind and cool corners. A sound frame, doors that open in the right direction, and timber louvres on the correct face may be worth more than a showy facade.
 
 ## Density of nature
 

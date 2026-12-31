@@ -42,7 +42,7 @@ Nhà nằm trong bãi bồi của sông, nên sàn bị nâng lên khỏi đất
 
 Có, và nhiều hơn người ta tưởng. Theo Wikipedia, năm 1954 nước tràn vào nhà cao khoảng 1,2 m so với sàn. Tháng 7 năm 1996, nước dâng cao hơn sàn khoảng 1,5 m. Năm 2008, nước vào nhà 46 cm và gây hư hại tốn vài trăm nghìn đô la. Đến tháng 5 năm 2020, nước chỉ còn cách mặt sàn khoảng 30 cm.
 
-Điều đáng nhớ là cái nâng 1,6 m ấy đã được tính khá kỹ, vậy mà dòng sông vẫn có những năm vượt qua. Bạn mua đất gần sông, gần kênh hay vùng trũng thì nên hỏi người dân quanh đó về mực nước cao nhất họ nhớ, rồi mới hỏi kiến trúc sư nâng sàn lên bao nhiêu. Vật liệu nội thất ở tầng trệt, ổ cắm và tủ điện cũng cần tính theo mực nước ấy, chứ không theo ngày trời đẹp.
+Điều đáng nhớ là cái nâng 1,6 m ấy đã được tính khá kỹ, vậy mà dòng sông vẫn có những năm vượt qua. Bạn mua đất gần sông, gần kênh hay vùng trũng thì nên hỏi người dân quanh đó về mực nước cao nhất họ nhớ, rồi mới hỏi kiến trúc sư nâng sàn lên bao nhiêu. Khi chọn vật liệu cho tầng trệt, đặt ổ cắm và tủ điện, bạn cũng nên lấy mực nước ấy làm chuẩn.
 
 ## Ở trong nhà kính có nóng không?
 
@@ -64,7 +64,7 @@ Mình không kể chuyện này để chọn bên. Mình kể vì nó cho thấy
 
 ## Vậy trong suốt có đáng không?
 
-Kengo Kuma lấy Farnsworth làm hình mẫu cho căn nhà Forest/Floor của ông ở Karuizawa (2003): cũng nâng sàn lên khỏi đất, nhưng bỏ khung thép, treo mái từ trên xuống và giấu hai cột vào tủ. Ông nói Mies làm ra một "hộp trong suốt", còn ông muốn đạt tới "trải nghiệm trong suốt" (Bognar, 2005). Mình thấy cách nói ấy đáng nghĩ. Trong suốt là một cảm giác, và cảm giác ấy có thể đến từ hiên sâu, vách thoáng, tầm nhìn xuyên qua phòng, chứ không nhất thiết từ một mặt kính khổng lồ.
+Kengo Kuma lấy Farnsworth làm hình mẫu cho căn nhà Forest/Floor của ông ở Karuizawa (2003): cũng nâng sàn lên khỏi đất, nhưng bỏ khung thép, treo mái từ trên xuống và giấu hai cột vào tủ. Ông nói Mies làm ra một "hộp trong suốt", còn ông muốn đạt tới "trải nghiệm trong suốt" (Bognar, 2005). Mình thấy cách nói ấy đáng nghĩ. Trong suốt là một cảm giác, và bạn có thể có được nó từ một hàng hiên sâu, một vách thoáng hay một tầm nhìn xuyên qua phòng, ngay cả khi nhà không có mảng kính nào thật lớn.
 
 Với người làm nhà ở xứ nóng ẩm, mình hiểu thế này: bạn vẫn có thể có một mặt kính lớn, miễn là nó nhìn ra hướng dịu nắng, có mái che sâu, có khung cửa mở được cho gió thoát, và có chỗ cho rèm. Farnsworth vẫn đáng đi xem vì sự gọn gàng của nó. Chỉ là bạn nên bước vào với đôi mắt của người sẽ phải sống ở đó.
 

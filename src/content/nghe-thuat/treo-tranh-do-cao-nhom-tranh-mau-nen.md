@@ -24,7 +24,7 @@ Chuyện này xảy ra vì ta hay đo từ mép trên hoặc mép dưới của 
 
 Wolfgang Nutsch viết cuốn sổ tay thiết kế đồ gỗ và nội thất, bản tiếng Việt do HAWA phát hành năm 2014. Chương cuối của sách bàn về tranh treo tường, và đưa ra một quy tắc thực nghiệm: chọn điểm cách mép trên của tranh khoảng một phần ba chiều cao, rồi cho điểm đó ngang tầm mắt, cỡ 1,6 m tính từ sàn (chương 27, tr. 80). Ông nói rõ công thức này chỉ hợp với tranh treo ở hành lang, nơi người ta đứng ngắm. Ở phòng ngồi thì treo thấp hơn.
 
-Thử tính với một bức cao 0,60 m. Một phần ba là 20 cm, nên mép trên nằm ở 1,80 m, mép dưới ở 1,20 m, tâm tranh ở khoảng 1,50 m. Ở các phòng tranh, người ta hay nhắc một quy ước khác: tâm tranh cách sàn khoảng 145 cm, tức 57 inch. Đây là thói quen phổ biến chứ không phải luật, và các hướng dẫn cho con số hơi khác nhau, từ 145 đến 152 cm. Hai cách tính cho tranh 0,60 m chỉ lệch nhau chừng 5 cm. Điều cần nhớ nằm ở chỗ khác: tâm tranh ở ngang ngực và mắt người đứng, không ở ngang đầu người đứng.
+Thử tính với một bức cao 0,60 m. Một phần ba là 20 cm, nên mép trên nằm ở 1,80 m, mép dưới ở 1,20 m, tâm tranh ở khoảng 1,50 m. Ở các phòng tranh, người ta hay nhắc một quy ước khác: tâm tranh cách sàn khoảng 145 cm, tức 57 inch. Đây mới chỉ là một thói quen phổ biến, và các hướng dẫn cũng cho con số hơi khác nhau, từ 145 đến 152 cm. Hai cách tính cho tranh 0,60 m chỉ lệch nhau chừng 5 cm. Điều đáng nhớ là tầm treo: tâm tranh nằm trong khoảng từ ngực đến mắt của người đang đứng.
 
 ![Một bức tranh cao 0,60 m treo trên tường, đường tầm mắt 1,6 m cắt tranh ở một phần ba từ trên xuống, bên cạnh người cao 1,7 m](/images/treo-tranh-do-cao-nhom-tranh-mau-nen.svg)
 

@@ -22,7 +22,7 @@ Picture a family building a house. They meet the architect twice. The first time
 
 Building a house or fitting out interiors goes through a chain of stages. You do not need to know how to draw. But if you know which stage you are in and what you are being asked, working together gets much lighter. This piece goes through eight stages and says what the client should do at each.
 
-## A Loop, Not a Straight Line
+## Design Moves in a Loop
 
 Francis Ching, in *A Visual Dictionary of Architecture* (2012, pp. 60–61), describes the design process as a purposeful activity for turning an existing situation into a state we want. He divides it into seven phases: recognizing the problem and setting the program; gathering and analyzing information; finding constraints and proposing options; testing and adjusting options against the goals; choosing and carrying out; presenting the proposal; and finally measuring whether the solution meets the goals. He stresses that it is a loop. With feedback you can go back to an earlier phase and fix it.
 
@@ -53,7 +53,7 @@ Your job at this stage is small but important: check that the central idea answe
 
 Ask the architect to state the central idea of the house in one sentence. A single sentence is something the whole family can remember. Three months later, when a builder asks "can this be left out?", you have something to check against. I described how to read a central idea as an argument in [A Brief for the Architect](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/).
 
-## Respond with the Activity, Not the Solution
+## Respond by Saying What Is Getting in the Way
 
 When you look at options at stage four, the natural reflex is to point: "add a window here," "move the stairs over there." It helps more to say what is getting in the way. "Sitting here in the afternoon is too dark, and my daughter can't read" gives the architect more choices than "add a window," because they can open a window, move the desk, or bring light in from above. Frederick advises finding out the real activity before drawing the form. A client's response is a way of keeping on finding out about that activity.
 

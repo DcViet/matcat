@@ -16,7 +16,7 @@ tags: ["Edward Hopper", "cửa sổ", "ánh sáng xiên", "bóng đổ", "hội 
 (5) Chưa chắc: câu "paint sunlight on the side of a house" có nơi ghi là phát biểu với Lloyd Goodrich, Wikiquote xếp vào mục chưa rõ nguồn nên bài chỉ nói là lời Hopper; hướng cửa sổ trong Morning Sun là cách đọc từ tranh; ảnh bìa bỏ vì tranh Hopper còn bản quyền ở nhiều nước.
 -->
 
-Hãy thử tìm cái cửa ra vào của quán ăn đêm trong bức *Nighthawks*. Bạn sẽ thấy một khối kính uốn cong ôm lấy góc phố, ba người khách và một người phục vụ ngồi trong ánh đèn sáng rực, nhưng chẳng có chỗ nào để bước vào. Bài viết của Literary Hub về bức tranh này nhận xét rằng người xem đứng nhìn "chiếc bể cá" từ con phố vắng, và không thấy một lối vào nào dẫn tới nơi đầy ánh sáng ấy. Cánh cửa mà bà Jo, vợ ông, ghi lại trong những ghi chép về bức tranh là một cánh cửa màu vàng đất dẫn vào bếp ở phía sau, không phải lối vào từ phố.
+Hãy thử tìm cái cửa ra vào của quán ăn đêm trong bức *Nighthawks*. Bạn sẽ thấy một khối kính uốn cong ôm lấy góc phố, ba người khách và một người phục vụ ngồi trong ánh đèn sáng rực, nhưng chẳng có chỗ nào để bước vào. Bài viết của Literary Hub về bức tranh này nhận xét rằng người xem đứng nhìn "chiếc bể cá" từ con phố vắng, và không thấy một lối vào nào dẫn tới nơi đầy ánh sáng ấy. Trong những ghi chép về bức tranh, bà Jo, vợ ông, có nhắc một cánh cửa màu vàng đất, và cánh cửa ấy chỉ dẫn vào căn bếp ở phía sau.
 
 Chi tiết nhỏ ấy đáng để ta dừng lại. Edward Hopper (1882 đến 1967) không vẽ người cho thật nhiều, ông vẽ chỗ người ta đứng nhìn. Và gần như lần nào, chỗ đứng ấy được quyết định bởi một ô cửa.
 

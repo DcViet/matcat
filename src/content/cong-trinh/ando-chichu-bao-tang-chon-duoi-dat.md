@@ -21,7 +21,7 @@ tags: ["Tadao Ando", "bảo tàng", "ánh sáng tự nhiên", "bê tông", "Naos
 (5) Chỗ chưa chắc: không có bản vẽ gốc nên mặt cắt chỉ mô phỏng, không theo tỉ lệ; diện tích sàn các nguồn ghi từ 2.500 đến 2.700 mét vuông, bài dùng 2.573; số đo tranh Monet lấy từ Wikipedia (thứ tự cao × rộng là cách đọc thông thường, chưa kiểm với bảo tàng); sân tam giác chỉ có mô tả chữ, không có kích thước; vị trí chính xác các phòng trong mặt cắt chỉ để minh họa; ảnh bìa là lối vào, vì bên trong cấm chụp.
 -->
 
-Trong mặt bằng của bảo tàng Chichu, có một hình tam giác. Đó là một sân lộ thiên, lát đá vỡ, có bậc thang và dốc chạy quanh tường. Nghe thì nhỏ, nhưng thử hình dung đứng ở đáy sân ấy mà nhìn lên: khung trời không còn là hình chữ nhật quen thuộc của ô cửa, mà là một mảng nhọn góc, và mảng ấy sáng tối theo giờ nắng. Từ một cái sân như thế, ta có thể lần ra cả ngôi nhà.
+Trong mặt bằng của bảo tàng Chichu, có một hình tam giác. Đó là một sân lộ thiên, lát đá vỡ, có bậc thang và dốc chạy quanh tường. Nghe thì nhỏ, nhưng thử hình dung đứng ở đáy sân ấy mà nhìn lên: khung trời hiện ra thành một mảng nhọn góc, lạ hẳn so với ô chữ nhật quen thuộc của cửa sổ, và mảng ấy sáng tối theo giờ nắng. Từ một cái sân như thế, ta có thể lần ra cả ngôi nhà.
 
 Chichu (tiếng Nhật nghĩa là "trong lòng đất") nằm trên đảo Naoshima, tỉnh Kagawa, do Tadao Ando thiết kế. Công trình thi công từ tháng 4 năm 2002 và khai trương ngày 18 tháng 7 năm 2004, thuộc quỹ Fukutake, nằm trong chương trình nghệ thuật của tập đoàn Benesse trên đảo.
 

@@ -50,7 +50,7 @@ Nitschke mentions Isamu Noguchi alongside Tange. Noguchi left his stone cut so i
 
 ## Mindscape: the garden as an idea projected onto nature
 
-Nitschke calls the new archetype mindscape. The word sounds like landscape, but it means something else. The garden is no longer a view to look at. It is the designer's idea projected onto nature, like a film thrown onto a screen. A stone is not chosen because it looks like a mountain, but because the designer wants to say something about mountains, about time, or about themselves.
+Nitschke calls the new archetype mindscape. The word sounds like landscape, but it means something else. Here the designer's idea is projected onto nature, like a film thrown onto a screen. A stone is chosen when the designer wants it to say something about mountains, about time, or about themselves.
 
 In my view, this is the biggest difference between the old garden and the modern one. The old garden asks whether you can see the mountain. The modern garden asks what you are thinking as you stand before this patch of green.
 

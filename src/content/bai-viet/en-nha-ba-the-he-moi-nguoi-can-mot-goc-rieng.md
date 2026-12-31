@@ -24,7 +24,7 @@ In the drawing, the 0.9 m corridor, the 0.8 m clear door width and the 1.6 x 2.0
 
 Older people often wake at night, and that dim walk is one of the likeliest places in a home to trip. Studies of night-time urination and falls do not fully agree, but the CDC's fall-prevention handout (*Patient Handout for Fall Prevention and Good Bladder Health*) is clear enough: keep the path from bed to bathroom unobstructed, use night lights, and if needed keep a commode beside the bed.
 
-With the plans in front of you, you can measure. In Plan 1 the grandparents step into the shared corridor and walk about 4 m to the WC door. That is not far, but the corridor belongs to the whole house: someone coming home late and switching on the kitchen light means a half-asleep person walks through all of it. In Plan 2 the WC is attached to the bedroom with a door straight off it, about 3 m and through no one else's space. Plan 1 can do the same by moving the WC door inside the room. What matters is thinking of it while you are still drawing, not after the walls are up.
+With the plans in front of you, you can measure. In Plan 1 the grandparents step into the shared corridor and walk about 4 m to the WC door. That is not far, but the corridor belongs to the whole house: someone coming home late and switching on the kitchen light means a half-asleep person walks through all of it. In Plan 2 the WC is attached to the bedroom with a door straight off it, about 3 m and through no one else's space. Plan 1 can do the same by moving the WC door inside the room. Just think of it while you are still drawing, so there is nothing to regret once the walls are up.
 
 ## Noise travels through the floor, or across the yard
 

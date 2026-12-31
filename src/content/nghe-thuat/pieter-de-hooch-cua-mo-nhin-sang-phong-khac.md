@@ -27,7 +27,7 @@ tags: ["Pieter de Hooch", "tranh Hà Lan", "chiều sâu", "phối cảnh", "c�
 
 Đi theo cánh cửa vào trong, bạn gặp một bậc thềm sẫm màu. Bước lên bậc ấy là sang một gian phòng khác, nền lát ô sáng màu, có chiếc bục gỗ, một chiếc ghế với tấm gối xanh, và trên tường là chân dung một người đàn ông cổ áo trắng. Cửa sổ lắp kính chì đang mở một cánh. Qua đó lại thấy thêm một mảng tường gạch đỏ của phố bên ngoài.
 
-Vậy là chỉ qua một khung cửa hẹp, mắt đã đi được ba chặng: gian có hai người đứng, gian phía trước, rồi ngoài trời. Người Hà Lan có chữ *doorkijkje* để gọi cái nhìn xuyên qua cửa như thế, và đó là thứ de Hooch vẽ đi vẽ lại. Theo bảo tàng, ông đã vẽ nắng trong gian trước bằng màu trắng nguyên chất.
+Vậy là chỉ qua một khung cửa hẹp, mắt đã đi được ba chặng: gian có hai người đứng, gian phía trước, rồi ngoài trời. Người Hà Lan gọi cái nhìn xuyên qua cửa như thế là *doorkijkje*, và de Hooch đã vẽ nó hết lần này đến lần khác. Theo bảo tàng, ông đã vẽ nắng trong gian trước bằng màu trắng nguyên chất.
 
 ![Tranh vẽ lại giản lược, đánh dấu cánh cửa để ngỏ, cửa hầm, điểm tụ của mạch gạch và ba lớp không gian](/images/pieter-de-hooch-cua-mo-nhin-sang-phong-khac.svg)
 

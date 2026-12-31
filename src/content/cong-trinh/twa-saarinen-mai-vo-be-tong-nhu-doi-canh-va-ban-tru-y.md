@@ -29,7 +29,7 @@ Hôm nay nhà ga ấy nổi tiếng vì hình dáng giống một con chim sắp
 
 Theo lời Kevin Roche, người cùng thiết kế, phương án đầu tiên của Eero Saarinen là một chiếc vỏ hình bầu dục đặt trên bốn điểm tựa, có dầm viền quanh mép. Saarinen thấy nó gượng gạo. Ông không ngồi sửa bản vẽ mà làm mô hình: trước là mô hình đất sét, sau đó là những khối bìa cứng lớn hơn, để chỉnh từng mặt mái và những đường gờ chia mái ra thành bốn phần. Các trụ đỡ, hình dạng phức tạp nhất, được uốn bằng dây thép để biết khoảng trống cần cho bê tông và cốt thép, rồi bọc một lớp bìa mỏng cho thành khối đặc.
 
-Cách làm ấy đủ giải thích vì sao mái nhìn như được nặn chứ không phải được vẽ. Cũng khoảng thời gian ấy, Saarinen chọn bài dự thi của Jørn Utzon trong số các bài vào chung kết cuộc thi Nhà hát Sydney, như mình đã kể trong bài [Nhà hát Sydney](/cong-trinh/sydney-opera-house-utzon-mai-vo-cung-mot-mat-cau/). Hai bên cùng gặp một việc: hình khối đã có rồi, giờ phải tìm cách làm ra nó bằng bê tông.
+Cách làm ấy đủ giải thích vì sao cái mái trông như được nặn ra bằng tay. Cũng khoảng thời gian ấy, Saarinen chọn bài dự thi của Jørn Utzon trong số các bài vào chung kết cuộc thi Nhà hát Sydney, như mình đã kể trong bài [Nhà hát Sydney](/cong-trinh/sydney-opera-house-utzon-mai-vo-cung-mot-mat-cau/). Hai bên cùng gặp một việc: hình khối đã có rồi, giờ phải tìm cách làm ra nó bằng bê tông.
 
 Người ta đọc hình mái theo nhiều cách. Có người thấy những chiếc vỏ lệch tâm, người khác thấy những vòm trụ giao nhau, còn một phân tích gần đây cho rằng đó là bốn thùy, mỗi thùy như một mái vòm cụt tựa trên hai chân. 
 

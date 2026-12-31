@@ -25,11 +25,11 @@ Ví dụ thế này: chiều nào bạn cũng ngồi bên cái bàn sát cửa s
 
 Trong *Trải nghiệm kiến trúc* (1959, bản Việt 2007, chương VIII), Steen Eiler Rasmussen kể rằng nhà Hà Lan thế kỷ 17 hẹp và sâu, vì đất khó kiếm. Nhà chỉ nhận sáng từ phía trước và phía sau, nên cửa sổ làm rộng, rồi chia thành các phần độc lập. Phần trên là ô kính cố định. Phần dưới là cánh chớp, về sau người ta lắp thêm kính và cho cánh mở vào trong.
 
-Cách chia ấy dùng được vào nhiều việc. Trời đẹp thì mở cánh dưới để nhìn ra ngoài. Trời xấu thì ô kính trên vẫn đủ sáng. Mỗi phần đóng mở riêng, lại còn có rèm. Mình hình dung nó giống việc kéo rèm nửa dưới của cửa nhà mình: nửa trên vẫn cho sáng vào, nửa dưới lo chuyện nhìn ra và chuyện che. Phép so sánh này của mình, không phải của Rasmussen.
+Cách chia ấy dùng được vào nhiều việc. Trời đẹp thì mở cánh dưới để nhìn ra ngoài. Trời xấu thì ô kính trên vẫn đủ sáng. Mỗi phần đóng mở riêng, lại còn có rèm. Mình hình dung nó giống việc kéo rèm nửa dưới của cửa nhà mình: nửa trên vẫn cho sáng vào, nửa dưới lo chuyện nhìn ra và chuyện che. Phép so sánh với tấm rèm này là của riêng mình.
 
 ## Một phía sáng, một bức tường trắng
 
-Rasmussen nhận xét rằng Vermeer hay vẽ phòng có cửa sổ dài chạy sát bức tường bên trái, ánh sáng đến từ một phía, tường phía sau trắng. Ta không thấy cả căn phòng một lúc, mà cảm nhận nó qua ánh sáng phản xạ lên đồ vật. Ông còn lưu ý rằng mỗi cửa sổ có một cái bóng riêng.
+Rasmussen nhận xét rằng Vermeer hay vẽ phòng có cửa sổ dài chạy sát bức tường bên trái, ánh sáng đến từ một phía, tường phía sau trắng. Mắt ta chỉ bắt được một góc phòng, còn cả không gian thì ta cảm nhận qua ánh sáng phản xạ lên đồ vật. Ông còn lưu ý rằng mỗi cửa sổ có một cái bóng riêng.
 
 Bạn thử nhìn bức *Sĩ quan và cô gái cười* ở ảnh bìa (khoảng 1657, 50,5 × 46 cm, Bộ sưu tập Frick, New York). Ánh sáng đi vào từ khung cửa sổ bên trái, qua một cánh mở. Phía sau, tấm bản đồ xứ Holland và Tây Friesland treo trên bức tường trắng. Cô gái mặc áo vàng và tạp dề xanh, người sĩ quan khoác áo đỏ. Mọi màu trong tranh đều nhận ánh sáng từ cùng một phía, nên cả căn phòng ăn khớp với nhau.
 
@@ -41,7 +41,7 @@ Còn trong bức *Thiếu nữ với bình nước* (khoảng 1662, Bảo tàng 
 
 Rasmussen dùng một thí nghiệm đơn giản để giải thích. Đặt hai mặt phẳng trắng ở góc phòng, chiếu cùng một độ sáng, thì đường góc biến mất. Chỉ cần một mặt tối hơn một chút là khối hiện ra. Ánh sáng chiếu thẳng góc vào mặt vật thì ít bóng nhất, nên vật trông phẳng. Ánh sáng xiên làm nổi chỗ lồi chỗ lõm.
 
-Ông nói rộng ra: ánh sáng tuyệt vời không phải là nhiều ánh sáng. Người chụp ảnh giỏi thử đi thử lại cho đến khi tìm đúng hướng. Người làm việc tinh thì hay cố tăng lượng sáng thay vì tìm hướng đúng. Vì vậy phòng sáng từ một phía cho khối rõ nhất, và đó là chỗ Vermeer thắng. Mình có viết kỹ hơn ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); còn khi ánh sáng đến từ trên đỉnh thì mời bạn xem [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/).
+Ông nói rộng ra: ánh sáng tuyệt vời không phải là nhiều ánh sáng. Người chụp ảnh giỏi thử đi thử lại cho đến khi tìm đúng hướng. Người làm việc tinh thì hay cố tăng lượng sáng thay vì tìm hướng đúng. Vì vậy phòng sáng từ một phía cho khối rõ nhất, và Vermeer đã thắng nhờ những căn phòng như thế. Mình có viết kỹ hơn ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); còn khi ánh sáng đến từ trên đỉnh thì mời bạn xem [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/).
 
 Cũng theo Rasmussen, chỉ cần dời cửa sổ từ giữa tường ra sát góc là tính cách căn phòng đổi hẳn. Cửa sổ sát tường bên làm bức tường kề nó thành một tấm phản xạ, nên tấm thảm hay bức tranh treo gần đó sáng lên rất đẹp.
 
@@ -51,7 +51,7 @@ Rasmussen đặt Vermeer cạnh một họa sĩ cùng thời, Pieter de Hooch. T
 
 Ông còn kể một lần thử. Nhóm của ông đóng các cánh chớp lại trong một căn phòng ở Charlottenborg (Copenhagen) và tái tạo được cả ánh sáng của Rembrandt lẫn của Vermeer. Rembrandt dồn sáng vào một điểm, phần còn lại chìm trong tối. Vermeer để ánh sáng chảy dọc một bức tường. Vậy là hai họa sĩ khác nhau nhiều chỉ vì cách họ mở và đóng cùng một thứ: ô cửa.
 
-Có một lời dặn nhỏ, của mình. Ở Việt Nam mặt trời lên cao, nắng gắt, nên phải che nắng trước rồi mới tính chuyện lấy sáng. Cái hay của cánh chớp là ở chỗ chỉnh được, chứ không phải ở chỗ mở thật rộng.
+Có một lời dặn nhỏ, của mình. Ở Việt Nam mặt trời lên cao, nắng gắt, nên phải che nắng trước rồi mới tính chuyện lấy sáng. Cánh chớp quý ở chỗ bạn khép bớt hay mở thêm được tùy theo nắng.
 
 ## Thử với cửa sổ nhà bạn
 
@@ -62,6 +62,6 @@ Bạn không cần phòng hướng bắc hay kính chì. Chỉ cần một buổ
 - **Đặt vài món đồ.** Cái ly, quyển sách, chậu cây. Xem bóng của chúng đổ về đâu và mép nào sáng lên nhờ tường phản chiếu.
 - **Đổi giờ.** Nhìn lại lúc trưa và lúc chiều. Màu của cùng một cái ly có đổi không?
 
-Nếu thấy căn phòng "có khối" hơn, chứ không chỉ sáng hơn, thì bạn đang nhìn bằng con mắt của Vermeer. Lần sau đi ngang một cửa sổ, bạn thử xem nó quay về hướng nào.
+Nếu che bớt rồi mà thấy căn phòng "có khối" hơn, thì bạn đang nhìn bằng con mắt của Vermeer. Lần sau đi ngang một cửa sổ, bạn thử xem nó quay về hướng nào.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

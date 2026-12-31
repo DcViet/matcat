@@ -27,7 +27,7 @@ At a parapet wall the detail comes in two parts. Below, the base flashing (on a 
 
 Watts adds something few people notice: traditional bitumen can only be bent about 45 degrees in one go, so a fillet is placed at the wall base to ease the membrane up. Rubber-modified, reinforced bitumen can bend as far as 90 degrees (pp. 390–409).
 
-The cover photo shows sheet lead around a chimney stack on a tiled roof in Trimingham, England, not a flat roof. I chose it because you can see the lead spread out across the roof, then turn up the brick with its upper edge cut in steps along the courses, the stepped flashing Ching mentions for stone walls.
+The cover photo shows sheet lead around a chimney stack on a tiled roof in Trimingham, England. I chose it because you can see the lead spread out across the roof, then turn up the brick with its upper edge cut in steps along the courses, the stepped flashing Ching mentions for stone walls.
 
 ## Pipes and railing posts through the roof
 
@@ -60,7 +60,7 @@ Take this list with you when you sit down with your architect and builders:
 - Where does the detail rely on a single line of sealant? If that line opens, where does the water go?
 - Who inspects each joint, and when, before tiles cover it up?
 
-The numbers here come from books written for Britain and the United States. I give them so you have something to ask about, not to apply directly to your own house. For the last question, I would ask the builder to photograph each joint before the paving goes over it, because afterward there is no chance to look.
+The numbers here come from books written for Britain and the United States. Treat them as reference points for your questions, and check them against conditions at your own house before applying any. For the last question, I would ask the builder to photograph each joint before the paving goes over it, because afterward there is no chance to look.
 
 Next time it rains, stand at the door to your roof terrace and look along the foot of the parapet and around each pipe. Then open the detail drawings and check whether the four places in the diagram have been drawn on their own.
 

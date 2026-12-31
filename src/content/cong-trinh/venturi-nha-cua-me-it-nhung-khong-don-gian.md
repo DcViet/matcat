@@ -29,13 +29,13 @@ Cuốn sách nói gì thì mình đã kể ở bài [Cả hai, chứ đừng ch�
 
 Hãy nhìn ảnh đầu bài. Có mái dốc, có cửa, có cửa sổ, có ống khói: đúng những thứ ta vẽ khi còn bé xíu. Venturi cũng tự nói mặt tiền giống một bức tranh trẻ con vẽ nhà. Giữa thập niên 1960, người ta quen làm nhà ở mái bằng, cho tầng trệt mở ra bằng cột và kính, nên giữ lại cái mái dốc là một lựa chọn có chủ ý.
 
-Nhưng đứa trẻ sẽ không vẽ cái đầu hồi bị chẻ đôi ngay đỉnh, để lộ một khe hở với ống khói thò lên. Cũng không vẽ chiếc vòm mỏng dán lên tường phía trên cửa vào, một đường cong chỉ để trang trí chứ không gánh sức nặng nào. Ngôi nhà vừa là hình ngôi nhà quen mắt, vừa tự nhắc người xem rằng đó chỉ là hình. Căn nhà rộng khoảng 170 m², năm phòng, hai tầng, chỗ cao nhất là đỉnh ống khói, khoảng 9 mét. Nhỏ vậy mà Vincent Scully, người viết lời giới thiệu cuốn sách, từng gọi nó là ngôi nhà nhỏ mà lớn nhất của nửa sau thế kỷ XX.
+Nhưng đứa trẻ sẽ không vẽ cái đầu hồi bị chẻ đôi ngay đỉnh, để lộ một khe hở với ống khói thò lên. Cũng không vẽ chiếc vòm mỏng dán lên tường phía trên cửa vào, một đường cong thuần túy làm duyên cho mặt tiền. Ngôi nhà vừa là hình ngôi nhà quen mắt, vừa tự nhắc người xem rằng đó chỉ là hình. Căn nhà rộng khoảng 170 m², năm phòng, hai tầng, chỗ cao nhất là đỉnh ống khói, khoảng 9 mét. Nhỏ vậy mà Vincent Scully, người viết lời giới thiệu cuốn sách, từng gọi nó là ngôi nhà nhỏ mà lớn nhất của nửa sau thế kỷ XX.
 
 ## Ống khói và cầu thang giành nhau một chỗ
 
 Bước vào trong, cách làm cho gọn sẽ bảo: ống khói một chỗ, cầu thang một chỗ, đừng để chúng vướng nhau. Venturi làm ngược lại. Cả hai đều đòi chiếm lõi giữa nhà, và kết quả là cái nọ ép cái kia, mỗi thứ hơi méo đi một chút. Nếu bạn từng xếp tủ lạnh, cửa ra vào và cầu thang chen trong cái bếp quá nhỏ thì sẽ hiểu cảnh ấy: ai cũng có lý do để đứng đó, và không ai chịu nhường hẳn.
 
-Đầu cầu thang còn đáng nhớ hơn. Nó nhìn như dẫn lên một tầng ba không có. Venturi coi chuyện đó là một trò đùa dễ thương: nhìn một kiểu thì cầu thang đi đâu cũng không tới, nhìn kiểu khác thì nó giống cái thang để với tới ô cửa sổ vòm cao trên kia. Cùng một bậc thang mang hai nghĩa trái nhau, và hai nghĩa ấy sống chung được. Đó chính là "cả hai và" mà ông viết trong sách.
+Đầu cầu thang còn đáng nhớ hơn. Nó nhìn như dẫn lên một tầng ba không có. Venturi coi chuyện đó là một trò đùa dễ thương: nhìn một kiểu thì cầu thang đi đâu cũng không tới, nhìn kiểu khác thì nó giống cái thang để với tới ô cửa sổ vòm cao trên kia. Cùng một bậc thang mang hai nghĩa trái nhau, và hai nghĩa ấy sống chung được. Chữ "cả hai và" trong sách của ông hiện ra ngay trên mấy bậc thang này.
 
 ## Cửa sổ nhiều cỡ trên cùng một mặt tường
 
@@ -49,7 +49,7 @@ Người ấy là bà Vanna Venturi, lúc đó là một góa phụ gần bảy 
 
 ## Phức tạp phải tốn công
 
-Mình cũng không muốn bạn hiểu rằng càng rối càng hay. Chính Venturi phân biệt phức tạp thật với phức tạp giả, và ngay trong chương mở đầu, ông dẫn lời Paul Rudolph rằng Mies làm được những tòa nhà đẹp vì đã bỏ qua rất nhiều bài toán (tr. 16). Với ông, đơn giản đẹp nhất khi nó đứng trên một nền phức tạp đã được giải xong. Còn ngôi nhà này cho thấy sự phức tạp đòi bao nhiêu công: theo các nguồn về công trình, ông đã sửa phương án ít nhất năm lần, và nhiều mô hình tỉ lệ của các phương án ấy hiện vẫn nằm trong bộ sưu tập của MoMA. Cái "chen chúc" mà ta nhìn thấy là kết quả của một quá trình cân nhắc, không phải ngẫu hứng.
+Mình cũng không muốn bạn hiểu rằng càng rối càng hay. Chính Venturi phân biệt phức tạp thật với phức tạp giả, và ngay trong chương mở đầu, ông dẫn lời Paul Rudolph rằng Mies làm được những tòa nhà đẹp vì đã bỏ qua rất nhiều bài toán (tr. 16). Với ông, đơn giản đẹp nhất khi nó đứng trên một nền phức tạp đã được giải xong. Còn ngôi nhà này cho thấy sự phức tạp đòi bao nhiêu công: theo các nguồn về công trình, ông đã sửa phương án ít nhất năm lần, và nhiều mô hình tỉ lệ của các phương án ấy hiện vẫn nằm trong bộ sưu tập của MoMA. Cái "chen chúc" mà ta nhìn thấy đã đi qua cả một quá trình cân nhắc kỹ lưỡng.
 
 ## Mang gì về cho ngôi nhà của bạn
 
@@ -61,6 +61,6 @@ Mình nghĩ có ba điều dùng được.
 
 Điều thứ ba, đòi hỏi của một người cụ thể là chỗ bắt đầu tốt nhất. Một bà cụ không lái xe, một người con cần chỗ làm việc, một bộ đồ cổ: ba dữ kiện nhỏ, và chúng sinh ra cả ngôi nhà.
 
-Bạn thử vẽ nhà mình như một đứa trẻ vẽ: mái, cửa, vài ô cửa sổ, một ống khói. Rồi viết bên cạnh ba chỗ bên trong chẳng giống bức vẽ ấy chút nào, mà gia đình bạn nhất định không muốn bỏ. Ba chỗ đó chính là phần "ít thì chán" của nhà bạn.
+Bạn thử vẽ nhà mình như một đứa trẻ vẽ: mái, cửa, vài ô cửa sổ, một ống khói. Rồi viết bên cạnh ba chỗ bên trong chẳng giống bức vẽ ấy chút nào, mà gia đình bạn nhất định không muốn bỏ. Phần "ít thì chán" của nhà bạn nằm ở ba chỗ ấy.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

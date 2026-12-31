@@ -21,7 +21,7 @@ Khi nhà xây xong, thợ lắp máy lạnh thường hỏi đúng một câu: d
 
 ## Quanh dàn nóng cần chừa bao nhiêu chỗ thoáng?
 
-Chừa theo số của hãng, không theo cảm giác "còn nhét vừa". Hướng dẫn lắp đặt dòng máy tách Daikin R32 Split Series vẽ khá rõ. Với máy 18.000 và 24.000 BTU, khi máy đứng cạnh tường, khoảng hở phải hơn 100 mm ở phía lưng, hơn 50 mm hai bên hông và hơn 350 mm ở phía thổi gió. Phía thổi mà có tường thì tường ấy không cao quá 1.200 mm. Máy nhỏ 9.000 và 12.000 BTU đòi số khác: khi có tường bao ba phía, cần hơn 150 mm ở lưng, hơn 300 mm ở phía thổi và hơn 50 mm ở hông. Cả hai cỡ đều dặn chừa thêm chỗ thao tác: 300 mm phía trên nếu máy nằm dưới trần hay mái hiên, và khoảng 250 mm tính từ tường ở phía nối ống.
+Khoảng thoáng ấy bạn nên lấy theo số của hãng, vì cảm giác "còn nhét vừa" rất dễ đánh lừa. Hướng dẫn lắp đặt dòng máy tách Daikin R32 Split Series vẽ khá rõ. Với máy 18.000 và 24.000 BTU, khi máy đứng cạnh tường, khoảng hở phải hơn 100 mm ở phía lưng, hơn 50 mm hai bên hông và hơn 350 mm ở phía thổi gió. Phía thổi mà có tường thì tường ấy không cao quá 1.200 mm. Máy nhỏ 9.000 và 12.000 BTU đòi số khác: khi có tường bao ba phía, cần hơn 150 mm ở lưng, hơn 300 mm ở phía thổi và hơn 50 mm ở hông. Cả hai cỡ đều dặn chừa thêm chỗ thao tác: 300 mm phía trên nếu máy nằm dưới trần hay mái hiên, và khoảng 250 mm tính từ tường ở phía nối ống.
 
 Hướng dẫn còn thêm một câu rất đáng nhớ: chừa càng rộng thì máy chạy càng hiệu quả. Lý do dễ hình dung: máy hút gió từ lưng và hông rồi thổi hơi nóng ra phía trước. Chỗ nào bí quá, hơi nóng vừa thổi ra đã bị hút ngược vào.
 
@@ -41,7 +41,7 @@ Việc nên làm ngay trên công trình là đứng tại chỗ định đặt 
 
 Bức ảnh đầu bài chụp mặt tường sau của một dãy nhà phố ở Chinatown, Singapore. Dàn nóng bám kín tường, kèm giàn thép và thang sắt dựng sẵn để thợ leo tới từng máy. Muốn lau dàn, kiểm tra ống hay thay quạt, người thợ phải leo thang và làm việc ở độ cao.
 
-Mình nghiêng về một cách khác: gom các dàn nóng về một **sân kỹ thuật** có cửa mở ra từ trong nhà, có lan can bao quanh. Người lên bảo trì bước ra sân như bước ra ban công, không phải đu người ra ngoài mặt tiền. Một máy 24.000 BTU nặng chừng 51 kg (theo bảng thông số của Daikin cho model RKF24), nên cũng cần một lối đủ rộng để khiêng máy vào ra. Hướng dẫn lắp đặt có dặn đúng như vậy: phải có đủ chỗ để mang máy vào và đưa máy ra khỏi vị trí đặt.
+Mình nghiêng về một cách khác: gom các dàn nóng về một **sân kỹ thuật** có cửa mở ra từ trong nhà, có lan can bao quanh. Người lên bảo trì cứ mở cửa bước ra sân như bước ra ban công, khỏi phải đu người ngoài mặt tiền. Một máy 24.000 BTU nặng chừng 51 kg (theo bảng thông số của Daikin cho model RKF24), nên cũng cần một lối đủ rộng để khiêng máy vào ra. Hướng dẫn lắp đặt có dặn đúng như vậy: phải có đủ chỗ để mang máy vào và đưa máy ra khỏi vị trí đặt.
 
 Nền đặt máy phải đủ vững để chịu trọng lượng và rung động, và không làm tiếng máy vang to thêm. Hãng yêu cầu bắt chặt máy bằng bốn bộ bu lông M8 hoặc M10 và đặt máy trên mặt phẳng, nghiêng không quá 3 độ. Sân thượng cũng là chỗ nhiều nhà chọn để đặt dàn nóng; mình đã bàn cách chia sân thượng cho từng việc ở bài [Sân thượng: chọn việc để dùng trước](/bai-viet/san-thuong-dung-lam-gi-cho-khoi-nong/).
 
@@ -62,7 +62,7 @@ Hai cục máy nối với nhau bằng ống đồng bọc cách nhiệt và dâ
 
 Về tiếng ồn, hãng dặn tránh gần phòng ngủ và đặt trên nền chắc. Cuốn *Metric Handbook* (Adler biên tập, ấn bản 2, 1999, chương 37, mục 8.05) cũng nhận xét rằng ở máy lạnh tách, tiếng ồn nằm ở dàn nóng bên ngoài, nên phải tính từ lúc vẽ nhà. Bài [Muốn nhà yên tĩnh, hãy tìm khe hở trước](/bai-viet/nha-yen-tinh-khe-ho-tuong-va-cua-so/) có bàn riêng về những cỗ máy ngoài trời.
 
-Về nước, có hai nơi cần tính. Dàn lạnh trong phòng sinh nước ngưng, phải có ống dẫn xuống một chỗ thoát chứ không để nhỏ ra mặt tiền. Phần dàn nóng thì hướng dẫn dặn đặt ở chỗ thoát nước tốt, nơi nước đọng không có đường đi, và nếu thoát nước kém thì kê máy lên bệ. Kiểu máy có cả chế độ sưởi còn xả nước ra từ dàn nóng, nên đừng để dưới máy món đồ nào sợ ẩm. Mấy điều cần chừa sẵn cho máy lạnh tách mình đã nhắc ở bài [Quạt trần hay máy lạnh](/bai-viet/quat-tran-hay-may-lanh-chon-theo-cho-dat-giuong-va-ban/).
+Về nước, có hai nơi cần tính. Dàn lạnh trong phòng sinh nước ngưng, nên phải có ống đưa nước xuống tận một chỗ thoát, tránh cảnh nhỏ giọt ra mặt tiền. Phần dàn nóng thì hướng dẫn dặn đặt ở chỗ thoát nước tốt, nơi nước đọng không có đường đi, và nếu thoát nước kém thì kê máy lên bệ. Kiểu máy có cả chế độ sưởi còn xả nước ra từ dàn nóng, nên đừng để dưới máy món đồ nào sợ ẩm. Mấy điều cần chừa sẵn cho máy lạnh tách mình đã nhắc ở bài [Quạt trần hay máy lạnh](/bai-viet/quat-tran-hay-may-lanh-chon-theo-cho-dat-giuong-va-ban/).
 
 ## Ba câu để mang theo cuộn thước
 

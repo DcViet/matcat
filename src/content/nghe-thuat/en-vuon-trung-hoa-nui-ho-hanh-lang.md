@@ -16,7 +16,7 @@ tags: ["Chinese garden", "landscape", "Humble Administrator's Garden", "zigzag c
 
 You step into the start of a roofed corridor, a white wall on your left and a pond on your right. Ten steps in, the corridor folds back, and a tall rock appears in front of you that the wall had hidden a moment ago. A dozen more steps and the corridor folds again, the rock slips behind you, the pond opens wide, and a small island sits in the middle. Each turn gives you a new scene.
 
-Chinese gardeners worked exactly this way. They did not build one fine view for you to stand and admire. They laid out a chain of views, then let you walk through them one at a time.
+Chinese gardeners worked exactly this way. They laid out a chain of views, then let you walk through them one at a time.
 
 ## Five Things for Building a Small World
 
@@ -36,7 +36,7 @@ Hàn stresses two things: a free layout that comes from the Han people's love of
 
 To see this layout in a real place, look at the Humble Administrator's Garden in Suzhou. Wang Xianchen, a Ming dynasty official who retired to his hometown, built it in the early 16th century. The name draws on a line by the scholar Pan Yue: plant trees, build a house, live at ease. The word "humble" is Wang's own joke: he called himself clumsy at government and went off to garden. In 1997 UNESCO listed the garden together with the other classical gardens of Suzhou.
 
-One number is worth noticing: the whole garden covers about 5.2 hectares, roughly seven soccer fields. Inside that land are a large pond joined to smaller ones, several islands, dozens of buildings, and a covered arched bridge, the Flying Rainbow Bridge, that is rare among Suzhou gardens. According to Wikipedia, the islands in the pond recreate the islands of the immortals in the Eastern Sea. A modest plot, and into it go mountain, sea, and fairy islands. That is why I call it a small world.
+One number is worth noticing: the whole garden covers about 5.2 hectares, roughly seven soccer fields. Inside that land are a large pond joined to smaller ones, several islands, dozens of buildings, and a covered arched bridge, the Flying Rainbow Bridge, that is rare among Suzhou gardens. According to Wikipedia, the islands in the pond recreate the islands of the immortals in the Eastern Sea. A modest plot holds mountain, sea, and fairy islands, so I call it a small world.
 
 To fit in so much without feeling cramped, the garden maker has to hide things. And to hide things, they use corridors.
 
@@ -54,7 +54,7 @@ Reid, in *From Concept to Form in Landscape Design* (2006, chapter 3), calls thi
 
 Changing scenes with nowhere for the eye to rest leave a visitor merely confused. Reid names two techniques that give each scene a focus. One is focalization: arrange the surrounding objects so they lead the eye to one spot. The other is enframement: use something outside the scene as a frame that directs the line of sight to part of the view. The small houses and bankside pavilions Hàn mentions are exactly this kind of accent: the eye catches on the pavilion first, then spreads out across the water.
 
-The Humble Administrator's Garden has round gateways, moon gates, opening in white walls. Look through one from the corridor and you do not see the whole garden but a slice of it, with rock, branch, and patch of light. That is enframement in Reid's sense. The book does not single out moon gates.
+The Humble Administrator's Garden has round gateways, moon gates, opening in white walls. Look through one from the corridor and you do not see the whole garden but a slice of it, with rock, branch, and patch of light. The round gateway is doing what Reid calls enframement. The book does not single out moon gates.
 
 Reid also has a point about balance. Formal balance is geometric, symmetrical, fixed, and predictable. Informal balance is asymmetrical, flexible, and feels natural. The Chinese garden takes the second route: a heavy mass of rock on one side, a wide and light pond on the other, unlike each other and yet in balance. And there is a warning worth keeping: use emphasis in moderation, because if everything stands out, nothing does.
 

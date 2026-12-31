@@ -28,15 +28,15 @@ Tháng 8/1930 ông rời ghế giám đốc. Theo Cohen, Mies van der Rohe đư�
 
 ## Bauhaus là chuyện xã hội
 
-Bài của Meyer mang tên "Bauhaus und Gesellschaft", tức "Bauhaus và xã hội". Ông mở đầu bằng ý: thiết kế đúng đắn là một hình thức tổ chức của sự tồn tại. Rồi ông viết rằng Bauhaus Dessau không phải một hiện tượng nghệ thuật mà là một hiện tượng xã hội (tr. 2–3).
+Bài của Meyer mang tên "Bauhaus und Gesellschaft", tức "Bauhaus và xã hội". Ông mở đầu bằng ý: thiết kế đúng đắn là một hình thức tổ chức của sự tồn tại. Rồi ông gạt cách gọi Bauhaus Dessau là hiện tượng nghệ thuật, và viết rằng đây là một hiện tượng xã hội (tr. 2–3).
 
-Từ đó, nhiệm vụ của người thiết kế do xã hội giao, không do sở thích riêng. Ông kể ra một danh sách dài: trường học, vườn và nhà cho nhân dân, hàng trăm nghìn căn nhà ở bình dân, hàng triệu món đồ gỗ giá vừa phải. Người thiết kế phục vụ cộng đồng, nên phải quan sát đời sống và tâm hồn của những người sẽ dùng thứ mình làm.
+Từ đó, theo ông, người thiết kế nhận nhiệm vụ từ chính xã hội. Ông kể ra một danh sách dài: trường học, vườn và nhà cho nhân dân, hàng trăm nghìn căn nhà ở bình dân, hàng triệu món đồ gỗ giá vừa phải. Người thiết kế phục vụ cộng đồng, nên phải quan sát đời sống và tâm hồn của những người sẽ dùng thứ mình làm.
 
 Chữ "nhân dân" (Volk) trong bài mang sắc thái của thập niên 1920, nên mình không đọc nó theo nghĩa về sau.
 
 ## Nghệ thuật là trật tự
 
-Meyer không bỏ chữ nghệ thuật, ông chỉ đổi nghĩa của nó. Theo ông, nghệ thuật không để làm đẹp và cũng không phải hành vi cảm xúc, mà chỉ là trật tự. Mỗi thời có một kiểu trật tự riêng: thời cổ điển là mô-đun của không gian Euclid, thời Gothic là những góc nhọn, thời Phục Hưng là tỷ lệ vàng. Thời của ông cần một trật tự khách quan mới, dành cho mọi người (tr. 2–3).
+Meyer không bỏ chữ nghệ thuật, ông chỉ đổi nghĩa của nó. Theo ông, nghệ thuật chỉ là trật tự. Ông gạt ra khỏi nó cả việc làm đẹp lẫn hành vi cảm xúc. Mỗi thời có một kiểu trật tự riêng: thời cổ điển là mô-đun của không gian Euclid, thời Gothic là những góc nhọn, thời Phục Hưng là tỷ lệ vàng. Thời của ông cần một trật tự khách quan mới, dành cho mọi người (tr. 2–3).
 
 Hiểu như vậy thì lý thuyết nghệ thuật thành một hệ luật sắp xếp mà nhà thiết kế nào cũng cần. "Nghệ sĩ" cũng thôi là một nghề, nó thành thiên chức biết sắp đặt cho gọn.
 
@@ -48,7 +48,7 @@ Phần này của tạp chí khó đọc, nên mình chỉ giữ ý chung. Ý ch
 
 ## Một cái đèn và cuộc cãi nhau
 
-Chữ "phong cách" còn bị đem ra cãi ngay trong số tạp chí này. Naum Gabo cho rằng Bauhaus muốn tạo ra một phong cách, và lấy cái đèn cầu của xưởng kim loại làm ví dụ: họ chọn hình cầu, hình trụ chỉ vì mê chúng. Marianne Brandt đáp lại: cái đèn ra đời từ đường cong ánh sáng, từ chuyện tiết kiệm, từ thử nghiệm và tính toán, dù vẫn có phần cảm tính. Họ không phát minh bóng đèn, họ tìm cách dùng nó cho hợp bản chất, chứ không bắt chước hình ngọn nến hay đèn dầu.
+Chữ "phong cách" còn bị đem ra cãi ngay trong số tạp chí này. Naum Gabo cho rằng Bauhaus muốn tạo ra một phong cách, và lấy cái đèn cầu của xưởng kim loại làm ví dụ: họ chọn hình cầu, hình trụ chỉ vì mê chúng. Marianne Brandt đáp lại: cái đèn ra đời từ đường cong ánh sáng, từ chuyện tiết kiệm, từ thử nghiệm và tính toán, dù vẫn có phần cảm tính. Bóng đèn vốn đã có, việc họ làm là tìm cách dùng nó cho hợp bản chất, bỏ hẳn lối bắt chước hình ngọn nến hay đèn dầu.
 
 Gabo đáp tiếp: đèn cầu Bauhaus bắt chước đúng một kiểu bóng bán mờ có sẵn trên thị trường, lại thêm lớp thủy tinh làm tối đi. Theo ông, chỉ lối nghĩ về hình thức, và do đó về phong cách, mới gây ra sai lầm (tr. 21).
 

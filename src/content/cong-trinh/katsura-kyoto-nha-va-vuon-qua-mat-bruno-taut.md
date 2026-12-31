@@ -55,7 +55,7 @@ Phần mình thấy khéo nhất nằm ở mép ngoài. Trước các phòng ch�
 
 Phía trong, các phòng ngăn với nhau bằng *shoji* và *fusuma*. Kéo cánh ra thì hai phòng thành một, đóng lại thì thành hai (mình đã kể riêng về lớp giấy này trong bài [Shoji: tấm giấy biến nắng gắt thành ánh sáng dịu dàng](/nghe-thuat/shoji-tam-giay-bien-nang-thanh-anh-sang-diu/)). Nhà vì thế co giãn theo từng buổi tiệc, từng đêm trăng.
 
-Còn cách ba khối nhà đứng cạnh nhau cũng có tên riêng: *gankō*, đàn ngỗng bay. Mỗi khối lùi một bước so với khối kia, chạm nhau ở một góc, và khối nào cũng có mặt nhìn ra ao. Nhờ vậy, từ gần như phòng nào bạn cũng thấy vườn, chứ không phải chỉ phòng đẹp nhất. Bên kia ao là những nhà trà rải rác như Shōkintei, mái tranh, sàn rộng chừng 56 mét vuông, hay Geppa-rō, sàn chừng 26 mét vuông. Chúng nhỏ, khiêm tốn, và là lý do để người ta bước ra khỏi nhà chính.
+Còn cách ba khối nhà đứng cạnh nhau cũng có tên riêng: *gankō*, đàn ngỗng bay. Mỗi khối lùi một bước so với khối kia, chạm nhau ở một góc, và khối nào cũng có mặt nhìn ra ao. Nhờ vậy, gần như ngồi ở phòng nào bạn cũng nhìn thấy vườn. Bên kia ao là những nhà trà rải rác như Shōkintei, mái tranh, sàn rộng chừng 56 mét vuông, hay Geppa-rō, sàn chừng 26 mét vuông. Chúng nhỏ, khiêm tốn, và là lý do để người ta bước ra khỏi nhà chính.
 
 ## Taut nhìn thấy gì ở Katsura
 
@@ -63,7 +63,7 @@ Nhiều người nhớ Taut như người khen sự giản dị. Nhưng trong cu
 
 Có lẽ vì vậy mà Katsura vẫn còn bài học cho người làm nhà hôm nay. Theo Bognar, sàn hiên bằng tre của Katsura là ý cho công trình Water/Glass của Kuma, và nói chung ông nhận ra giá trị truyền thống của Nhật qua mắt Taut, một người ngoài cuộc, trước khi nhận ra nó qua mắt người trong nước. Bạn có thể đọc thêm về cách ông biến nhận ra ấy thành vật liệu trong bài [Kengo Kuma và nghệ thuật làm nhẹ công trình](/cong-trinh/kengo-kuma-hat-hoa-vat-lieu-nhe/).
 
-Taut ở Nhật thêm ba năm rồi sang Istanbul, mất ở đó năm 1938. Công trình duy nhất của ông còn lại ở Nhật là phần mở rộng biệt thự Hyuga ở Atami (1936). Nhưng cách nhìn ông để lại cho Katsura thì ở lại: nhìn một ngôi nhà bằng cách nó nối với đất, với cây, với con đường dạo, chứ không bằng mặt tiền.
+Taut ở Nhật thêm ba năm rồi sang Istanbul, mất ở đó năm 1938. Công trình duy nhất của ông còn lại ở Nhật là phần mở rộng biệt thự Hyuga ở Atami (1936). Nhưng cách nhìn ông để lại cho Katsura thì ở lại: muốn hiểu một ngôi nhà, hãy xem nó nối với đất, với cây và với con đường dạo ra sao.
 
 ## Ba việc thử ở nhà mình
 

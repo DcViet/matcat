@@ -28,7 +28,7 @@ It stands at 31 rue Saint-Guillaume, near Boulevard Saint-Germain. You can't see
 
 The building job hit a snag right away. The tenant on the top floor, an elderly woman, flatly refused to leave. The Dalsaces couldn't buy out that floor, so they did something few would think of. The bottom three floors of the old house were demolished, the top floor was kept intact, and the new house was built directly beneath it. According to the Society of Architectural Historians (2011), the new house takes up about two thirds of the height of the nineteenth-century building around it.
 
-Picture it: you're working in a room two storeys high, and above the ceiling an old lady is making tea. That was the first constraint, and it's also why the house needed a steel frame, which is light and compact and can be erected under a floor that stays occupied.
+Picture it: you're working in a room two storeys high, and above the ceiling an old lady is making tea. Because of this first constraint, the house needed a steel frame, which is light and compact and can be erected under a floor that stays occupied.
 
 ## A wall that holds the light
 

@@ -29,7 +29,7 @@ Theo Fondation Claude Monet, khi ông dọn đến, khu vườn quanh nhà rộn
 
 Monet làm điều mà người chủ nhà bình thường ít dám làm. Ông cho dỡ hàng hoàng dương, và chặt cả hàng vân sam, dù bà Alice, người vợ sau của ông, muốn giữ lại. Thay vào đó ông dựng những vòm sắt cho hoa leo, đến nay vẫn còn. Cây táo nhường chỗ cho anh đào Nhật và cây mơ. Cả mặt đất được phủ kín hoa: thủy tiên, tulip, diên vĩ, anh túc phương Đông, mẫu đơn, và dọc lối giữa là hồng leo cùng sen cạn.
 
-Nửa bên trái khu vườn, theo mô tả của Fondation, ông trồng thành những luống hình chữ nhật mỗi luống một màu, "như các màu trên bảng pha". Cái hay của cách nghĩ này là người làm vườn đã nghĩ như người vẽ. Màu không nằm lẫn lộn trong từng bông hoa, mà được đặt thành mảng, để mắt nhìn từ xa thấy cả mảng ấy như một nét cọ.
+Nửa bên trái khu vườn, theo mô tả của Fondation, ông trồng thành những luống hình chữ nhật mỗi luống một màu, "như các màu trên bảng pha". Cái hay của cách nghĩ này là người làm vườn đã nghĩ như người vẽ. Màu được gom lại thành từng mảng, để mắt nhìn từ xa thấy cả mảng ấy như một nét cọ.
 
 ## Quyết định năm 1893
 

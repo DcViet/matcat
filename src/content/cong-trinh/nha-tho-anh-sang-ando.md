@@ -77,7 +77,7 @@ Theo lời Ando, bản phác giúp ông làm rõ và gọt giũa hình ảnh ban
 
 Trước khi học theo, cũng nên dè dặt. Phần lớn lời khen dành cho Ando trong các sách mình đọc đều đến từ những nhà phê bình vốn quý trọng ông. Đem về nhà Việt lại càng khó: mình nghĩ kiểu sân trời của ông phải tính đến mưa, nóng và ẩm.
 
-Mình còn nghĩ thêm một điều: ở xứ nhiều nắng, một khe sáng hẹp trên bức tường kín rất dễ thành một điểm chói, một điểm nóng. Kahn từng gặp đúng bài toán ấy ở Luanda, và ông đặt một bức tường chắn nắng cách cửa sổ vài bước, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Nên có lẽ điều đem về nhà được chỉ là mấy việc nhỏ, chứ không cần cả ngôi nhà thờ: bớt cửa, giữ nền tối, và chỉ cho ánh sáng vào những chỗ đáng để nó vào.
+Mình còn nghĩ thêm một điều: ở xứ nhiều nắng, một khe sáng hẹp trên bức tường kín rất dễ thành một điểm chói, một điểm nóng. Kahn từng gặp đúng bài toán ấy ở Luanda, và ông đặt một bức tường chắn nắng cách cửa sổ vài bước, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Nên có lẽ bạn chỉ cần đem về nhà mình mấy việc nhỏ: bớt cửa, giữ nền tối, và chỉ cho ánh sáng vào những chỗ đáng để nó vào.
 
 Thử một buổi sáng nhé: kéo rèm kín, chừa lại một khe thôi. Rồi ngồi yên một lúc.
 

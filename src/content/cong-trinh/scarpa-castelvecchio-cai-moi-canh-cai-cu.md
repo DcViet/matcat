@@ -25,7 +25,7 @@ Nhưng bài toán trong đó, đặt cái mới cạnh cái cũ sao cho cả hai
 
 Scarpa (1906–78) là kiến trúc sư người Ý. Mình xếp ông vào dòng hiện đại muộn, thiên về bối cảnh. Cách làm của ông gói được trong một câu: đặt kiến trúc đương đại một cách cẩn trọng vào môi trường có sẵn, dùng hình và vật liệu nhận ra được nhưng bổ sung cho cái cũ, và tôn trọng tuyến đi, chuyển động, tầm nhìn. Ví dụ mà *The Fundamentals of Architecture* (AVA, 2007) nêu là Castelvecchio ở Verona. Lâu đài vẫn đọc được là lâu đài, nhưng đã thành một bảo tàng kèm vườn điêu khắc đương đại.
 
-Lâu đài do nhà Scaliger dựng giữa thế kỷ 14 (1354 đến 1356), về sau thành đồn quân sự thời Napoleon. Scarpa cải tạo nó thành bảo tàng qua nhiều giai đoạn, khoảng 1959 đến 1973 (các nguồn ghi mốc hơi khác nhau). Một chi tiết nổi tiếng của ông là bức tượng Cangrande I cưỡi ngựa, đặt trên một giá bê tông nhô ra ở chỗ các cánh lâu đài gặp nhau. Bài này không dắt bạn đi dạo từng phòng, mà dùng lâu đài làm chỗ để hỏi vài câu. Ảnh bìa là bức tường thành bên ngoài, tức phần "cái cũ" mà ông phải đặt cái mới cạnh.
+Lâu đài do nhà Scaliger dựng giữa thế kỷ 14 (1354 đến 1356), về sau thành đồn quân sự thời Napoleon. Scarpa cải tạo nó thành bảo tàng qua nhiều giai đoạn, khoảng 1959 đến 1973 (các nguồn ghi mốc hơi khác nhau). Một chi tiết nổi tiếng của ông là bức tượng Cangrande I cưỡi ngựa, đặt trên một giá bê tông nhô ra ở chỗ các cánh lâu đài gặp nhau. Trong bài này, mình mượn tòa lâu đài làm chỗ để hỏi vài câu. Ảnh bìa là bức tường thành bên ngoài, tức phần "cái cũ" mà ông phải đặt cái mới cạnh.
 
 ## Cho nhà cũ một việc mới
 

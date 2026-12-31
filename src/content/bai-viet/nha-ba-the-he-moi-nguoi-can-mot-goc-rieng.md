@@ -23,7 +23,7 @@ Trong hình, hành lang rộng 0,9 m, cửa lọt lòng 0,8 m và giường 1,6 
 
 Người lớn tuổi hay phải dậy đêm, và quãng đường mờ tối ấy là chỗ dễ vấp ngã nhất trong nhà. Các nghiên cứu về chuyện đi tiểu đêm và té ngã cho kết quả chưa thống nhất, nhưng bản hướng dẫn phòng ngã mà CDC của Mỹ soạn cho người cao tuổi (*Patient Handout for Fall Prevention and Good Bladder Health*) nói khá rõ: giữ cho đường từ giường tới nhà vệ sinh thông thoáng, có đèn đêm, và nếu cần thì đặt sẵn ghế vệ sinh cạnh giường.
 
-Với tờ giấy trước mặt, bạn đo được ngay. Ở cách thứ nhất, ông bà phải bước ra hành lang chung, đi chừng 4 m rồi mới tới cửa nhà vệ sinh. Khoảng đó không dài, nhưng cánh cửa hành lang là cánh cửa của cả nhà: ai đó về khuya, bật đèn bếp, là người đang ngái ngủ phải đi ngang giữa những âm thanh ấy. Ở cách thứ hai, nhà vệ sinh dính liền phòng ngủ, cửa mở thẳng từ phòng, chỉ còn khoảng 3 m và không phải qua nơi nào của ai khác. Cách một cũng làm được như vậy, chỉ cần dời cửa nhà vệ sinh vào trong phòng. Quan trọng là bạn nghĩ tới điều đó khi còn đang vẽ mặt bằng, chứ không phải sau khi tường đã xây.
+Với tờ giấy trước mặt, bạn đo được ngay. Ở cách thứ nhất, ông bà phải bước ra hành lang chung, đi chừng 4 m rồi mới tới cửa nhà vệ sinh. Khoảng đó không dài, nhưng cánh cửa hành lang là cánh cửa của cả nhà: ai đó về khuya, bật đèn bếp, là người đang ngái ngủ phải đi ngang giữa những âm thanh ấy. Ở cách thứ hai, nhà vệ sinh dính liền phòng ngủ, cửa mở thẳng từ phòng, chỉ còn khoảng 3 m và không phải qua nơi nào của ai khác. Cách một cũng làm được như vậy, chỉ cần dời cửa nhà vệ sinh vào trong phòng. Điều đáng làm là nghĩ tới chuyện ấy khi còn đang vẽ mặt bằng, để lúc tường đã xây xong thì khỏi phải tiếc.
 
 ## Tiếng ồn đi qua sàn, hay đi qua sân
 

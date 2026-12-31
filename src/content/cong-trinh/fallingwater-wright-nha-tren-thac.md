@@ -58,7 +58,7 @@ Mình thích chi tiết này của Rasmussen vì nó nhắc rằng ảnh mặt �
 
 ## Cộng vào, và cái giá của việc vươn ra
 
-Frederick chia hình khối kiến trúc thành bốn loại: khối cộng, khối trừ, khối đúc và khối trừu tượng (mục 56, tr. 49). Sách dùng bốn công trình để minh họa, trong đó có Fallingwater, nhưng bản dịch mình có không cho biết chắc nó thuộc loại nào. Mình tự đọc thế này: ở đây các thành phần được cộng vào nhau, lõi đá một bên, từng sàn một bên, chứ chẳng ai đục một khối to ra. Đó là suy nghĩ của mình, không phải kết luận của sách.
+Frederick chia hình khối kiến trúc thành bốn loại: khối cộng, khối trừ, khối đúc và khối trừu tượng (mục 56, tr. 49). Sách dùng bốn công trình để minh họa, trong đó có Fallingwater, nhưng bản dịch mình có không cho biết chắc nó thuộc loại nào. Mình tự đọc thế này: ngôi nhà thuộc kiểu khối cộng, được ghép lại từ nhiều thành phần, lõi đá một bên, từng sàn một bên. Sách không kết luận giúp chỗ này, nên bạn hãy xem đây là phần mình tự suy ra.
 
 Vươn ra xa thì phải trả giá, và căn nhà đã trả. Theo các tài liệu về đợt trùng tu, ngay khi tháo ván khuôn, sàn hiên tầng một đã võng xuống chừng 4,4 cm. Đến cuối thập niên 1980, đầu các sàn hẫng võng khoảng 18 cm. Năm 1997, người ta chống tạm một dầm thép dưới sàn. Cuối năm 2001 đến đầu 2002, kỹ sư kéo thêm cáp căng ngoài dầm (kỹ thuật gọi là căng sau) để giữ nó lại. Những lần đo sau đó không ghi thêm độ võng nào nữa, nhưng chỗ võng cũ thì chưa quay về như xưa.
 
@@ -68,7 +68,7 @@ Mình nghĩ chuyện này cho bạn một cách nhìn ôn hòa hơn về bức �
 
 Một ngôi nhà nghỉ bên thác ở Pennsylvania khó mà đem về phố mình. Nhưng cặp đối trọng thì mang được. Ban công, mái hiên hay cái lô gia chìa ra khỏi mặt nhà đều là một cái "thò ra". Câu hỏi của Wright, theo cách mình đọc, là chỗ nào trong nhà đang giữ nó lại? Một bức tường đặc? Một cái cột? Một khối bếp nặng?
 
-Nếu bạn muốn xem một người khác đặt nhà vào đá và nước theo kiểu hoàn toàn khác, mời bạn đọc [Siza ở Leça: cái hồ bơi nằm im giữa đá và biển](/cong-trinh/siza-ho-boi-leca-giua-da-va-bien/). Còn nếu muốn xem Wright ở một góc rất khác, không phải mắt nhìn mà là nhiệt kế, thì có bài [Nhà thảo nguyên của Wright: căn phòng khách tự lo lấy khí hậu](/bai-viet/wright-nha-lien-voi-dat/).
+Nếu bạn muốn xem một người khác đặt nhà vào đá và nước theo kiểu hoàn toàn khác, mời bạn đọc [Siza ở Leça: cái hồ bơi nằm im giữa đá và biển](/cong-trinh/siza-ho-boi-leca-giua-da-va-bien/). Còn nếu muốn xem Wright ở một góc rất khác, qua chiếc nhiệt kế, thì có bài [Nhà thảo nguyên của Wright: căn phòng khách tự lo lấy khí hậu](/bai-viet/wright-nha-lien-voi-dat/).
 
 Thử một chiều nhé: đứng trước nhà bạn hay một ngôi nhà bạn hay đi qua, tìm xem chỗ nào đang "thò ra" và chỗ nào đang "giữ lại". Rồi nhìn kỹ xem hai thứ ấy khác nhau ở chỗ nào: thô hay mịn, đứng hay nằm, nặng hay nhẹ.
 

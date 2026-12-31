@@ -34,7 +34,7 @@ Chùa Nước bắt đầu bằng một lối đi rất quen. Bạn bước vào
 
 Trước mặt bạn là một bức tường bê tông nhô lên từ sân sỏi trắng. Theo các tài liệu về công trình, tường cao khoảng 3 mét và chỉ chừa một lối mở. Bạn chưa thấy chùa, chưa thấy nước, chỉ thấy một mặt phẳng xám với những lỗ bu-lông nhỏ đều đặn, như trong ảnh đầu bài.
 
-Ando nói chủ đề của công trình là bước chuyển đột ngột từ cõi phàm sang cõi thiêng. Mình đọc bức tường này đơn giản hơn: đó là chỗ bạn buộc phải dừng lại, bỏ sau lưng chuyện đang nghĩ dở, rồi mới đi tiếp.
+Ando nói chủ đề của công trình là bước chuyển đột ngột từ cõi phàm sang cõi thiêng. Mình đọc bức tường này đơn giản hơn: đứng trước nó, bạn buộc phải dừng lại, bỏ sau lưng chuyện đang nghĩ dở, rồi mới đi tiếp.
 
 ## Con hẻm sỏi giữa hai bức tường
 
@@ -46,7 +46,7 @@ Cách làm này không riêng cho chùa. Trong lời mở đầu cuốn *The Col
 
 Hết bức tường cong, bạn rẽ góc. Lần đầu tiên, một mặt phẳng nước sáng lên trước mắt: một cái ao hình bầu dục, mọc đầy hoa sen. Báo cáo chuyến thực tế của Society of Architectural Historians ghi trục dài của ao là 41 mét; một số tài liệu khác ghi chừng 40 mét nhân 30 mét, nên mình chỉ dám nói đó là một cái ao khá lớn so với một sân chùa.
 
-Chùa Nhật thường có mái cong, nặng, vươn ra che cả hiên. Ở đây Ando bỏ hẳn nó đi, và đặt một mặt nước lên chỗ mái. Sen thì gắn với Phật. Theo lời giới thiệu của văn phòng Ando, ông muốn đáp lại truyền thống bằng tinh thần của nó, chứ không chép lại hình dáng cũ. Bạn đứng trước một cái ao, chứ không phải trước một ngôi chùa. Vậy chùa ở đâu?
+Chùa Nhật thường có mái cong, nặng, vươn ra che cả hiên. Ở đây Ando bỏ hẳn nó đi, và đặt một mặt nước lên chỗ mái. Sen thì gắn với Phật. Theo lời giới thiệu của văn phòng Ando, ông muốn đáp lại truyền thống bằng tinh thần của nó, trong một hình dáng hoàn toàn mới. Tới nơi, trước mặt bạn chỉ có một cái ao. Vậy chùa ở đâu?
 
 ## Cầu thang cắt đôi ao
 

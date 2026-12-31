@@ -29,7 +29,7 @@ Tháng 11 năm 1965, nhà trường giao việc cho Kahn, sau khi đã xem công
 
 Càng lên cao, tường càng bớt phải gánh, nên trụ gạch thon dần: dày ở chân, mảnh ở đỉnh, còn ô cửa sổ thì rộng ra theo. Lesser ghi rằng mỗi bước thu như vậy trụ bớt đi một viên gạch. Khi ban xây dựng đòi cắt bớt một tầng cho đỡ tốn, Kahn viết một lá thư dài để từ chối, vì bớt tầng là gãy nhịp thu dần của những trụ gạch. Ông được giữ đủ bốn tầng. Gạch ở đây làm việc thật, giống cách ông đã hỏi viên gạch ở Ahmedabad, mà mình kể trong bài [Khi Louis Kahn hỏi viên gạch muốn trở thành gì](/cong-trinh/kahn-iim-ahmedabad-hoi-gach-muon-gi/).
 
-Mặt tiền còn giấu lối vào. Một hàng cuốn chạy quanh tầng trệt che mất cửa chính, và theo Lesser, người ta chỉ bước vào được ở hai góc vát. Qua một ô cửa thấp, bạn gặp ngay chiếc cầu thang ốp travertine uốn đôi, kéo mình lên sảnh bằng sự mời gọi chứ không bằng biển chỉ dẫn.
+Mặt tiền còn giấu lối vào. Một hàng cuốn chạy quanh tầng trệt che mất cửa chính, và theo Lesser, người ta chỉ bước vào được ở hai góc vát. Qua một ô cửa thấp, bạn gặp ngay chiếc cầu thang ốp travertine uốn đôi, và chỉ riêng dáng cầu thang đã đủ mời người ta bước lên sảnh.
 
 ## Vòng giữa: sách nằm nơi không có nắng
 

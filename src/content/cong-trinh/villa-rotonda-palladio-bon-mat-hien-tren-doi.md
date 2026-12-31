@@ -59,7 +59,7 @@ Rowe không ép hai nhà vào cùng một khuôn. Ông nhận xét rằng cả h
 
 Vào Rotonda thì đơn giản: bạn chọn một cầu thang, lên khoảng mười piedi (chừng 3,6 m), qua hiên, qua lối vào hẹp, rồi đứng giữa sảnh tròn. Mọi đường đều dẫn về một tâm. Vào Savoye thì bạn đi theo con dốc, [như mình đã kể ở bài về ngôi nhà ấy](/cong-trinh/villa-savoye-con-doc-di-len-mai/), và nhà không có một tâm để dừng lại.
 
-Phần trên cùng cũng nói điều tương tự. Palladio vẽ một mái vòm cao, nhưng Scamozzi xây mái vòm thấp hơn, có lỗ tròn ở đỉnh theo gương [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), rồi cho đặt lên đó một lồng đèn nhỏ. Đỉnh lồng đèn cao chừng 20 m so với sàn tầng chính. Trên mái Savoye, người ta không dựng vòm mà dựng những bức tường cong chắn gió quanh chỗ tắm nắng, và đó là nơi con dốc dẫn tới.
+Phần trên cùng cũng nói điều tương tự. Palladio vẽ một mái vòm cao, nhưng Scamozzi xây mái vòm thấp hơn, có lỗ tròn ở đỉnh theo gương [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), rồi cho đặt lên đó một lồng đèn nhỏ. Đỉnh lồng đèn cao chừng 20 m so với sàn tầng chính. Còn trên mái Savoye, phần kết là những bức tường cong chắn gió quanh chỗ tắm nắng, đúng nơi con dốc dẫn tới.
 
 ## Nhà đứng một mình, bạn hỏi gì
 

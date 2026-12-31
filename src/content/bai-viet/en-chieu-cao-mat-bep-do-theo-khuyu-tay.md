@@ -39,7 +39,7 @@ To make it concrete, I'll take a person whose elbow is 1000 mm from the floor an
 
 For this person, an everyday counter sits somewhere between 900 and 1050 mm, and by Panero's 7.6 cm rule it comes to about 924 mm. For kneading, a clearly lower surface helps, around 700 to 900 mm. For a delicate dish where you watch every cut, a higher surface is fine.
 
-Put your own number in and you have your own bands. What I like about this method is that it shows you there isn't one number for the whole kitchen. You might want stretches of counter at different heights for different jobs, and that is worth telling the designer at the very start.
+Put your own number in and you have your own bands. What I like about this method is that it shows you there isn't one number for the whole kitchen. You might want stretches of counter at different heights for different jobs, so tell the designer at the very start.
 
 ## Step four: compare with the usual number
 
@@ -53,7 +53,7 @@ The housing chapter also warns about something people tend to skip: don't lower 
 
 This is where many people end up with a sore back and don't know why. The bottom of a sink sits lower than its rim, so when you wash dishes your hands really work at a surface below the counter. Adler suggests setting the sink rim at least 75 mm above the counter, and the housing chapter proposes about 975 mm for the sink when the counter is 950 mm.
 
-It sounds odd, since from outside the sink looks like it sticks up a step. But when you stand there washing, the dishes lie at the bottom of the basin, and that is the height that counts, not the rim.
+It sounds odd, since from outside the sink looks like it sticks up a step. But when you stand there washing, the dishes lie at the bottom of the basin, so measure your working height from there.
 
 ## Step six: test before building
 

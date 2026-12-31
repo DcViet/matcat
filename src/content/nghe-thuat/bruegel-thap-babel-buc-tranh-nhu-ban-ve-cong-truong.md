@@ -21,7 +21,7 @@ tags: ["Bruegel", "Tháp Babel", "công trường", "vòm cuốn", "hội họa 
 
 Trong bức *Tháp Babel* ở Vienna, giữa hàng nghìn nét nhỏ li ti, có một chi tiết mình thích nhất: chiếc cần cẩu đứng trên bậc thềm bên phải. Nó chỉ bằng đầu ngón tay trên ảnh in, nhưng nhìn kỹ thì thấy một bánh xe gỗ to, một cần nghiêng chĩa ra mép tường, và trong lồng bánh xe có những bóng người nhỏ xíu đang bước.
 
-Đó là cần cẩu bánh xe đạp. Ở bảo tàng Boijmans (Rotterdam), nơi giữ bản nhỏ hơn của Bruegel, người ta giải thích rằng thợ đi trong lòng bánh xe như chuột đi trong vòng quay, bánh xe quay thì dây cuốn lại và kéo khối đá lên. Cũng theo họ, loại cần cẩu này từng làm việc ở cảng Antwerp thế kỷ 16. Thế là một chiếc cần cẩu đủ để ta hiểu bức tranh không vẽ một ngọn tháp trên mây. Bruegel vẽ một công trường mà ông từng nhìn thấy ngoài đời.
+Đó là cần cẩu bánh xe đạp. Ở bảo tàng Boijmans (Rotterdam), nơi giữ bản nhỏ hơn của Bruegel, người ta giải thích rằng thợ đi trong lòng bánh xe như chuột đi trong vòng quay, bánh xe quay thì dây cuốn lại và kéo khối đá lên. Cũng theo họ, loại cần cẩu này từng làm việc ở cảng Antwerp thế kỷ 16. Thế là một chiếc cần cẩu đủ để ta hiểu Bruegel đã vẽ ra một công trường mà ông từng nhìn thấy ngoài đời.
 
 ## Bức tranh to cỡ nào
 
@@ -31,7 +31,7 @@ Bản Vienna vẽ năm 1563, sơn dầu trên ván gỗ, cao 114 cm và rộng 1
 
 ## Nhìn từ vật liệu
 
-Từ chiếc cần cẩu, mắt ta lướt sang tường tháp. Phần dưới sáng màu, là lớp ốp đá. Phần trên đỏ au, là gạch. Theo lời giới thiệu của bảo tàng Vienna, gạch ở các tầng cao còn đỏ tươi vì mới xây, gạch tầng dưới đã ngả xám theo năm tháng. Ý đó rất đời thường: tháp không dựng một lần, mà mọc dần theo ngày. Bạn cũng sẽ thấy trên các tầng đỏ những hàng cột gỗ mảnh, buộc dây thành giàn giáo, đúng kiểu giàn giáo gỗ mà công trường nào thời ấy cũng quen.
+Từ chiếc cần cẩu, mắt ta lướt sang tường tháp. Phần dưới sáng màu, là lớp ốp đá. Phần trên đỏ au, là gạch. Theo lời giới thiệu của bảo tàng Vienna, gạch ở các tầng cao còn đỏ tươi vì mới xây, gạch tầng dưới đã ngả xám theo năm tháng. Chi tiết ấy rất đời thường: tòa tháp cứ cao dần lên, hết ngày này sang ngày khác. Bạn cũng sẽ thấy trên các tầng đỏ những hàng cột gỗ mảnh, buộc dây thành giàn giáo, đúng kiểu giàn giáo gỗ mà công trường nào thời ấy cũng quen.
 
 Cách làm này là cách của người La Mã: lõi gạch dày, bọc ngoài bằng đá. Bruegel biết rõ điều đó. Ông ở Rome vào năm 1552 đến 1553. Có thể ông đã phác lại Colosseum ngay tại chỗ, cũng có thể ông chỉ xem các bản khắc Rome của Hieronymus Cock in năm 1551; các nhà nghiên cứu chưa ngã ngũ. Ai đã đọc bài [Colosseum: tám mươi vòm cổng cho năm mươi nghìn người vào ra](/cong-trinh/colosseum-80-loi-vao-cho-nam-muoi-nghin-nguoi/) sẽ nhận ra ngay hàng vòm chồng tầng ấy. Nhưng Colosseum đứng trên đất phẳng. Tháp của Bruegel thì mọc ôm lấy một mỏm đá có thật.
 
@@ -39,7 +39,7 @@ Cách làm này là cách của người La Mã: lõi gạch dày, bọc ngoài 
 
 Mỗi tầng của tháp là một vòng vòm cuốn, xếp lên nhau và xoắn dần lên cao. Theo Ching trong *A Visual Dictionary of Architecture* (2012, tr. 280 đến 281), hầm vòm là cung kéo dài theo chiều thứ ba, và mọi hầm vòm đều đẩy ngang nên phải có tường dày hay trụ chống. Cả tòa tháp là một chồng những lực đẩy như thế. Hiểu vậy, bạn sẽ thấy vì sao tường trong tranh phải dày đến thế.
 
-Nhưng cái khéo của Bruegel còn nằm ở những chỗ ông để tháp hơi hỏng. Theo các nhà nghiên cứu, ở nhiều chỗ vòm được xây vuông góc với mặt đất nghiêng chứ không dựng theo phương ngang, nên chúng bất ổn, và có vòm đã bắt đầu nứt. Nền móng và các lớp dưới cũng chưa làm xong đã xây tiếp lên trên. Nghĩa là ngay trong tranh, tháp đã mang sẵn mầm hỏng trước khi xây xong.
+Nhưng cái khéo của Bruegel còn nằm ở những chỗ ông để tháp hơi hỏng. Theo các nhà nghiên cứu, ở nhiều chỗ vòm được xây vuông góc với mặt đất đang nghiêng, thành ra lệch khỏi phương ngang nên bất ổn, và có vòm đã bắt đầu nứt. Nền móng và các lớp dưới cũng chưa làm xong đã xây tiếp lên trên. Nghĩa là ngay trong tranh, tháp đã mang sẵn mầm hỏng trước khi xây xong.
 
 ## Chỗ hợp lý, chỗ tưởng tượng
 
@@ -48,7 +48,7 @@ Mình tách thế này cho dễ nhớ.
 - **Hợp lý:** lõi gạch bọc đá; cần cẩu bánh xe đạp và giàn giáo gỗ; vật liệu chở bằng thuyền đến bến; tầng mới xây nối lên tầng cũ ngày qua ngày. Bảo tàng Vienna cũng nói tranh cho thấy rất nhiều chi tiết kỹ thuật, về cần cẩu, giàn giáo và việc cung cấp vật liệu ở bến cảng.
 - **Tưởng tượng:** chính quy mô của tháp. Đỉnh tháp trong tranh chạm tới mây, một tầm vóc mà bánh xe đạp và tay thợ thời ấy không thể với tới. Hình dáng tháp, một vòng xoắn ốc khép kín quanh mỏm đá, cũng là chuyện của họa sĩ hơn là của công trường.
 
-Điều làm bức tranh thuyết phục không phải sự chính xác từng viên gạch mà là sự cân đối, theo mình: cái có thật được vẽ rất kỹ, cái tưởng tượng được đặt lên trên cái có thật. Người xem tin vào chiếc cần cẩu, rồi theo nó tin cả ngọn tháp.
+Theo mình, bức tranh thuyết phục được là nhờ sự cân đối: cái có thật được vẽ rất kỹ, rồi cái tưởng tượng được đặt lên trên cái có thật. Người xem tin vào chiếc cần cẩu, rồi theo nó tin cả ngọn tháp.
 
 ## Vì sao một công trường lại thành bài học đạo đức
 

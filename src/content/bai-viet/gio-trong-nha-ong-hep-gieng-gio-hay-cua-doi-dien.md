@@ -34,7 +34,7 @@ Cái khó nữa là nhà phố thường chỉ có một mặt quay ra đường
 
 ## Mở lối trên cao cho hơi nóng bay lên
 
-Lối khác ấy thường là giếng gió, một khoảng trống chạy dọc qua nhiều tầng, trên đỉnh có cửa thoát. Khí nóng nhẹ hơn khí mát nên cứ lặng lẽ bay lên rồi đi ra ngoài, và không khí bên dưới tràn vào thế chỗ. Đó là hiệu ứng ống khói. Nếu gió chéo là con đường nằm ngang thì giếng gió là con đường dựng đứng, và theo Powell, một số nhà ở Singapore đã dùng đến nó (tr. 16).
+Lối khác ấy thường là giếng gió, một khoảng trống chạy dọc qua nhiều tầng, trên đỉnh có cửa thoát. Khí nóng nhẹ hơn khí mát nên cứ lặng lẽ bay lên rồi đi ra ngoài, và không khí bên dưới tràn vào thế chỗ. Hiện tượng này có tên là hiệu ứng ống khói. Nếu gió chéo là con đường nằm ngang thì giếng gió là con đường dựng đứng, và theo Powell, một số nhà ở Singapore đã dùng đến nó (tr. 16).
 
 Wind House của hãng WOHA đặt một cửa chớp chạy điện ở điểm cao nhất của lõi thang, khi nào muốn hút gió lên thì chủ nhà mở ra. Ở tầng ba còn có một cửa sổ cạnh giếng thang máy, tạo vùng áp thấp phía khuất gió để kéo gió đi qua nhà (tr. 20 đến 22). Ngôi nhà ấy cũng xếp mặt bằng thành ba lớp song song theo hướng bắc nam, cốt cho gió tây nam và đông bắc xuyên qua. Giếng gió ở đây chẳng gánh việc một mình.
 

@@ -43,7 +43,7 @@ Nói gọn, quyết định ở đây là chừa sẵn chỗ cho việc sẽ l�
 
 ## Lớp vỏ đến sau
 
-Bên ngoài, tòa nhà phủ một lớp lưới thép hình thoi bọc kính. Chính thư viện gọi đó là lớp vỏ kính và thép hình thoi. Lớp lưới ấy ôm chung cả cụm khối lệch bên trong, nên ngoài đường ta thấy một khối kính gấp khúc chứ không thấy từng ô chương trình. Đúng với tinh thần Koolhaas, người đã viết về những công trình lớn đến mức mặt tiền thôi kể chuyện bên trong. Chuyện ấy mình đã bàn ở bài [Khi tòa nhà lớn quá một ngưỡng](/bai-viet/koolhaas-do-lon/).
+Bên ngoài, tòa nhà phủ một lớp lưới thép hình thoi bọc kính. Chính thư viện gọi đó là lớp vỏ kính và thép hình thoi. Lớp lưới ấy ôm chung cả cụm khối lệch bên trong, nên ngoài đường ta chỉ thấy một khối kính gấp khúc liền lạc, bao trọn mọi ô chương trình. Đúng với tinh thần Koolhaas, người đã viết về những công trình lớn đến mức mặt tiền thôi kể chuyện bên trong. Chuyện ấy mình đã bàn ở bài [Khi tòa nhà lớn quá một ngưỡng](/bai-viet/koolhaas-do-lon/).
 
 Tòa nhà cao 11 tầng, rộng khoảng 33.700 mét vuông. Nhưng điều đáng nhớ là thứ tự: khối trước, vỏ sau.
 

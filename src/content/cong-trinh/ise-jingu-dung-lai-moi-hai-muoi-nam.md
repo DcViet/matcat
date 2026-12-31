@@ -1,6 +1,6 @@
 ---
 title: "Ise Jingu: ngôi đền cổ nhất Nhật Bản mới chưa đầy hai chục tuổi"
-description: "Đền Ise Jingu được dựng lại trọn vẹn mỗi hai mươi năm trên hai nền đất cạnh nhau. Thứ được giữ lại là nghề của người thợ, chứ không phải gỗ cũ."
+description: "Đền Ise Jingu được dựng lại trọn vẹn mỗi hai mươi năm trên hai nền đất cạnh nhau. Mỗi lần làm lại như vậy là một lần tay nghề của người thợ được gìn giữ."
 seoTitle: "Đền Ise Jingu dựng lại mỗi 20 năm: bảo tồn bằng tay nghề | Mặt Cắt"
 metaDescription: "Ise Jingu ở Nhật Bản được dựng lại mỗi 20 năm (Shikinen Sengu) bằng gỗ hinoki, không đinh, trên hai nền đất cạnh nhau. Giữ nghề thay vì giữ gỗ cũ."
 date: 2027-01-19T08:00:00+07:00
@@ -18,7 +18,7 @@ tags: ["Ise Jingu", "Shikinen Sengu", "shinmei-zukuri", "gỗ hinoki", "bảo t�
 (5) Chỗ chưa chắc: lần dựng lại đầu tiên ghi 692 (Wikipedia tiếng Anh) hoặc 690 (Japanese Wiki), bài chỉ ghi "cuối thế kỷ VII"; số 10,9 x 5,5 m lấy từ Wikipedia tiếng Anh; khoảng cách Naikū và Gekū trong cùng bài Wikipedia ghi 4 hoặc 6 km nên bài không nêu; thời gián đoạn thời Sengoku không rõ năm nên bài chỉ nhắc có gián đoạn; ba nguồn tả hơi khác nhau về chặng đi của gỗ cũ; tuổi tầng thợ từ Japanese Wiki; ảnh bìa 1953 là ảnh cũ, hai điện ở hai nền đang cùng đứng (mô tả gốc ghi điện mới ở trên, cũ ở dưới).
 -->
 
-Có một điều nghe ngược đời: ngôi đền được xem là linh thiêng nhất Nhật Bản, Ise Jingu, chưa tới hai chục tuổi. Phần điện thờ bạn thấy hôm nay hoàn thành năm 2013, và đến năm 2033 nó sẽ được dỡ đi để dựng một ngôi đền mới giống hệt ngay bên cạnh. Đó là lần dựng lại thứ sáu mươi hai. Lần đầu tiên diễn ra cách đây hơn một nghìn ba trăm năm, vào cuối thế kỷ VII.
+Có một điều nghe ngược đời: ngôi đền được xem là linh thiêng nhất Nhật Bản, Ise Jingu, chưa tới hai chục tuổi. Phần điện thờ bạn thấy hôm nay hoàn thành năm 2013, và đến năm 2033 nó sẽ được dỡ đi để dựng một ngôi đền mới giống hệt ngay bên cạnh. Đợt làm xong năm 2013 là lần dựng lại thứ sáu mươi hai. Lần đầu tiên diễn ra cách đây hơn một nghìn ba trăm năm, vào cuối thế kỷ VII.
 
 Nếu bạn cho rằng bảo tồn nghĩa là giữ nguyên thứ cũ, chuyện này nghe như chuyện phá hoại. Mình lại nghĩ nó đang trả lời một câu hỏi mà người sắp sửa nhà cũ nào cũng nên tự hỏi: ta muốn giữ lại cái gì, miếng gỗ hay cách người ta làm ra miếng gỗ ấy?
 
@@ -52,7 +52,7 @@ Theo Japanese Wiki, tuổi mười mấy và hai mươi là lúc học việc, b
 
 Năm 1994, tại thành phố Nara, bốn mươi lăm đại biểu của hai mươi tám nước họp để bàn thế nào là một di sản "xác thực". Văn bản của hội nghị, gọi là Văn kiện Nara, kế thừa Hiến chương Venice (1964), vốn cho phép lắp ráp lại vật cũ nhưng không cho phép dựng lại. Văn kiện Nara viết rằng tính xác thực phải được hiểu theo văn hóa của từng nơi. Theo Wikipedia, chính phủ Nhật mong có một bộ tiêu chí rộng hơn, để thực hành tháo dựng định kỳ các công trình gỗ của mình được công nhận.
 
-Mình không dám nói Ise là lý do duy nhất, nhưng tinh thần khá rõ: với một số nền nghề mộc, tính xác thực nằm ở hình dáng, ở cách làm và ở người làm, chứ không ở vật liệu cũ. Một ngôi nhà gỗ khác của Nhật, biệt thự Katsura mà mình có kể trong bài [Katsura qua mắt Bruno Taut](/cong-trinh/katsura-kyoto-nha-va-vuon-qua-mat-bruno-taut/), lại sống bằng cách ngược lại: đứng yên hàng thế kỷ và để thời gian in dấu lên nó. Cả hai cách đều đáng kính, vì mỗi nơi chọn giữ một thứ khác nhau.
+Mình không dám nói Ise là lý do duy nhất, nhưng tinh thần khá rõ: với một số nền nghề mộc, tính xác thực nằm ở hình dáng, ở cách làm và ở người làm, nên gỗ có thay mới thì công trình vẫn được xem là thật. Một ngôi nhà gỗ khác của Nhật, biệt thự Katsura mà mình có kể trong bài [Katsura qua mắt Bruno Taut](/cong-trinh/katsura-kyoto-nha-va-vuon-qua-mat-bruno-taut/), lại sống bằng cách ngược lại: đứng yên hàng thế kỷ và để thời gian in dấu lên nó. Cả hai cách đều đáng kính, vì mỗi nơi chọn giữ một thứ khác nhau.
 
 ## Ba câu hỏi khi bạn sửa nhà cũ
 
@@ -64,6 +64,6 @@ Nếu bạn đang cân nhắc sửa một ngôi nhà gỗ hay nhà cổ của gi
 
 ## Bạn thử nhé
 
-Hôm nào có dịp, bạn thử đứng trước một cánh cửa gỗ hay một cái bàn cũ trong nhà, nhìn kỹ chỗ hai mảnh gỗ ghép vào nhau. Hỏi xem người làm ra nó là ai, đã học nghề từ đâu. Biết đâu bạn sẽ thấy món đồ ấy quý hơn, vì tay người làm còn nằm trong từng mối ghép, chứ đâu chỉ vì tuổi của gỗ.
+Hôm nào có dịp, bạn thử đứng trước một cánh cửa gỗ hay một cái bàn cũ trong nhà, nhìn kỹ chỗ hai mảnh gỗ ghép vào nhau. Hỏi xem người làm ra nó là ai, đã học nghề từ đâu. Biết đâu bạn sẽ thấy món đồ ấy quý hơn, vì ngoài tuổi gỗ, trong từng mối ghép còn có cả bàn tay người làm.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

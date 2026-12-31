@@ -62,7 +62,7 @@ With older people at home, Ching and Binggeli recommend a chair with sturdy arms
 
 ## Windows turn people toward them
 
-A bright window with trees and sky naturally pulls chairs to face it (p. 189). That is a gift, as long as you plan for it. Floor-to-ceiling glass is lovely but takes away the wall your furniture would lean on, and direct sun brings glare and faded fabric. If you want light and still a wall for the sofa, ask about high windows or a skylight.
+A bright window with trees and sky naturally pulls chairs to face it (p. 189). Plan for it and that pull becomes a gift. Floor-to-ceiling glass is lovely but takes away the wall your furniture would lean on, and direct sun brings glare and faded fabric. If you want light and still a wall for the sofa, ask about high windows or a skylight.
 
 ## Before you fix the size of the room
 
@@ -79,6 +79,6 @@ Write the answers into your brief; I explain how in [A Brief for the Architect: 
 
 ## Try it tonight
 
-Use a few dining chairs as your sofa and armchairs, a cardboard box as the coffee table, and ask your family to sit down for a pot of tea. Slide the chairs apart until you catch yourself raising your voice, then stop and measure. Set your cup on the box and see whether you have to stretch, and have someone walk past a few times. Your household's comfortable distance may turn out a little different from the books, and that is the number worth taking to your architect!
+Use a few dining chairs as your sofa and armchairs, a cardboard box as the coffee table, and ask your family to sit down for a pot of tea. Slide the chairs apart until you catch yourself raising your voice, then stop and measure. Set your cup on the box and see whether you have to stretch, and have someone walk past a few times. Your household's comfortable distance may turn out a little different from the books, so take your own measurement to your architect!
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

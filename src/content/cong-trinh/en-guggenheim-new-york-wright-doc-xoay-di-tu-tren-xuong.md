@@ -39,7 +39,7 @@ According to Wikipedia, Wright wanted paintings to be seen as if they stood on a
 
 This detail set off the biggest quarrel. In late 1956, twenty-one artists signed a letter to the museum's director, James Johnson Sweeney, and the trustees, among them Willem de Kooning and Robert Motherwell. They objected to having their work placed in a space like that. Many also worried that shallow, curved, windowless bays would make paintings hard to hang. Wright did not withdraw the design.
 
-Sweeney was not an easy partner for him either. He became director in October 1952 and believed architecture should serve art, not the other way around. The two disagreed about lighting, wall color and wall height. By early 1958 the relationship was so strained that Harry Guggenheim had to stand in the middle and pass messages.
+Sweeney was not an easy partner for him either. He became director in October 1952 and believed the job of architecture was to serve art. The two disagreed about lighting, wall color and wall height. By early 1958 the relationship was so strained that Harry Guggenheim had to stand in the middle and pass messages.
 
 ## Light falling from above
 
@@ -51,11 +51,11 @@ Daylight did not travel everywhere without trouble, though. According to Wikiped
 
 Construction began on August 14, 1956. The final cost was double the first estimate. Wright died in April 1959, six months before the museum opened. The formal dedication took place on October 21, 1959.
 
-Praise and complaint went in two directions. The critic Emily Genauer called it the most beautiful building in America, while Peggy Guggenheim, the collector's niece, said it looked like a huge garage. Robert Coates asked a subtle question: not whether it was art, but how well it would house art. Later, the people who install exhibitions even changed the order of the visit. According to 99% Invisible, they moved to programming from the bottom up, partly because the display bays grow larger as you go higher.
+Praise and complaint went in two directions. The critic Emily Genauer called it the most beautiful building in America, while Peggy Guggenheim, the collector's niece, said it looked like a huge garage. Robert Coates asked a subtle question: how well would the building house art? Later, the people who install exhibitions even changed the order of the visit. According to 99% Invisible, they moved to programming from the bottom up, partly because the display bays grow larger as you go higher.
 
 ## What a house owner can learn from the ramp
 
-I doubt you will build a spiral house. But Wright's decision reminds us of something easy to forget: the route through a home is also a design, not what is left over after the rooms are divided. He thought first about the visitor's footsteps, then let that rhythm decide how paintings are hung, how light is received, even the shape of the walls.
+I doubt you will build a spiral house. But Wright's decision reminds us of something easy to forget: the route through a home also needs designing, from the moment you start dividing up the rooms. He thought first about the visitor's footsteps, then let that rhythm decide how paintings are hung, how light is received, even the shape of the walls.
 
 The price is just as clear. A route that is too tight leaves less freedom, and a design that is too personal can trouble the very thing it was meant to hold. Both are true. For your own house, a good question for the architect is: which places does the entrance lead me through, in what order, and when friends come over, which way will they walk?
 

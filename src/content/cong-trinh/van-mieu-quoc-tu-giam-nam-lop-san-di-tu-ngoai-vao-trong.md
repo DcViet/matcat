@@ -41,7 +41,7 @@ Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình.
 
 Cổng thứ ba không giống hai cổng trước. Nó là một lầu vuông tám mái, Khuê Văn Các, do Tổng trấn Nguyễn Văn Thành cho dựng năm 1805. Tầng dưới là bốn trụ gạch, mỗi cạnh trụ dài một mét, nền mỗi bề khoảng 6,8 mét. Chữ "Khuê" là tên ngôi sao tượng trưng cho văn chương, và xưa kia gác này dùng để bình những bài văn hay của sĩ tử đỗ kỳ thi Hội. Ngày nay nó là biểu tượng của Hà Nội.
 
-Nhưng điều mình thích là vị trí. Đến lúc này ta mới gặp một công trình có hình dáng riêng, và nó nằm đúng ở chỗ bức tường, chứ không đứng giữa sân. Người ta đã biến một ngưỡng cửa thành một cảnh đẹp. Hai cửa phụ bên cạnh, Bi Văn và Súc Văn, nối với hai cửa bên của Đại Trung môn, nên ai đi lối nào cũng thẳng một mạch vào lớp ba.
+Nhưng điều mình thích là vị trí. Đến lúc này ta mới gặp một công trình có hình dáng riêng, và người ta đặt nó ngay vào chỗ bức tường, đúng nơi bạn bước từ sân này sang sân kia. Người ta đã biến một ngưỡng cửa thành một cảnh đẹp. Hai cửa phụ bên cạnh, Bi Văn và Súc Văn, nối với hai cửa bên của Đại Trung môn, nên ai đi lối nào cũng thẳng một mạch vào lớp ba.
 
 ## Lớp ba: giếng, trời và những chiếc rùa đá
 

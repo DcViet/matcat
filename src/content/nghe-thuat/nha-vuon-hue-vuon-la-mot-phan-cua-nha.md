@@ -1,6 +1,6 @@
 ---
 title: "Nhà vườn Huế: vườn là một phần của ngôi nhà"
-description: "Đi từ hàng rào cây, cổng, bình phong tới nhà rường để xem nhà vườn Huế sắp đặt thế nào, và vì sao người xưa coi khu vườn là chỗ để sống, không chỉ để ngắm."
+description: "Đi từ hàng rào cây, cổng, bình phong tới nhà rường để xem nhà vườn Huế sắp đặt thế nào, và vì sao người xưa coi khu vườn là chỗ để sống mỗi ngày."
 date: 2026-11-23
 draft: false
 cover: "/images/nha-vuon-hue-vuon-la-mot-phan-cua-nha-phuong-huy.jpg"
@@ -24,7 +24,7 @@ Vì thế mình muốn đọc nhà vườn bằng cách đi từ ngoài vào, nh
 
 ## Vườn Huế có bốn loại chủ
 
-VnExpress chia vườn Huế theo người sở hữu: vườn cung, vườn lăng, vườn chùa và vườn nhà. Bài này chỉ nói về loại cuối. Theo báo, Huế còn khoảng 2.800 nhà vườn, trên 1.000 nhà đã hơn 200 tuổi, tập trung ở Phú Xuân, An Cựu, Vỹ Dạ, Tây Lộc, Thuận Thành. Con số này không thống nhất giữa các nguồn: một bài trên báo Sài Gòn Giải Phóng, dẫn lời người phụ trách văn hóa của thành phố Huế, nói còn khoảng 4.000 nhà vườn, trong đó 705 nhà rường. Mình chỉ dùng chúng để thấy cỡ lớn của chuyện này: hàng nghìn khu vườn, không phải vài ngôi nhà lẻ.
+VnExpress chia vườn Huế theo người sở hữu: vườn cung, vườn lăng, vườn chùa và vườn nhà. Bài này chỉ nói về loại cuối. Theo báo, Huế còn khoảng 2.800 nhà vườn, trên 1.000 nhà đã hơn 200 tuổi, tập trung ở Phú Xuân, An Cựu, Vỹ Dạ, Tây Lộc, Thuận Thành. Con số này không thống nhất giữa các nguồn: một bài trên báo Sài Gòn Giải Phóng, dẫn lời người phụ trách văn hóa của thành phố Huế, nói còn khoảng 4.000 nhà vườn, trong đó 705 nhà rường. Mình chỉ dùng chúng để hình dung quy mô: ở Huế, những khu vườn như thế có tới hàng nghìn.
 
 ## Từ ngoài vào: rào cây, cổng, bình phong
 
@@ -46,7 +46,7 @@ Theo cách mình đọc bố cục ấy, mỗi phần vườn có một việc r
 
 Nhà chính là nhà rường bằng gỗ, chạm trổ kỹ, dùng để thờ cúng tổ tiên; bên cạnh có một nhà phụ cho sinh hoạt của gia đình. Nhà ở tách riêng khỏi nhà thờ, vì thế hai ngôi nhà cùng đứng giữa vườn, mỗi nhà một việc.
 
-Bản tóm tắt nghiên cứu kể trên ghi kiểu nhà rường phổ biến nhất là ba gian hai chái. Khung nhà làm bằng cột, kèo, xuyên, trến, xà, đòn tay ghép bằng mộng và chốt gỗ; cột kê trên tảng đá để tránh ẩm, mái dốc lợp ngói. Nhờ ghép mộng, khung nhà tháo ra được từng phần để thay chỗ hỏng. Mình đọc thêm một điều: một ngôi nhà gỗ kê trên đá, mái thấp thì dễ hòa vào cây cối quanh nó, chứ không đứng lấn lên vườn.
+Bản tóm tắt nghiên cứu kể trên ghi kiểu nhà rường phổ biến nhất là ba gian hai chái. Khung nhà làm bằng cột, kèo, xuyên, trến, xà, đòn tay ghép bằng mộng và chốt gỗ; cột kê trên tảng đá để tránh ẩm, mái dốc lợp ngói. Nhờ ghép mộng, khung nhà tháo ra được từng phần để thay chỗ hỏng. Mình đọc thêm một điều: ngôi nhà gỗ kê trên đá, lợp mái thấp thì dễ hòa vào cây cối chung quanh và đứng rất khiêm nhường giữa vườn.
 
 ## Vườn như một cách sống
 

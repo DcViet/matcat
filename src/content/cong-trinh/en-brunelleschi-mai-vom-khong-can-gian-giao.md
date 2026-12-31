@@ -15,7 +15,7 @@ tags: ["Brunelleschi", "dome", "Florence", "Renaissance", "structure"]
 
 Try building an arch out of a child's wooden blocks. The two sides go up easily. When you reach the block at the top, you have to hold it with your hand or slide a frame underneath, because until the keystone is in, the other blocks have nothing to lean on.
 
-Now blow the arch up to more than forty meters across, set it 55 meters in the air, and close the whole circle. What wooden frame could hold it? That was the problem Filippo Brunelleschi took on in Florence.
+Now blow the arch up to more than forty meters across, set it 55 meters in the air, and close the whole circle. What wooden frame could hold it? Filippo Brunelleschi took on exactly that problem in Florence.
 
 <figure style="margin:1.5rem auto;">
 <a href="https://www.youtube.com/watch?v=TJRoq2PtPb8" target="_blank" rel="noopener" style="display:block;position:relative;">

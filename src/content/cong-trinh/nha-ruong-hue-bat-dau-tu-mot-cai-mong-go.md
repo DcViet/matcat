@@ -34,7 +34,7 @@ Bước lùi một bước, bạn sẽ thấy những chỗ mộng ấy xếp th
 
 ![Sơ đồ một vì nhà rường: hai cột hàng nhất nối bằng trến, kèo chạy xuống cột hàng nhì và hàng ba, mỗi vòng tròn là một chỗ ghép mộng, chân cột đặt trên đá táng](/images/nha-ruong-hue-bat-dau-tu-mot-cai-mong-go.svg)
 
-Cũng theo nghiên cứu ấy, chữ "rường" là cách gọi tắt của "rường cột". Người miền Nam gọi loại nhà này là nhà xuyên trính, tức là lấy ngay tên hai thanh gỗ để gọi cả ngôi nhà. Ở những nhà cổ truyền thống, cột hàng nhất cao khoảng 3,5 m, không phải một chiều cao đồ sộ. Trần nhà gần với con người, mái đổ xuống thấp, và bước qua hiên là đã thấy mình được che chở.
+Cũng theo nghiên cứu ấy, chữ "rường" là cách gọi tắt của "rường cột". Người miền Nam gọi loại nhà này là nhà xuyên trính, tức là lấy ngay tên hai thanh gỗ để gọi cả ngôi nhà. Ở những nhà cổ truyền thống, cột hàng nhất chỉ cao khoảng 3,5 m, một chiều cao khá khiêm tốn. Trần nhà gần với con người, mái đổ xuống thấp, và bước qua hiên là đã thấy mình được che chở.
 
 ## Từ vài vì đến cả ngôi nhà
 
@@ -75,7 +75,7 @@ Trước khi ngắm chạm trổ, hãy hỏi về mối nối. Những câu mìn
 - Nếu một thanh bị mối, có tháo riêng thanh đó ra được không?
 - Với nhà cũ mua về dựng lại, thanh nào còn gỗ gốc, thanh nào mới thay?
 
-Sau đó hẵng nhìn đến đầu kèo. Đó là chỗ người thợ khoe tay nghề: mây, lửa, con dơi ngậm đồng tiền được chạm trên một đoạn gỗ chỉ dài chừng 45 đến 50 cm. Nghiên cứu của Trần Đình Hiếu nhận thấy nhiều nhà mới đã chuyển sang chạm bằng máy, nét và tỉ lệ không còn như trước. Nếu bạn quý sự mềm mại của nét đục tay, nên nói rõ điều ấy ngay từ đầu và xin xem vài đầu kèo mẫu.
+Sau đó hẵng nhìn đến đầu kèo, chỗ người thợ khoe tay nghề: mây, lửa, con dơi ngậm đồng tiền được chạm trên một đoạn gỗ chỉ dài chừng 45 đến 50 cm. Nghiên cứu của Trần Đình Hiếu nhận thấy nhiều nhà mới đã chuyển sang chạm bằng máy, nét và tỉ lệ không còn như trước. Nếu bạn quý sự mềm mại của nét đục tay, nên nói rõ điều ấy ngay từ đầu và xin xem vài đầu kèo mẫu.
 
 Lần tới có dịp bước vào một ngôi nhà rường, bạn thử ngẩng lên, tìm một chỗ hai thanh gỗ gặp nhau và nhìn thật lâu. Xem thanh nào đỡ thanh nào, chiếc chốt nằm đâu, muốn gỡ thì phải rút cái gì trước. Hiểu được một chỗ ấy là bạn đã bắt đầu đọc được cả ngôi nhà.
 

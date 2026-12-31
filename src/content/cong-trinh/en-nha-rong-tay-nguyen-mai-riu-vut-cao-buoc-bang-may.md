@@ -24,7 +24,7 @@ A small knot, and yet it holds up a roof that can reach well over ten meters. Th
 
 ## A rattan knot is not stiff, and that is why it lasts
 
-In his study of Ba Na stilt houses in Gia Lai (Tạp chí Kiến trúc, no. 10, 2013), the architect Nguyễn Hồng Hà notes that rafters and beams are tied with rattan and combined with cut mortises so the timbers lock into each other. That is an ordinary family house, not a rông house, but the way of joining belongs to the same family.
+In his study of Ba Na stilt houses in Gia Lai (Tạp chí Kiến trúc, no. 10, 2013), the architect Nguyễn Hồng Hà notes that rafters and beams are tied with rattan and combined with cut mortises so the timbers lock into each other. The houses in this study are ordinary family homes, yet their way of joining belongs to the same family as that of the rông house.
 
 Rattan is supple, while an iron nail is rigid. Some writing about rông houses explains that this gives the whole frame some elasticity, so that in a storm the house sways without tearing apart. I find that sensible. A timber frame this tall will always move a little, and a joint that tolerates movement usually outlives one that fights it. If you have read [Vo Trong Nghia and the Bamboo Dome: Joining with Rope, Not with Steel](/en/cong-trinh/vo-trong-nghia-tre-va-mai-nha-nhiet-doi/), you will recognize the same idea, except that the people of the Highlands arrived at it long ago.
 
@@ -54,7 +54,7 @@ The rông house stands in the middle of the village on open ground and, accordin
 
 So the tall roof has one more job that has nothing to do with engineering: it is the village's sign, visible from far across fields and forest. The Gia Lai newspaper records a local saying that a village without a rông house is a village of women. Raising a big rông house is how a village shows other villages its strength.
 
-A roof that sheds wind and rain, calls the village together, and can be re-thatched layer by layer every few years. To me, that is a kind of intelligence many houses today still lack.
+This roof sheds wind and rain, calls the village together, and can be re-thatched layer by layer every few years. I find that many houses today still lack that kind of intelligence.
 
 ## If you are planning a house
 

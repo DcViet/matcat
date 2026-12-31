@@ -32,7 +32,7 @@ Hãy so với những gì trang này đã đi qua. Ở [vườn Heian](/nghe-thu
 
 Ví dụ rõ nhất là vườn Sambo-in ở chùa Daigo-ji, Kyoto. Toyotomi Hideyoshi cho dựng nó năm 1598, quanh buổi yến ngắm hoa anh đào ông tổ chức ở Daigo. Nitschke ghi khoảng 700 tảng đá và chừng 300 thợ *kawaramono*, tức những người làm vườn vốn sống ở bãi ven sông. Trong vườn có đảo hạc và rùa, có thác ba bậc.
 
-Ở lâu đài Nijo, giữa ao có đảo Horai, loại đảo bồng lai mà tranh vẽ Nhật hay đặt giữa biển. Đảo được tính để nhìn đẹp từ ba phía, và có cầu nối, vì như nhà nghiên cứu Shigemori nhận xét, vườn này do người làm ra cho người đi vào, không để chỉ nhìn từ xa. Các trang của thành phố Kyoto cho biết ao ở đây có ba đảo mang tên Horai, hạc và rùa, và vườn được sửa sang trước chuyến thăm của Thiên hoàng năm 1626. Người ta thường gán công ấy cho Kobori Enshu.
+Ở lâu đài Nijo, giữa ao có đảo Horai, loại đảo bồng lai mà tranh vẽ Nhật hay đặt giữa biển. Đảo được tính để nhìn đẹp từ ba phía, và có cầu nối, vì như nhà nghiên cứu Shigemori nhận xét, vườn này do con người làm ra để người ta bước hẳn vào bên trong. Các trang của thành phố Kyoto cho biết ao ở đây có ba đảo mang tên Horai, hạc và rùa, và vườn được sửa sang trước chuyến thăm của Thiên hoàng năm 1626. Người ta thường gán công ấy cho Kobori Enshu.
 
 Cầu cũng là chỗ khoe sức. Ở Senshu-kaku (Tokushima), cầu đá là một phiến nguyên khối dài khoảng 34 ft, chừng 10 mét. Ở Sambo-in và Genkyu-en, ba cây cầu thường đi thành bộ: hai cầu thẳng trục, một dài một ngắn, và cầu thứ ba đặt lệch góc. Vườn khô cũng đổi theo: nhiều đá hơn, đá đẽo dùng làm cầu, mặt phẳng này đặt đối lại mặt phẳng kia, như ở Nishi Hongan-ji.
 

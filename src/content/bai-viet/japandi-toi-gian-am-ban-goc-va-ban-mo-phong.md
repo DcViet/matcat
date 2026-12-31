@@ -28,7 +28,7 @@ Chữ thì mới, còn cuộc trò chuyện thì cũ. Chính độ mới ấy kh
 
 Tối giản Nhật không bắt đầu bằng việc bỏ đồ. Theo cuốn *Japan Style* (Tuttle, 2005), từ thế kỷ 14 người Nhật đã bỏ đi những thứ không cần thiết và giữ được cảm giác rộng rãi trong một ngôi nhà nhỏ. Cách làm ấy có những thứ rất cụ thể. Kích thước phòng được tính theo chiếu tatami, mỗi chiếu 90 × 180 cm. Vách shoji và fusuma trượt sang một bên, và khi một tấm vách đổi chỗ, cả nội thất đổi theo. Hiên engawa chạy dọc nhà, làm lớp đệm giữa trong và ngoài.
 
-Kengo Kuma, khi đọc lại sukiya thời Edo qua Bognar (2005), mô tả một khung gỗ mảnh, tatami, vách giấy, sàn nâng và mái đua rộng. Chữ "khung" nói được nhiều hơn chữ "tối". Steen Eiler Rasmussen, trong *Trải nghiệm kiến trúc* (1959, bản Việt 2007, chương IV), gọi đây là kiến trúc hai chiều: vách mỏng, khung nhẹ và lưới ô vuông, chứ không phải khối đặc hay phần rỗng. Căn phòng không bị đóng kín mà được một khung nhẹ bao lấy người ở và đồ đạc. Ông cũng nhắc rằng cách nhìn của ông chịu ảnh hưởng của các khuôn mẫu phương Tây thập niên 1950, nên đọc ông cần cẩn thận.
+Kengo Kuma, khi đọc lại sukiya thời Edo qua Bognar (2005), mô tả một khung gỗ mảnh, tatami, vách giấy, sàn nâng và mái đua rộng. Chữ "khung" nói được nhiều hơn chữ "tối". Steen Eiler Rasmussen, trong *Trải nghiệm kiến trúc* (1959, bản Việt 2007, chương IV), gọi đây là kiến trúc hai chiều, làm bằng vách mỏng, khung nhẹ và lưới ô vuông, khác hẳn lối nghĩ bằng khối đặc và phần rỗng. Căn phòng không bị đóng kín mà được một khung nhẹ bao lấy người ở và đồ đạc. Ông cũng nhắc rằng cách nhìn của ông chịu ảnh hưởng của các khuôn mẫu phương Tây thập niên 1950, nên đọc ông cần cẩn thận.
 
 Vật liệu của bản gốc là gỗ mộng có thể tháo ra, tường đất trát trên liếp tre, mái dày và hiên sâu. Những thứ ấy không sang trọng theo kiểu bóng loáng. Chúng sửa được, và già đi ngay trong nhà. Claudia Hildner, trong *Small Houses* (2011), gắn nhà Nhật với wabi-sabi và mono no aware, tức cảm thức về vật liệu sống, thay đổi theo mùa. Bản trích của cuốn này chỉ khoảng 44 trang, nên bạn xin coi điểm đó là một hướng đi, chưa phải lập luận đầy đủ.
 
@@ -63,6 +63,6 @@ Bốn câu dưới đây giúp bạn quyết định mà chưa cần mua thêm g
 
 Chuyện gỗ trong nhà nên đọc thêm bài [Gỗ trong nhà: chọn loại gỗ chưa đủ, còn phải xem chỗ mối nối giữa 2 thanh](/bai-viet/go-trong-nha-chon-go-va-moi-noi/). Ánh sáng qua lớp vật liệu mềm thì có bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
-Japandi không phải thứ xấu. Nó là một chữ mới đặt lên một cuộc gặp cũ, và chữ ấy chỉ có ích khi chủ nhà còn hỏi tiếp: căn nhà này tiết chế ở chỗ nào, và chỗ nào mình chỉ đang mua thêm đồ đẹp?
+Dùng chữ Japandi cũng được thôi. Đây là một chữ mới đặt lên một cuộc gặp cũ, và nó chỉ có ích khi chủ nhà còn hỏi tiếp: căn nhà này tiết chế ở chỗ nào, và chỗ nào mình chỉ đang mua thêm đồ đẹp?
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

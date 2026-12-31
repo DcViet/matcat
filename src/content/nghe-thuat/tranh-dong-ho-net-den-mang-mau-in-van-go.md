@@ -38,7 +38,7 @@ Người thợ quét màu lên tấm đệm, dập ván xuống cho ăn màu r�
 
 Người thợ dựa vào cữ, tức là những dấu làm mốc để lượt nào cũng đặt giấy và ván đúng chỗ cũ. Bài báo kể trên tả rằng ván đỏ có hai chấm nổi, in xuống giấy rồi thì các ván sau cứ theo đó mà đặt. Dù vậy, tay người thì khó mà chính xác tuyệt đối, giấy dó lại mềm mại, nên lệch một đôi chút là chuyện thường.
 
-Mình nghĩ cái hay của việc in nét sau nằm ở đây. Đường đen đậm đà đậy lên mép các mảng màu, chỗ nào xê dịch một tí cũng được nó gom lại, mắt người xem vẫn thấy con ngựa trọn vẹn. Giả sử in nét trước rồi phủ màu lên, lớp màu chờm qua sẽ làm đường viền chỗ dày chỗ mỏng, trông nhòe nhoẹt ngay. Vậy nên mấy kẽ trắng ở chân ngựa đừng vội coi là in hỏng, đó là dấu tay của người làm.
+Mình nghĩ cái hay của việc in nét sau nằm ở đây. Đường đen đậm đà đậy lên mép các mảng màu, chỗ nào xê dịch một tí cũng được nó gom lại, mắt người xem vẫn thấy con ngựa trọn vẹn. Giả sử in nét trước rồi phủ màu lên, lớp màu chờm qua sẽ làm đường viền chỗ dày chỗ mỏng, trông nhòe nhoẹt ngay. Vậy nên gặp mấy kẽ trắng ở chân ngựa, bạn đừng vội coi là in hỏng, vì chúng còn giữ dấu tay của người làm.
 
 ## Màu ở đâu ra mà nhìn đằm thắm vậy?
 

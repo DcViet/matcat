@@ -36,7 +36,7 @@ Căn nhà trong mô hình có một nhịp, mỗi tầng cao 3,3 m, sâu 4 m, v�
 
 ## Ba cách để lực đi xuống
 
-**Tường chịu lực.** Sàn tựa thẳng lên tường, tường đưa tải xuống móng băng chạy dưới chân. Đây là cách làm của nhà gạch, nhà đá. Tường vừa là chỗ che, vừa là chỗ đỡ, nên mặt bằng bị chia theo tường. Ching nhắc thêm một điều bạn thấy được trong mô hình: ô cửa trong tường phải chia lại tải quanh lỗ, lực vòng qua hai bên cửa thay vì đi xuyên qua khoảng trống. Vì thế đục thêm một ô cửa lớn vào tường chịu lực là việc phải tính, không phải việc của một buổi sáng.
+**Tường chịu lực.** Sàn tựa thẳng lên tường, tường đưa tải xuống móng băng chạy dưới chân. Đây là cách làm của nhà gạch, nhà đá. Tường vừa là chỗ che, vừa là chỗ đỡ, nên mặt bằng bị chia theo tường. Ching nhắc thêm một điều bạn thấy được trong mô hình: ô cửa trong tường phải chia lại tải quanh lỗ, lực vòng qua hai bên cửa thay vì đi xuyên qua khoảng trống. Vì thế, muốn đục thêm một ô cửa lớn vào tường chịu lực thì phải tính toán cẩn thận rồi mới được cầm búa.
 
 **Khung bê tông.** Cột, dầm, sàn làm thành một cái giỏ. Sàn tựa lên dầm, dầm tựa lên cột, cột đứng trên móng. Tường chỉ ngăn phòng và che nắng mưa, không đỡ gì. Theo The Fundamentals of Architecture (AVA, 2007), khung là điều kiện để có mặt bằng tự do: Le Corbusier vẽ khung Dom-ino, gồm sàn, cột và một cầu thang, chính vì muốn tường được đặt ở bất cứ đâu.
 
@@ -53,7 +53,7 @@ Hai con số mũ trong công thức ấy đáng nhớ hơn mọi thứ khác:
 
 Kéo hai thanh "Nhịp" và "Bề cao dầm" trong mô hình, bạn sẽ thấy sàn cong dần, cùng con số "lần mức chuẩn" nhảy theo. Mức chuẩn là dầm bê tông nhịp 4 m, cao 30 cm, rộng 20 cm. Ở nhịp 8 m với dầm cao 20 cm, mô hình cho 54 lần. Hình vẽ phóng đại độ võng rất nhiều để bạn nhìn thấy; con số mới là điều đáng đọc, và nó chỉ dùng để so sánh với nhau.
 
-Chuyển sang khung gỗ, độ võng tương đối nhảy lên vì gỗ mềm hơn bê tông. Trong mô hình mình đặt độ cứng của gỗ bằng một phần ba bê tông, cho dễ so, nên dầm gỗ muốn võng ngang dầm bê tông phải cao hơn nhiều. Đó là lý do bạn hay thấy dầm gỗ cao và to.
+Chuyển sang khung gỗ, độ võng tương đối nhảy lên vì gỗ mềm hơn bê tông. Trong mô hình mình đặt độ cứng của gỗ bằng một phần ba bê tông, cho dễ so, nên dầm gỗ muốn võng ngang dầm bê tông phải cao hơn nhiều. Những cây dầm gỗ cao và to mà bạn hay thấy cũng từ lẽ ấy mà ra.
 
 Ching cũng dặn một điều đáng chép lại: chọn móng phụ thuộc loại tải, đất và nước ngầm, địa hình, nhà bên cạnh. Với công trình không phải nhà ở một gia đình trên đất tốt thì nên có kỹ sư địa kỹ thuật khảo sát. Dưới cùng của con đường lực luôn là đất, và đất thì mỗi lô một khác.
 

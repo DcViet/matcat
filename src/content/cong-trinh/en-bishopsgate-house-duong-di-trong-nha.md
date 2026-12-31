@@ -31,7 +31,7 @@ According to Robert Powell's book *SCDA Architects* (with a foreword by Aaron Be
 
 The book treats it as the first step in Chan's move from an American education to practice in Asia. The house sits between two things: tropical vernacular and the early twentieth-century houses of Frank Lloyd Wright. According to the book, the inspiration came from the relationship between rooms and small, intimate courts. In Powell's description the house has brick piers, clay tile roofs, deep overhanging eaves, sturdy round timber columns and an open *pendopo* beside the main entrance. Exposed steel sections, combined with the wood, make the whole house feel lighter.
 
-Midway through the description Powell stops to ask: Chan calls the house vernacular, but whose vernacular? If it expresses a local one, he says, it looks closer to Java. I like that question, because it reminds us that a "traditional house" always belongs to a particular place, not to a generic label. The landscape is by Made Wijaya, Bali-inspired, and the double-height music room to the left of the foyer carries some Japanese detailing.
+Midway through the description Powell stops to ask: Chan calls the house vernacular, but whose vernacular? If it expresses a local one, he says, it looks closer to Java. I like that question, because it reminds us that a "traditional house" always belongs to a particular place. The landscape is by Made Wijaya, Bali-inspired, and the double-height music room to the left of the foyer carries some Japanese detailing.
 
 It is worth remembering that the book was made with the architect's involvement, so it leans toward praise, and it offers no figures on shading, ventilation or daylight for this house.
 
@@ -62,6 +62,6 @@ Your townhouse, tube house or apartment has no gravel court or raised koi pond. 
 
 You can read [A Brief for the Architect: What to Write Before Drawing](/en/bai-viet/ban-yeu-cau-gui-kien-truc-su/) to see what a brief might contain. For a long route with a rhythm of dark and bright, there is [Soo Chan and SCDA: Light Wells, Louvred Screens and the Route Through a Tropical Shophouse](/en/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/), and for a tropical house made to be walked through there is [Geoffrey Bawa: A Tropical House Is a Place to Pass Through and Stay](/en/cong-trinh/bawa-nha-nhiet-doi-di-xuyen-qua/).
 
-Tonight, take the floor plan of your home, or sketch a quick one, and use two pens. Red for the guests' route, blue for the household's everyday route. If the two overlap almost everywhere, or cross where you would rather they did not, that is the question to bring to your designer...
+Tonight, take the floor plan of your home, or sketch a quick one, and use two pens. Red for the guests' route, blue for the household's everyday route. If the two overlap almost everywhere, or cross where you would rather they did not, you have a question ready for your designer...
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

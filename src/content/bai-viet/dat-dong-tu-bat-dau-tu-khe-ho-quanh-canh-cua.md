@@ -55,7 +55,7 @@ Rồi đến tay nắm. Nó phải dễ cầm, không kẹp ngón tay, và theo 
 
 Cánh tủ chỉ thẳng khi chiếc thùng phía sau vuông vức. Nutsch kể bốn cách làm thân tủ (tr. 71 đến 73): ghép góc vát 45 độ cho ra một chiếc hộp liền khối, dùng khung với các tấm panen, dùng những tấm ván tự chịu lực, hoặc dựng khung rồi phủ mặt. Bạn chỉ cần biết tủ nhà mình thuộc cách nào, vì mỗi cách để lộ một kiểu cạnh khác nhau ở mặt trước.
 
-Có một chi tiết hay bị bỏ quên trên bản vẽ, đó là tấm lưng. Theo mình, với tủ cao thì nên hỏi kỹ tấm lưng dày bao nhiêu và gắn vào thân bằng cách nào, bởi chính nó giữ cho chiếc thùng khỏi xiêu thành hình bình hành.
+Trên bản vẽ, tấm lưng là chi tiết hay bị bỏ quên. Theo mình, với tủ cao thì nên hỏi kỹ tấm lưng dày bao nhiêu và gắn vào thân bằng cách nào, bởi chính nó giữ cho chiếc thùng khỏi xiêu thành hình bình hành.
 
 ## Bức tường, căn phòng, và khe hở cuối cùng
 

@@ -58,6 +58,6 @@ The model cannot count everything. An open court lets rain in, lets noise and sm
 
 ## A Five-Minute Exercise
 
-Take the plan of one floor of the house you live in, or sketch it by pacing it out. Mark every window, then stand at the point farthest from a window and measure by steps. If it is more than 5 m, that is where the house needs a cut-out, a skylight, or simply a glass wall. Try drawing a 2 × 3 m cut-out there and measure again.
+Take the plan of one floor of the house you live in, or sketch it by pacing it out. Mark every window, then stand at the point farthest from a window and measure by steps. If it is more than 5 m, the house needs a cut-out, a skylight, or simply a glass wall there. Try drawing a 2 × 3 m cut-out there and measure again.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

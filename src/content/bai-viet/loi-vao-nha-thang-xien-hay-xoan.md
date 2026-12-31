@@ -44,7 +44,7 @@ Mưa xuống, tay bạn đang cầm ô và túi đồ, phải lục chìa khóa.
 
 Nhà A và nhà B vì thế đều che được người chờ, nhưng bằng hai cách khác nhau: A che bằng một mái đưa ra ngoài, B che bằng một hốc ăn vào trong.
 
-Về cỡ, nghiên cứu ở khu chung cư Bedok Court (Singapore) cho một con số để tham khảo: hiên trước cửa sâu 2 m thì hai người có thể cùng sinh hoạt, và khoảng 57% diện tích đã có bóng râm dù chưa trồng cây (Bay và Ong, *Tropical Sustainable Architecture*, 2006, tr. 76 đến 78). Đó là một công trình cụ thể, bạn đừng bê nguyên sang nhà mình mà chưa xét hướng nắng. Ai tò mò có thể đọc thêm trong bài [Bedok Court: làng quê dựng lên trên cao](/cong-trinh/bedok-court-lang-keo-len-cao/).
+Về cỡ, nghiên cứu ở khu chung cư Bedok Court (Singapore) cho một con số để tham khảo: hiên trước cửa sâu 2 m thì hai người có thể cùng sinh hoạt, và khoảng 57% diện tích đã có bóng râm dù chưa trồng cây (Bay và Ong, *Tropical Sustainable Architecture*, 2006, tr. 76 đến 78). Số này đo trên một công trình cụ thể, bạn đừng bê nguyên sang nhà mình mà chưa xét hướng nắng. Ai tò mò có thể đọc thêm trong bài [Bedok Court: làng quê dựng lên trên cao](/cong-trinh/bedok-court-lang-keo-len-cao/).
 
 ## Điểm thứ ba: tốn bao nhiêu bước, bao nhiêu đất
 
@@ -58,7 +58,7 @@ Ví dụ của Ching đều là công trình lớn như nhà nguyện Ronchamp, 
 
 ## Còn cửa ngang tường thì sao
 
-Mình không muốn bạn hiểu rằng cửa ngang tường là kiểu dở. Nó giữ cho mặt tường liền mạch, và nếu cần thì có thể cố ý giấu cửa đi. Với một mặt tiền tối giản, đó là lựa chọn có lý. Chỉ là ở xứ nhiều mưa nhiều nắng như mình, khi chọn ngang tường thì nên bù lại bằng một thứ khác: mái đua rộng ở tầng trên, một bậc thềm, hay hai cột nhỏ để đánh dấu chỗ bước vào. Theo Ching, dấu hiệu ấy có thể nhẹ nhàng hơn nhiều so với việc khoét một lỗ trên tường.
+Mình không muốn bạn hiểu rằng cửa ngang tường là kiểu dở. Nó giữ cho mặt tường liền mạch, và nếu cần thì có thể cố ý giấu cửa đi. Mặt tiền theo lối tối giản mà chọn cửa như vậy thì cũng có lý. Chỉ là ở xứ nhiều mưa nhiều nắng như mình, khi chọn ngang tường thì nên bù lại bằng một thứ khác: mái đua rộng ở tầng trên, một bậc thềm, hay hai cột nhỏ để đánh dấu chỗ bước vào. Theo Ching, dấu hiệu ấy có thể nhẹ nhàng hơn nhiều so với việc khoét một lỗ trên tường.
 
 | Kiểu cửa | Điểm mạnh | Điều nên hỏi |
 |---|---|---|

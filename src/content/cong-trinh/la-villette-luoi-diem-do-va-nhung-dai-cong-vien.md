@@ -70,7 +70,7 @@ Cách của OMA hợp với sân vườn. Bạn tìm một thứ có sẵn làm 
 
 Cách của Tschumi hợp với những thứ chôn trong tường. Ổ điện, vòi nước, đường thoát, móc treo cứ đặt theo một nhịp đều, kể cả ở những chỗ bây giờ chưa biết dùng làm gì. Sau này kê bàn làm việc hay chuyển bếp phụ ra hiên, bạn đã có sẵn điểm để bám vào. Chuyện này mình viết kỹ hơn ở bài [Phòng có thể đổi vai](/bai-viet/phong-doi-vai-nha-linh-hoat/).
 
-Dù theo cách nào, cầu thang, trục ống đứng và lối đi chính vẫn nên chốt sớm và chốt cẩn thận. Và nhớ để lại ít nhất một chỗ không có tên trên bản vẽ. Nếu kiến trúc sư hỏi chỗ ấy để làm gì, cứ trả lời là chưa biết, đó là câu trả lời đàng hoàng.
+Dù theo cách nào, cầu thang, trục ống đứng và lối đi chính vẫn nên chốt sớm và chốt cẩn thận. Và nhớ để lại ít nhất một chỗ không có tên trên bản vẽ. Nếu kiến trúc sư hỏi chỗ ấy để làm gì, bạn cứ thoải mái trả lời là chưa biết, chẳng có gì phải ngại cả.
 
 Khi nào ngồi lại với bản danh sách mong muốn của gia đình, bạn lấy hai tờ giấy mờ đặt lên cùng một mặt bằng đất. Tờ này chỉ được chấm điểm, tờ kia chỉ được kẻ dải. Đặt hai tờ cạnh nhau, bạn sẽ thấy nhà mình nghiêng về phía nào... mà biết đâu lại cần cả hai!
 

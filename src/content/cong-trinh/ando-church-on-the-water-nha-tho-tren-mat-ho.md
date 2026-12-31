@@ -19,7 +19,7 @@ tags: ["Tadao Ando", "nhà thờ", "mặt nước", "bốn mùa", "bê tông", "
 (5) Chỗ chưa chắc: diện tích sàn (345 m2 theo ArchEyes, 520 m2 theo Wikipedia tiếng Nhật); số đo ao 45 x 90 m và hai khối 15 m, 10 m chỉ có ở các trang tổng hợp, chưa đối chiếu với bản vẽ gốc, nên sơ đồ ghi rõ nguồn; số bậc ao (bốn) khớp giữa các nguồn nhưng kích thước từng bậc thì không; vị trí chữ thập trên sơ đồ chỉ minh họa; chất liệu chữ thập (thép hay bê tông) các trang nói khác nhau, bài theo ArchEyes và Pen là thép; cảnh mùa xuân và mùa thu trên sơ đồ chỉ minh họa.
 -->
 
-Bức tường kính của nhà thờ này rộng 15 mét, cao 5 mét, và nó làm đúng một việc của chiếc khung tranh. Bức tranh nằm sau lớp kính: một ao nước nông, một cây thánh giá đứng giữa ao, rồi rừng bạch dương. Tranh thì treo yên một chỗ, còn rừng bên kia thì cứ đổi màu theo từng mùa. Vì thế mình muốn kể công trình này theo thời gian, mùa này sang mùa khác, chứ không đi từng phòng.
+Bức tường kính của nhà thờ này rộng 15 mét, cao 5 mét, và nó làm đúng một việc của chiếc khung tranh. Bức tranh nằm sau lớp kính: một ao nước nông, một cây thánh giá đứng giữa ao, rồi rừng bạch dương. Tranh thì treo yên một chỗ, còn rừng bên kia thì cứ đổi màu theo từng mùa. Vì thế mình muốn kể công trình này theo thời gian, đi từ mùa này sang mùa khác.
 
 ## Một khung tranh dựng giữa rừng
 

@@ -55,7 +55,7 @@ In 1934, an article by Cherne and Nelson was the first to discuss comfort air co
 
 The fluorescent lamp (the Lumiline tube, 1938) gives off less heat than ordinary bulbs. Combined with air conditioning, it allowed permanent supplementary electric lighting for the deep parts of a floor, far from any window. Full-floor rectangular plans with services gathered in the middle became practical, and George Bailey (1949) reckoned they would cost only about 8 percent more. The glass slabs of the United Nations and Lever House, Banham says, are where Le Corbusier's prism met Carrier's technology (chapters 9 and 10).
 
-Air conditioning reached homes more slowly, because the industry sold components rather than a complete system. Boxed, plug-in units appeared only around 1946 to 1951, and in 1952 sales in the United States reached 250 million dollars.
+Air conditioning reached homes more slowly, because the industry was still selling separate components. Boxed, plug-in units appeared only around 1946 to 1951, and in 1952 sales in the United States reached 250 million dollars.
 
 ## The Price Paid by the House Shell
 

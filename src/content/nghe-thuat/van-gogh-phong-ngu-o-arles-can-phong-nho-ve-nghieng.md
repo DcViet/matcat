@@ -22,7 +22,7 @@ tags: ["Van Gogh", "phòng ngủ", "màu sắc", "phối cảnh", "căn phòng n
 
 Tấm ván chân giường quay ra phía bạn, vàng như bơ tươi, to đến mức chiếm gần hết nửa bên phải bức tranh. Sau lưng nó là một tấm chăn đỏ rực, hai cái gối vàng chanh, một bức tường trắng treo vài khung tranh. Mình thích bắt đầu bức *Phòng ngủ ở Arles* từ chỗ này, vì chỉ cần nhìn kỹ tấm ván chân giường, bạn sẽ hiểu gần hết cách Van Gogh vẽ căn phòng.
 
-Tấm ván ấy không có bóng đổ. Nó cũng không có vân gỗ nâu sẫm như gỗ thật, mà là một mảng vàng phẳng, viền quanh bằng nét sẫm. Tất cả đồ đạc trong phòng đều được vẽ theo cách đó, và đó là điều chính ông nói với em trai mình.
+Tấm ván ấy không có bóng đổ. Vân gỗ nâu sẫm của gỗ thật cũng biến mất, chỉ còn một mảng vàng phẳng, viền quanh bằng nét sẫm. Chính ông đã kể với em trai rằng mọi đồ đạc trong phòng đều được vẽ theo cách đó.
 
 ![Ba bản Phòng ngủ ở Arles vẽ cùng một thang tỉ lệ, kèm bảng màu Van Gogh liệt kê trong thư gửi Theo](/images/van-gogh-phong-ngu-o-arles-can-phong-nho-ve-nghieng.svg)
 
@@ -36,7 +36,7 @@ Mình nghĩ đoạn thư này đáng chép lại cho bất kỳ ai sắp thiết
 
 ## Căn phòng có thật, và nó vốn lệch
 
-Căn phòng nằm trong Ngôi nhà vàng ở số 2, quảng trường Lamartine, thành phố Arles. Theo Bảo tàng Van Gogh, bức tường cuối phòng trông xiên là có lý do: góc phòng quả là bị vát, nên căn phòng hình thang chứ không vuông vức. Một góc ở bên trái là góc tù, góc bên phải là góc nhọn. Cửa bên phải dẫn lên cầu thang, cửa bên trái thông sang gian phòng ông chuẩn bị cho Gauguin, còn cửa sổ nhìn ra vườn công cộng ở quảng trường.
+Căn phòng nằm trong Ngôi nhà vàng ở số 2, quảng trường Lamartine, thành phố Arles. Theo Bảo tàng Van Gogh, bức tường cuối phòng trông xiên là có lý do: góc phòng quả là bị vát, nên cả căn phòng thành ra có hình thang. Một góc ở bên trái là góc tù, góc bên phải là góc nhọn. Cửa bên phải dẫn lên cầu thang, cửa bên trái thông sang gian phòng ông chuẩn bị cho Gauguin, còn cửa sổ nhìn ra vườn công cộng ở quảng trường.
 
 Phần còn lại là do ông tự quyết. Chiếc giường trông to và kéo về phía người xem, sàn như dốc về phía trước. Bảo tàng nói rõ rằng phối cảnh được đơn giản hóa có chủ ý, và chính Van Gogh cũng nói mình đã làm phẳng căn phòng cho giống một bức tranh Nhật.
 

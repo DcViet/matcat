@@ -38,7 +38,7 @@ Julius Panero và Martin Zelnik, trong *Human Dimension and Interior Space*, nó
 
 Với người này, mặt bếp dùng cho việc thường ngày nằm đâu đó giữa 900 và 1050 mm, và theo quy tắc 7,6 cm của Panero thì khoảng 924 mm. Muốn nhào bột thì nên có một mặt thấp hơn hẳn, quanh 700 đến 900 mm. Còn nếu đứng ở đây để chuốt một món cầu kỳ, nhìn kỹ từng đường dao, thì mặt cao hơn cũng không sao.
 
-Bạn thay số của mình vào, thế là có dải riêng cho bạn. Điều hay ở cách này là nó làm bạn thấy rõ: không có một con số cho cả căn bếp. Có thể bạn muốn một đoạn mặt bếp cao thấp khác nhau cho từng việc, và đó là chuyện nên nói với người thiết kế ngay từ đầu.
+Bạn thay số của mình vào, thế là có dải riêng cho bạn. Điều hay ở cách này là nó làm bạn thấy rõ: không có một con số cho cả căn bếp. Có thể bạn sẽ muốn mặt bếp có đoạn cao đoạn thấp cho từng việc, và ý ấy bạn nên nói với người thiết kế ngay từ đầu.
 
 ## Bước bốn: so với con số quen dùng
 
@@ -52,7 +52,7 @@ Chương nhà ở còn lưu ý một chỗ nhiều người dễ bỏ qua: khôn
 
 Đây là chỗ nhiều nhà đau lưng mà không biết vì sao. Đáy bồn rửa nằm sâu hơn mép bồn, nên khi bạn rửa bát, tay làm việc ở một mặt thấp hơn mặt bếp. Adler khuyên lắp mép bồn cao hơn mặt bếp ít nhất 75 mm, và chương nhà ở đề nghị mặt bồn rửa chừng 975 mm khi mặt bếp là 950 mm.
 
-Nghe thì lạ, vì nhìn ngoài thấy bồn nhô lên một nấc. Nhưng khi bạn đứng rửa, bát nằm ở đáy bồn, và con số cần tính là chỗ bát nằm chứ không phải chỗ cái mép bồn.
+Nghe thì lạ, vì nhìn ngoài thấy bồn nhô lên một nấc. Nhưng khi bạn đứng rửa, bát nằm tận đáy bồn, nên con số cần tính là độ cao của chỗ bát nằm.
 
 ## Bước sáu: thử trước khi đóng
 

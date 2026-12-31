@@ -37,7 +37,7 @@ I bring it up because there is a room in Rome that does the same thing, only muc
 
 In chapter VIII of *Experiencing Architecture* (1959), the chapter on daylight, Steen Eiler Rasmussen describes the way in. You walk through a tangle of streets, step up into the columned portico, then enter the great round room and meet a gentle light pouring down from high above.
 
-He points out one thing about the shape: the cylindrical wall is exactly as tall as the radius of the dome. Continue the dome downward and you get a complete sphere that fits inside the room. The round opening at the top is the only connection to the outside world. Through it, a person standing in the temple sees the sky, not the streets.
+He points out one thing about the shape: the cylindrical wall is exactly as tall as the radius of the dome. Continue the dome downward and you get a complete sphere that fits inside the room. The round opening at the top is the only connection to the outside world. Through it, a person standing in the temple sees only sky.
 
 <iframe src="/hinh/pantheon-3d.html?lang=en" title="Section of the Pantheon drawn to scale: a half-sphere dome on a drum wall as tall as the dome's radius, a round opening at the top letting a slanting beam of sun fall to the floor, a dotted 43.3 m sphere touching the floor, and a 1.7 m person at the left for scale" loading="lazy" style="width:100%;height:640px;border:1px solid var(--line,#a8a498);border-radius:6px"></iframe>
 
@@ -59,12 +59,12 @@ Louis Kahn rarely talked about other people's buildings. Robert Twombly, who edi
 
 In his talks (Twombly, pp. 151, 220, 252), Kahn read the room like this:
 
-- It is round and not square, because corners would point in a direction and immediately suggest a place for an altar.
+- It is round, because the corners of a square room would point in a direction and immediately suggest a place for an altar.
 - The light comes only from the round opening, so strong that it "cuts," and people avoid standing right under it.
 - The entrance door is the one spot that is not pure.
 - The room faces no single direction of worship, so it suits every religion. He thought it expressed an "inspired ritual," as opposed to a ritual that is dictated.
 
-Kahn also said that the emperor Hadrian may have intended a room 300 feet across, but no one could build it, so he pulled back. Kahn called that "economy," meaning whether someone is able to make the thing, not how much money there is. This is Kahn's telling. The room's real width is only about 43 meters, and I do not know of a historical source that confirms the 300-foot plan, so please do not treat it as verified.
+Kahn also said that the emperor Hadrian may have intended a room 300 feet across, but no one could build it, so he pulled back. Kahn called that "economy." The word usually brings money to mind, but he used it to ask whether anyone was able to make the thing. This is Kahn's telling. The room's real width is only about 43 meters, and I do not know of a historical source that confirms the 300-foot plan, so please do not treat it as verified.
 
 On one point the two men seem to say opposite things: Rasmussen finds the light gentle, and Kahn finds that it "cuts." My guess is that one of them is looking at the whole room while the other is talking about the exact spot where the beam lands.
 

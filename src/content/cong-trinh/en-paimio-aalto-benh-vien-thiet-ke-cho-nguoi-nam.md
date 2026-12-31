@@ -34,7 +34,7 @@ Aalto is quoted as saying that very small details can ease people's suffering. T
 
 ## The room as seen from the pillow
 
-The catalogue of the Aalto exhibition at the Museum of Modern Art in New York (1938) describes the Paimio patient room as planned around the person lying down, not standing up. From a bed, what you see most is the ceiling. So the ceiling was painted a soft, dark green that lets the eyes rest. The lamps sat outside the patient's line of sight and lit the room indirectly from behind the head, to avoid glare. Warmth was not blown around either: according to Architect Magazine, flat heating panels were fixed to the ceiling and aimed at the foot of the bed.
+The catalogue of the Aalto exhibition at the Museum of Modern Art in New York (1938) describes the Paimio patient room as planned around the person lying down. From a bed, what you see most is the ceiling. So the ceiling was painted a soft, dark green that lets the eyes rest. The lamps sat outside the patient's line of sight and lit the room indirectly from behind the head, to avoid glare. Warmth was not blown around either: according to Architect Magazine, flat heating panels were fixed to the ceiling and aimed at the foot of the bed.
 
 ![Conceptual section of a Paimio patient room from the patient's point of view: dark green ceiling, lamp hidden behind the head, ceiling heating panel aimed at the feet, early sun reaching the bed, wall-hung cupboard raised off the floor; below, two washbasin bowls compared](/images/paimio-aalto-benh-vien-thiet-ke-cho-nguoi-nam-en.svg)
 

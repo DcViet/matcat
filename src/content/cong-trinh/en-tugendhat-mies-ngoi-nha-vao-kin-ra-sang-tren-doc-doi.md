@@ -68,7 +68,7 @@ The family left Brno in May 1938 and never lived in the house again. After the w
 
 ## What to Take Home
 
-You don't need a 4.80 m pane of glass to learn from Tugendhat. What you can borrow is the order: a modest entrance, a stretch of transition, then the brightest place, the one that looks out at the garden. On climate I have to be honest. Brno has cold winters, and big glass lets the sun in. In a hot, humid country, a large glass wall catching the afternoon sun turns a room into an oven, so "closed to enter, open to look" has to be done with porches, deep eaves and shade trees, not with bare glass. I go into this in [Let the House Stay Cool Before You Reach for the Air Conditioner](/en/bai-viet/nha-mat-khong-chi-nho-may-lanh/).
+You don't need a 4.80 m pane of glass to learn from Tugendhat. What you can borrow is the order: a modest entrance, a stretch of transition, then the brightest place, the one that looks out at the garden. On climate I have to be honest. Brno has cold winters, and big glass lets the sun in. In a hot, humid country, a large glass wall catching the afternoon sun turns a room into an oven, so "closed to enter, open to look" has to be done with porches, deep eaves and shade trees. I go into this in [Let the House Stay Cool Before You Reach for the Air Conditioner](/en/bai-viet/nha-mat-khong-chi-nho-may-lanh/).
 
 If you're about to meet an architect, these four questions are worth bringing:
 

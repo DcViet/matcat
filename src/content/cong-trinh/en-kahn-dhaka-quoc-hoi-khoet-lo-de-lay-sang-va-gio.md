@@ -52,7 +52,7 @@ The 1971 war halted the site. MoMA also notes that many feared the building woul
 
 ## A solution still being questioned
 
-Curtis also notes that this may be a dry-hot answer set down in a humid land. He records that many of the openings were later glazed. He warns as well of a neocolonial risk. That is a scholar's judgment, not Kahn's words.
+Curtis also notes that this may be a dry-hot answer set down in a humid land. He records that many of the openings were later glazed. He warns as well of a neocolonial risk. The warning comes from a scholar, so please don't mistake it for something Kahn said.
 
 After 1971 the building became the parliament of Bangladesh, and for many people there it carries the meaning of democracy.
 

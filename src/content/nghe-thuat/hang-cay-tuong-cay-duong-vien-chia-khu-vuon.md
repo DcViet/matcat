@@ -88,6 +88,6 @@ Nếu hàng cây nằm sát đất hàng xóm, hãy trồng lùi vào. Theo Đi�
 
 ## Căng một sợi dây trước khi mua cây
 
-Hàng viền quanh bồn hoa thì dễ sửa, còn hàng rào đã cao quá đầu người thì sửa rất tốn kém. Trước khi gọi nhà vườn, bạn cắm hai cây cọc, căng sợi dây ở độ cao 1,2 m rồi vắt lên đó một tấm vải cũ. Ngồi xuống ghế, đứng dậy, ra ngoài cổng nhìn vào. Xong thì nâng dây lên 2,2 m và làm lại. Tới một độ cao nào đó, bạn sẽ thấy mảnh sân vừa đủ kín đáo mà vẫn còn thoáng đãng. Ghi con số ấy lại, đó là thứ đầu tiên nên nói với người trồng cây!
+Hàng viền quanh bồn hoa thì dễ sửa, còn hàng rào đã cao quá đầu người thì sửa rất tốn kém. Trước khi gọi nhà vườn, bạn cắm hai cây cọc, căng sợi dây ở độ cao 1,2 m rồi vắt lên đó một tấm vải cũ. Ngồi xuống ghế, đứng dậy, ra ngoài cổng nhìn vào. Xong thì nâng dây lên 2,2 m và làm lại. Tới một độ cao nào đó, bạn sẽ thấy mảnh sân vừa đủ kín đáo mà vẫn còn thoáng đãng. Ghi con số ấy lại, rồi gặp người trồng cây thì bạn nói điều này trước tiên nhé!
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

@@ -26,7 +26,7 @@ Bài này nói về việc đọc khoảng trắng đó trước khi nhà xây: 
 
 Nệm đôi ở ta thường là 1,6 x 2 m hoặc 1,8 x 2 m, theo các cửa hàng nệm. Số trên nhãn có thể lệch một hai phân so với nệm thật, nên đo lại cái bạn sắp mua.
 
-Khung giường lớn hơn nệm. Trong sách *Các quy tắc cơ bản về thiết kế đồ gỗ và nội thất* (Nutsch, Hawa-GIZ, 2014), nệm cắm vào khung khoảng một phần ba đến hai phần ba độ dày nệm, và giường đôi ghép từ hai nệm thì cần thêm một khoảng chừa ở giữa (ch. 21, tr. 64-66). Đầu giường và tủ đầu giường cũng ăn thêm chỗ. Vậy khi bản vẽ ghi "giường 1,6 x 2 m", câu đầu tiên nên hỏi là kích thước ngoài của cả bộ khung, không phải kích thước nệm.
+Khung giường lớn hơn nệm. Trong sách *Các quy tắc cơ bản về thiết kế đồ gỗ và nội thất* (Nutsch, Hawa-GIZ, 2014), nệm cắm vào khung khoảng một phần ba đến hai phần ba độ dày nệm, và giường đôi ghép từ hai nệm thì cần thêm một khoảng chừa ở giữa (ch. 21, tr. 64-66). Đầu giường và tủ đầu giường cũng ăn thêm chỗ. Vậy khi bản vẽ ghi "giường 1,6 x 2 m", bạn hãy hỏi ngay xem cả bộ khung phủ bì rộng dài bao nhiêu.
 
 ## Quanh giường là chuyện của cơ thể
 
@@ -38,7 +38,7 @@ Julius Panero và Martin Zelnik, trong *Human Dimension and Interior Space* (197
 | Trải giường | Giường thấp bắt người trải khom lưng; nâng lên khoảng 61 cm thì đỡ khom, nhưng ngồi lên giường khó hơn | Bên nào của giường có chỗ đứng để kéo ga? |
 | Hút bụi dưới giường | Cần vùng làm việc khoảng 122-137 cm | Gầm giường có làm chỗ chứa không? |
 
-Mình sắp bảng này cho gọn, còn các con số là của sách. Số liệu ấy đo ở Mỹ và đã gần nửa thế kỷ tuổi, nên hãy coi chúng là mốc để so, không phải luật. Chính hai tác giả cũng dặn rằng "quy tắc ngón tay cái" có thể sai, và đừng lấy bản thân làm người mẫu. Vì thế mình không nêu con số "chuẩn" cho hai bên giường đôi: nó còn tùy ai ngủ ở đó.
+Mình sắp bảng này cho gọn, còn các con số là của sách. Số liệu ấy đo ở Mỹ và đã gần nửa thế kỷ tuổi, nên bạn cứ dùng chúng làm mốc để so sánh thôi. Chính hai tác giả cũng dặn rằng "quy tắc ngón tay cái" có thể sai, và đừng lấy bản thân làm người mẫu. Vì thế mình không nêu con số "chuẩn" cho hai bên giường đôi: nó còn tùy ai ngủ ở đó.
 
 ## Cuối giường và cánh tủ
 

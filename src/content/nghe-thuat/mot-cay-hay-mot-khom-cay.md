@@ -47,7 +47,7 @@ Mình sắp hai cách trồng vào một bảng cho dễ so:
 
 Nhìn lại ảnh bìa, một bức tranh bờ sông dưới trời giông của John Constable vẽ Salisbury Cathedral. Mình đọc nó bằng đúng hai khái niệm trên. Bên trái là một cây lớn đứng một mình, nghiêng thân, nền phía sau là mảng mây sáng. Giữa tranh là một khóm cây dày, và từ trong khóm ấy mọc lên ngọn tháp trắng. Cây bên trái nhận phần "nhân vật". Khóm cây giữa tranh nhận phần làm nền và khép tầm nhìn cho ngọn tháp.
 
-Grant W. Reid, trong *Từ ý đến hình trong thiết kế cảnh quan* (bản dịch của Hà Nhật Tân, 2006), có hai từ cho chuyện này ở chương 3 (tr. 82–94): điểm nhấn, tức là thu mắt người xem về một chỗ, và lồng khung, tức là dùng thứ gì đó ở gần để bao lấy cảnh xa. Cách mình gán chúng vào bức tranh là của mình, không phải của Reid.
+Grant W. Reid, trong *Từ ý đến hình trong thiết kế cảnh quan* (bản dịch của Hà Nhật Tân, 2006), có hai từ cho chuyện này ở chương 3 (tr. 82–94): điểm nhấn, tức là thu mắt người xem về một chỗ, và lồng khung, tức là dùng thứ gì đó ở gần để bao lấy cảnh xa. Còn việc đem hai từ ấy ra đọc bức tranh này là ý riêng của mình.
 
 ## Cân xứng hay tự do
 

@@ -5,7 +5,7 @@ metaDescription: "Chữ oku nghĩa là chiều sâu: một căn nhà phố hẹp
 date: 2026-12-07
 draft: false
 cover: "/images/oku-chieu-sau-thay-cho-trung-tam-terenceong.jpg"
-coverAlt: "Đường Teck Lim ở Singapore nhìn dọc phố: bên trái là dãy nhà phố nhiều tầng có ban công gạch hoa và cửa chớp gỗ, bên phải là một dãy nhà phố khác sơn trắng, ôtô đậu hai bên đường, xa xa nhô lên các tòa nhà cao tầng. Ảnh chụp con phố nơi có Tolman Gallery, không phải nội thất phòng tranh."
+coverAlt: "Đường Teck Lim ở Singapore nhìn dọc phố: bên trái là dãy nhà phố nhiều tầng có ban công gạch hoa và cửa chớp gỗ, bên phải là một dãy nhà phố khác sơn trắng, ôtô đậu hai bên đường, xa xa nhô lên các tòa nhà cao tầng. Ảnh chụp ngoài phố, ở con đường nơi có Tolman Gallery."
 coverCredit: "Terence Ong, Teck Lim Road, CC BY 2.5, qua Wikimedia Commons (đã thu nhỏ)"
 tags: ["oku", "SCDA", "nhà phố", "nhà ống", "không gian nội thất", "ánh sáng"]
 ---
@@ -31,15 +31,15 @@ Phần này mình tra ngoài sách. *Oku* (奥) là chữ Nhật chỉ phần tr
 
 Phòng tranh nằm ở tầng một của một căn nhà phố được bảo tồn, số 10 đường Teck Lim, làm cho một bộ sưu tập tranh in Nhật đương đại. Chương 4 in lại một bài của Hee Limin viết về nó, một tháng trước khi phòng tranh chuyển đi năm 1999. Bạn vào qua cặp cửa xoay từ hiên dãy nhà phố, và đối diện ngay một bức tường trống thu hẹp không gian, thành một tiền sảnh căng thẳng. Vòng qua tường, không gian nở ra, mắt bị kéo về ánh sáng trắng mềm đổ xuống từ một giếng trời. Trong phòng có mặt kính của hồ phản chiếu, một tấm granite nổi, một trục sáng đứng.
 
-Có hai chi tiết mình thấy đáng nhớ. Phòng chỉ treo không quá tám bức cùng lúc. Và chú thích hình của sách nói tiêu điểm của phòng là một vệt sáng trắng rơi xuống sàn, phía sau mặt đen phẳng của hồ, chứ không phải một bức tranh đặt ở giữa.
+Có hai chi tiết mình thấy đáng nhớ. Phòng chỉ treo không quá tám bức cùng lúc. Và dù đây là phòng treo tranh, chú thích hình của sách lại nói tiêu điểm của phòng là một vệt sáng trắng rơi xuống sàn, phía sau mặt đen phẳng của hồ.
 
-Bài của Hee Limin còn nhắc *yohaku*, khoảng trống trong nghệ thuật Nhật: chỗ trống ở đó để cái hiện diện căng lên. Khoảng trống ở Tolman vì vậy là một phần của bố cục, không phải chỗ chưa kịp lấp. Sách tả nội thất ấy là bố cục bất đối xứng của mặt phẳng, không gian và ánh sáng.
+Bài của Hee Limin còn nhắc *yohaku*, khoảng trống trong nghệ thuật Nhật: chỗ trống ở đó để cái hiện diện căng lên. Khoảng trống ở Tolman vì vậy cũng góp phần làm nên bố cục. Sách tả nội thất ấy là bố cục bất đối xứng của mặt phẳng, không gian và ánh sáng.
 
 ## Cairnhill Gallery: đi lệch rồi mới về lại
 
 Nhà số 72 đường Cairnhill được cải tạo cho một nhà buôn tranh quốc tế; tên mục trong sách ghi năm 1997. Mặt tiền được phục hồi như nguyên bản và không để lộ điều gì ở bên trong. Phòng trưng bày đầu tiên giữ lại giếng sáng và thông gió vốn có của nhà phố. Rồi lộ trình chuyển từ trục giữa sang trái, qua một cầu gỗ đặc bắc trên hồ phản chiếu bằng granite đen, lên mấy bậc granite để vào phòng thứ hai. Tới đó, theo sách, người đi "lấy lại được tâm". Giữa hai phòng là một màn gỗ. Trái tim ngôi nhà là một sân nước vút cao đầy sáng; Powell gọi khối cao hai tầng ngập sáng này là đỉnh điểm của một chuỗi chuyển động được cấu trúc cẩn thận (tr. 14). Sau đó là giàn gỗ đổ bóng mảnh lên tường, và phòng cuối nhìn ra khoảng xanh phía sau.
 
-Đọc tới đây bạn có thể thấy một chỗ lấn cấn: ở Tolman là "thay vì một tâm", còn ở Cairnhill lại "lấy lại được tâm". Powell cho biết mỗi không gian trong công trình của Chan có một "tâm ngụ ý", và tâm ấy được củng cố khi người ta trải nghiệm không gian tuần tự (tr. 13 và 14). Chính Chan nhắc tới việc định lại tâm của lộ trình (tr. 18). Mình đọc thế này: tâm không bị bỏ đi, nó bị dời ra khỏi cửa. Nó không đứng chờ sẵn khi bạn bước vào, mà đến sau một cú lệch trục, một tấm màn, vài bậc đá.
+Đọc tới đây bạn có thể thấy một chỗ lấn cấn: ở Tolman là "thay vì một tâm", còn ở Cairnhill lại "lấy lại được tâm". Powell cho biết mỗi không gian trong công trình của Chan có một "tâm ngụ ý", và tâm ấy được củng cố khi người ta trải nghiệm không gian tuần tự (tr. 13 và 14). Chính Chan nhắc tới việc định lại tâm của lộ trình (tr. 18). Mình đọc thế này: cái tâm vẫn còn đó, được dời ra xa cửa. Bạn phải đi qua một cú lệch trục, một tấm màn, vài bậc đá thì mới gặp được nó.
 
 ![So sánh hai cách đi vào một dải nhà hẹp: nhìn thẳng tới đích, và vào sâu qua các tường chắn xen kẽ](/images/oku-chieu-sau-thay-cho-trung-tam.svg)
 
@@ -47,9 +47,9 @@ Nhà số 72 đường Cairnhill được cải tạo cho một nhà buôn tranh
 
 Theo chương 1, nhà phố Singapore thường rộng 5 đến 6 m và sâu 20 đến 40 m, nghe rất gần với nhà ống của mình. Nhà ống Việt Nam hay mắc một thói quen: cửa chính nhìn thẳng một mạch tới cuối nhà, mọi thứ lộ ra trong một cái liếc. Nhà vừa hẹp, cái liếc ấy lại càng nhanh. Mình nghĩ ba việc nhỏ của hai phòng tranh này dùng được mà không cần bắt chước vẻ ngoài của chúng.
 
-Việc thứ nhất là chắn tầm nhìn ở đầu nhà bằng một mặt phẳng, chứ không bịt kín: một vách lam, một tủ thấp, một đoạn tường lửng. Việc thứ hai là để lối đi lệch trục một chút, cho người ta phải rẽ. Việc thứ ba là đặt chỗ sáng nhất ở xa cửa, nơi một giếng trời hoặc sân sau đang chờ, thay vì để mọi ánh sáng dồn ở mặt tiền. Cách đi nén rồi mở này mình có kể ở bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/); còn chuyện căn nhà ống vì sao vẫn có sáng ở chỗ sâu thì nằm ở bài [Nhà ống phố cổ Hà Nội: hẹp ngang mà sâu hun hút](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/).
+Việc thứ nhất là chắn tầm nhìn ở đầu nhà bằng một mặt phẳng còn chừa chỗ hở, như một vách lam, một tủ thấp hay một đoạn tường lửng. Việc thứ hai là để lối đi lệch trục một chút, cho người ta phải rẽ. Việc thứ ba là đặt chỗ sáng nhất ở xa cửa, nơi một giếng trời hoặc sân sau đang chờ, thay vì để mọi ánh sáng dồn ở mặt tiền. Cách đi nén rồi mở này mình có kể ở bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/); còn chuyện căn nhà ống vì sao vẫn có sáng ở chỗ sâu thì nằm ở bài [Nhà ống phố cổ Hà Nội: hẹp ngang mà sâu hun hút](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/).
 
-Cũng nên nói thẳng giới hạn. Sách do chính kiến trúc sư cùng tham gia làm nên giọng thiên về khen, và không đưa số đo ánh sáng, gió hay cảm giác của người vào thật. Đây lại là hai phòng tranh, nơi trưng bày tranh và điêu khắc cho người sưu tầm, không phải căn nhà có bếp, có cầu thang, có chiếc xe máy dựng ở sảnh. Một tấm vách đặt vụng có thể làm lối vào tối và bí. Vì thế mình xem đó là điều để thử từng bước, không phải công thức.
+Cũng nên nói thẳng giới hạn. Sách do chính kiến trúc sư cùng tham gia làm nên giọng thiên về khen, và không đưa số đo ánh sáng, gió hay cảm giác của người vào thật. Đây lại là hai phòng tranh, nơi trưng bày tranh và điêu khắc cho người sưu tầm, khác xa một căn nhà có bếp, có cầu thang, có chiếc xe máy dựng ở sảnh. Một tấm vách đặt vụng có thể làm lối vào tối và bí. Vì thế mình chỉ xem đó là một gợi ý, bạn cứ thử từng bước rồi hãy quyết.
 
 ## Bạn thử xem
 

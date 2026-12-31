@@ -45,7 +45,7 @@ All four styles took shape before Vesuvius erupted in AD 79, and since no one re
 
 ## "Pompeian red" is not one pigment
 
-Pompeii means deep red, but the name points to a range of color, not a single pigment. According to studies of the materials, Pompeian painters used red ochre (rubrica), sinopia and cinnabar, sometimes layered. Cinnabar was the most expensive. One study of the House of Ariadne found red ochre in the oldest part of the house and cinnabar in later decoration, so deep color was an aesthetic choice and also a way of showing wealth.
+Pompeii means deep red, but the name covers a whole range of color made with more than one pigment. According to studies of the materials, Pompeian painters used red ochre (rubrica), sinopia and cinnabar, sometimes layered. Cinnabar was the most expensive. One study of the House of Ariadne found red ochre in the oldest part of the house and cinnabar in later decoration, so deep color was an aesthetic choice and also a way of showing wealth.
 
 Two things warn us against treating today's red as the red Pompeiians saw. First, a team led by Sergio Omarini (Italy's National Research Council, Florence) suggests that many red walls were once yellow ochre, turned red by the heat of the AD 79 eruption: yellow ochre fired above about 700 degrees Celsius turns red. On the other hand, cinnabar can darken over time in a burial environment (a 2021 study by Pérez-Diez and colleagues discusses this). In the Villa of the Mysteries, later protective coatings also made the red background look darker than the original pigment. The yellow-to-red idea is still debated, so I offer it only as a possibility.
 

@@ -40,11 +40,11 @@ The book describes several ways he did it:
 - **Glass and water.** Water/Glass in Atami (1995) takes the floor and the roof as its two main planes, the walls are thin glass, and a pool connects to the sea horizon.
 - **Particlization.** The third way, and the one his name is most tied to.
 
-The original word is *particlization*. According to Bognar, Kuma realized it while working on the Stone Museum in Nasu (2000): to erase architecture you do not have to bury it. You can grind the material into small particles that let light, wind and sound pass through.
+The original word is *particlization*. According to Bognar, Kuma realized it while working on the Stone Museum in Nasu (2000): burying a building is one way to erase architecture, and grinding the material into small particles that let light, wind and sound pass through is another.
 
 ![Conceptual diagram comparing a solid mass that blocks all light with the same volume divided into vertical slats that let light through the gaps](/images/kengo-kuma-hat-hoa-vat-lieu-nhe-en.svg)
 
-What I like about this idea is that the order of thinking runs against habit. We usually think of form first and material second. For Kuma the "particle" decides the building: you choose the material and the size of the grain by the setting, by how far away people stand, by how fast they pass. The overall shape comes later. He also cites Hiroshige's ukiyo-e prints, where nature is built from layers of particles, as the opposite pole to [Le Corbusier](/en/bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi/)'s concrete mass set against nature. Illustrative drawing, not an actual drawing of the building. It is not a drawing of any actual building.
+What I like about this idea is that the order of thinking runs against habit. We usually think of form first and material second. For Kuma the "particle" decides the building: you choose the material and the size of the grain by the setting, by how far away people stand, by how fast they pass. The overall shape comes later. He also cites Hiroshige's ukiyo-e prints, where nature is built from layers of particles, as the opposite pole to [Le Corbusier](/en/bai-viet/le-corbusier-huong-toi-mot-kien-truc-moi/)'s concrete mass set against nature.
 
 ## Heavy stone becomes a filter
 

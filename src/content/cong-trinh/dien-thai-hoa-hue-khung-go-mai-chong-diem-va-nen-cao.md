@@ -65,7 +65,7 @@ Trong hình, dải cổ diêm được tô màu đậm hơn các phần còn l�
 
 Đợt trùng tu mới nhất, từ cuối năm 2021 đến cuối năm 2024, cho mình thấy rõ nhất vì sao gỗ cần được chăm sóc mãi. Trước khi tháo, thợ quét toàn bộ bộ khung bằng máy quét 3D để ghi lại từng kích thước. Sau đó họ tháo tay từng cấu kiện, vì mối mọt làm một số cột và thanh có thể sập bất cứ lúc nào. Mỗi cấu kiện được phân loại: hỏng nặng thì thay bằng gỗ mới, hỏng nhẹ thì nối vá, nối mộng, còn lành thì dùng lại. Ngay cả những cột bê tông (có 16 cây, đỡ mái lưa ở hiên, đã có từ trước) cũng được giữ lớp ngoài và thay lõi bằng thép.
 
-Điện mở cửa đón khách trở lại ngày 23 tháng 11 năm 2024. Nghĩ lại, mình thấy "đứng vững" ở đây là một việc làm lặp đi lặp lại, chứ chẳng phải điều có sẵn một lần cho xong: nền đá cho cột khô chân, máng đồng cho nước đi đúng đường, và những bàn tay thay một thanh gỗ khi nó đến lúc phải thay.
+Điện mở cửa đón khách trở lại ngày 23 tháng 11 năm 2024. Nghĩ lại, mình thấy "đứng vững" ở đây là một việc làm lặp đi lặp lại: nền đá cho cột khô chân, máng đồng cho nước đi đúng đường, và những bàn tay thay một thanh gỗ khi nó đến lúc phải thay.
 
 ## Cuối tuần này bạn thử đo nhé
 

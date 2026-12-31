@@ -44,7 +44,7 @@ The house sits on the river's floodplain, so the floor is lifted to stay clear o
 
 It does, more than you might expect. According to Wikipedia, water in 1954 stood about 1.2 m above the floor. In July 1996 it rose about 1.5 m above the floor. In 2008 it reached 46 cm indoors and caused damage costing several hundred thousand dollars. By May 2020 the water stopped about 30 cm short of the floor slab.
 
-What stays with me is that the 1.6 m lift was planned with care, and the river still beat it in some years. If you buy land near a river, a canal or low ground, ask the neighbors about the highest water they remember, and only then ask the architect how high to lift the floor. Ground-floor finishes, sockets and the electrical panel should be planned for that water line, not for a sunny day.
+What stays with me is that the 1.6 m lift was planned with care, and the river still beat it in some years. If you buy land near a river, a canal or low ground, ask the neighbors about the highest water they remember, and only then ask the architect how high to lift the floor. When you pick ground-floor finishes and place the sockets and electrical panel, plan for that water line too.
 
 ## Is it hot inside a glass house?
 
@@ -66,7 +66,7 @@ I am not telling this to pick a side. It carries an ordinary lesson: the strange
 
 ## So is transparency worth it?
 
-Kengo Kuma took Farnsworth as the model for his Forest/Floor house in Karuizawa (2003). It also lifts the floor off the ground, but drops the steel frame, hangs the roof from above and hides two columns in cabinets. He said Mies made a "transparent box", while he wanted a "transparent experience" (Bognar, 2005). I find that worth thinking about. Transparency is a feeling, and it can come from a deep porch, a light partition or a view running through a room, not only from one enormous pane.
+Kengo Kuma took Farnsworth as the model for his Forest/Floor house in Karuizawa (2003). It also lifts the floor off the ground, but drops the steel frame, hangs the roof from above and hides two columns in cabinets. He said Mies made a "transparent box", while he wanted a "transparent experience" (Bognar, 2005). I find that worth thinking about. Transparency is a feeling, and a deep porch, a light partition or a view running through a room can give it to you, even in a house without one enormous pane.
 
 For anyone building in a hot, humid climate, here is how I read it: you can still have a big glass wall, as long as it faces gentle light, has a deep roof overhead, has frames that open so the air can leave, and has a place for curtains. Farnsworth is still worth visiting for its restraint. Just walk in with the eyes of someone who would have to live there.
 

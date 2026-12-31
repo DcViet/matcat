@@ -25,7 +25,7 @@ Người đặt ra cái luật oái oăm ấy là Sigurd Lewerentz. Ông nhận 
 
 ## Vì sao giữ nguyên viên gạch lại sinh ra lộn xộn
 
-Gạch là thứ có kích thước sẵn, còn bức tường thì dài ngắn theo ý người thiết kế. Khi hai con số ấy không khớp nhau, thợ thường cắt một mẩu gạch để lấp vào, và mạch vữa nhờ thế vẫn đều tăm tắp. Đã cấm cắt thì phần dư ra chỉ còn một nơi để trốn, đó là mạch vữa.
+Gạch là thứ có kích thước sẵn, còn bức tường thì dài ngắn theo ý người thiết kế. Khi hai con số ấy không khớp nhau, thợ thường cắt một mẩu gạch để lấp vào, và mạch vữa nhờ thế vẫn đều tăm tắp. Đã cấm cắt thì phần dư ra chỉ còn biết dồn vào mạch vữa.
 
 Giả sử bạn có mảng tường dài đúng 2 m và viên gạch dài 250 mm. Với mạch 10 mm quen thuộc, hàng gạch không lấp vừa vặn, thợ phải cắt một mẩu ở đầu hàng. Muốn giữ trọn cả bảy viên, sáu mạch đứng giữa chúng phải giãn ra chừng 42 mm, tức là dày gấp bốn lần.
 

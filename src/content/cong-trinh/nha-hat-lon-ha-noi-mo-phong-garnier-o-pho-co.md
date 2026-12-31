@@ -25,7 +25,7 @@ Thử đứng ở bùng binh trước Nhà hát Lớn vào một buổi chiều,
 
 Palais Garnier ở Paris khởi công tháng 8 năm 1861, do Charles Garnier thiết kế, khánh thành ngày 5 tháng 1 năm 1875. Nhà hát Lớn Hà Nội khởi công ngày 7 tháng 6 năm 1901, khánh thành ngày 9 tháng 12 năm 1911, tức là mất mười năm thi công, ngắn hơn Paris. Người vẽ là hai kiến trúc sư Pháp, Broyer và Victorin Harlay; sau đó François Lagisquet chỉnh lại bản vẽ trong lúc xây, còn Harlay giám sát công trường. Tên Harlay được các nguồn viết khi thì "Harlay", khi thì "Harley".
 
-Cũng nên nói thẳng: một số bài viết trong nước khẳng định đây là "một sáng tạo độc lập" chứ không phải bản chép. Mình nghĩ hai cách nói không loại trừ nhau. Cái khung quen thuộc của nhà hát opera Pháp thì đúng là vay mượn; còn từng chỗ cụ thể thì được tính lại cho Hà Nội.
+Cũng nên nói thẳng: một số bài viết trong nước bác chuyện sao chép và khẳng định đây là "một sáng tạo độc lập". Mình nghĩ hai cách nói không loại trừ nhau. Cái khung quen thuộc của nhà hát opera Pháp thì đúng là vay mượn; còn từng chỗ cụ thể thì được tính lại cho Hà Nội.
 
 ![Hai nhà hát cạnh nhau: chiều cao theo cùng một tỉ lệ và số chỗ ngồi](/images/nha-hat-lon-ha-noi-mo-phong-garnier-o-pho-co.svg)
 
@@ -59,7 +59,7 @@ Cuối cùng, nhà hát này còn dùng được là nhờ có người chăm. K
 
 ## Mang về nhà mình
 
-Nhà hát nằm trong khu phố Pháp, chứ không phải giữa phố cổ nhà ống, và chính sự lệch ấy khiến mình thấy nó thú vị. Cùng thời, nhà ống ở phố cổ cũng phải xử lý nóng và ẩm theo cách khác hẳn, như mình kể ở bài [Nhà ống phố cổ Hà Nội: hẹp mà sâu](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). Còn nếu bạn tò mò người Pháp về sau đã nghĩ lại chuyện nắng mưa xứ này thế nào, mời đọc tiếp [Ernest Hébrard và một cách nhìn khác về phong cách Đông Dương](/cong-trinh/ernest-hebrard-phong-cach-dong-duong/).
+Nhà hát đứng trong khu phố Pháp, giữa một khung cảnh rất khác với phố cổ nhà ống, và chính sự lệch ấy khiến mình thấy nó thú vị. Cùng thời, nhà ống ở phố cổ cũng phải xử lý nóng và ẩm theo cách khác hẳn, như mình kể ở bài [Nhà ống phố cổ Hà Nội: hẹp mà sâu](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). Còn nếu bạn tò mò người Pháp về sau đã nghĩ lại chuyện nắng mưa xứ này thế nào, mời đọc tiếp [Ernest Hébrard và một cách nhìn khác về phong cách Đông Dương](/cong-trinh/ernest-hebrard-phong-cach-dong-duong/).
 
 Bài học mình mang về cho người làm nhà không nằm ở hàng cột. Nó là chuyện đem một mẫu có sẵn về nhà mình thì phải đổi cỡ, đổi vật liệu, đổi cách thoát nước. Thử một buổi nhé: đến bùng binh trước nhà hát, ngước nhìn hiên và hàng cột, rồi hỏi mình hiên nhà bạn che mưa nắng được bao xa.
 

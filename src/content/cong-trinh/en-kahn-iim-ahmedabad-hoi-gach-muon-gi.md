@@ -67,7 +67,7 @@ From Kahn's story, I think anyone about to build can carry home three small thin
 
 **First, when brick is truly working, let it be seen.** If a brick wall in your house is holding up a floor or a roof, showing it is the most candid choice. Kengo Kuma has criticized the habit of sticking thin stone slabs onto concrete and tucking the back out of sight, and brick slips can easily slide into the same habit. If you would like to linger on this, read [Souto de Moura: A Stone Wall Left as Stone](/en/cong-trinh/souto-de-moura-buc-tuong-da/), which offers a kindred way of thinking about stone.
 
-**Second, ask what the material will be doing before you decide how to build.** An opening in a brick wall needs a lintel or an arch; that is a long-standing rule of the trade. What matters is which one you choose, and why. Sometimes the answer is still a concrete beam, and that is perfectly all right, as long as you understand what you are choosing.
+**Second, ask what the material will be doing before you decide how to build.** By a long-standing rule of the trade, an opening in a brick wall needs a lintel or an arch. What matters is which one you choose, and why. Sometimes the answer is still a concrete beam, and that is perfectly all right, as long as you understand what you are choosing.
 
 **Third, let the climate and local craft have their say.** In Ahmedabad he turned the buildings to catch the wind and cut large openings in the walls to sift the sun and breeze. Any house in the tropics should start by asking where the sun will fall and which way the air will travel. I told that story more fully in [Keeping Cool with the Building Shell](/en/bai-viet/chong-nong-bang-vo-nha/).
 

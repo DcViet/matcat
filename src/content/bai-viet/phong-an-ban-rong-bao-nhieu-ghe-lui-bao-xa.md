@@ -47,7 +47,7 @@ Nutsch cho con số cụ thể: khoảng 500 mm để đứng lên và đẩy gh
 
 ![Mặt bằng và mặt đứng một bàn ăn sáu chỗ vẽ đúng tỉ lệ, với vùng kéo ghế, lối đi sau lưng và khe cho đùi dưới mặt bàn](/images/phong-an-ban-rong-bao-nhieu-ghe-lui-bao-xa.svg)
 
-Cộng thử cho một bàn sáu chỗ 800 × 1600 mm: hai đầu bàn và một cạnh dài chừa 500 mm, cạnh dài còn lại là lối đi chính nên chừa 1200 mm. Phòng ăn cần ít nhất khoảng 2,6 × 2,5 m chỉ riêng cho bàn ghế, chưa tính tủ bát hay cửa ra vào. Nhiều mặt bằng nhà phố vẽ phòng ăn hẹp hơn thế, và đó là lý do bữa cơm cứ phải "cho con đi nhờ".
+Cộng thử cho một bàn sáu chỗ 800 × 1600 mm: hai đầu bàn và một cạnh dài chừa 500 mm, cạnh dài còn lại là lối đi chính nên chừa 1200 mm. Phòng ăn cần ít nhất khoảng 2,6 × 2,5 m chỉ riêng cho bàn ghế, chưa tính tủ bát hay cửa ra vào. Nhiều mặt bằng nhà phố vẽ phòng ăn hẹp hơn thế, nên bữa cơm nào cũng nghe câu "cho con đi nhờ".
 
 ## Mặt bàn, mặt ghế và khe hở cho đùi
 

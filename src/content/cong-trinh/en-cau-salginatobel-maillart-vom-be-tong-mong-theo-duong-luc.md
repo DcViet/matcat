@@ -48,7 +48,7 @@ Look closely at the drawing and you will see the slab is not uniform. The figure
 
 The thrust is greatest at the two feet, so the arch is twice as thick there and flares wider, then slims down toward the crown. The Structural Art page says the same thing: the Salginatobel arch is thinner at the crown than at the abutments, where the thrust is greatest. The material sits where the force needs it, with none to spare. The shape is both the result of calculation and a pleasure to look at, and Maillart never had to choose one over the other.
 
-The pleat of the paper shows up somewhere else on this bridge. The arch is not a flat plate. It is a hollow box: the arch slab below, concrete walls along both sides, and the roadway on top, all joined into one body. In its piece on Maillart, Structural Art says a hollow box uses roughly a third less material than a solid arch. Like the folded paper, the stiffness comes from the form and not from bulk.
+The pleat of the paper shows up somewhere else on this bridge. The whole arch is built as a hollow box: the arch slab below, concrete walls along both sides, and the roadway on top, all joined into one body. In its piece on Maillart, Structural Art says a hollow box uses roughly a third less material than a solid arch. Like the folded paper, the arch gets its stiffness from its shape.
 
 ## Cheapest, so it had to be slimmest
 

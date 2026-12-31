@@ -21,7 +21,7 @@ tags: ["Louisiana", "bảo tàng", "Wohlert", "Jørgen Bo", "hành lang", "Đan 
 (5) Chưa chắc: không tìm được số đo hành lang và mặt bằng chính thức nên sơ đồ mặt bằng chỉ là dải khái niệm; năm thiết kế (1956 bắt đầu xây) và vài mốc phụ (Cánh Tây 1966 và 1971) theo trang của bảo tàng; một số nguồn ghi tên kiến trúc sư Claus Wohlert cho các đợt mở rộng sau.
 -->
 
-Năm 1855, một viên quan coi việc săn bắn của triều đình Đan Mạch tên là Alexander Brun cho dựng một biệt thự trắng bên bờ eo biển Øresund, cách Copenhagen khoảng ba mươi cây số về phía bắc. Ông cưới vợ ba lần, và cả ba bà đều tên Louise. Vì vậy ngôi nhà được đặt tên là Louisiana, nghe như tên một vùng đất xa lạ chứ không phải tên một người đàn bà.
+Năm 1855, một viên quan coi việc săn bắn của triều đình Đan Mạch tên là Alexander Brun cho dựng một biệt thự trắng bên bờ eo biển Øresund, cách Copenhagen khoảng ba mươi cây số về phía bắc. Ông cưới vợ ba lần, và cả ba bà đều tên Louise. Vì vậy ngôi nhà được đặt tên là Louisiana, nghe qua cứ ngỡ là tên một vùng đất xa xôi nào đó.
 
 Tên gọi ấy sau này theo ngôi nhà vào một cuộc đổi đời. Gần một trăm năm sau, nó thành tên của một trong những bảo tàng nghệ thuật hiện đại được yêu mến nhất châu Âu. Điều khiến mình mê Louisiana là bảo tàng này gần như không có khối nhà nào để nổi bật. Muốn hiểu vì sao, ta cứ đi theo thời gian.
 
@@ -35,13 +35,13 @@ Hai người ông tìm đến sau đó là Jørgen Bo (1919 đến 1999) và Vil
 
 Đề bài mà hai kiến trúc sư nhận được nghe rất khiêm tốn: nối thêm những phần mới vào chỗ cũ và vào cảnh thiên nhiên xung quanh, mà đừng làm xáo trộn những gì đã có. Cây vẫn đứng đó. Bãi cỏ vẫn nằm đó.
 
-## 1956 đến 1958: không dựng một khối, mà nối từng gian
+## 1956 đến 1958: bảo tàng lớn dần theo từng gian nối tiếp
 
 Theo trang của bảo tàng, kế hoạch ban đầu gồm biệt thự cũ và một gian riêng đặt gần mép vách nhìn xuống eo biển. Bo và Wohlert chọn cách khác: nối các phần lại để người xem có cảm giác đang đi dạo trong vườn, dưới một mái che. Công trình khởi công giữa năm 1956 và mở cửa năm 1958.
 
 Cánh mở màn, gọi là Cánh Bắc, gồm ba gian dùng làm phòng trưng bày, cùng một quán cà phê nhìn qua mặt nước sang phía Thụy Điển. Tất cả nối với biệt thự bằng những hành lang có mái, tường kính, xếp thành một cánh cung phía bắc bãi cỏ lớn. Danish Design Review kể rằng những hành lang đầu tiên hạ thấp dần dọc theo một gờ đất, giữa một vùng nước ở phía tây và bãi biển ở phía đông.
 
-Về vật liệu, trang của bảo tàng ghi: tường quét vôi trắng dài, kết cấu để lộ, trần gỗ ghép lớp và nền lát gạch đỏ sẫm. Kính từng tấm lớn mở nội thất ra khu vườn. Giữa hai gian tranh luôn có một đoạn hành lang, và đó là chỗ mắt được nghỉ.
+Về vật liệu, trang của bảo tàng ghi: tường quét vôi trắng dài, kết cấu để lộ, trần gỗ ghép lớp và nền lát gạch đỏ sẫm. Kính từng tấm lớn mở nội thất ra khu vườn. Giữa hai gian tranh luôn có một đoạn hành lang cho mắt bạn được nghỉ ngơi.
 
 Mình hay nghĩ lối đi ấy như một căn phòng dài. Khách đi từ biệt thự, qua một đoạn kính thấy cỏ và thân cây, bước vào gian tranh, ra lại hành lang, thấy cây lần nữa nhưng từ một góc khác. Cứ vậy, cho tới khi mặt nước hiện ra ở cuối đường. Tranh thì đứng yên, nhưng khung cảnh quanh ta đổi theo từng bước, nên đi một vòng dài mà không thấy mỏi.
 

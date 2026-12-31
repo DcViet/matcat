@@ -39,7 +39,7 @@ Ba tác giả nói rõ là cả hai cách đều được. Nhà thờ Chartres v
 | Ví dụ trong sách | The Long Island Duckling, quán hamburger hình ổ bánh | Palazzo Farnese, Guild House |
 | Ví dụ ở ta | Quán cà phê hình ấm trà | Nhà ống treo biển kín tầng hai |
 
-Phố mình có sẵn rất nhiều nhà che: nhà ống nào mở tiệm cũng giống nhau ở phần xây, và người ta nhận ra tiệm thuốc nhờ chữ thập xanh trên biển chứ đâu phải nhờ hình dáng căn nhà.
+Phố mình có sẵn rất nhiều nhà che: nhà ống nào mở tiệm cũng giống nhau ở phần xây, và người ta nhận ra tiệm thuốc là nhờ chữ thập xanh trên tấm biển.
 
 ## Biển lớn, nhà nhỏ
 
@@ -61,7 +61,7 @@ Chuyện tiền bạc cũng đi theo. Sách có hình ảnh "quán 10.000 đô l
 
 Cũng nên giữ một khoảng cách với cuốn sách. Mình thấy họ chọn cặp so sánh ấy để tranh luận cho thắng, và có lúc nặng tay với Rudolph.
 
-Nhà che trang trí trong sách cũng không phải lời khen cho mọi tấm biển. Nhóm tác giả có nhắc rằng quảng cáo thương mại biết dắt mũi người xem. Trong lời tựa bản sửa năm 1977, Denise Scott Brown viết rằng đề tài của cuốn sách không phải là Las Vegas, mà là biểu tượng trong kiến trúc, và bài học là bớt vội chê thị hiếu của người khác. Sách khép lại bằng lời Pugin dặn: trang trí cho cái mình xây thì được, còn xây hẳn một món trang trí thì đừng (tr. 162–163).
+Nhà che trang trí trong sách cũng không phải lời khen cho mọi tấm biển. Nhóm tác giả có nhắc rằng quảng cáo thương mại biết dắt mũi người xem. Trong lời tựa bản sửa năm 1977, Denise Scott Brown viết rằng đề tài của cuốn sách là biểu tượng trong kiến trúc, còn Las Vegas chỉ là trường hợp đem ra khảo sát, và bài học là bớt vội chê thị hiếu của người khác. Sách khép lại bằng lời Pugin dặn: trang trí cho cái mình xây thì được, còn xây hẳn một món trang trí thì đừng (tr. 162–163).
 
 ## Thử ở phố nhà mình
 

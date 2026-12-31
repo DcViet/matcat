@@ -38,7 +38,7 @@ Hình B thì khác. Gương treo ở tường bên, gần cửa sổ, nên tia n
 
 **Lối vào.** Phòng nhỏ ở cửa ra vào thường chật và tối. Một tấm gương cao ngang người ở bên cạnh cửa vừa giúp bạn soi lại trang phục trước khi ra ngoài, vừa nới lối đi ra về mặt thị giác. Đừng treo gương thẳng vào cửa chính, nó sẽ trả về cái nhìn của người vừa bước vào và đôi khi hơi giật mình.
 
-**Phòng tắm.** Ở đây gương cần đèn hai bên mặt người soi, chứ không chỉ một đèn trên đầu, để khuôn mặt không bị đổ bóng ở hốc mắt. Ánh sáng đặt ở hai bên cũng tránh được chói phản chiếu từ mặt gương và mặt bàn đá bóng, điều mà Gordon gọi là "chói phản xạ" (tr. 35 đến 41). Nếu phòng tắm có ô thoáng nhỏ, gương treo hông ô thoáng sẽ chia sáng ra hai phía của bồn rửa.
+**Phòng tắm.** Ở đây gương cần đèn ở hai bên mặt người soi, vì nếu chỉ có một đèn trên đầu thì hốc mắt sẽ bị đổ bóng. Ánh sáng đặt ở hai bên cũng tránh được chói phản chiếu từ mặt gương và mặt bàn đá bóng, điều mà Gordon gọi là "chói phản xạ" (tr. 35 đến 41). Nếu phòng tắm có ô thoáng nhỏ, gương treo hông ô thoáng sẽ chia sáng ra hai phía của bồn rửa.
 
 **Phòng ngủ.** Gương toàn thân ở cạnh tủ áo là chỗ hợp lý nhất. Mình khuyên tránh gương đối thẳng giường: nhiều gia đình kiêng điều này theo phong thủy, mình không bàn chuyện đó, chỉ nói lý do rất thực tế. Ban đêm, đèn xe quét qua rèm, ánh màn hình điện thoại hay chính bóng mình trong gương dễ làm bạn tỉnh giấc hoặc giật mình.
 
@@ -50,7 +50,7 @@ Thêm một điều cần nhớ: gương nhân đôi cả những thứ bạn ch
 
 ## Treo cao bao nhiêu
 
-Thông lệ trang trí thường lấy tâm gương ngang tầm mắt người đứng, khoảng 1,45 đến 1,5 m tính từ sàn. Nếu gương treo trên bàn console hay tủ thấp, chừa khoảng 10 đến 20 cm từ mặt bàn lên mép dưới gương. Đây là thông lệ chứ không phải tiêu chuẩn, nên đừng coi như luật.
+Thông lệ trang trí thường lấy tâm gương ngang tầm mắt người đứng, khoảng 1,45 đến 1,5 m tính từ sàn. Nếu gương treo trên bàn console hay tủ thấp, chừa khoảng 10 đến 20 cm từ mặt bàn lên mép dưới gương. Vì chỉ là thông lệ nên bạn đừng coi mấy số ấy như luật.
 
 Hai hình C và D trong sơ đồ cho thấy vì sao. Người cao 1,7 m có mắt ở khoảng 1,58 m. Gương treo với tâm ở 1,5 m cho bạn thấy mặt mình, vì tia từ mắt đến gương rồi quay lại cũng đúng định luật phản xạ. Cùng người ấy trước một tấm gương treo cao, mép dưới ở 1,75 m, thì mắt chỉ gặp một mảng tường trống, và nếu ngẩng lên, bạn chỉ ngắm được lên trần. Trong nhà có trẻ nhỏ hay người cao tuổi, bạn nên cân nhắc thêm chiều cao của họ.
 
@@ -58,6 +58,6 @@ Hai hình C và D trong sơ đồ cho thấy vì sao. Người cao 1,7 m có m�
 
 Trước khi khoan tường, mình có một phép thử rất rẻ. Chọn một buổi có nắng và cầm một tấm gương nhỏ, hoặc mượn một tấm gương trang điểm. Cứ đứng ở các vị trí định treo, hơi nghiêng gương, và nhìn xem vệt sáng hắt lên tường nào, rơi xuống góc nào. Nhờ một người khác đứng đúng chỗ bạn hay ngồi để xem họ có bị lóa không. Rồi nhìn vào gương, xem cảnh trong ấy có đáng được nhân đôi không.
 
-Đến lúc vệt sáng rơi đúng vào góc từng tối, và cảnh trong gương là mảng trời hay tán cây chứ không phải đống đồ phơi, bạn đánh dấu vị trí ấy bằng bút chì. Muốn chắc hơn, bạn thử lại vào hai lúc khác trong ngày. Khi nào cả ba lần đều ổn, hãy nhờ thợ khoan.
+Đến lúc vệt sáng rơi đúng vào góc từng tối, và cảnh trong gương đã là mảng trời hay tán cây, còn đống đồ phơi nằm ngoài khung, bạn đánh dấu vị trí ấy bằng bút chì. Muốn chắc hơn, bạn thử lại vào hai lúc khác trong ngày. Khi nào cả ba lần đều ổn, hãy nhờ thợ khoan.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

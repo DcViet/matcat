@@ -58,7 +58,7 @@ Philippe Boudon, một kiến trúc sư, đã đến phỏng vấn cư dân Pess
 | Xây kín sân có mái, ga-ra, sân thượng | Cần thêm chỗ ở | Chúng vốn là khoảng có mái để hở, chỉ thiếu bức tường |
 | Chia nhỏ phòng, sơn lại, thêm chái nhỏ | Nhu cầu mỗi gia đình mỗi khác | Khung đã gánh lực, vách trong dời được |
 
-Trong danh sách này không có thay đổi nào chạm vào cột dầm; toàn là mái, cửa, vách và những khoảng hở. Cách nhà được dựng đã vạch sẵn ranh giới ấy. Steadman nhận xét rằng nhiều thay đổi phản ánh sự linh hoạt có từ đầu trong mặt bằng; Boudon thì cho rằng chúng là hệ quả tích cực chứ không phải tiêu cực của ý tưởng gốc, bởi nhà để lại chỗ cho người ở lo nhu cầu riêng. Ông cũng thấy chủ nhà muốn kéo căn nhà về gần kiểu nhà truyền thống vùng Bordeaux, và gọi xu hướng ấy là "bản địa hóa".
+Trong danh sách này không có thay đổi nào chạm vào cột dầm; toàn là mái, cửa, vách và những khoảng hở. Cách nhà được dựng đã vạch sẵn ranh giới ấy. Steadman nhận xét rằng nhiều thay đổi phản ánh sự linh hoạt có từ đầu trong mặt bằng; Boudon thì xem chúng là một hệ quả tích cực của ý tưởng gốc, bởi nhà để lại chỗ cho người ở lo nhu cầu riêng. Ông cũng thấy chủ nhà muốn kéo căn nhà về gần kiểu nhà truyền thống vùng Bordeaux, và gọi xu hướng ấy là "bản địa hóa".
 
 Khi được hỏi về chuyện này, Le Corbusier được dẫn lại là đã đáp: "Cuộc sống luôn đúng, kiến trúc sư mới là người sai" (qua Boudon, do Steadman và Wikipedia dẫn lại).
 

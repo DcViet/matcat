@@ -24,7 +24,7 @@ Mình nghĩ nên hỏi một câu khác trước đã: mưa xuống thì nước
 
 Mái dốc gửi nước đi bằng chính trọng lực. Ngói hay tôn xếp chồng lên nhau, nước cứ thế trôi xuống mép hiên. Tới đó bạn còn một quyết định nữa: hứng vào máng, hay để nước rơi thẳng xuống đất. *Metric Handbook* (Adler biên tập, 1999, chương 37) ghi rằng ở xứ nhiệt đới người ta hiếm khi đặt máng dọc hiên, vì máng không kham nổi mưa rào, lại đọng nước cho muỗi sinh sôi. Nước được xả xuống rãnh hở hoặc sân lát rộng, dốc ra xa nhà. Geoffrey Bawa cũng đưa việc bỏ máng xối vào mười tiêu chí cho nhà nhiệt đới của ông.
 
-Cách ấy cần đất quanh nhà. Với nhà phố sát vách, nước mái đổ thẳng sang hàng xóm hay xuống đầu người đi đường thì không ổn, nên vẫn phải có máng và ống xuống. Francis Ching, trong *Building Construction Illustrated* (ấn bản 4, 2008), đưa vài cỡ để tham khảo: máng 100 mm cho tới khoảng 70 m² mái, máng 125 mm cho tới 130 m², ống xuống nhỏ nhất 75 mm. Đó là số theo mưa bên Mỹ, bạn nhờ kỹ sư tính lại cho nơi mình ở.
+Cách ấy cần đất quanh nhà. Với nhà phố sát vách, nước mái đổ thẳng sang hàng xóm hay xuống đầu người đi đường thì không ổn, nên vẫn phải có máng và ống xuống. Francis Ching, trong *Building Construction Illustrated* (ấn bản 4, 2008), đưa vài cỡ để tham khảo: máng 100 mm cho tới khoảng 70 m² mái, máng 125 mm cho tới 130 m², ống xuống nhỏ nhất 75 mm. Các cỡ ấy được tính theo mưa bên Mỹ, nên bạn nhờ kỹ sư tính lại cho nơi mình ở.
 
 Mái bằng thì nước không tự đi nhanh được. Mặt mái vẫn phải nghiêng nhẹ nhàng về phía phễu thu, và phải có lỗ tràn để phòng lúc phễu bị lá cây bít kín.
 

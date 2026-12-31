@@ -39,7 +39,7 @@ If you have read [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), 
 
 ## The Empty Space on a Shelf
 
-Back to the shelf. Every object you set down also cuts out a patch of emptiness beside it. When five or six things stand at equal intervals, the gaps are all the same, and the eye cannot tell where a group is or where to rest. Push a few of them into a cluster and leave a generous stretch beside it, and the eye reads a figure and a ground at once. This is the law of proximity on Ching's list.
+Back to the shelf. Every object you set down also cuts out a patch of emptiness beside it. When five or six things stand at equal intervals, the gaps are all the same, and the eye cannot tell where a group is or where to rest. Push a few of them into a cluster and leave a generous stretch beside it, and the eye reads a figure and a ground at once. The law of proximity from Ching's list is at work right there on your shelf.
 
 A trick I like is to photograph the shelf, turn the picture black and white and squint. The glaze and the lettering on the spines blur away, leaving masses of objects and masses of wall. Where a gap is tiny, sharp and wedged between two things, try letting those two touch, or pull them well apart.
 

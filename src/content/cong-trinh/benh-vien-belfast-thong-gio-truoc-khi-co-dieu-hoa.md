@@ -49,7 +49,7 @@ Bạn thử nghĩ xem, một mặt bằng như vậy gần như không thể th�
 
 ![Sơ đồ đường đi của không khí: cửa lấy gió, màn xơ dừa ướt, quạt và dàn ống nhiệt, ống gió gạch dưới hành lang, vào phòng bệnh trên cao và thoát ra ở chân tường](/images/benh-vien-belfast-thong-gio-truoc-khi-co-dieu-hoa.svg)
 
-Chi tiết khéo léo nhất nằm ở độ ẩm. Mùa đông, khí ngoài trời vừa lạnh vừa khô, sưởi lên lại càng khô hơn. Nhưng trời càng lạnh thì muội trong không khí càng dày, nên phải tưới màn xơ dừa nhiều nước hơn, và lượng ẩm bù vào cũng tự tăng lên theo. Về sau, các cô y tá còn đo nhiệt kế bầu khô và bầu ướt mỗi sáng mỗi tối để chỉnh lượng nước tưới. Theo Banham, như vậy là đã điều hòa không khí đúng theo định nghĩa mà Stuart Cramer đưa ra năm 1906, tức là kiểm soát cả nhiệt độ lẫn độ ẩm, chứ không chỉ thổi gió.
+Chi tiết khéo léo nhất nằm ở độ ẩm. Mùa đông, khí ngoài trời vừa lạnh vừa khô, sưởi lên lại càng khô hơn. Nhưng trời càng lạnh thì muội trong không khí càng dày, nên phải tưới màn xơ dừa nhiều nước hơn, và lượng ẩm bù vào cũng tự tăng lên theo. Về sau, các cô y tá còn đo nhiệt kế bầu khô và bầu ướt mỗi sáng mỗi tối để chỉnh lượng nước tưới. Theo Banham, như vậy là đã điều hòa không khí đúng theo định nghĩa mà Stuart Cramer đưa ra năm 1906, tức là kiểm soát được cả nhiệt độ lẫn độ ẩm.
 
 ## Người khỏe thì ở theo cách khác
 

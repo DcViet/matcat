@@ -24,7 +24,7 @@ That is how Robert Powell describes Kerry Hill's Garlick Avenue House in *Singap
 
 Powell's book gathers 26 private houses built in Singapore during the first decade of the 21st century, and he places Kerry Hill, along with Sonny Chan, among the "masters," ahead of a younger generation that includes WOHA and Chan Soo Khian. Hill graduated from the University of Western Australia in 1968 and left Perth for Hong Kong in 1971 to work for Palmer and Turner. In 2006 he received the Gold Medal of the Royal Australian Institute of Architects.
 
-The context is worth keeping in mind. According to Powell, only about 5% of Singapore's population lives in a house with its own land, while most people live in public housing. The houses in the book belong to the well-off, and the tone of the book leans toward praise. Hill's style also grew out of his resort work, so the landscape is handled with great care, and he openly admired Geoffrey Bawa. I read this house to learn how it is arranged, not to learn luxury.
+The context is worth keeping in mind. According to Powell, only about 5% of Singapore's population lives in a house with its own land, while most people live in public housing. The houses in the book belong to the well-off, and the tone of the book leans toward praise. Hill's style also grew out of his resort work, so the landscape is handled with great care, and he openly admired Geoffrey Bawa. With that in mind, I read this house mainly for how it is arranged.
 
 ## Three parallel layers running east to west
 
@@ -48,7 +48,7 @@ The orientation is carefully worked out too. The two narrow ends face east and w
 
 The term "tropical atrium" comes from the architect Tay Kheng Soon, one of the people who laid the groundwork for thinking about the tropical house in Singapore. In cold climates an atrium is usually a large space in the middle of a building, sealed and conditioned by machines. Tay Kheng Soon proposed the opposite: a two-story space at the edge of the house, open at the sides, with natural air moving through it.
 
-Garlick Avenue does exactly that. The atrium has vertical timber louvers, a glazed frame overhead to let light fall in, and on one side a pool finished in gray-green that connects with the pond at the entrance. A tall space like this usually lets warm air rise and escape, making room for cooler air drawn in from the water. What I find wise here is that the tall space is not trapped among the rooms; it stands at the edge of the house, with one side always open to the sky.
+Garlick Avenue does exactly that. The atrium has vertical timber louvers, a glazed frame overhead to let light fall in, and on one side a pool finished in gray-green that connects with the pond at the entrance. A tall space like this usually lets warm air rise and escape, making room for cooler air drawn in from the water. What I find wise here is that the tall space stands at the edge of the house, so one side is always open to the sky.
 
 ## Open on two sides, as Bawa advised
 

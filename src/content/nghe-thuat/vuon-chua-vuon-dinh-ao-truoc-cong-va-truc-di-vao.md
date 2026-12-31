@@ -26,7 +26,7 @@ Hình dung bạn ghé một ngôi đình làng vào một buổi chiều đầu 
 
 Trong chương lược khảo lịch sử (tr. 41–55), Hàn Tất Ngạn cho rằng cảnh quan Việt Nam trước thời công nghiệp chịu hai dòng tư tưởng, Phật và Nho, cộng thêm phong thủy. Người xưa chọn đất theo lối "sơn chi thủy giao": núi và nước gặp nhau, nước chảy trước mặt từ trái sang phải, hai bên có gò đồi tượng trưng cho Thanh Long và Bạch Hổ. Mặt nước tự nhiên mang nghĩa "tụ thủy tích phúc", nước tụ lại thì phúc cũng tụ lại, và chính mặt nước quyết định chỗ đặt những thứ còn lại.
 
-Đó là cách đọc của ông, và sách sử có thể kể khác. Mình chỉ giữ lại phần nhìn thấy được: nước nằm trước, nhà nằm sau, hai bên có thứ gì đó ôm lấy. Ba việc ấy đã đủ xếp nên một lối vào.
+Cách đọc này là của ông, còn sách sử có thể kể khác. Mình chỉ giữ lại phần nhìn thấy được: nước nằm trước, nhà nằm sau, hai bên có thứ gì đó ôm lấy. Ba việc ấy đã đủ xếp nên một lối vào.
 
 ## Ao vuông, ao tròn trước cổng đình
 
@@ -48,7 +48,7 @@ Mình thử xếp lại các lớp ấy theo cảm giác của người đi:
 | Lớp thứ tư | Đại Thành Môn, sân điện, nhà Đại Bái | Thềm cao hơn, bước chậm lại |
 | Lớp thứ năm | Khu Thái Học | Đã vào tới nơi sâu nhất |
 
-Giếng Thiên Quang trong ảnh đầu bài nằm ở lớp thứ ba, chứ không phải ao trước cổng. Giếng hình vuông, ngay trước nó là gác Khuê Văn với ô cửa tròn: tròn là trời, vuông là đất. Nước được đặt thêm một lần nữa ở giữa chuỗi sân, như một chỗ dừng thứ hai trước khi bước vào khu thờ.
+Giếng Thiên Quang trong ảnh đầu bài thì nằm sâu bên trong, tận lớp thứ ba. Giếng hình vuông, ngay trước nó là gác Khuê Văn với ô cửa tròn: tròn là trời, vuông là đất. Nước được đặt thêm một lần nữa ở giữa chuỗi sân, như một chỗ dừng thứ hai trước khi bước vào khu thờ.
 
 ![Mặt cắt dọc một lối vào đình, chùa: cổng, ao nước, ba lớp sân nâng dần theo bậc, gian thờ ở cuối trục](/images/vuon-chua-vuon-dinh-ao-truoc-cong-va-truc-di-vao.svg)
 
@@ -66,7 +66,7 @@ Cung đình Huế cũng theo cùng cách nghĩ, ở cỡ lớn hơn nhiều: kin
 
 Vì sao một ngôi đình thấp bé lại làm ta hạ giọng? Mình nghĩ câu trả lời nằm ở số lớp ta phải đi qua. Cổng tách ta khỏi đường làng. Ao nước bắt ta chậm lại và nhìn từ xa. Sân cho ta một khoảng trống để đi hết. Bậc nhắc ta sắp tới nơi. Đến lúc đứng trước gian thờ, ta đã được sửa soạn bốn lần, và ngôi nhà chỉ cần đứng đó đón. Ở bài [Roji, lối đi đến nhà trà](/nghe-thuat/roji-loi-di-den-nha-tra/), người Nhật cũng làm một lối đi nhiều chặng để khách bỏ lại bụi đường trước khi vào gian trà.
 
-Điều này mang về nhà mình được. Nếu bạn đang làm nhà có khoảng sân trước, dù chỉ vài mét, hãy thử xếp theo thứ tự "nước trước, nhà sau, bậc nâng dần". Một bể cạn nhỏ hay một chậu nước thả sen đặt ngay sau cổng, để khách khựng lại một nhịp và nhìn ngôi nhà qua mặt nước. Lối đi vòng qua bể chứ không đâm thẳng vào cửa. Rồi một hai bậc lên hiên, hiên cao hơn sân, nhà cao hơn hiên. Nhà phố hẹp cũng làm được ở cỡ nhỏ: một ô nước bằng chiếc bàn, hai bậc, hiên, cửa.
+Điều này mang về nhà mình được. Nếu bạn đang làm nhà có khoảng sân trước, dù chỉ vài mét, hãy thử xếp theo thứ tự "nước trước, nhà sau, bậc nâng dần". Một bể cạn nhỏ hay một chậu nước thả sen đặt ngay sau cổng, để khách khựng lại một nhịp và nhìn ngôi nhà qua mặt nước. Từ cổng, lối đi uốn vòng qua bể rồi mới tới cửa. Rồi một hai bậc lên hiên, hiên cao hơn sân, nhà cao hơn hiên. Nhà phố hẹp cũng làm được ở cỡ nhỏ: một ô nước bằng chiếc bàn, hai bậc, hiên, cửa.
 
 ## Lần tới ghé một ngôi đình
 

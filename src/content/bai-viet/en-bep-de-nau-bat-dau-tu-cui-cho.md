@@ -1,6 +1,6 @@
 ---
 title: "An Easy Kitchen Starts at the Cook's Elbow"
-description: "Counter height, where the sink goes, the aisle between two runs of cabinets and the top shelf should all be measured from the main cook, not copied from a catalog. A table of dimensions with ways to measure them at home, plus what a homeowner should know about water, power and ventilation before the cabinets go in."
+description: "Counter height, where the sink goes, the aisle between two runs of cabinets and the top shelf should all be measured from the person who does most of the cooking. A table of dimensions with ways to measure them at home, plus what a homeowner should know about water, power and ventilation before the cabinets go in."
 metaDescription: "Counter height, sink position and aisle width should be measured from the main cook, not copied from a catalog."
 date: 2026-12-02
 draft: false
@@ -74,7 +74,7 @@ As for power, Ching calls for at least two separate circuits for the small appli
 
 ## Try It Before the Cabinets Go In
 
-The cover is [Vermeer](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/)'s *The Milkmaid*. Look closely: the table comes only to her hip, her elbows are right above the rim of the bowl, and pouring the milk looks effortless. That is a work surface that fits the person working on it.
+The cover is [Vermeer](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/)'s *The Milkmaid*. Look closely: the table comes only to her hip, her elbows are right above the rim of the bowl, and pouring the milk looks effortless. The table fits the woman working at it.
 
 Panero and Zelnik warn against applying any number before you understand what it is for, and for anything meant to be comfortable they suggest a full-size mockup. Before you call the cabinetmaker, try this one evening: measure the main cook's elbow with a tape, stack books on the dining table until it reaches the height you worked out, and slice a basket of vegetables on it. If your shoulders feel light, that number is yours.
 

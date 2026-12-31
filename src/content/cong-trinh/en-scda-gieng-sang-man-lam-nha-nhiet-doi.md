@@ -33,7 +33,7 @@ His first notable work was his own home. Chan and his wife bought an old shophou
 
 Chan restored the facade exactly. Behind that shell, he opened the ground floor into one continuous space: reception, family room, dining and an open kitchen. Between the living and dining areas he placed a tall light well with a stone pool at its base, and a slab of bush-hammered granite bridges the pool. A steel and chengal-wood stair rises to the private rooms, and the roof space became a generous studio. Carved timber vents salvaged from a demolished house sit next to tempered glass and stainless steel, the old clearly old and the new clearly new.
 
-## A Light Well Is a Volume, Not Leftover Space
+## A Light Well Designed Like a Room
 
 What I find most worth learning at Koon Seng Road is how Chan thinks about the light well. He treats light wells and air wells as "positive volumes": real spaces, designed like rooms. For him, working on a shophouse means carving away inside a fixed shell so that light and air can come down.
 

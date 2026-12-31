@@ -29,7 +29,7 @@ Nhà nằm ở số 31 phố Saint-Guillaume, gần đại lộ Saint-Germain. T
 
 Chuyện xây nhà gặp ngay một cái khó: người thuê ở tầng trên cùng, một cụ bà, nhất định không chịu dọn đi. Vợ chồng Dalsace không bán được tầng ấy, nên họ làm một việc ít ai nghĩ tới. Ba tầng dưới của căn nhà cũ bị phá bỏ, còn tầng trên cùng được giữ nguyên, rồi ngôi nhà mới được dựng ngay bên dưới nó. Theo Hiệp hội Sử gia Kiến trúc (2011), ngôi nhà mới chiếm khoảng hai phần ba chiều cao của tòa nhà xây thế kỷ XIX bao quanh.
 
-Hình dung thử: bạn ngồi làm việc trong căn phòng cao hai tầng, và phía trên trần là nhà của một cụ già đang pha trà. Đó là điều ràng buộc đầu tiên, và cũng là lý do ngôi nhà phải làm bằng khung thép: nhẹ, gọn, dựng được dưới một tầng nhà đang có người ở.
+Hình dung thử: bạn ngồi làm việc trong căn phòng cao hai tầng, và phía trên trần là nhà của một cụ già đang pha trà. Vì ràng buộc đầu tiên ấy, ngôi nhà phải làm bằng khung thép: nhẹ nhàng, gọn gàng, dựng được dưới một tầng nhà đang có người ở.
 
 ## Bức tường biết giữ ánh sáng
 

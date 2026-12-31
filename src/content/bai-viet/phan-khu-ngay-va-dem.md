@@ -28,7 +28,7 @@ Bài giảng còn có một cảnh báo mà nhà riêng cũng gặp. Khi các ph
 
 ## Ba câu hỏi để chia khu
 
-Khi chia nhà, bạn nên hỏi về từng vùng: vùng này dùng vào lúc nào, nó ồn đến đâu, và ai được vào. Sách kiến trúc đã bàn từng câu một. Đặt chúng vào một bảng là cách mình tự làm cho dễ nhớ, chứ không phải lời của tác giả nào.
+Khi chia nhà, bạn nên hỏi về từng vùng: vùng này dùng vào lúc nào, nó ồn đến đâu, và ai được vào. Sách kiến trúc đã bàn từng câu một. Còn cái bảng gom chúng lại là do mình tự lập cho dễ nhớ.
 
 | Vùng | Dùng nhiều lúc nào | Mức ồn | Độ riêng tư | Phòng điển hình |
 |---|---|---|---|---|
@@ -62,9 +62,9 @@ Ching xem cầu thang là một phần của không gian, và đổi tầng ch�
 
 ## Các phòng xếp theo kiểu cụm
 
-Ching gọi một kiểu tổ chức là cụm. Các phòng dựa vào sự gần kề chứ không theo lưới cứng, nên dễ mở rộng và đổi cách dùng mà vẫn giữ được tính cách của nhà. Vì kiểu này không có chỗ quan trọng sẵn, phòng quan trọng phải được nhấn bằng cỡ, hình dạng hay hướng (tr. 234). Với nhà xây dần qua nhiều năm, mình thấy kiểu cụm hợp hơn, vì phòng thứ ba có thể thêm sau mà không phải phá cả mặt bằng.
+Ching gọi một kiểu tổ chức là cụm. Các phòng tụ lại nhờ nằm gần nhau, vị trí xê dịch khá tự do, nên nhà dễ mở rộng và đổi cách dùng mà vẫn giữ được tính cách của nhà. Vì kiểu này không có chỗ quan trọng sẵn, phòng quan trọng phải được nhấn bằng cỡ, hình dạng hay hướng (tr. 234). Với nhà xây dần qua nhiều năm, mình thấy kiểu cụm hợp hơn, vì phòng thứ ba có thể thêm sau mà không phải phá cả mặt bằng.
 
-Sơ đồ này vẽ theo ý niệm. Nó chỉ cho thấy thứ tự từ ngoài vào trong, từ ồn đến yên, chứ không phải mặt bằng của một ngôi nhà cụ thể.
+Sơ đồ này cho thấy thứ tự từ ngoài vào trong, từ ồn đến yên.
 
 ![Sơ đồ ba vùng từ đường vào đến phòng ngủ: vùng chung ồn vừa, vùng đệm ở giữa, vùng yên xa đường](/images/phan-khu-ngay-va-dem.svg)
 

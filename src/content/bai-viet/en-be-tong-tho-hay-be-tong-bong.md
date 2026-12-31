@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 
 A couple about to build a house decide to leave the concrete bare on the front. They go to the workshop to look at samples and find two panels side by side. The left one is evenly gray and smooth as ground stone. The right one still carries the grain of wooden boards and a few small round holes. He likes the smooth one because it looks clean. She likes the grained one because it looks warm. Neither has asked a more important question: when did these two panels start to differ?
 
-The answer is at the pour, not at the finishing. I wrote this for anyone standing where that couple stands.
+The answer is at the pour, before any finishing begins. I wrote this for anyone standing where that couple stands.
 
 ## The Wall Is a Reverse Print of the Mold
 

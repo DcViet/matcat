@@ -65,7 +65,7 @@ Cũng trong catalogue Lyon, có một gợi ý cách chia ba cái tên tương p
 
 Có hai chỗ nên dè dặt. Nguồn chính của mình là bài của Amery, viết cho triển lãm của chính giải thưởng, nên giọng khá tán dương. Mình cũng chỉ dựa vào sách và catalogue, nên không nói được các công trình bây giờ ra sao.
 
-Nếu phải nói điều gì làm nên Piano, mình nghĩ nó không nằm ở một vật liệu hay một khớp nối nào, mà ở thói quen hỏi trước khi vẽ.
+Nếu phải nói điều gì làm nên Piano, mình sẽ chọn thói quen hỏi trước khi vẽ của ông.
 
 Bạn thử một việc nhỏ nhé. Chọn một món đồ trong nhà, cái ghế, cái cửa, cái bậc thềm, rồi hỏi nó: ai làm ra mình, bằng cách nào, và vì sao lại bằng vật liệu này mà không phải vật liệu khác? Có thể câu trả lời sẽ khiến bạn nhìn lại cả căn phòng.
 

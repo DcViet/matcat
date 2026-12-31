@@ -26,7 +26,7 @@ Names such as "soft white" or "daylight" depend on the brand, so read the K numb
 
 ## How many kelvin for each room?
 
-The article "Color matters when choosing light bulbs" on Energy Trust Insider (Jaymz Rhime, 2017) suggests around 2700 K for living rooms, bedrooms and dining rooms, around 3500 K for kitchens and workspaces, and a brighter, whiter bulb up to 5000 K for reading lights and desk lamps. This is consumer advice, not a standard, but it matches how people actually live in a house quite well.
+The article "Color matters when choosing light bulbs" on Energy Trust Insider (Jaymz Rhime, 2017) suggests around 2700 K for living rooms, bedrooms and dining rooms, around 3500 K for kitchens and workspaces, and a brighter, whiter bulb up to 5000 K for reading lights and desk lamps. This is advice for shoppers, with no force as a standard, but it matches how people actually live in a house quite well.
 
 | Room | Suggested range | Why |
 |---|---|---|
@@ -49,7 +49,7 @@ The second matter, and the bigger one, is the body's day and night rhythm. In 20
 - Evening, starting at least 3 hours before bedtime: at most 10 lux.
 - During sleep: at most 1 lux; if you must get up at night, at most 10 lux.
 
-That leads to something a little backwards. A home office lit by a few yellow bulbs at noon is not enough for the body, however cozy it looks. In the evening, warm color genuinely helps, but it is not the whole story. The authors themselves write that many common warm white LEDs of 2700 to 3000 K already contain little enough blue to reach the 10 lux target when the room is lit to about 30 lux; the deciding factor is the bulb's spectrum, not the kelvin figure alone. So in the evening, besides choosing a warm bulb, lower the brightness with a dimmer and keep lamps out of your direct line of sight.
+That leads to something a little backwards. A home office lit by a few yellow bulbs at noon is not enough for the body, however cozy it looks. In the evening, warm color genuinely helps, but it is not the whole story. The authors themselves write that many common warm white LEDs of 2700 to 3000 K already contain little enough blue to reach the 10 lux target when the room is lit to about 30 lux; the deciding factor is the bulb's spectrum, and the kelvin figure alone cannot tell you that. So in the evening, besides choosing a warm bulb, lower the brightness with a dimmer and keep lamps out of your direct line of sight.
 
 ## What is the color rendering index (CRI), and what should I pick?
 

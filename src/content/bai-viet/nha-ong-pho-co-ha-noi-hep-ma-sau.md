@@ -50,7 +50,7 @@ Cái hay còn nằm ở chỗ khác. Ánh sáng lọt vào từ trên cao, qua m
 
 Ota ghi lại điều xảy ra về sau. Sau cách mạng, nhiều nhà bị chia cho nhiều hộ, và người ở phía sau phải đi qua một lối hành lang bên cạnh. Nhà cần thêm chỗ ở nên sân bị xây lấn dần. Thông gió và ánh sáng vốn là lợi thế của nhà ống vì vậy mất đi, người ta phải dùng điện nhiều hơn. Mùa hè điện quá tải, có lúc bị cắt.
 
-Đó là lý do ông đề nghị "bảo tồn năng động": giữ cho được đặc tính của không gian (nhà đi liền với sân, nhiều hộ cùng ở quanh sân) hơn là chỉ giữ cái mặt tiền. Cuốn sách cũng ghi rõ chương này do một nhà nghiên cứu Nhật viết, hướng tới kỹ sư, nên đời sống thật của người dân ít được nói tới.
+Từ những mất mát ấy, ông đề nghị "bảo tồn năng động": giữ cho được đặc tính của không gian (nhà đi liền với sân, nhiều hộ cùng ở quanh sân) và đừng dừng lại ở việc giữ cái mặt tiền. Cuốn sách cũng ghi rõ chương này do một nhà nghiên cứu Nhật viết, hướng tới kỹ sư, nên đời sống thật của người dân ít được nói tới.
 
 ## Bạn thử xem
 

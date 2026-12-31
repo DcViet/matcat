@@ -27,7 +27,7 @@ Thép không gỉ và kính là hai vật liệu lạnh nhất một kiến trú
 
 Paul Mellon tặng bộ sưu tập tranh Anh cho Yale năm 1966. Louis Kahn nhận thiết kế năm 1969, đặt tòa nhà ở góc phố Chapel, ngay đối diện Yale Art Gallery mà ông làm mười sáu năm trước, mặt phố là gạch đặc gần như không cửa sổ. Kahn mất năm 1974 khi công trình còn đang xây; Pellecchia & Meyers hoàn thành, và bảo tàng mở cửa ngày 19 tháng 4 năm 1977.
 
-Theo các bài trong Arquitectura Viva (Monografías, 2001), bản vẽ đầu của Kahn hoành tráng đến mức bên lề ông tự ghi "Palazzo Melloni". Rồi ông hiểu ra khách muốn một ngôi nhà quê Anh khiêm tốn, không phải một cung điện mang tên mình. Jules Prown, giám đốc đầu tiên của bảo tàng, nói gọn điều đó: kiến trúc phải phục vụ nghệ thuật, không phải ngược lại. Ba phương án sau nhỏ dần, một phần vì tiền của Mellon chảy sang cánh nhà của I. M. Pei ở Washington.
+Theo các bài trong Arquitectura Viva (Monografías, 2001), bản vẽ đầu của Kahn hoành tráng đến mức bên lề ông tự ghi "Palazzo Melloni". Rồi ông hiểu ra điều khách mong chỉ là một ngôi nhà quê Anh khiêm tốn. Jules Prown, giám đốc đầu tiên của bảo tàng, nói gọn điều đó: việc của kiến trúc là phục vụ nghệ thuật. Ba phương án sau nhỏ dần, một phần vì tiền của Mellon chảy sang cánh nhà của I. M. Pei ở Washington.
 
 Cũng theo các bài trong số báo ấy, trước đó Kahn né hẳn thép không gỉ. Vậy mà ở đây ông dùng nó cho cả mặt tiền.
 
@@ -51,7 +51,7 @@ Câu chuyện này có một đoạn ngoặt. Kahn định đem hệ ánh sáng 
 
 Một công trình hơn bốn mươi tuổi cho ta biết nhiều hơn một công trình mới. Năm 1996, phần lớn cửa sổ được thay bằng kính ba lớp và dán thêm lớp lọc tia cực tím. Đợt trùng tu hoàn tất năm 2016 ghi nhận nắng đã làm phai các tấm gỗ sồi ở sân vào, nên chúng phải được đánh lại. Tấm thép màu thiếc thì bài báo trong Architectural Record cho biết không thể sản xuất lại giống y như bản gốc. Bức tường phía sau chỉ dày khoảng 7,6 cm (3 inch) và được dựng lại từ bên trong để cách nhiệt tốt hơn mà vẫn mỏng như cũ. Mái và hơn hai trăm vòm kính cũng phải thay hẳn, kết thúc năm 2025, bằng vật liệu bền hơn.
 
-Vật liệu bền đến đâu rồi cũng già đi, nên chuyện thay, sửa và đánh lại cần được tính từ lúc vẽ nhà, không phải đợi đến lúc nó phai màu.
+Vật liệu bền đến đâu rồi cũng già đi, nên ngay từ lúc vẽ nhà, bạn hãy tính sẵn chuyện thay, sửa và đánh lại.
 
 ## Ba điều dùng được cho ngôi nhà của bạn
 

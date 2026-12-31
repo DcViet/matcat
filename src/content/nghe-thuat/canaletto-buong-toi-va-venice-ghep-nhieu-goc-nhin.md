@@ -45,7 +45,7 @@ Hãy làm một phép tính nhỏ để thấy lý do. Hình dung một dãy m�
 
 ![Hai chỗ đứng nối thành một dãy mặt tiền và mái vòm được vẽ cao hơn](/images/canaletto-buong-toi-va-venice-ghep-nhieu-goc-nhin.svg)
 
-Mỗi khung đều đúng phối cảnh. Chỉ riêng bức tranh ghép là không có chỗ đứng nào như thế ngoài đời, và đó chính là chỗ phối cảnh cho phép nói dối khéo. Chỗ nối khéo thì mắt không nhận ra. Với kiến trúc Venice, nhờ mặt nước phản chiếu nên bóng đổ không bao giờ đen đặc, như Steen Eiler Rasmussen viết trong *Trải nghiệm kiến trúc* (1959), và các mảng màu hòa vào nhau, nên đường ghép lại càng dễ biến mất (xem thêm [màu trên tường nhà, từ Venice đến Pessac](/nghe-thuat/mau-tuong-tu-venice-den-pessac/)).
+Mỗi khung đều đúng phối cảnh. Chỉ riêng bức tranh ghép là không có chỗ đứng nào như thế ngoài đời, nên phối cảnh có đất để nói dối một cách tài tình. Chỗ nối khéo thì mắt không nhận ra. Với kiến trúc Venice, nhờ mặt nước phản chiếu nên bóng đổ không bao giờ đen đặc, như Steen Eiler Rasmussen viết trong *Trải nghiệm kiến trúc* (1959), và các mảng màu hòa vào nhau, nên đường ghép lại càng dễ biến mất (xem thêm [màu trên tường nhà, từ Venice đến Pessac](/nghe-thuat/mau-tuong-tu-venice-den-pessac/)).
 
 ## Mang gì về căn nhà của bạn?
 

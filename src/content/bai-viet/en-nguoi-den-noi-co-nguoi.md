@@ -40,7 +40,7 @@ One thing few people think about: eyes and ears only reach so far. Gehl calls th
 
 ![The senses by distance between two people, from 1 m to 100 m, drawn on a logarithmic scale](/images/gehl-giac-quan-khoang-cach-en.svg)
 
-At 70–100 m we can only tell whether someone is a man or a woman, old or young, how they walk, and what they are doing. At about 30 m we can see facial expressions. At 20–25 m we can read their mood, and according to Gehl, that is when an encounter starts to get interesting. Within about 7 m, conversation is still easy; 1–3 m is the ordinary distance for talking. Hall divides the nearer distances into four zones: intimate (up to 0.45 m), personal (0.45–1.3 m), social (1.3–3.75 m), and public (beyond 3.75 m).
+At 70–100 m we can only tell whether someone is a man or a woman, old or young, how they walk, and what they are doing. At about 30 m we can see facial expressions. At 20–25 m we can read their mood, and according to Gehl, an encounter starts to get interesting at this range. Within about 7 m, conversation is still easy; 1–3 m is the ordinary distance for talking. Hall divides the nearer distances into four zones: intimate (up to 0.45 m), personal (0.45–1.3 m), social (1.3–3.75 m), and public (beyond 3.75 m).
 
 These distances match a few familiar numbers: the farthest seat in a theater is only about 30–35 m away, and a sports field is about 70 m. Gehl adds an observation: small spaces feel warm, large spaces feel cold.
 

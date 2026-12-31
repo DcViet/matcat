@@ -20,7 +20,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a Vietnamese townhouse four meters wide, built solid from the sidewalk to the back wall. At the front there is a step just deep enough to park a motorbike, and at the top there is a roof terrace paved in red tile that bakes every noon. The owners love plants, but there isn't an inch of soil anywhere. A row of potted plants along the railing looks thin and lonely, and it never adds up to a garden.
 
-I think that house can still have a garden. It just has to grow upward and overhead instead of spreading across the ground. Two things make that possible: climbing plants, and a pergola for them to hold on to.
+I think that house can still have a garden. It just has to grow upward and spread its shade overhead. Two things make that possible: climbing plants, and a pergola for them to hold on to.
 
 ## Climbers only need something to lean on
 
@@ -42,7 +42,7 @@ The third kind is my favorite for narrow houses. It doesn't ask for a whole wall
 
 ## A pergola, a lattice that lets the sun through
 
-According to Han Tat Ngan, a pergola is a lattice laid on a set of posts. Light passes through the lattice and falls in alternating bands of light and shade, and air still moves freely. That is what makes a pergola lovely: its shade is not solid like a metal roof, it is dappled, and it shifts through the day.
+According to Han Tat Ngan, a pergola is a lattice laid on a set of posts. Light passes through the lattice and falls in alternating bands of light and shade, and air still moves freely. A pergola owes its charm to this dappled shade, which keeps shifting through the day, a world away from the solid dark under a metal roof.
 
 The book divides pergolas into two kinds. Some stand alone in a garden, often as a covered walk linking two areas. Others attach to a building, on a roof terrace, on a balcony or right in front of the door. A townhouse almost always uses the second kind. For size, the book suggests a pergola about 2.5 to 3 m high and 2 to 3 m wide, made of wood, stone, steel or reinforced concrete.
 
@@ -64,7 +64,7 @@ The book has one small piece of advice I find worth keeping: set pots a little b
 
 Earlier in the same chapter (pp. 159 to 165), Han Tat Ngan discusses plants set out in lines. Hedges run from 0.5 to 3 m high, edgings stay under 0.5 m to mark the outline of a flower bed, and tree walls over 3 m enclose a small plot, the kind of space French gardens call a "green room." A climber on a pergola is really a green wall too, one that borrows a human frame to stand up. He also notes that crowns overlapping each other give coolness, but too dense a cover leaves the air stagnant. The same goes for a pergola: smother it completely and you lose the bands of light and shade.
 
-When he turns to house gardens (pp. 130 to 135 and 181 to 195), he calls the garden an "outdoor room," the transition from family life indoors to the outside. I find that phrase fits a pergola best of all. With one in place, the roof terrace stops being a spot for drying laundry and becomes a room with a ceiling of leaves and walls made of railing and planters. If you still have some yard at ground level and are wondering what to plant, [One Tree or a Grove](/en/nghe-thuat/mot-cay-hay-mot-khom-cay/) may help you choose.
+When he turns to house gardens (pp. 130 to 135 and 181 to 195), he calls the garden an "outdoor room," the transition from family life indoors to the outside. I find that phrase fits a pergola best of all. With one in place, a roof terrace once used only for drying laundry turns into a room with a ceiling of leaves and walls made of railing and planters. If you still have some yard at ground level and are wondering what to plant, [One Tree or a Grove](/en/nghe-thuat/mot-cay-hay-mot-khom-cay/) may help you choose.
 
 ## Try it
 

@@ -1,6 +1,6 @@
 ---
 title: "Khu lăng Brion của Scarpa: hai vòng tròn giao nhau và những ngôi mộ nghiêng về nhau"
-description: "Khu lăng Brion của Carlo Scarpa gom hai ô mộ nghiêng vào nhau, hồ nước và cổng hai vòng tròn thành một khu vườn, không phải chốn u ám."
+description: "Khu lăng Brion của Carlo Scarpa gom hai ô mộ nghiêng vào nhau, hồ nước và cổng hai vòng tròn thành một khu vườn thanh thản."
 date: 2027-01-01T20:00:00+07:00
 draft: false
 architect: "Carlo Scarpa"

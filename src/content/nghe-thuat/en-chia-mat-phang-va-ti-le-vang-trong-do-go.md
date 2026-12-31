@@ -34,9 +34,9 @@ The book names two proportions that come up often. The first is 1 : 1.414, the p
 
 ![Three frames at one scale: an 800 mm square, a golden rectangle of 1 294 by 800 mm, and a DIN rectangle of 1 131 by 800 mm, with a 200 mm scale bar](/images/chia-mat-phang-va-ti-le-vang-trong-do-go-en.svg)
 
-Multiply 800 mm by 1.618 and you get 1 294 mm. Take one square away from the golden rectangle, and what remains is an 800 by 494 mm rectangle, which is golden too. The proportion can be divided again and again in the same way, and that is one reason it keeps coming back in discussions of balance.
+Multiply 800 mm by 1.618 and you get 1 294 mm. Take one square away from the golden rectangle, and what remains is an 800 by 494 mm rectangle, which is golden too. The proportion can be divided again and again in the same way, which is one reason it keeps coming back in discussions of balance.
 
-Nutsch applies this division to the body and legs of chairs, to sideboards, and to cabinet doors. He also mentions Pythagoras and his musical intervals, and then Le Corbusier and the Modulor, which takes a man 1.83 m tall with a reach of 2.26 m as its base. Panero, in *Human Dimension and Interior Space* (1979), notes that the ratio of standing height to navel height is close to 1.618. I treat that as an interesting fact rather than a rule for building a cabinet.
+Nutsch applies this division to the body and legs of chairs, to sideboards, and to cabinet doors. He also mentions Pythagoras and his musical intervals, and then Le Corbusier and the Modulor, which takes a man 1.83 m tall with a reach of 2.26 m as its base. Panero, in *Human Dimension and Interior Space* (1979), notes that the ratio of standing height to navel height is close to 1.618. I find the figure interesting, though I would not lay out a cabinet by it.
 
 ## Numbers on paper, eyes in a room
 
@@ -46,7 +46,7 @@ Nutsch admits that he is not sure how much mathematical balance affects what peo
 
 Nutsch gives two chapters to colour and material. He walks through a twelve-colour wheel and the contrasts it allows: warm against cool, light against dark. He describes wood as warm and alive, metal as cold, and glass as something in between. He also compares choosing materials to harmony in a symphony: one detail that stands out too much is a wrong note in the whole piece.
 
-The book also gives each colour an emotional meaning, such as yellow for cheer and red for heat. Nutsch notes himself that this is a Western way of seeing, not the result of any experiment, so a reader should use it as a guide and nothing more. The part about light is clearer. According to the book, cool-toned light makes colours look fresher, while red-toned light makes them look warmer and browner. So a wood surface under warm lamps and under cool lamps will not look like the same colour.
+The book also gives each colour an emotional meaning, such as yellow for cheer and red for heat. Nutsch notes himself that this is a Western way of seeing with no experiment behind it, so a reader should use it as a guide and nothing more. The part about light is clearer. According to the book, cool-toned light makes colours look fresher, while red-toned light makes them look warmer and browner. So a wood surface under warm lamps and under cool lamps will not look like the same colour.
 
 ## Handles and edges
 
@@ -56,7 +56,7 @@ Nutsch writes that handles and locks are the first details the eye catches. He a
 
 I think the answer lies in the idea of harmony that Nutsch uses. A calm set usually has one proportion system for all its doors, one repeated moulding, one handle and one colour range. A busy set tends to have everything at once: a tall door next to a short one, mouldings that are heavy in one place and absent in another, three handle styles, and a colour jump from dark wood to polished metal.
 
-Construction also decides how a front is read. Nutsch distinguishes frame, panel and flat-sheet cabinets, and each one gives the front a different reading. The two-tier cabinet on the cover is a good example. It stands in the Palácio de São Lourenço in Funchal, on the island of Madeira. Each door is a raised panel with a small beaded frame, and the two tiers share the same moulding. The eye reads the whole block as one steady rhythm, not as a row of separate doors.
+Construction also decides how a front is read. Nutsch distinguishes frame, panel and flat-sheet cabinets, and each one gives the front a different reading. The two-tier cabinet on the cover is a good example. It stands in the Palácio de São Lourenço in Funchal, on the island of Madeira. Each door is a raised panel with a small beaded frame, and the two tiers share the same moulding. The eye reads the whole block as one steady rhythm, each door leading on to the next.
 
 ## Count the set in your own house
 

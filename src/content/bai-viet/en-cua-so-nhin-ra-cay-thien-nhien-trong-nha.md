@@ -53,7 +53,7 @@ When you sit, your eyes are lower than when you stand. A window set too high sho
 
 Han Tat Ngan, in *Landscape Architecture* (1999), gives a simple proportion rule. When the distance from the eye to an object is about twice the object's height, the eye takes in the whole thing. To see the object together with the sky and the plants around it, the distance needs to be about three times its height.
 
-Apply that to a house. Suppose the tree outside your window is about 8 meters tall. To take in the whole tree with the sky above it, you would need to stand around 24 meters away. Few town houses have that kind of room. When a tree sits close to the house, the window shows only the trunk and a patch of leaves, and the crown is cut off by the frame. Treat these numbers as a rough way to imagine the scene, not as a formula for setting sizes. When you design your home, ask your architect to check the real distances on the site plan.
+Apply that to a house. Suppose the tree outside your window is about 8 meters tall. To take in the whole tree with the sky above it, you would need to stand around 24 meters away. Few town houses have that kind of room. When a tree sits close to the house, the window shows only the trunk and a patch of leaves, and the crown is cut off by the frame. Treat these numbers only as a rough way to picture the scene. When you design your home, ask your architect to check the real distances on the site plan.
 
 ## When there is no tree outside
 

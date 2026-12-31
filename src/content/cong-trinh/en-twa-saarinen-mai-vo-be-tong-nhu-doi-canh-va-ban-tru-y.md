@@ -26,7 +26,7 @@ Today the terminal is famous for looking like a bird about to take off. I want t
 
 According to Kevin Roche, who worked on the design, Eero Saarinen's first scheme was an oval shell resting on four points, with an edge beam around its rim. Saarinen found it awkward. Instead of redrawing it, he built models: clay first, then larger cardboard forms, to refine each face of the roof and the ridges that divide it into four parts. The piers, the most complex shapes, were bent in wire first to find the space needed for concrete and reinforcing steel, then wrapped in a skin of thin cardboard to make a solid volume.
 
-That method explains why the roof looks sculpted rather than drawn. Around the same time Saarinen picked Jørn Utzon's entry out of the finalists for the Sydney Opera House competition, which I wrote about in [The Sydney Opera House: Its Sails Were All Cut From One Sphere](/en/cong-trinh/sydney-opera-house-utzon-mai-vo-cung-mot-mat-cau/). Both teams faced the same problem: the form existed, and now someone had to make it in concrete.
+That method explains why the roof looks as if it were sculpted by hand. Around the same time Saarinen picked Jørn Utzon's entry out of the finalists for the Sydney Opera House competition, which I wrote about in [The Sydney Opera House: Its Sails Were All Cut From One Sphere](/en/cong-trinh/sydney-opera-house-utzon-mai-vo-cung-mot-mat-cau/). Both teams faced the same problem: the form existed, and now someone had to make it in concrete.
 
 People read the roof in different ways. Some see eccentric shells, others see intersecting barrel vaults, and a recent analysis argues for four lobes, each a segmental dome resting on two legs.
 
