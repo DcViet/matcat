@@ -38,7 +38,7 @@ Mình thấy ba điều hay ở một vật nhỏ như vậy.
 
 Điều đầu tiên: nó vừa che vừa lộ. Qua rèm hạt, bạn thoáng thấy phía bên kia có gì đó. Sách gọi là yếu tố trong suốt. Một bức tường đặc không làm được điều này, nó trả lời trước cho câu hỏi "ở trong có gì?". Rèm hạt thì giữ lại câu hỏi, và người ta bước tới để tự trả lời. Sách cũng nhận xét rằng lối vừa che vừa lộ hợp làm nền cho trang phục nữ tính.
 
-Kế đến, nó dời được. Các hạt rèm được gắn nhẹ bằng Velcro, tháo ra và đặt lại chỗ khác. Ở cửa hiệu 1999, SCDA đã làm tủ trưng bày di động có thể đổi chỗ, và sách nói bức tường hạt nhất quán với ý ấy. Đổi bộ sưu tập thì đổi luôn lối đi, không cần đục tường. Bạn có thể đặt cạnh ngôi nhà có tường biết trượt của Rietveld trong bài [Nhà Schröder của Rietveld: ngôi nhà có tường biết trượt](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/), vì cả hai cùng coi vách là thứ có thể thay đổi.
+Kế đến, nó dời được. Các hạt rèm được gắn nhẹ bằng Velcro, tháo ra và đặt lại chỗ khác. Ở cửa hiệu 1999, SCDA đã làm tủ trưng bày di động có thể đổi chỗ, và sách nói bức tường hạt nhất quán với ý ấy. Đổi bộ sưu tập thì đổi luôn lối đi, không cần đục tường. Bạn có thể đặt cạnh ngôi nhà có tường biết trượt của Rietveld trong bài [Nhà Schröder của Rietveld: ngôi nhà tường có thể di chuyển](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/), vì cả hai cùng coi vách là thứ có thể thay đổi.
 
 Cuối cùng, nó làm nổi bật những thứ nặng đứng cạnh. Bục trưng bày bằng gỗ gụ đặc đứng cạnh các "bức tường" mỏng như sương, và mỗi bên làm bên kia rõ ra.
 

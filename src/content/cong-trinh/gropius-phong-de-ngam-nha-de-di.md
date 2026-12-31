@@ -29,7 +29,7 @@ Mình thấy hai cách làm ấy đặt cạnh nhau thì dạy được nhiều 
 
 Khối ba mét mười lăm kia được vạch bằng những thứ rất mộc mạc. Một tấm thảm vuông, một tấm treo tường ngay chỗ cửa vào, và cách kê đồ đạc quanh chúng. Theo Wikipedia tiếng Đức, thảm là của sinh viên Benita Otte, xưởng mộc làm đồ gỗ, xưởng vẽ tường lo màu cho các mặt vách. Chiều cao của khối ảo thì do một giàn đèn đánh dấu.
 
-Giàn đèn ấy gồm những ống đèn dài treo bằng dây, lấy mẫu từ chiếc đèn Rietveld làm cho phòng khám của bác sĩ Hartog (xem thêm [Nhà Schröder của Rietveld: ngôi nhà có tường biết trượt](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/) để biết người làm ra nó). Căn phòng chia ba khu: lối vào có kệ xếp ngoằn ngoèo, chỗ ngồi nói chuyện, và bàn làm việc của giám đốc.
+Giàn đèn ấy gồm những ống đèn dài treo bằng dây, lấy mẫu từ chiếc đèn Rietveld làm cho phòng khám của bác sĩ Hartog (xem thêm [Nhà Schröder của Rietveld: ngôi nhà tường có thể di chuyển](/cong-trinh/rietveld-schroder-nha-co-tuong-di-dong/) để biết người làm ra nó). Căn phòng chia ba khu: lối vào có kệ xếp ngoằn ngoèo, chỗ ngồi nói chuyện, và bàn làm việc của giám đốc.
 
 ![Căn phòng giám đốc ở Weimar vẽ đúng tỉ lệ bằng hình trục đo và mặt bằng; phía dưới là cách Gropius dùng chì đỏ đi thử một mặt bằng nhà ở](/images/gropius-phong-de-ngam-nha-de-di.svg)
 
