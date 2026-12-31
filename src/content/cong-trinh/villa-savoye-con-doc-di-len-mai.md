@@ -6,9 +6,9 @@ draft: false
 architect: "Le Corbusier và Pierre Jeanneret"
 location: "Poissy, ngoại ô Paris, Pháp"
 year: "Thiết kế và xây dựng 1928–1931"
-cover: "/images/villa-savoye-con-doc-di-len-mai-wasily.jpg"
-coverAlt: "Biển chỉ đường hình mũi tên màu trắng ghi Villa Savoye, Le Corbusier, trên nền trời xanh và tán cây."
-coverCredit: "Wasily, CC0, qua Wikimedia Commons"
+cover: "/images/villa-savoye-con-doc-di-len-mai-hinh-ve.jpg"
+coverAlt: "Hình vẽ Villa Savoye bằng mảng xanh, đen và kem: bên trái là mặt đứng với hộp trắng trên hàng cột, bên phải là mặt bằng tầng trệt có đường dốc ở giữa và thang xoắn bên cạnh."
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình."
 tags: ["Le Corbusier", "Villa Savoye", "tuyến đi", "đường dốc", "vườn mái", "nhà ở"]
 ---
 <!--
@@ -16,7 +16,7 @@ tags: ["Le Corbusier", "Villa Savoye", "tuyến đi", "đường dốc", "vườ
 (2) Sách nguồn + trang: The Fundamentals of Architecture (AVA 2007): tuyến đi, Dom-ino, mặt bằng tự do, vườn mái (không ghi trang); Venturi, Complexity and Contradiction in Architecture (1966): cột bị dời và bỏ ở tầng trệt, đường dốc là ngoại lệ chéo (chương Contradiction Adapted bắt đầu tr. 45); Sbriglio, sách về Villa Savoye, tr. 83 (câu về thang và dốc, qua trang web của Đại học Bluffton). Web: Wikipedia tiếng Anh mục Villa Savoye; chuẩn ADA 2010, mục 405.
 (3) Ghi chú thư viện đã dùng: THỦ PHÁP - PROMENADE VÀ TUYẾN ĐI; THỦ PHÁP - MẶT BẰNG TỰ DO; THỦ PHÁP - VƯỜN MÁI; KIẾN TRÚC SƯ - LE CORBUSIER; SÁCH - THE FUNDAMENTALS OF ARCHITECTURE; SÁCH - COMPLEXITY AND CONTRADICTION IN ARCHITECTURE; LUẬN ĐIỂM - MÂU THUẪN ĐƯỢC ĐIỀU CHỈNH.
 (4) Ý của người viết ngoài sách: ví dụ đi chợ về; cách gọi lối nhanh và lối thong thả; bảng ba chặng; cách tính cầu thang và đường dốc cho tầng 3,3 m; gợi ý cho nhà ống và ba việc làm trên bản vẽ.
-(5) Chỗ chưa chắc: câu của Le Corbusier về thang và dốc chỉ kiểm được qua nguồn thứ cấp, chưa thấy bản tiếng Pháp gốc; chuyện dột, lịch sử sau 1940 và việc trùng tu lấy từ Wikipedia; chưa tra được độ dốc thật của đường dốc Villa Savoye nên bài không nêu; ảnh bìa là biển chỉ đường vì Commons hầu như không có ảnh ngoại thất của ngôi nhà.
+(5) Chỗ chưa chắc: câu của Le Corbusier về thang và dốc chỉ kiểm được qua nguồn thứ cấp, chưa thấy bản tiếng Pháp gốc; chuyện dột, lịch sử sau 1940 và việc trùng tu lấy từ Wikipedia; chưa tra được độ dốc thật của đường dốc Villa Savoye nên bài không nêu; ảnh bìa là hình vẽ từ 2026-12-31: bước cột 4,75 m theo tài liệu Đại học Valladolid, phần còn lại ước lượng.
 -->
 
 Giả sử bạn đi chợ về, hai tay hai túi nặng. Cửa vừa mở, trước mặt là hai lối lên lầu: một cầu thang xoắn gọn gàng, và một con dốc dài thoai thoải. Bạn sẽ chọn lối nào? Chắc là cầu thang. Còn một sáng chủ nhật, tay chỉ cầm ly cà phê, có lẽ chân bạn lại tự rẽ sang con dốc.

@@ -7,9 +7,9 @@ draft: false
 architect: "Le Corbusier and Pierre Jeanneret"
 location: "Poissy, outside Paris, France"
 year: "Designed and built 1928–1931"
-cover: "/images/villa-savoye-con-doc-di-len-mai-wasily.jpg"
-coverAlt: "A white arrow-shaped road sign reading Villa Savoye, Le Corbusier, against blue sky and green trees."
-coverCredit: "Wasily, CC0, via Wikimedia Commons"
+cover: "/images/villa-savoye-con-doc-di-len-mai-hinh-ve.jpg"
+coverAlt: "Villa Savoye drawn in flat blue, black and cream: on the left the front elevation, a white box on slender columns; on the right the ground floor plan, with the ramp in the middle and the spiral stair beside it."
+coverCredit: "Illustrative drawing, not an actual drawing of the building."
 tags: ["Le Corbusier", "Villa Savoye", "circulation", "ramp", "roof garden", "houses"]
 ---
 
