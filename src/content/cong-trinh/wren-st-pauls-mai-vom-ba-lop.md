@@ -23,6 +23,13 @@ Năm 1666, một trận hỏa hoạn quét qua London, thành phố nhà gỗ th
 
 Giữa bao nhiêu việc ấy, có một bài toán làm ông phải đắn đo nhiều nhất: mái vòm của St Paul.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=yLedXiS5ThQ" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-wren-st-pauls-mai-vom-ba-lop.jpg" alt="Phim tháo rời mái vòm nhà thờ St Paul: khối nón gạch giấu giữa hai mái vòm" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một mái vòm, hai chiều cao
 
 Bài toán nghe đơn giản mà khó gỡ. Mái vòm của một nhà thờ lớn phải làm hai việc cùng lúc, và hai việc ấy đòi hai chiều cao khác nhau.

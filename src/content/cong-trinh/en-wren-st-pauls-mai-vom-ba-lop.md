@@ -20,6 +20,13 @@ In 1666 a great fire swept through London, a medieval city of timber houses, and
 
 Among all that work, one problem made him think harder than any other: the dome of St Paul's.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=yLedXiS5ThQ" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-wren-st-pauls-mai-vom-ba-lop.jpg" alt="An exploded-view film of the dome of St Paul's Cathedral: the brick cone hidden between two domes" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## One dome, two heights
 
 The problem sounds simple and is hard to untangle. The dome of a great church has to do two jobs at once, and the two jobs ask for two different heights.

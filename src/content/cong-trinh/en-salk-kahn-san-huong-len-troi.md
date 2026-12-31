@@ -24,6 +24,13 @@ Think of a kitchen and a living room in your own house. The kitchen has pots, a 
 
 It is much smaller, but it sits close to the problem Louis Kahn faced at the Salk Institute, a biological research institute on a bluff above the Pacific in La Jolla, California, built between about 1959 and 1965.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=t3nAs1Qtgu0" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-salk-kahn-san-huong-len-troi.jpg" alt="An ink-wash film about the Salk Institute: an empty stone plaza and one line of water running toward the sea" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A Scientist Who Wanted to Invite Picasso
 
 In *Essential Texts* (edited by Twombly, 2003), Kahn tells of the day Jonas Salk visited the Richards building in Philadelphia, one of his earlier works. Salk asked how big it was. Kahn gave a figure, and Salk said that was what he needed. Then Salk added a remark Kahn never forgot: he wanted to invite Picasso to the institute. The area Kahn quoted changes from telling to telling, about 91,000, 100,000 or 109,000 square feet, so I will only say it was around a hundred thousand.

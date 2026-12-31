@@ -23,6 +23,13 @@ Thử nghĩ đến một căn bếp và một phòng khách trong nhà bạn. B�
 
 Nó nhỏ hơn nhiều, nhưng gần với bài toán Louis Kahn gặp ở Viện Salk, một viện nghiên cứu sinh học trên vách đá nhìn ra Thái Bình Dương, ở La Jolla, California, xây trong khoảng 1959 đến 1965.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=t3nAs1Qtgu0" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-salk-kahn-san-huong-len-troi.jpg" alt="Phim tranh thủy mặc về Viện Salk: quảng trường đá trống và một dòng nước chảy về phía biển" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Một nhà khoa học đòi mời Picasso
 
 Trong *Essential Texts* (Twombly biên tập, 2003), Kahn kể lại buổi Jonas Salk đến thăm tòa Richards ở Philadelphia, công trình trước đó của ông. Salk hỏi diện tích. Kahn nói con số, và Salk bảo đó là điều ông cần. Rồi Salk nói thêm một câu mà Kahn nhớ mãi: ông muốn mời Picasso đến với viện. Diện tích Kahn nêu mỗi lần một khác, khoảng 91.000, 100.000 hay 109.000 feet vuông, nên mình chỉ ghi là cỡ trăm nghìn.
