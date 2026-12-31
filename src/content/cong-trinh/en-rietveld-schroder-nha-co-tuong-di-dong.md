@@ -8,9 +8,9 @@ lang: "en"
 architect: "Gerrit Rietveld"
 location: "Prins Hendriklaan 50, Utrecht, the Netherlands"
 year: "Designed 1924, family moved in 1925"
-cover: "/images/rietveld-schroder-nha-co-tuong-di-dong-frm-tokyo.jpg"
-coverAlt: "The house seen from the street corner: white and gray volumes with projecting balconies, black window frames, a yellow post standing against the facade, and a row of brown brick houses beside it."
-coverCredit: "frm_tokyo, Rietveld-Schröder House, CC BY 2.0, via Flickr"
+cover: "/images/rietveld-schroder-nha-co-tuong-di-dong-hinh-ve.jpg"
+coverAlt: "The Schröder House drawn in flat planes: two facades unfolded into one strip, white and gray walls, a large white balcony panel in the middle, a yellow post on the left and a red bar on the right; below, colored panels on a sliding track."
+coverCredit: "Illustrative drawing, not an actual drawing of the building. Based on a photo by frm_tokyo, CC BY 2.0, via Flickr."
 tags: ["Rietveld", "De Stijl", "housing", "flexible space", "color"]
 ---
 <!--
@@ -54,7 +54,11 @@ The corner window upstairs follows the same idea. When it opens, the frames swin
 
 ## Color and Straight Lines
 
-Look at the house from outside and you see at once that it is not a solid block. It looks like many flat planes and thin bars set beside each other, as if sliding past one another. That is how it manages so many projecting balconies. The wall planes are painted white and several grays, the window frames are black, and the slim bars carry the primary colors: red, yellow, blue. The yellow post in the cover photo is one example.
+Look at the house from outside and you see at once that it is not a solid block. It looks like many flat planes and thin bars set beside each other, as if sliding past one another. That is how it manages so many projecting balconies. The wall planes are painted white and several grays, the window frames are black, and the slim bars carry the primary colors: red, yellow, blue. The yellow post in the photo below is one example.
+
+![The house seen from the street corner: white and gray volumes with projecting balconies, black window frames, a yellow post standing against the facade, and a row of brown brick houses beside it.](/images/rietveld-schroder-nha-co-tuong-di-dong-frm-tokyo.jpg)
+
+Photo: frm_tokyo, Rietveld-Schröder House, CC BY 2.0, via Flickr.
 
 This approach is called De Stijl, the Dutch art movement whose best-known figure was Theo van Doesburg. According to *The Fundamentals of Architecture* (AVA, 2007), the movement wanted to join artistic ideas to real space and find harmony by reducing form and color: run only horizontal and vertical, use primary colors with black and white, let planes cross each other, and make interiors that can be taken apart. The Schröder House is the book's best-known example of this line.
 

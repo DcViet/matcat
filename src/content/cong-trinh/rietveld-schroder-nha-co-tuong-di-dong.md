@@ -7,9 +7,9 @@ draft: false
 architect: "Gerrit Rietveld"
 location: "Prins Hendriklaan 50, Utrecht, Hà Lan"
 year: "Thiết kế 1924, gia đình dọn vào ở 1925"
-cover: "/images/rietveld-schroder-nha-co-tuong-di-dong-frm-tokyo.jpg"
-coverAlt: "Ngôi nhà nhìn từ góc phố: khối trắng và xám có ban công nhô ra, khung cửa đen, một cột vàng đứng sát mặt nhà, bên cạnh là dãy nhà gạch nâu."
-coverCredit: "frm_tokyo, Rietveld-Schröder House, CC BY 2.0, qua Flickr"
+cover: "/images/rietveld-schroder-nha-co-tuong-di-dong-hinh-ve.jpg"
+coverAlt: "Hình vẽ nhà Schröder bằng những mảng phẳng: hai mặt nhà trải ra thành một dải, tường trắng và xám, tấm ban công trắng lớn ở giữa, một cột vàng bên trái, một thanh đỏ bên phải; phía dưới là những tấm vách màu trên đường ray."
+coverCredit: "Hình vẽ mô phỏng, không phải bản vẽ thực tế của công trình. Vẽ theo ảnh của frm_tokyo, CC BY 2.0, qua Flickr."
 tags: ["Rietveld", "De Stijl", "nhà ở", "không gian linh hoạt", "màu sắc"]
 ---
 <!--
@@ -17,7 +17,7 @@ tags: ["Rietveld", "De Stijl", "nhà ở", "không gian linh hoạt", "màu sắ
 (2) Sách nguồn: The Fundamentals of Architecture (AVA, 2007), mục De Stijl và Rietveld; Kendra Schank Smith, Architects' Drawings (2005), chương về thời hiện đại sơ khai (ghế Zigzag phác ba chiều trước khi làm mô hình, tr. 141); Jean-Louis Cohen, Mies van der Rohe, tr. 35-40 (nhà gạch 1923-24 và không gian chảy).
 (3) Mục thư viện đã dùng: KIẾN TRÚC SƯ - GERRIT RIETVELD; TRƯỜNG PHÁI - DE STIJL; LUẬN ĐIỂM - NHÀ NÔNG THÔN GẠCH VÀ NGUỒN GỐC KHÔNG GIAN CHẢY.
 (4) Tra thêm ngoài sách: trang chính thức của ngôi nhà (rietveldschroderhuis.nl), Wikipedia (Rietveld Schröder House), ArchEyes; tra các điều về thân chủ, vật liệu, vách trượt, cửa góc, đường cao tốc thập niên 1960. Ý riêng của người viết: ví dụ mở đầu, cách đọc "ngôi nhà như món đồ gỗ lớn", sơ đồ khái niệm.
-(5) Chỗ chưa chắc: các nguồn đếm số phòng khi chia vách không giống nhau (hai phòng ngủ và một phòng khách theo trang chính thức; ba phòng ngủ theo Wikipedia); không tra được số đo đáng tin nên sơ đồ là sơ đồ khái niệm; cơ chế cửa góc tầng trên các nguồn mô tả hơi khác nhau, bài chỉ nói là cửa mở xoay ra.
+(5) Chỗ chưa chắc: các nguồn đếm số phòng khi chia vách không giống nhau (hai phòng ngủ và một phòng khách theo trang chính thức; ba phòng ngủ theo Wikipedia); không tra được số đo đáng tin nên sơ đồ là sơ đồ khái niệm; cơ chế cửa góc tầng trên các nguồn mô tả hơi khác nhau, bài chỉ nói là cửa mở xoay ra; ảnh bìa là hình vẽ từ 2026-12-31, vị trí các tấm đọc từ ảnh frm_tokyo, bề rộng và chiều cao là ước lượng.
 -->
 
 Giả sử bạn thuê một căn phòng đơn. Ban ngày bạn gập tấm bình phong lại, dựa vào tường, và căn phòng thành chỗ làm việc rộng rãi. Tối đến bạn kéo bình phong ra, một nửa phòng thành góc ngủ. Chỉ một tấm bình phong, mà căn phòng có hai tính nết.
@@ -53,7 +53,11 @@ Cửa sổ ở góc tầng trên cũng thuộc ý đó. Khi mở, khung cửa xo
 
 ## Màu và đường thẳng
 
-Nhìn mặt nhà từ ngoài, bạn thấy ngay đây không phải khối đặc. Nó giống nhiều tấm phẳng và nhiều thanh thẳng đặt cạnh nhau, tựa như đang trượt qua nhau. Nhờ vậy ban công nhô ra được nhiều chỗ. Các mảng tường quét trắng và nhiều sắc xám, khung cửa sơn đen, còn những thanh mảnh thì mang màu cơ bản: đỏ, vàng, xanh. Cột vàng ở ảnh bìa là một ví dụ.
+Nhìn mặt nhà từ ngoài, bạn thấy ngay đây không phải khối đặc. Nó giống nhiều tấm phẳng và nhiều thanh thẳng đặt cạnh nhau, tựa như đang trượt qua nhau. Nhờ vậy ban công nhô ra được nhiều chỗ. Các mảng tường quét trắng và nhiều sắc xám, khung cửa sơn đen, còn những thanh mảnh thì mang màu cơ bản: đỏ, vàng, xanh. Cột vàng trong ảnh dưới đây là một ví dụ.
+
+![Ngôi nhà nhìn từ góc phố: khối trắng và xám có ban công nhô ra, khung cửa đen, một cột vàng đứng sát mặt nhà, bên cạnh là dãy nhà gạch nâu.](/images/rietveld-schroder-nha-co-tuong-di-dong-frm-tokyo.jpg)
+
+Ảnh: frm_tokyo, Rietveld-Schröder House, CC BY 2.0, qua Flickr.
 
 Cách làm này có tên là De Stijl, phong trào nghệ thuật Hà Lan mà Theo van Doesburg là người nổi nhất. Theo *The Fundamentals of Architecture* (AVA, 2007), phong trào muốn nối ý tưởng nghệ thuật với không gian thật, tìm sự hài hòa bằng cách giản lược hình và màu: chỉ đi theo phương ngang và dọc, dùng màu cơ bản cùng đen và trắng, cho các mặt phẳng giao cắt nhau, và làm nội thất tháo lắp được. Nhà Schröder là ví dụ tiêu biểu nhất mà cuốn sách nêu cho dòng này.
 
