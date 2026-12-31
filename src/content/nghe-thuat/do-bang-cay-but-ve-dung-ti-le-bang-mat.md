@@ -64,7 +64,7 @@ Khi thấy hình "sai sai" mà chưa gọi được tên, bạn dò theo bảng 
 
 ## Đo vừa đủ để tay còn được tự do
 
-Có người học được cách đo rồi thì đo suốt, từng khung cửa, từng viên ngói, và bản vẽ cứng đơ như chép. Holmes nhắc ngay ở tr. 19 rằng nét lỏng tay là cái vẻ của bản vẽ sau cùng, còn lúc làm thì vẫn có đo, có kiểm. Trong cách phác ba lượt của ông (tr. 40 đến 65), việc đo nằm ở lượt chì đầu tiên, để đến lượt mực bạn yên tâm mà vẽ mạnh dạn. Ông còn gợi ý tập đo ít nhất có thể, rồi bấm giờ 10 phút, 5 phút, 3 phút. Trình tự ba lượt đầy đủ có ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
+Có người học được cách đo rồi thì đo suốt, từng khung cửa, từng viên ngói, và bản vẽ cứng đơ như chép. Holmes nhắc ngay ở tr. 19 rằng nét lỏng tay là cái vẻ của bản vẽ sau cùng, còn lúc làm thì vẫn có đo, có kiểm. Trong cách phác ba lượt của ông (tr. 40 đến 65), việc đo nằm ở lượt chì đầu tiên, để đến lượt mực bạn yên tâm mà vẽ mạnh dạn. Ông còn gợi ý tập đo ít nhất có thể, rồi bấm giờ 10 phút, 5 phút, 3 phút. Trình tự ba lượt đầy đủ có ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/).
 
 Muốn tập cho quen, bạn chọn một chiếc ghế trong nhà. Ngồi yên một chỗ, đo xem lưng ghế cao bằng mấy lần bề ngang mặt ngồi, kiểm độ xiên của hai cạnh mặt ghế, rồi mới vẽ. Vẽ xong đem tờ giấy ra so. Chiếc ghế đầu tiên có thể vẫn hơi nghiêng ngả, nhưng bạn đã biết nó nghiêng ở đâu, và lần sau tay sẽ tự dè chừng đúng chỗ ấy!
 

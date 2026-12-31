@@ -1,5 +1,5 @@
 ---
-title: "Ánh sáng tốt không phải ánh sáng nhiều"
+title: "Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu"
 description: "Rasmussen và Gordon cho thấy hướng sáng và độ tương phản quan trọng hơn lượng sáng; Kahn cho thấy ở nơi nắng gắt thì chống chói đi trước."
 date: 2026-11-11
 cover: "/images/anh-sang-tot-khong-phai-anh-sang-nhieu-emdot.jpg"

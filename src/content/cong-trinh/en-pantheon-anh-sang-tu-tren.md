@@ -45,7 +45,7 @@ The model above is drawn to scale, from the measurements in the section on the d
 
 ## One Source of Light, and Real Shadows
 
-Rasmussen puts the Pantheon among rooms that are closed on every side and open only at the roof. The light comes from a single source, so it has a clear direction, and shadows look like shadows. In [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) I retold this idea of his: a room lit evenly from all sides flattens its forms, while light with a direction is what makes a volume stand out.
+Rasmussen puts the Pantheon among rooms that are closed on every side and open only at the roof. The light comes from a single source, so it has a clear direction, and shadows look like shadows. In [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) I retold this idea of his: a room lit evenly from all sides flattens its forms, while light with a direction is what makes a volume stand out.
 
 When the sun comes in at a slant, the light falls through the opening as a cylinder-shaped beam. The floor is paved in stone squares and circles and throws light back into the corners, so according to Rasmussen no part of the room is black.
 

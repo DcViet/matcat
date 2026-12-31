@@ -41,7 +41,7 @@ Còn trong bức *Thiếu nữ với bình nước* (khoảng 1662, Bảo tàng 
 
 Rasmussen dùng một thí nghiệm đơn giản để giải thích. Đặt hai mặt phẳng trắng ở góc phòng, chiếu cùng một độ sáng, thì đường góc biến mất. Chỉ cần một mặt tối hơn một chút là khối hiện ra. Ánh sáng chiếu thẳng góc vào mặt vật thì ít bóng nhất, nên vật trông phẳng. Ánh sáng xiên làm nổi chỗ lồi chỗ lõm.
 
-Ông nói rộng ra: ánh sáng tuyệt vời không phải là nhiều ánh sáng. Người chụp ảnh giỏi thử đi thử lại cho đến khi tìm đúng hướng. Người làm việc tinh thì hay cố tăng lượng sáng thay vì tìm hướng đúng. Vì vậy phòng sáng từ một phía cho khối rõ nhất, và Vermeer đã thắng nhờ những căn phòng như thế. Mình có viết kỹ hơn ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); còn khi ánh sáng đến từ trên đỉnh thì mời bạn xem [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/).
+Ông nói rộng ra: ánh sáng tuyệt vời không phải là nhiều ánh sáng. Người chụp ảnh giỏi thử đi thử lại cho đến khi tìm đúng hướng. Người làm việc tinh thì hay cố tăng lượng sáng thay vì tìm hướng đúng. Vì vậy phòng sáng từ một phía cho khối rõ nhất, và Vermeer đã thắng nhờ những căn phòng như thế. Mình có viết kỹ hơn ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); còn khi ánh sáng đến từ trên đỉnh thì mời bạn xem [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/).
 
 Cũng theo Rasmussen, chỉ cần dời cửa sổ từ giữa tường ra sát góc là tính cách căn phòng đổi hẳn. Cửa sổ sát tường bên làm bức tường kề nó thành một tấm phản xạ, nên tấm thảm hay bức tranh treo gần đó sáng lên rất đẹp.
 

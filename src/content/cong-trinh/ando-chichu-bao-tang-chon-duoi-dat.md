@@ -69,7 +69,7 @@ Mình nghĩ điều này giải thích vì sao ngôi nhà không cần đồ đ�
 
 Chichu là bảo tàng, nhưng có một việc nhỏ của nó đem về nhà được. Trong nhà ống hay căn phòng nằm sâu, tường hai bên thường đặc, cửa sổ chỉ có ở mặt trước. Ánh sáng từ trên xuống là lối thoát tự nhiên: một giếng trời, một ô kính ở trần, một khe hẹp sát tường. Ý ấy đã có từ rất lâu ở [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/), nơi một lỗ tròn trên đỉnh vòm là nguồn sáng duy nhất.
 
-Nhưng ở xứ nóng ẩm, lỗ mở trên cao còn kéo theo nắng gắt và nước mưa. Ánh sáng tốt không phải ánh sáng nhiều, như mình đã bàn ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Chichu đi qua điều đó bằng lưới kính và tấm tán sáng; nhà mình có lẽ cần mái đua, lam hay kính mờ làm việc tương tự.
+Nhưng ở xứ nóng ẩm, lỗ mở trên cao còn kéo theo nắng gắt và nước mưa. Lượng sáng nhiều chưa chắc đã cho ánh sáng đẹp, như mình đã bàn ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Chichu đi qua điều đó bằng lưới kính và tấm tán sáng; nhà mình có lẽ cần mái đua, lam hay kính mờ làm việc tương tự.
 
 Nếu căn phòng sâu nhất trong nhà bạn được phép có một lỗ mở nhỏ trên cao, bạn sẽ đặt nó ở đâu, và muốn nó chiếu xuống chỗ nào lúc mười giờ sáng? Hãy thử khoanh bằng bút chì trên bản vẽ nhà, rồi nhìn xem khoảng sáng ấy rơi vào chỗ bạn muốn dừng chân, hay chỉ rơi vào cái sàn trống.
 

@@ -35,7 +35,7 @@ Beginners often run into the same trouble: the head knows too well that a chair 
 
 Betty Edwards, author of *Drawing on the Right Side of the Brain*, gives a whole chapter of the revised book to drawing the space around things. Trying it at home is simple. Set a chair against a plain wall, draw a rectangle on your paper to frame the view, then draw and shade only the patches of wall that show through the openings. If a triangle is squashed, draw it squashed; if a trapezoid is crooked, draw it crooked. When you finish shading, the chair appears by itself in the white of the paper, and the angles are usually more accurate than when you struggle with each leg.
 
-If you have read [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), you will recognize this as a very concrete way to see more by drawing.
+If you have read [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/), you will recognize this as a very concrete way to see more by drawing.
 
 ## The Empty Space on a Shelf
 

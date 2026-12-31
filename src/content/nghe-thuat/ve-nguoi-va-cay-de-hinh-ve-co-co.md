@@ -72,6 +72,6 @@ Bạn chỉ cần bút chì và một tờ giấy:
 2. Đứng ở một đầu phòng, để ý xem mắt mình ngang với vật nào trên bức tường đối diện. Kẻ đường tầm mắt lên giấy, rồi vẽ ba người đứng gần, vừa và xa, đầu cùng chạm đường ấy.
 3. Thêm một chiếc ghế cạnh người gần nhất và một chậu cây sau người xa nhất.
 
-Nét run, người hơi ngộ nghĩnh cũng chẳng sao. Bản phác vốn để cho mình nhìn ra điều cần nhìn, như mình từng viết ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/). Lần tới ngồi quán cà phê, bạn thử kẻ một đường tầm mắt rồi thả vào đó vài người khách nhé. Biết đâu bạn lại mê trò này lúc nào không hay...
+Nét run, người hơi ngộ nghĩnh cũng chẳng sao. Bản phác vốn để cho mình nhìn ra điều cần nhìn, như mình từng viết ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/). Lần tới ngồi quán cà phê, bạn thử kẻ một đường tầm mắt rồi thả vào đó vài người khách nhé. Biết đâu bạn lại mê trò này lúc nào không hay...
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

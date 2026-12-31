@@ -74,7 +74,7 @@ In [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/co
 
 ## An architect who left no drawings
 
-One detail made me stop. According to Wikipedia, Brunelleschi left no plans or diagrams explaining how he built the dome. That fits an idea in *Architects' Drawings* (Kendra Schank Smith, 2005, pp. 6–23). She writes that in the Renaissance, architects began to step out of the craftsman's role, take personal responsibility, coordinate many trades, and persuade whoever paid. The same book credits Brunelleschi with rediscovering perspective around 1420, the very year he took the job. I wrote about what drawings let us see in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
+One detail made me stop. According to Wikipedia, Brunelleschi left no plans or diagrams explaining how he built the dome. That fits an idea in *Architects' Drawings* (Kendra Schank Smith, 2005, pp. 6–23). She writes that in the Renaissance, architects began to step out of the craftsman's role, take personal responsibility, coordinate many trades, and persuade whoever paid. The same book credits Brunelleschi with rediscovering perspective around 1420, the very year he took the job. I wrote about what drawings let us see in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/).
 
 I would guess that on a job lasting sixteen years the person in charge had to explain with words, models, and being on site every day, because drawings could not carry that load.
 

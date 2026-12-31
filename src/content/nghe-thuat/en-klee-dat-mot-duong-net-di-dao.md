@@ -76,7 +76,7 @@ The slats touch on another of Klee's ideas. Some rhythms simply repeat, and you 
 
 These steps divide nicely into three drawing sessions with a young child. In the first, only the line goes out, and the child tells you where it is passing, up a hill or through a stream. In the second, the line comes home, closing into a house as crooked as they please. In the third, the house is filled in, and together you look for the right spot for a very small sun.
 
-It takes away the worry of "I can't draw," since nobody has ever taken a stroll incorrectly. Grown-ups need that worry taken away too, as I wrote in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
+It takes away the worry of "I can't draw," since nobody has ever taken a stroll incorrectly. Grown-ups need that worry taken away too, as I wrote in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/).
 
 By now you have three sheets on the table: an outing, a shape, and a balance. None of them needs a frame. But the next time you pass a lopsided house front that somehow feels comfortable, you may catch yourself looking for the small dot that holds it steady, and smile when you spot it.
 

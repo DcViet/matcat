@@ -60,7 +60,7 @@ Cũng trong *Designing Exhibitions*, bảng điều kiện bảo tồn (tr. 124�
 
 Nhà ở không phải bảo tàng, và chẳng ai đo lux cho từng bức. Nhưng các con số cho ta hướng đi. Tranh sơn dầu chịu được nhiều hơn tranh màu nước, ảnh in hay bản in trên giấy. Với loại sau, tránh bức tường mà nắng rọi thẳng vào theo giờ nào đó trong ngày. Ánh sáng ban ngày đẹp, màu thật, nhưng chính nó gây hại nếu không được lọc. Nhà ở nhiều nơi trong nước còn có mùa nồm ẩm cao hơn mức tham chiếu ở trên (nhận xét của mình), nên tranh giấy cũng đáng được để ý khi trời nồm.
 
-Muốn xem một công trình xử lý nắng cho tranh, bài [Kimbell: để nắng đi vòng trước khi chạm tranh](/cong-trinh/kimbell-kahn/) kể cách Louis Kahn bắt ánh sáng đi một đường vòng. Còn chuyện ánh sáng tốt không nhất thiết là nhiều thì có bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Muốn xem một công trình xử lý nắng cho tranh, bài [Kimbell: để nắng đi vòng trước khi chạm tranh](/cong-trinh/kimbell-kahn/) kể cách Louis Kahn bắt ánh sáng đi một đường vòng. Còn chuyện ánh sáng tốt không nhất thiết là nhiều thì có bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Thử ngay cuối tuần này
 

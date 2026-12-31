@@ -59,7 +59,7 @@ Chỗ này mới là điều Smith chọn kể. Bản phác của Gaudí mà bà
 
 Nhờ vậy ông không phải dựng phối cảnh. Cấu trúc đã đúng sẵn trong ảnh, ông chỉ cần quyết định hình thức, và quyết định rất nhanh. Smith so việc này với tờ giấy can chồng lên bản vẽ: dùng cái đã biết để tìm cái chưa biết. Cái đã biết là đường cong của lực. Cái chưa biết là căn phòng bên trong trông sẽ thế nào.
 
-Nói theo sáu việc của bản phác mà mình kể ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/), đây là chuyện "hình dung" nằm trên nền "thiết kế". Ảnh của mô hình đã lo phần chọn hình theo lực, bản phác lo phần cho ta thấy trước một nơi chưa có.
+Nói theo sáu việc của bản phác mà mình kể ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/), đây là chuyện "hình dung" nằm trên nền "thiết kế". Ảnh của mô hình đã lo phần chọn hình theo lực, bản phác lo phần cho ta thấy trước một nơi chưa có.
 
 ## Hình đến từ lực
 

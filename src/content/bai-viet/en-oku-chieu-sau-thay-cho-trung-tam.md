@@ -1,5 +1,5 @@
 ---
-title: "Going Deep, Not to the Middle: The Word Oku and Two SCDA Galleries"
+title: "Leading You Deeper: The Word Oku and Two SCDA Galleries"
 description: "Oku means depth. Through Soo Chan's Tolman Gallery and Cairnhill Gallery in Singapore, I look at how a narrow shophouse can lead you inward instead of pulling you toward a single center, then carry the idea home to the Vietnamese tube house."
 metaDescription: "Oku means depth: how a narrow shophouse can lead you inward instead of toward a single center, and what a Vietnamese tube house can borrow."
 date: 2026-12-07
@@ -21,7 +21,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture yourself opening the door to an unfamiliar room. There are two possibilities. In the first, you cross the threshold and see the whole room at once: the chair in the middle, the picture hung at the center of the far wall, everything turned toward one point. In the second, a blank wall stands in front of you, you have to walk around it, and only then do you see a streak of light far off. I suspect you have met both kinds in real houses: the tube house where, from the doorstep, you can see all the way to the kitchen, and the house where you have to step in to find out what is inside.
 
-The two differ not in how big or narrow they are. They differ in where they take you: to the middle, or into the depth. Two galleries in Singapore by [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/) and his office SCDA give me a chance to look closely at this.
+What sets the two apart is where they take you: to the middle, or into the depth. Two galleries in Singapore by [Soo Chan](/en/bai-viet/soo-chan-kien-truc-lo-lung/) and his office SCDA give me a chance to look closely at this.
 
 ## One small word in the book
 

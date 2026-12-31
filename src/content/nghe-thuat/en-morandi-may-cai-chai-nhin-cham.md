@@ -56,7 +56,7 @@ In 1958, answering the critic Edouard Roditi, Morandi said: "Nothing can be more
 
 Morandi did not turn his back on the world. His work was shown in Paris, San Francisco, New York and São Paulo, and in Brazil in 1957 he won the grand prize for painting. The painter himself still went home to the old apartment and the old objects.
 
-I don't think everyone needs to live as quietly as that. But surely in our homes there is a teapot, a bowl or a chair that nobody has properly looked at in years. Imagine that tomorrow morning you set that teapot beside two cups, shift them around until they sit well together, and stay with them while the tea steeps. You don't even have to draw! If you do want to pick up a pencil, [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/) is a comfortable place to start.
+I don't think everyone needs to live as quietly as that. But surely in our homes there is a teapot, a bowl or a chair that nobody has properly looked at in years. Imagine that tomorrow morning you set that teapot beside two cups, shift them around until they sit well together, and stay with them while the tea steeps. You don't even have to draw! If you do want to pick up a pencil, [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/) is a comfortable place to start.
 
 As for those circles on the table, I like to think they are the traces of a man who asked the same very small question over and over: here, or just a little farther?
 

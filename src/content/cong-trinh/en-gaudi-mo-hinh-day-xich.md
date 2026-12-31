@@ -59,7 +59,7 @@ Here is what Smith chose to show. The Gaudí sketch she uses is the interior of 
 
 That meant he didn't have to construct a perspective. The structure was already right in the photo, so he only had to decide on the form, and he could decide fast. Smith compares this to laying tracing paper over a drawing: use what you know to find what you don't. What he knew was the curve of the forces. What he didn't know was how the room inside would feel.
 
-In terms of the six jobs of a sketch that I describe in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), this is "envisioning" resting on "designing." The photo of the model took care of choosing the form by force; the sketch took care of showing a place that didn't exist yet.
+In terms of the six jobs of a sketch that I describe in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/), this is "envisioning" resting on "designing." The photo of the model took care of choosing the form by force; the sketch took care of showing a place that didn't exist yet.
 
 ## Form That Comes from Force
 

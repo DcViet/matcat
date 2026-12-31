@@ -55,7 +55,7 @@ Four things you can use when you talk with your architect.
 3. **Include something to adjust it.** The yellow curtain in the balance painting does a practical job: it lowers the light. Curtains, shutters and louvers all let you tune the dose.
 4. **Let a room have a dark place.** A reading chair or a nap corner need not be as bright as the kitchen. Deliberate shadow is part of the design.
 
-If you want to know why shutters and the orientation of the room change colors in Vermeer, I wrote about that in [Dutch Shutters: Why the Rooms in Vermeer Glow So Softly](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/). And for the difference between good light and plenty of light, see [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+If you want to know why shutters and the orientation of the room change colors in Vermeer, I wrote about that in [Dutch Shutters: Why the Rooms in Vermeer Glow So Softly](/en/nghe-thuat/vermeer-cua-chop-va-anh-sang/). And for the difference between good light and plenty of light, see [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Try it tomorrow morning
 

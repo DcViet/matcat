@@ -77,7 +77,7 @@ Trong lời dẫn của *Material Immaterial*, Kuma thừa nhận một điều.
 
 ## Trước khi bắt chước
 
-Cả hai cuốn sách của Bognar đều thiện cảm với Kuma, và ít bàn đến chuyện bảo trì, bụi, mối mọt với lam gỗ và tre mảnh. Đá xốp thì thấm nước, lên rêu. Cắt thanh đá mảnh cần xưởng đá giỏi. Ở nơi mưa nhiều và ẩm như ta, những chỗ ấy phải thử riêng chứ đừng tin vào ảnh đẹp. Nếu bạn đang nghĩ đến chuyện che nắng cho một mặt nhà, bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) có thể giúp bạn nghĩ về chuyện ánh sáng cần bao nhiêu là đủ.
+Cả hai cuốn sách của Bognar đều thiện cảm với Kuma, và ít bàn đến chuyện bảo trì, bụi, mối mọt với lam gỗ và tre mảnh. Đá xốp thì thấm nước, lên rêu. Cắt thanh đá mảnh cần xưởng đá giỏi. Ở nơi mưa nhiều và ẩm như ta, những chỗ ấy phải thử riêng chứ đừng tin vào ảnh đẹp. Nếu bạn đang nghĩ đến chuyện che nắng cho một mặt nhà, bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) có thể giúp bạn nghĩ về chuyện ánh sáng cần bao nhiêu là đủ.
 
 Thử một việc nhỏ: kể ra ba thứ trong nhà bạn đang chặn ánh sáng hoặc tầm nhìn, như một tấm tường kín, một cánh cửa đặc, một chiếc tủ. Rồi tự hỏi nếu chia nó thành những "hạt" nhỏ hơn, đều hơn, ánh sáng và gió sẽ đi qua đường nào?
 

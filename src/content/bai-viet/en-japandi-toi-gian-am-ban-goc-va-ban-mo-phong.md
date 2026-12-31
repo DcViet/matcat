@@ -63,7 +63,7 @@ Four questions help you decide without buying anything yet:
 - Which materials still look good after ten years? Real wood, earth plaster and paper usually gain character with age, while gloss paint and glue are hard to repair once scratched.
 - Where does the light come from? A layer of paper or a thin blind that softens the sun can do what a few ceiling lamps cannot.
 
-For more on wood in the home, read [Wood in the House: Choosing the Species Is Not Enough, Look at Where Two Pieces Meet](/en/bai-viet/go-trong-nha-chon-go-va-moi-noi/). For light that is soft rather than strong, see [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+For more on wood in the home, read [Wood in the House: Choosing the Species Is Not Enough, Look at Where Two Pieces Meet](/en/bai-viet/go-trong-nha-chon-go-va-moi-noi/). For light that is soft rather than strong, see [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 Japandi is fine to use. It is a new word placed over an old meeting, and it becomes useful only when the homeowner keeps asking: where does this house hold back, and where am I only buying more beautiful things?
 

@@ -75,7 +75,7 @@ Tháp thì vẫn đứng đó. Vua Thiệu Trị còn đưa cảnh chuông chùa
 
 ## Nếu bạn đang chọn một mảnh đất
 
-Bài học mình rút ra cho người sắp xây nhà không nằm ở chuyện thờ cúng hay phong thủy. Nó nằm ở chỗ người xưa đã *đứng trên đất* và nhìn một lúc lâu trước khi đặt viên gạch đầu tiên. Khi bạn đi xem đất, thử hỏi ba câu:
+Với người sắp xây nhà, mình rút ra một bài học giản dị: người xưa đã *đứng trên đất* và nhìn một lúc lâu trước khi đặt viên gạch đầu tiên. Khi bạn đi xem đất, thử hỏi ba câu:
 
 - Chỗ này cao hơn xung quanh bao nhiêu, và cao như vậy thì mưa nước chảy về đâu?
 - Từ cổng nhìn vào, mắt đi qua mấy lớp trước khi tới cửa chính?

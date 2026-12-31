@@ -21,7 +21,7 @@ According to Gordon (*Interior Lighting for Designers*, 2003), the color we see 
 
 Every light source has its own "color temperature," measured in kelvins. Around 2800 K is a warm yellowish white, like an incandescent bulb. Around 5000 K is white like daylight. Up at 8000 K it leans bluish white. Light rich in red makes skin look healthy and pink, a cool source makes it look pale, and your walls obey the same rule.
 
-So a paint sample has to be tested under the kind of lamp you will actually use. Gordon's advice: if you do not yet know which lamp you will install, test under two sources, one leaning blue (daylight fluorescent) and one leaning red (incandescent). He also flags an easy mistake. The color rendering index (CRI) can only be compared between lamps whose color temperatures are close, within roughly 100 to 300 K. A 3000 K lamp and a 6500 K lamp with the same CRI of 75 still render colors differently (pp. 45–50). I wrote about what good light is in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+So a paint sample has to be tested under the kind of lamp you will actually use. Gordon's advice: if you do not yet know which lamp you will install, test under two sources, one leaning blue (daylight fluorescent) and one leaning red (incandescent). He also flags an easy mistake. The color rendering index (CRI) can only be compared between lamps whose color temperatures are close, within roughly 100 to 300 K. A 3000 K lamp and a 6500 K lamp with the same CRI of 75 still render colors differently (pp. 45–50). I wrote about what good light is in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Which way does your room face?
 

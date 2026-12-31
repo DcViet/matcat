@@ -63,7 +63,7 @@ In a talk at Pratt in 1973 (*Essential Texts*, p. 266), Kahn tells how he set hi
 
 From this he says that matter is spent light, and the shadow of matter belongs to light. From the same idea comes his remark about a dark room: it still needs a slit of light, enough for us to know how dark it is. The slit at the top of the Kimbell vault, as I read it, is that slit. To get soft silver light, you must first decide where it is allowed to be dark.
 
-This reading is close to what Kahn did in Luanda, which I told in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). There he set a free-standing wall a few steps from the window so the sun hits the wall first. Here it is the reflector under the slit. Both put a surface in the sun's path, so that by the time it reaches an eye or a painting it has turned into gentler light.
+This reading is close to what Kahn did in Luanda, which I told in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). There he set a free-standing wall a few steps from the window so the sun hits the wall first. Here it is the reflector under the slit. Both put a surface in the sun's path, so that by the time it reaches an eye or a painting it has turned into gentler light.
 
 ## What is not quite settled
 

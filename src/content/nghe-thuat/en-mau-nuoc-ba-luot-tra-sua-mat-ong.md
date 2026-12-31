@@ -61,7 +61,7 @@ Let the paper dry between passes. He also recommends mixing at least two or thre
 
 ## Three passes of color, three passes of ink
 
-If you read [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), you may remember Holmes's three-pass ink method (pp. 40-65): a loose pencil scribble to measure, a confident ink line, then spot blacks in the important dark areas. He lines the watercolor passes up with those three. Tea is like the pencil scribble, broad and not yet committed. Milk is like the ink line, where the forms start to get decided. Honey is like the spot blacks, where each dot is a choice about where the viewer's eye will stop.
+If you read [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/), you may remember Holmes's three-pass ink method (pp. 40-65): a loose pencil scribble to measure, a confident ink line, then spot blacks in the important dark areas. He lines the watercolor passes up with those three. Tea is like the pencil scribble, broad and not yet committed. Milk is like the ink line, where the forms start to get decided. Honey is like the spot blacks, where each dot is a choice about where the viewer's eye will stop.
 
 What the two methods share is splitting the work into parts. When you measure, you only measure; when you draw the line, you draw it boldly; when you add the darks, you think carefully. The muddy painting at the start usually comes from trying to do all three at once.
 

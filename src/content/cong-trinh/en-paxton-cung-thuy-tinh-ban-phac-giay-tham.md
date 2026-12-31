@@ -57,7 +57,7 @@ This is where prefabrication shows its strength. *The Fundamentals of Architectu
 
 ## The gardener was also an environmentalist
 
-What I like best is not the form. Reyner Banham, in *The Architecture of the Well-tempered Environment* (1969), treats Paxton as an early environmentalist. For Banham, the glass and the heating and ventilation were there to keep precious plants alive. He ranks the Victoria Regia house at Chatsworth among buildings more environmentally sophisticated than many modern ones. Banham even scolds Le Corbusier for knowing only the Crystal Palace and not the Victoria Regia house. Think about it: we remember Paxton for the shiny glass skin, but what is worth learning may be how he kept the inside alive.
+What I like best is how he looked after the climate inside. Reyner Banham, in *The Architecture of the Well-tempered Environment* (1969), treats Paxton as an early environmentalist. For Banham, the glass and the heating and ventilation were there to keep precious plants alive. He ranks the Victoria Regia house at Chatsworth among buildings more environmentally sophisticated than many modern ones. Banham even scolds Le Corbusier for knowing only the Crystal Palace and not the Victoria Regia house. Think about it: we remember Paxton for the shiny glass skin, but what is worth learning may be how he kept the inside alive.
 
 I wrote about Banham's way of thinking in [Build a Tent or Light a Fire](/en/bai-viet/dung-leu-hay-dot-lua/). Paxton stands on a very particular side of that frame: he gave tropical plants a tent of glass, and had to make sure the inside stayed warm enough and airy enough.
 
@@ -71,7 +71,7 @@ The two men were not alike (Paxton practical, Scheerbart a dreamer), but they sh
 
 I think two small things can come home with you, no palace needed.
 
-One is the way of sketching. When a building can be broken into repeating parts (a window bay, a brick panel, a cabinet module), a sketch of one part, plus a few words on how it multiplies, is often enough for the builder. The longest or prettiest sketch is not necessarily the best one. I talk about this more in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
+One is the way of sketching. When a building can be broken into repeating parts (a window bay, a brick panel, a cabinet module), a sketch of one part, plus a few words on how it multiplies, is often enough for the builder. The longest or prettiest sketch is not necessarily the best one. I talk about this more in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/).
 
 The other is the way of thinking. Before asking "what does this glass look like?", try asking "how does this glass keep the inside alive?" In a hot, humid country like mine, that question is much harder than it was in England, and I do not have a tidy answer.
 

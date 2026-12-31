@@ -34,7 +34,7 @@ Người mới vẽ hay gặp một chuyện: cái đầu biết quá rõ cái g
 
 Betty Edwards, tác giả cuốn *Drawing on the Right Side of the Brain*, dành hẳn một chương trong bản sửa của sách cho việc vẽ khoảng trống quanh vật. Cách làm ở nhà rất đơn giản. Bạn đặt cái ghế trước một mảng tường trơn, vẽ một khung chữ nhật trên giấy cho vừa tầm nhìn, rồi chỉ vẽ và tô những mảng tường lọt qua các khe. Tam giác nào dẹt thì vẽ dẹt, hình thang nào méo thì vẽ méo. Tô xong, cái ghế tự hiện ra ở phần giấy trắng, và các góc thường đúng hơn lúc bạn cố vẽ từng cái chân.
 
-Nếu đã đọc bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/), bạn sẽ nhận ra đây là một cách rất cụ thể để vẽ mà thấy thêm.
+Nếu đã đọc bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/), bạn sẽ nhận ra đây là một cách rất cụ thể để vẽ mà thấy thêm.
 
 ## Khoảng trống trên kệ, trên tường
 

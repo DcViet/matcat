@@ -65,7 +65,7 @@ When a drawing looks wrong and you cannot say why, run down this table:
 
 ## Measure Enough, and Leave Your Hand Free
 
-Some people learn to measure and then never stop, every window frame and every roof tile, and the drawing comes out stiff, like a copy. Holmes points out on that same page 19 that looseness is how the finished drawing looks, while the making of it still involves measuring and checking. In his three-pass method (pp. 40–65), measuring belongs to the first pencil pass, so that in the ink pass you can draw boldly. He also suggests practicing with as little measuring as you can get away with, then timing yourself at 10, 5, and 3 minutes. The full three-pass sequence is in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
+Some people learn to measure and then never stop, every window frame and every roof tile, and the drawing comes out stiff, like a copy. Holmes points out on that same page 19 that looseness is how the finished drawing looks, while the making of it still involves measuring and checking. In his three-pass method (pp. 40–65), measuring belongs to the first pencil pass, so that in the ink pass you can draw boldly. He also suggests practicing with as little measuring as you can get away with, then timing yourself at 10, 5, and 3 minutes. The full three-pass sequence is in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/).
 
 To get used to it, pick a chair at home. Sit in one place, measure how many seat widths tall the back is, check the slant of the two sides of the seat, and only then draw. When you finish, hold the page up and compare. Your first chair may still lean a bit, but you will know where it leans, and next time your hand will watch out for exactly that spot.
 

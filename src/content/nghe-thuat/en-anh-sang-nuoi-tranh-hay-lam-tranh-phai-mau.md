@@ -61,7 +61,7 @@ Two buildings in her book show how to handle it outside the glass. At Marzabotto
 - Works on paper, watercolors, prints: hang them on interior walls, or on a wall at right angles to the window, where the rays only graze past.
 - Shade outside first, then use curtains. Eaves, louvers and balconies keep low sun from entering at all. I wrote about blocking sun at the glass and curtain layer in [Glass and Curtains: Stop the Sun Before the Heat Gets In](/en/bai-viet/cua-kinh-va-rem-che-nang-hay-chan-nong-truoc-khi-vao-nha/).
 - A UV film on the glass is worth it for valuable pieces, but pair it with a sheer curtain for the harshest hours.
-- Good light is not necessarily plenty of light. [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) is about that.
+- Good light is not necessarily plenty of light. [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) is about that.
 
 This afternoon, once the sun is low, walk around your home. Wherever a patch of sun reaches, stick a strip of masking tape at its edge. A few weeks later, when the season has shifted, put a second strip beside it in a different color. Those two marks show how far the sun travels in your house, and the picture you love most belongs beyond both.
 

@@ -1,5 +1,5 @@
 ---
-title: "Vào sâu chứ không vào giữa: chữ oku và hai phòng tranh của SCDA"
+title: "Dẫn người ta đi sâu vào nhà: chữ oku và hai phòng tranh của SCDA"
 description: "Chữ oku nghĩa là chiều sâu. Qua Tolman Gallery và Cairnhill Gallery của Soo Chan ở Singapore, mình xem một căn nhà phố hẹp có thể dẫn người vào sâu thay vì dồn về một tâm, rồi mang ý ấy về căn nhà ống Việt Nam."
 metaDescription: "Chữ oku nghĩa là chiều sâu: một căn nhà phố hẹp có thể dẫn người vào sâu thay vì dồn về một tâm, và nhà ống Việt Nam mượn được gì từ đó."
 date: 2026-12-07
@@ -19,7 +19,7 @@ tags: ["oku", "SCDA", "nhà phố", "nhà ống", "không gian nội thất", "�
 
 Hình dung bạn mở cửa vào một căn phòng lạ. Có hai khả năng. Khả năng thứ nhất: bước qua ngưỡng là thấy trọn cả phòng, chiếc ghế nằm giữa, bức tranh treo giữa tường đối diện, mọi thứ quay về một điểm. Khả năng thứ hai: trước mặt bạn là một bức tường trống, phải vòng qua nó, và đến lúc ấy mới thấy một vệt sáng ở phía xa. Chắc bạn đã gặp cả hai kiểu ở nhà thật: căn nhà ống mà đứng ngoài cửa đã nhìn thấu tới tận bếp, và căn nhà mà phải bước vào mới biết bên trong còn gì.
 
-Hai cách ấy khác nhau không phải ở chỗ rộng hay hẹp. Chúng khác ở chỗ người ta được đưa tới đâu: vào giữa, hay vào sâu. Hai phòng tranh ở Singapore của [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/) và văn phòng SCDA cho mình một dịp nhìn kỹ chuyện này.
+Điều làm hai cách ấy khác nhau là người ta được đưa tới đâu: vào giữa, hay vào sâu. Hai phòng tranh ở Singapore của [Soo Chan](/bai-viet/soo-chan-kien-truc-lo-lung/) và văn phòng SCDA cho mình một dịp nhìn kỹ chuyện này.
 
 ## Một chữ nhỏ trong sách
 

@@ -1,5 +1,5 @@
 ---
-title: "Vẽ để thấy, không để khoe"
+title: "Vẽ để nhìn ra điều chưa có"
 description: "Kiến trúc sư vẽ phác để thấy trước những thứ chưa tồn tại. Sáu việc một bản phác làm được, vài cách các bậc thầy dùng nó, và một thói quen một tháng cho người mới."
 date: 2026-11-17
 draft: false
@@ -22,7 +22,7 @@ Nhiều người bảo "tôi không biết vẽ", vì nghĩ vẽ là làm ra m�
 
 ## Bản phác là gì
 
-Trong *Architects' Drawings* (2005), Kendra Schank Smith định nghĩa bản phác là bản vẽ sơ bộ, làm ra để chuẩn bị cho một việc tiếp theo. Giá trị của nó nằm ở vai trò trong quá trình thiết kế, không nằm ở chất liệu: bút chì, đất sét hay một mô hình khung dây trong máy tính đều có thể là bản phác. Kiến trúc sư không coi nó là sản phẩm cuối cùng (dẫn nhập, tr. 1–5).
+Trong *Architects' Drawings* (2005), Kendra Schank Smith định nghĩa bản phác là bản vẽ sơ bộ, làm ra để chuẩn bị cho một việc tiếp theo. Giá trị của nó đến từ vai trò trong quá trình thiết kế, còn chất liệu thì tùy: bút chì, đất sét hay một mô hình khung dây trong máy tính đều có thể là bản phác. Kiến trúc sư không coi nó là sản phẩm cuối cùng (dẫn nhập, tr. 1–5).
 
 Lý do khá thực tế: họ không thể thử công trình ở kích thước thật, nên phải có một thứ khác thay vào để nhìn thấy trước.
 

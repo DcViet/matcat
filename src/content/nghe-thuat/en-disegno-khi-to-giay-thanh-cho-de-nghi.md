@@ -58,7 +58,7 @@ Smith (p. 27) notes that this sheet has pricked points matching those on folio 8
 
 The matter is still debated. The scholar Carmen Bambach holds that the two sheets were not pricked directly from each other, and Smith records that view in a note (p. 44) while keeping her own reading.
 
-Whoever is right about the two sheets, the pinholes show a very appealing way of working. Leonardo held on to what was settled and saved his energy for what was still in doubt. The paper became something like a laboratory bench, where a structure weighing ever so many tons of stone could be taken apart and put together without spending a single block. For the other jobs a sketch can shoulder, see [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
+Whoever is right about the two sheets, the pinholes show a very appealing way of working. Leonardo held on to what was settled and saved his energy for what was still in doubt. The paper became something like a laboratory bench, where a structure weighing ever so many tons of stone could be taken apart and put together without spending a single block. For the other jobs a sketch can shoulder, see [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/).
 
 ## Borrowing It for Your Own Floor Plan
 

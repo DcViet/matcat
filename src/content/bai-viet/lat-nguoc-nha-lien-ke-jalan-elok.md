@@ -36,7 +36,7 @@ Bawa, theo Powell ghi lại từ một cuộc trò chuyện năm 1994, có mư�
 
 Giếng trời còn làm thêm một việc. Powell ghi nhận vài ngôi nhà ở Singapore dùng giếng gió, tức một khoảng đứng thông nhiều tầng, có cửa gió ở đỉnh. Khí nóng nhẹ hơn nên đi lên, kéo không khí mới vào từ dưới (tr. 16). Jalan Elok có hai khe 1 m và một giếng trời suốt các tầng, nên cũng thuộc nhóm ấy. Nhưng cũng có một lời nhắc: có ý kiến cho rằng các kỹ thuật thông gió nổi như tháp hay cửa mái gần như vô dụng ở nhiệt đới, vì ngoài trời đã nóng và ẩm. Mình hiểu hai ý kiến không đánh nhau hẳn: giếng gió giúp thêm cho gió ngang, và hút khí nóng lúc lặng gió. Hiệu quả thật còn tùy chênh nhiệt ở từng nhà, và phải đo mới biết.
 
-Về số, Tan và Robson trích khuyến nghị chiều sâu sàn khoảng 13,5 đến 15 m để thông gió chéo mà không gây gió lùa, và khoảng cách từ cửa sổ vào lõi nhà từ 6 đến 12 m để có sáng cả ngày. Sách ghi rõ các số này cần đối chiếu, nên mình chỉ coi là gợi ý. Chuyện ánh sáng nhiều hay ít cũng không đơn giản như đếm mét. Mình có bàn ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Về số, Tan và Robson trích khuyến nghị chiều sâu sàn khoảng 13,5 đến 15 m để thông gió chéo mà không gây gió lùa, và khoảng cách từ cửa sổ vào lõi nhà từ 6 đến 12 m để có sáng cả ngày. Sách ghi rõ các số này cần đối chiếu, nên mình chỉ coi là gợi ý. Chuyện ánh sáng nhiều hay ít cũng không đơn giản như đếm mét. Mình có bàn ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Nhà ống Việt Nam nằm ở đâu
 

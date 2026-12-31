@@ -19,7 +19,7 @@ medium: "Ký họa bút chì và mực"
 
 Mười lăm phút. Theo Marc Taro Holmes, đó là thời gian vừa đủ cho một cảnh phố đơn giản; con phố nhiều chi tiết thì có thể ngốn một đến hai giờ. Trong khoảng ngắn ấy, người vẽ phải làm ba việc khác hẳn nhau: đo cho đúng, vẽ cho sướng tay, và quyết xem chỗ nào của tờ giấy đáng đậm nhất. Dồn cả ba cho một cây bút thì việc nào cũng dở dang. Holmes tách chúng ra, mỗi việc một lượt, mỗi lượt một thứ bút.
 
-Trong cuốn *The Urban Sketcher* (North Light Books, 2014), ông gọi đó là cách vẽ ba lượt (tr. 40 đến 65), và nói thẳng mục đích: tách phần lý trí chuyên đo đạc khỏi niềm vui của nét vẽ (tr. 42). Mình sẽ kể theo đúng trình tự tay bạn làm, từ nét chì đầu tiên đến chấm đen cuối cùng. Ba lượt này mình đã nhắc sơ ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/), còn bản màu nước của nó có riêng bài [Vẽ màu nước ba lượt: trà, sữa và mật ong](/nghe-thuat/mau-nuoc-ba-luot-tra-sua-mat-ong/). Ở đây ta đi chậm hơn, trên một cảnh phố bằng mực.
+Trong cuốn *The Urban Sketcher* (North Light Books, 2014), ông gọi đó là cách vẽ ba lượt (tr. 40 đến 65), và nói thẳng mục đích: tách phần lý trí chuyên đo đạc khỏi niềm vui của nét vẽ (tr. 42). Mình sẽ kể theo đúng trình tự tay bạn làm, từ nét chì đầu tiên đến chấm đen cuối cùng. Ba lượt này mình đã nhắc sơ ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/), còn bản màu nước của nó có riêng bài [Vẽ màu nước ba lượt: trà, sữa và mật ong](/nghe-thuat/mau-nuoc-ba-luot-tra-sua-mat-ong/). Ở đây ta đi chậm hơn, trên một cảnh phố bằng mực.
 
 ![Ba lượt vẽ cho một cảnh phố: chì, mực, mảng đen, mỗi lượt một dụng cụ và một việc](/images/phac-thao-tai-cho-ba-luot-ve.svg)
 

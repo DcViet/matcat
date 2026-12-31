@@ -37,7 +37,7 @@ They made up for each other. Olmsted (1822–1903) had been a farmer and a write
 
 The Greensward entry had 12 presentation boards, and 9 of them did the same job. Each one showed a view labeled "Present Outline," the bare ground as it then was, next to "Effect Proposed," the same spot once the trees had grown. Arrows marked where the viewer was standing.
 
-Put two pictures side by side and anyone gets it: stand here, today you see this, later you will see that. In [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/) I wrote about drawings made to persuade; the Greensward boards belong squarely in that group.
+Put two pictures side by side and anyone gets it: stand here, today you see this, later you will see that. In [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/) I wrote about drawings made to persuade; the Greensward boards belong squarely in that group.
 
 Someone in England had drawn this way earlier. Hàn Tất Ngạn's *Kiến trúc cảnh quan* (1999) reproduces Humphry Repton (1752–1817) drawing a landscape "before and after" improvement. I cannot say whether Olmsted and Vaux took the method straight from Repton, so I am only setting the two side by side.
 

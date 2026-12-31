@@ -40,7 +40,7 @@ Tiểu luận của Tom Heneghan trong cuốn *Tadao Ando: The Colours of Light*
 
 Bảo tàng Chikatsu-Asuka ở Osaka (1994) cũng nằm giữa một công viên có hàng trăm gò mộ. Theo cơ sở dữ liệu của Bộ Đất đai, Hạ tầng và Giao thông Nhật Bản, mái nhà là một cầu thang lớn, dùng được làm chỗ ngồi xem hoặc đứng nhìn những lùm mận và anh đào xung quanh. Còn lối vào bên trong là con dốc đi xuống, tạo cảm giác bước sâu vào lòng gò mộ, đến cuối buổi xem mới ra một khoảng sảnh có ánh sáng tự nhiên rồi quay về thế giới bên ngoài. Cả tòa nhà được đặt theo dáng đồi và theo hình các gò mộ quanh đó.
 
-Hai công trình này đều có cùng một cách làm. Chỗ đáng xem nhất không nằm ở lối vào. Người ta đi lên, đi xuống, đi vòng, và chỉ khi tới đúng chỗ mới nhìn thấy.
+Hai công trình này đều có cùng một cách làm. Chỗ đáng xem nhất được giấu sâu bên trong. Người ta đi lên, đi xuống, đi vòng, và chỉ khi tới đúng chỗ mới nhìn thấy.
 
 ## Ngôi nhà ở cũng thế
 

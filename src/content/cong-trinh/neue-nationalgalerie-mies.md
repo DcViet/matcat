@@ -61,7 +61,7 @@ Chính cuốn sách khen công trình cũng chép lại những lời chê: sả
 
 [Venturi](/bai-viet/venturi-ca-hai-va/) thì viết rằng Mies "xóa" bài toán đi thay vì giải nó, còn Smithson gọi công trình là "gần như chiếc hộp lớn".
 
-Đặt cạnh [Kimbell](/cong-trinh/kimbell-kahn/) sẽ thấy hai lối đi ngược chiều. Kahn bắt đầu từ bức tranh và thứ ánh sáng chạm vào nó, rồi mới ra hình cái vòm. Mies làm căn phòng trước, tranh tính sau. Một bảo tàng muốn đứng vài trăm năm thì quả là không biết trước người ta sẽ bày gì. Có điều hôm nay treo bức nào thì bức ấy vẫn cần thứ ánh sáng vừa với nó, mà sáng nhiều chưa chắc là sáng tốt, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Đặt cạnh [Kimbell](/cong-trinh/kimbell-kahn/) sẽ thấy hai lối đi ngược chiều. Kahn bắt đầu từ bức tranh và thứ ánh sáng chạm vào nó, rồi mới ra hình cái vòm. Mies làm căn phòng trước, tranh tính sau. Một bảo tàng muốn đứng vài trăm năm thì quả là không biết trước người ta sẽ bày gì. Có điều hôm nay treo bức nào thì bức ấy vẫn cần thứ ánh sáng vừa với nó, mà sáng nhiều chưa chắc là sáng tốt, như mình đã kể ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Thử với căn phòng của bạn
 

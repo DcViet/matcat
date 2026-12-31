@@ -68,7 +68,7 @@ Bài học mình rút ra có phần giản dị. Van Eyck dùng căn phòng đ�
 3. **Một chiếc gương khéo đặt nhân đôi chiều sâu cho căn phòng nhỏ.** Chiếc gương trong tranh cho ta thấy cả phần phòng nằm sau lưng người xem.
 4. **Cửa sổ một bên, ánh sáng đi xiên.** Cách này giúp vật liệu và vải hiện rõ chất liệu hơn là ánh sáng chiếu thẳng từ phía sau.
 
-Muốn nói thêm về chuyện ánh sáng tốt hơn ánh sáng nhiều, bạn có thể đọc [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Muốn nói thêm về chuyện ánh sáng tốt hơn ánh sáng nhiều, bạn có thể đọc [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Lần tới bạn mở bức tranh ra xem
 

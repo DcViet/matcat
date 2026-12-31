@@ -1,5 +1,5 @@
 ---
-title: "Vo Trong Nghia and the Bamboo Dome: Joining with Rope, Not with Steel"
+title: "Vo Trong Nghia's Bamboo Dome: Why Tie It With Rope?"
 description: "In Binh Duong, Vo Trong Nghia raised a bamboo dome without steel. What does one small choice at the joint teach a homeowner about hot, humid climates?"
 date: 2026-12-22
 draft: false

@@ -39,7 +39,7 @@ Plan B is different. The mirror hangs on the side wall near the window, so slant
 
 Two spots always make me think twice. One is the mirror facing the bed, as above. The other is a mirror that catches harsh sun. A flat mirror does not focus sunlight the way a concave one does, but it still returns most of the beam, and that bright patch can sweep over the neighbor's house or into your own eyes while you sit. If the mirror goes near an unshaded west window, check on a sunny afternoon where the patch lands before you drive the nail.
 
-One more thing: a mirror doubles what you would rather not double, such as an unmade pile of things or a bare ceiling bulb. In [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) I argued that the direction and contrast of light matter more than its amount. Mirrors obey the same rule.
+One more thing: a mirror doubles what you would rather not double, such as an unmade pile of things or a bare ceiling bulb. In [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) I argued that the direction and contrast of light matter more than its amount. Mirrors obey the same rule.
 
 ## How high to hang it
 

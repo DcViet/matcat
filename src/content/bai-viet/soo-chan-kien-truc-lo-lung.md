@@ -50,7 +50,7 @@ Mái của năm ngôi nhà, xếp theo thứ tự đã kể.
 
 **Mặt phẳng mỏng, tách nhau.** Chan viết (trang 19) rằng các bức tường được xử lý như những mặt phẳng riêng, nên mỗi tường có thể một vật liệu. Ở Coronation Road West House, ngoài các lam gỗ ngang, Powell thấy không còn dấu vết dân dã nào, chỉ còn các khối và mặt phẳng lồng nhau gợi De Stijl, như Nhà Schröder ở Utrecht. Ở Walmer House, khách đi vào qua một bức tường đầu hồi tách rời khỏi nhà. Ở Namly Hill House, cầu thang vươn ra từ một bệ granite lơ lửng trên ao koi.
 
-**Ánh sáng đi qua tường.** Chan mô tả màn lam là lớp trung gian giữa tường đặc và cửa kính trong suốt, một tấm "mạng che" đổi chất lượng ánh sáng và bóng đổ, phi vật chất hóa các bề mặt (trang 19). Một bức tường mà nắng lọt qua được thì mất vẻ nặng nề. Chuyện ánh sáng ấy đã kể kỹ ở bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/); nếu bạn muốn nghĩ thêm về ánh sáng, bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nói về chuyện đặt nó vào đúng chỗ.
+**Ánh sáng đi qua tường.** Chan mô tả màn lam là lớp trung gian giữa tường đặc và cửa kính trong suốt, một tấm "mạng che" đổi chất lượng ánh sáng và bóng đổ, phi vật chất hóa các bề mặt (trang 19). Một bức tường mà nắng lọt qua được thì mất vẻ nặng nề. Chuyện ánh sáng ấy đã kể kỹ ở bài [Soo Chan và SCDA: giếng sáng, màn lam và lối đi của nhà phố nhiệt đới](/cong-trinh/scda-gieng-sang-man-lam-nha-nhiet-doi/); nếu bạn muốn nghĩ thêm về ánh sáng, bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nói về chuyện đặt nó vào đúng chỗ.
 
 ## Điều cần dè chừng
 

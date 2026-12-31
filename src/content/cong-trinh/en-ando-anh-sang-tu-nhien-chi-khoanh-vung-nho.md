@@ -57,7 +57,7 @@ Two other Ando buildings I have written about go another way. At the [Sumiyoshi 
 
 In *Architecture: Form, Space & Order* (4th ed., 2015, pp. 186 to 189), Francis Ching points out that the position and orientation of an opening can matter more than its size. He also warns that a window set alone in a closed wall easily becomes a bright spot against a dark ground, and if the contrast is too great it glares. The remedy is to let light in from at least two directions.
 
-Ando stands on the opposite side: he leaves the bright spot on purpose, but in rooms he controls completely, from the smoothness of the concrete to the hour the sun passes through. Where we live, more caution is needed, because a narrow gap facing the western sun easily turns into a hot spot. What travels home may be the habit of watching how the sun moves through a room. Kahn ran into the problem of harsh sun too and chose a different answer, which I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Ando stands on the opposite side: he leaves the bright spot on purpose, but in rooms he controls completely, from the smoothness of the concrete to the hour the sun passes through. Where we live, more caution is needed, because a narrow gap facing the western sun easily turns into a hot spot. What travels home may be the habit of watching how the sun moves through a room. Kahn ran into the problem of harsh sun too and chose a different answer, which I described in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 If you are preparing to build, these three questions are worth bringing to the first meeting with your architect:
 

@@ -28,7 +28,7 @@ Người dịch sang tiếng Anh, Frederick Etchells, còn mở đầu bằng l�
 
 ## Máy bay dạy cách đặt bài toán
 
-Ở chương về máy bay, ông kể hai cách làm. Ader muốn bay như chim, nên chế con "Dơi", và nó không rời mặt đất. Wright và Farman đặt bài toán khác: nâng một vật rắn lên trong không khí. Kết quả chói tai, nhưng bay được. Bài học, theo ông, không nằm ở hình dáng chiếc máy bay. Nó nằm ở chỗ khi đề bài được viết đúng, lời giải tự tìm ra.
+Ở chương về máy bay, ông kể hai cách làm. Ader muốn bay như chim, nên chế con "Dơi", và nó không rời mặt đất. Wright và Farman đặt bài toán khác: nâng một vật rắn lên trong không khí. Kết quả chói tai, nhưng bay được. Theo ông, chiếc máy bay dạy ta rằng khi đề bài được viết đúng thì lời giải sẽ tự tìm đến.
 
 Rồi ông nói bài toán ngôi nhà thì chưa ai viết ra. Ông thử viết: nhà là chỗ trú nóng, lạnh, mưa, trộm và người tò mò; là chỗ chứa ánh sáng và nắng. Trong nhà có những ô cho việc nấu ăn, làm việc, đời sống riêng. Số phòng tối thiểu ông kể là bốn: một để nấu và ăn, một để làm việc, một để rửa, một để ngủ.
 

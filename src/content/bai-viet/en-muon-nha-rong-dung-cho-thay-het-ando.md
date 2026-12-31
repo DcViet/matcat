@@ -33,7 +33,7 @@ Here the building does not compete with the landscape. It saves the best of the 
 
 The Chikatsu-Asuka Museum in Osaka (1994) also stands in a park with hundreds of burial mounds. According to Japan's Ministry of Land, Infrastructure, Transport and Tourism database, the roof is a large stairway that serves as seating or as a viewing platform over the surrounding plum and cherry groves. Inside, the way in is a sloping path that goes down, giving the feeling of entering a burial mound. Only at the end of the exhibits do visitors come out into a naturally lit atrium and back into the living world. The whole building follows the slope of the hill and the shape of the mounds around it.
 
-Both buildings work the same way. The most worthwhile place is not at the entrance. People go up, go down, go around, and see it only when they arrive.
+Both buildings work the same way. The most worthwhile place is tucked deep inside. People go up, go down, go around, and see it only when they arrive.
 
 ## The same in a house
 

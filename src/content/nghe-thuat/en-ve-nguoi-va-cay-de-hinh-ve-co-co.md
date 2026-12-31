@@ -73,6 +73,6 @@ All you need is a pencil and a sheet of paper:
 2. Stand at one end of a room and notice what your eyes are level with on the opposite wall. Draw that eye-level line on paper, then add three people, near, middle and far, with their heads all touching it.
 3. Put a chair beside the nearest person and a potted plant behind the farthest one.
 
-Shaky lines and slightly comical people are perfectly fine. A sketch is there to help you see what needs seeing, as I wrote in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/). Next time you sit in a café, try ruling an eye-level line and dropping a few customers onto it. You may find yourself hooked on this little game before you know it...
+Shaky lines and slightly comical people are perfectly fine. A sketch is there to help you see what needs seeing, as I wrote in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/). Next time you sit in a café, try ruling an eye-level line and dropping a few customers onto it. You may find yourself hooked on this little game before you know it...
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

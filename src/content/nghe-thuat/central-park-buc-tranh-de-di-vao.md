@@ -35,7 +35,7 @@ Hai người này bù cho nhau. Olmsted (1822–1903) vốn là nông dân và n
 
 Bài Greensward có 12 bảng trình bày, và 9 bảng trong số đó làm cùng một việc. Mỗi bảng vẽ một cảnh "Present Outline", tức mảnh đất còn trơ trọi lúc ấy, đặt cạnh cảnh "Effect Proposed", tức chính chỗ đó khi đã có cây rừng. Kèm theo là mũi tên chỉ chỗ đứng nhìn.
 
-Hai hình đặt cạnh nhau thì ai cũng hiểu: đứng ở đây, bây giờ bạn thấy thế này, rồi bạn sẽ thấy thế kia. Ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/), mình có kể về những bản vẽ làm ra để thuyết phục; các bảng của Greensward thuộc đúng loại ấy.
+Hai hình đặt cạnh nhau thì ai cũng hiểu: đứng ở đây, bây giờ bạn thấy thế này, rồi bạn sẽ thấy thế kia. Ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/), mình có kể về những bản vẽ làm ra để thuyết phục; các bảng của Greensward thuộc đúng loại ấy.
 
 Bên Anh đã có người vẽ như vậy từ trước. Cuốn *Kiến trúc cảnh quan* của Hàn Tất Ngạn (1999) in hình Humphry Repton (1752–1817) vẽ phong cảnh "trước và sau" khi cải tạo. Olmsted và Vaux có học thẳng từ Repton hay không thì mình không khẳng định, nên chỉ đặt hai chuyện cạnh nhau.
 

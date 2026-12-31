@@ -57,6 +57,6 @@ The model has only direct sun on a house standing in an empty field. Neighboring
 
 ## A Five-Minute Exercise with a Phone Compass
 
-Tonight or this weekend, stand where you sit most in the house. Open the compass on your phone and note the direction each window faces. Then pick a city, orientation, and hour in the model that match what you noted, and see whether sun hits at the hours you feel hot. If you want to know which light is worth keeping inside, read on to [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Tonight or this weekend, stand where you sit most in the house. Open the compass on your phone and note the direction each window faces. Then pick a city, orientation, and hour in the model that match what you noted, and see whether sun hits at the hours you feel hot. If you want to know which light is worth keeping inside, read on to [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

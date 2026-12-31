@@ -1,5 +1,5 @@
 ---
-title: "Drawing to See, Not to Show Off"
+title: "Drawing to See What Isn't There Yet"
 description: "Architects sketch to see something that does not exist yet. Six jobs a sketch can do, a few ways the masters used it, and a one-month habit for beginners."
 date: 2026-11-17
 draft: false
@@ -23,7 +23,7 @@ In [Wrong Compared to What?](/en/nghe-thuat/dung-sai-va-cai-dep/) I separated th
 
 ## What a Sketch Is
 
-In *Architects' Drawings* (2005), Kendra Schank Smith defines a sketch as a preliminary drawing made to prepare for the next step. Its value lies in its role in the design process, not in its material: a pencil drawing, a clay model, or a wireframe model on a computer can all be sketches. Architects do not treat it as the final product (introduction, pp. 1–5).
+In *Architects' Drawings* (2005), Kendra Schank Smith defines a sketch as a preliminary drawing made to prepare for the next step. Its value lies in its role in the design process, and the material can be anything: a pencil drawing, a clay model, or a wireframe model on a computer can all be sketches. Architects do not treat it as the final product (introduction, pp. 1–5).
 
 The reason is practical: they cannot test a building at full size, so something else has to stand in so they can see it ahead of time.
 

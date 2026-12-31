@@ -60,7 +60,7 @@ Giữa các lượt phải chờ giấy khô. Ông cũng dặn pha ít nhất ha
 
 ## Ba lượt màu và ba lượt mực
 
-Ai đã đọc bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/) sẽ nhớ cách phác ba lượt bằng mực cũng của Holmes (tr. 40 đến 65): lượt một phác chì lỏng tay để đo, lượt hai vẽ nét mực tự tin, lượt ba tô đen những mảng tối quan trọng. Ông nói rõ ba lượt màu nước đi song song với ba lượt ấy. Nước trà giống nét chì phác, rộng và chưa cần chắc chắn. Nước sữa giống nét mực, bắt đầu quyết định hình. Mật ong giống những chấm đen, mỗi chấm là một lựa chọn về nơi mắt người xem sẽ dừng lại.
+Ai đã đọc bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/) sẽ nhớ cách phác ba lượt bằng mực cũng của Holmes (tr. 40 đến 65): lượt một phác chì lỏng tay để đo, lượt hai vẽ nét mực tự tin, lượt ba tô đen những mảng tối quan trọng. Ông nói rõ ba lượt màu nước đi song song với ba lượt ấy. Nước trà giống nét chì phác, rộng và chưa cần chắc chắn. Nước sữa giống nét mực, bắt đầu quyết định hình. Mật ong giống những chấm đen, mỗi chấm là một lựa chọn về nơi mắt người xem sẽ dừng lại.
 
 Điểm chung của cả hai cách là chia việc ra từng phần. Lúc đo thì chỉ lo đo, lúc vẽ nét thì cứ mạnh dạn, lúc tô đậm thì cân nhắc thật kỹ. Bức tranh bết màu ở đầu bài thường sinh ra từ việc làm cả ba thứ cùng một lúc.
 

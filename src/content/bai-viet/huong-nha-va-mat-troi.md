@@ -56,6 +56,6 @@ Mô hình chỉ có nắng trực tiếp lên một ngôi nhà đứng giữa đ
 
 ## Bài tập năm phút bằng la bàn điện thoại
 
-Tối nay hoặc cuối tuần, đứng ở chỗ bạn ngồi nhiều nhất trong nhà. Mở la bàn điện thoại và ghi lại hướng của từng cửa sổ. Rồi chọn một thành phố, hướng và giờ trong mô hình khớp với những gì bạn ghi, và xem nắng có rọi vào đúng lúc bạn thấy nóng không. Nếu muốn biết ánh sáng nào đáng giữ lại trong nhà, đọc tiếp [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Tối nay hoặc cuối tuần, đứng ở chỗ bạn ngồi nhiều nhất trong nhà. Mở la bàn điện thoại và ghi lại hướng của từng cửa sổ. Rồi chọn một thành phố, hướng và giờ trong mô hình khớp với những gì bạn ghi, và xem nắng có rọi vào đúng lúc bạn thấy nóng không. Nếu muốn biết ánh sáng nào đáng giữ lại trong nhà, đọc tiếp [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

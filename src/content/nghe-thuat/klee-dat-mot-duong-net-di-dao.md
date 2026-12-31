@@ -75,7 +75,7 @@ Dải lam còn chạm tới một ý khác của Klee: có loại nhịp lặp �
 
 Các bước ở trên chia ra rất vừa cho ba buổi vẽ với trẻ nhỏ. Buổi đầu chỉ dắt đường đi dạo, bé vừa đi vừa kể đường đang qua đâu, leo dốc hay lội suối. Buổi thứ hai cho đường về nhà, tức là khép lại thành một ngôi nhà méo mó tùy ý. Buổi thứ ba tô ngôi nhà ấy thành mảng rồi tìm chỗ cho một mặt trời thật nhỏ.
 
-Cách này gỡ cho bé nỗi lo "con không biết vẽ", bởi có ai đi dạo sai bao giờ đâu. Người lớn chúng ta cũng cần được gỡ nỗi lo ấy, như mình từng viết trong bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
+Cách này gỡ cho bé nỗi lo "con không biết vẽ", bởi có ai đi dạo sai bao giờ đâu. Người lớn chúng ta cũng cần được gỡ nỗi lo ấy, như mình từng viết trong bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/).
 
 Giờ trên bàn bạn có ba tờ giấy: một chuyến đi, một cái hình, một thế thăng bằng. Chẳng tờ nào cần đem đóng khung. Nhưng lần tới đi ngang một mặt tiền lệch mà vẫn dễ chịu, có lẽ bạn sẽ tự nhiên đưa mắt tìm cái chấm nhỏ đang giữ cho nó đứng yên, và mỉm cười vì đã biết nó ở đâu.
 

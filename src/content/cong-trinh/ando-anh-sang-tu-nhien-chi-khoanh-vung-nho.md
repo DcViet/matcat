@@ -63,7 +63,7 @@ Còn hai công trình khác của Ando mà mình đã kể trước đây thì �
 
 Trong *Architecture: Form, Space & Order* (ấn bản 4, 2015, tr. 186 đến 189), Francis Ching nhắc rằng vị trí và hướng của một lỗ mở nhiều khi quan trọng hơn kích thước của nó. Ông cũng cảnh báo rằng một ô cửa nằm lọt giữa bức tường kín dễ thành một chấm sáng trên nền tối, và nếu độ tương phản quá lớn thì nó chói. Cách giảm là cho ánh sáng vào từ ít nhất hai hướng.
 
-Ando đứng ở phía ngược lại: ông cố ý để lại một chấm sáng, nhưng ở những căn phòng ông kiểm soát hết, từ độ nhẵn của bê tông đến lúc nắng đi qua. Ở xứ mình thì cần dè dặt hơn, vì một khe hẹp đón nắng tây rất dễ thành một điểm nóng. Có lẽ thứ bạn đem về nhà được là thói quen để ý xem nắng đi qua căn phòng ra sao. Kahn cũng từng gặp bài toán nắng gắt và đã chọn lối khác, mình có kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Ando đứng ở phía ngược lại: ông cố ý để lại một chấm sáng, nhưng ở những căn phòng ông kiểm soát hết, từ độ nhẵn của bê tông đến lúc nắng đi qua. Ở xứ mình thì cần dè dặt hơn, vì một khe hẹp đón nắng tây rất dễ thành một điểm nóng. Có lẽ thứ bạn đem về nhà được là thói quen để ý xem nắng đi qua căn phòng ra sao. Kahn cũng từng gặp bài toán nắng gắt và đã chọn lối khác, mình có kể ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 Nếu bạn đang chuẩn bị xây nhà, ba câu này đáng mang theo tới buổi gặp kiến trúc sư:
 

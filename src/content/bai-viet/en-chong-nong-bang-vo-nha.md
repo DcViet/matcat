@@ -49,7 +49,7 @@ In *LiBA* (2009), Khatoco Liberty is a block that runs east to west, so its two 
 
 In a D+A Annual (2013) collection of Singapore houses, Wind Vault House by Wallflower Architecture + Design has solid concrete walls at its east and west ends to block heat. Its north and south faces carry timber louvres angled to catch the south wind from the sea. Also in Singapore, Courtyard House by Formwerkz Architects uses a perforated concrete wall to shade the west, with sliding timber louvres.
 
-For a louvre that shades glass, Watts says it should sit at least about 600 mm from the glass, leaving room for a maintenance worker to walk behind it. Kahn in Luanda also blocked the sun with a wall set in front of the window, as I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+For a louvre that shades glass, Watts says it should sit at least about 600 mm from the glass, leaving room for a maintenance worker to walk behind it. Kahn in Luanda also blocked the sun with a wall set in front of the window, as I described in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Layers of defence: do not rely on one
 

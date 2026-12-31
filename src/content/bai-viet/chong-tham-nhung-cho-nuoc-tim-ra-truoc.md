@@ -20,7 +20,7 @@ Hình dung một sân thượng mới lát gạch được hai mùa mưa. Giữa
 
 Chuyện kiểu này làm mình nghĩ đến một điều: mặt phẳng lớn thì dễ làm kín, vì nó là một mảng liền. Chỗ khó là nơi mảng ấy dừng lại. Ở đó có hai vật liệu chạm nhau, thường là hai đội thợ chạm nhau, và nước thì thử từng mối một.
 
-Mình không có thống kê nào để nói chỗ nào thấm nhiều nhất. Điều sách cho thấy là những chỗ cần chi tiết riêng nằm ở mép, không nằm ở giữa. Trong *Building Construction Illustrated* (ấn bản 4, 2008), Francis D.K. Ching liệt kê nơi cần flashing: thung lũng mái, nóc, chỗ đổi dốc, ống và giếng trời xuyên mái, đầu và ngưỡng cửa, chân sàn và tường, chỗ mái giao với mặt đứng, cả khe giãn (mục 7.18–7.22). Danh sách ấy toàn là chỗ giao nhau. Ở bài [Nước vào nhà theo lối nào](/bai-viet/nuoc-vao-nha-bang-loi-nao/), mình đã đi một vòng từ mái xuống móng. Bài này dừng lâu hơn ở mấy chỗ nối trên mái.
+Mình không có thống kê nào để nói chỗ nào thấm nhiều nhất. Điều sách cho thấy là những chỗ cần chi tiết riêng đều nằm ở mép. Trong *Building Construction Illustrated* (ấn bản 4, 2008), Francis D.K. Ching liệt kê nơi cần flashing: thung lũng mái, nóc, chỗ đổi dốc, ống và giếng trời xuyên mái, đầu và ngưỡng cửa, chân sàn và tường, chỗ mái giao với mặt đứng, cả khe giãn (mục 7.18–7.22). Danh sách ấy toàn là chỗ giao nhau. Ở bài [Nước vào nhà theo lối nào](/bai-viet/nuoc-vao-nha-bang-loi-nao/), mình đã đi một vòng từ mái xuống móng. Bài này dừng lâu hơn ở mấy chỗ nối trên mái.
 
 ![Mặt cắt khái niệm qua một mái phẳng: màng lật lên chân tường chắn mái có flashing đè phủ mép trên, dải màng nhúng vào khe chuyển vị, ống xuyên mái có gờ nâng, nắp tường dốc vào trong có gờ nhỏ giọt](/images/chong-tham-nhung-cho-nuoc-tim-ra-truoc.svg)
 

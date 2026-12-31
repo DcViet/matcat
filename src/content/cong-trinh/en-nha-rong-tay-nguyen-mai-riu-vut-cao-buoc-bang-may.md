@@ -26,7 +26,7 @@ A small knot, and yet it holds up a roof that can reach well over ten meters. Th
 
 In his study of Ba Na stilt houses in Gia Lai (Tạp chí Kiến trúc, no. 10, 2013), the architect Nguyễn Hồng Hà notes that rafters and beams are tied with rattan and combined with cut mortises so the timbers lock into each other. The houses in this study are ordinary family homes, yet their way of joining belongs to the same family as that of the rông house.
 
-Rattan is supple, while an iron nail is rigid. Some writing about rông houses explains that this gives the whole frame some elasticity, so that in a storm the house sways without tearing apart. I find that sensible. A timber frame this tall will always move a little, and a joint that tolerates movement usually outlives one that fights it. If you have read [Vo Trong Nghia and the Bamboo Dome: Joining with Rope, Not with Steel](/en/cong-trinh/vo-trong-nghia-tre-va-mai-nha-nhiet-doi/), you will recognize the same idea, except that the people of the Highlands arrived at it long ago.
+Rattan is supple, while an iron nail is rigid. Some writing about rông houses explains that this gives the whole frame some elasticity, so that in a storm the house sways without tearing apart. I find that sensible. A timber frame this tall will always move a little, and a joint that tolerates movement usually outlives one that fights it. If you have read [Vo Trong Nghia's Bamboo Dome: Why Tie It With Rope?](/en/cong-trinh/vo-trong-nghia-tre-va-mai-nha-nhiet-doi/), you will recognize the same idea, except that the people of the Highlands arrived at it long ago.
 
 ## Eight posts, and the whole village at work
 

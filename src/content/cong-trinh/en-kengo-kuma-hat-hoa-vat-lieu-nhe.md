@@ -78,7 +78,7 @@ In the foreword to *Material Immaterial*, Kuma admits something. He still wants 
 
 ## Before you copy it
 
-Both of Bognar's books are sympathetic to Kuma, and they say little about maintenance, dust and termites for thin wood and bamboo. Porous stone soaks up water and grows moss. Cutting thin stone strips takes a very good stone workshop. In a place as rainy and humid as Vietnam, those points need testing on their own, not trust in nice photos. If you are thinking about shading one face of a house, the piece [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) may help you think about how much light is enough.
+Both of Bognar's books are sympathetic to Kuma, and they say little about maintenance, dust and termites for thin wood and bamboo. Porous stone soaks up water and grows moss. Cutting thin stone strips takes a very good stone workshop. In a place as rainy and humid as Vietnam, those points need testing on their own, not trust in nice photos. If you are thinking about shading one face of a house, the piece [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) may help you think about how much light is enough.
 
 Try one small thing: list three things in your home that block light or views, such as a solid wall, a flush door, a cabinet. Then ask yourself: if you divided it into smaller, more even "particles," which way would light and wind go through?
 

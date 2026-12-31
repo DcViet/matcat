@@ -61,7 +61,7 @@ Bốn câu dưới đây giúp bạn quyết định mà chưa cần mua thêm g
 - Vật liệu nào sau mười năm vẫn đẹp? Gỗ thật, đất trát và giấy thường già đi có duyên, còn sơn bóng và keo dán khó sửa khi bị xước.
 - Ánh sáng đến từ đâu? Một lớp giấy hay rèm mỏng đón nắng dịu làm được điều mà vài bóng đèn trần không làm được.
 
-Chuyện gỗ trong nhà nên đọc thêm bài [Gỗ trong nhà: chọn loại gỗ chưa đủ, còn phải xem chỗ mối nối giữa 2 thanh](/bai-viet/go-trong-nha-chon-go-va-moi-noi/). Ánh sáng qua lớp vật liệu mềm thì có bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Chuyện gỗ trong nhà nên đọc thêm bài [Gỗ trong nhà: chọn loại gỗ chưa đủ, còn phải xem chỗ mối nối giữa 2 thanh](/bai-viet/go-trong-nha-chon-go-va-moi-noi/). Ánh sáng qua lớp vật liệu mềm thì có bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 Dùng chữ Japandi cũng được thôi. Đây là một chữ mới đặt lên một cuộc gặp cũ, và nó chỉ có ích khi chủ nhà còn hỏi tiếp: căn nhà này tiết chế ở chỗ nào, và chỗ nào mình chỉ đang mua thêm đồ đẹp?
 

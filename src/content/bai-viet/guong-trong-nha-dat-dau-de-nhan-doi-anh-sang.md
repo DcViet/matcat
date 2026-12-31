@@ -46,7 +46,7 @@ Hình B thì khác. Gương treo ở tường bên, gần cửa sổ, nên tia n
 
 Có hai chỗ mình luôn cân nhắc kỹ. Thứ nhất là gương đối giường, như vừa nói. Thứ hai là gương hứng nắng gắt. Một tấm gương phẳng không hội tụ nắng như gương lõm, nhưng nó vẫn trả lại gần hết chùm tia, và vệt sáng lóa ấy có thể quét qua nhà hàng xóm, hoặc chiếu vào mắt chính bạn lúc đang ngồi. Nếu gương treo ở nơi cửa kính hướng tây không có mái che, bạn thử vào buổi chiều xem vệt sáng rơi xuống đâu rồi mới đóng đinh.
 
-Thêm một điều cần nhớ: gương nhân đôi cả những thứ bạn chưa muốn nhân đôi, như đống đồ chưa dọn hay bóng đèn trần trơ trọi. Trong bài về [ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/), mình đã nói rằng hướng và độ tương phản của ánh sáng quan trọng hơn lượng. Gương cũng chịu quy luật ấy.
+Thêm một điều cần nhớ: gương nhân đôi cả những thứ bạn chưa muốn nhân đôi, như đống đồ chưa dọn hay bóng đèn trần trơ trọi. Trong bài về [cách để có ánh sáng đẹp](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/), mình đã nói rằng hướng và độ tương phản của ánh sáng quan trọng hơn lượng. Gương cũng chịu quy luật ấy.
 
 ## Treo cao bao nhiêu
 

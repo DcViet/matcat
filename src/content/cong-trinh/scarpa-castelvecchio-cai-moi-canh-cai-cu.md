@@ -63,7 +63,7 @@ Sách AVA định nghĩa ngưỡng là ranh giới nhận ra được giữa tro
 
 Smith dẫn lời Scarpa trong *Architects' Drawings* (2005): ông chỉ tin điều mình nhìn thấy, và chỉ thấy được hình ảnh khi vẽ nó ra. Smith cũng dẫn Merleau-Ponty rằng nét vẽ không bắt chước điều đã thấy mà làm cho nó hiện ra (dẫn nhập, tr. 1–5). Sách của Bertron và các tác giả cũng trích câu ấy ở phần thiết kế (tr. 34–70). Cả hai cuốn đều nối chi tiết chính xác của công trình với việc phác tay.
 
-Trong sáu việc một bản phác làm được ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/), có một việc là "đánh giá", tức thử cho vừa. Mình thấy nó khớp với bài toán đặt cái mới cạnh cái cũ: vẽ cả hai lên một tờ, xem cạnh nhau có vừa mắt không, rồi sửa. Đây là cách nối của mình, Smith không viết vậy. Với một công trình không thể thử ở kích thước thật, chẳng có cách nào thử rẻ hơn.
+Trong sáu việc một bản phác làm được ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/), có một việc là "đánh giá", tức thử cho vừa. Mình thấy nó khớp với bài toán đặt cái mới cạnh cái cũ: vẽ cả hai lên một tờ, xem cạnh nhau có vừa mắt không, rồi sửa. Đây là cách nối của mình, Smith không viết vậy. Với một công trình không thể thử ở kích thước thật, chẳng có cách nào thử rẻ hơn.
 
 ## Thử một lần
 

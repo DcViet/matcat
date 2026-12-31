@@ -56,7 +56,7 @@ Theo trang Wikipedia về công trình, nhà ở Hyde Park dài khoảng 1.851 f
 
 ## Người làm vườn cũng là nhà môi trường
 
-Điều mình thích nhất lại không nằm ở hình khối. Reyner Banham, trong *The Architecture of the Well-tempered Environment* (1969), coi Paxton là một nhà môi trường đi trước. Với Banham, kính và hệ sưởi, thông gió của ông là để giữ cho cây quý sống được. Ông xếp nhà kính Victoria Regia ở Chatsworth vào hàng công trình có độ tinh vi về môi trường cao hơn nhiều nhà hiện đại. Banham còn trách Le Corbusier chỉ biết đến Crystal Palace mà không biết nhà Victoria Regia. Thử nghĩ xem: ta nhớ Paxton vì cái vỏ kính bóng loáng, còn điều đáng học có khi là cách ông giữ cho bên trong sống được.
+Điều mình thích nhất lại là cách ông lo cho khí hậu bên trong. Reyner Banham, trong *The Architecture of the Well-tempered Environment* (1969), coi Paxton là một nhà môi trường đi trước. Với Banham, kính và hệ sưởi, thông gió của ông là để giữ cho cây quý sống được. Ông xếp nhà kính Victoria Regia ở Chatsworth vào hàng công trình có độ tinh vi về môi trường cao hơn nhiều nhà hiện đại. Banham còn trách Le Corbusier chỉ biết đến Crystal Palace mà không biết nhà Victoria Regia. Thử nghĩ xem: ta nhớ Paxton vì cái vỏ kính bóng loáng, còn điều đáng học có khi là cách ông giữ cho bên trong sống được.
 
 Mình đã bàn khung nghĩ của Banham ở bài [Dựng lều hay đốt lửa](/bai-viet/dung-leu-hay-dot-lua/). Theo cách đọc của mình, Paxton đứng ở một phía rất riêng của khung ấy: ông cho cây nhiệt đới một cái lều bằng kính, và phải lo cho bên trong đủ ấm, đủ thoáng.
 
@@ -70,7 +70,7 @@ Hai người không giống nhau (Paxton thực tế, Scheerbart mơ mộng), nh
 
 Mình nghĩ có hai việc nhỏ đem về nhà được, không cần cả một cung điện.
 
-Một là cách phác. Khi công trình có thể chia thành những phần lặp lại (một khoang cửa, một ô gạch, một mô-đun tủ), một bản phác cho một phần, kèm vài chữ về cách nhân lên, thường đủ để người thợ hiểu. Bản phác dài nhất hay đẹp nhất chưa chắc là bản phác tốt nhất. Mình có bàn thêm ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
+Một là cách phác. Khi công trình có thể chia thành những phần lặp lại (một khoang cửa, một ô gạch, một mô-đun tủ), một bản phác cho một phần, kèm vài chữ về cách nhân lên, thường đủ để người thợ hiểu. Bản phác dài nhất hay đẹp nhất chưa chắc là bản phác tốt nhất. Mình có bàn thêm ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/).
 
 Hai là cách nghĩ. Trước khi hỏi "kính này trông ra sao", thử hỏi "kính này giữ cho bên trong sống thế nào?". Ở nước nóng ẩm như mình, câu hỏi ấy khó hơn ở Anh nhiều, và mình chưa có câu trả lời gọn.
 

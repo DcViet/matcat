@@ -71,13 +71,13 @@ Những chấm nhỏ đều đặn trên mặt tường ở ảnh bìa chính l�
 
 Smith cũng nhắc đến bản phác Nhà thờ Ánh sáng của Ando: vẽ bằng bút dạ trên giấy washi, nét mực đậm nổi bật trên nền giấy trắng, nhiều mặt bằng và hình trục đo chồng lên nhau ngay trên một tờ. Ông không tẩy xóa. Cần vẽ thêm thì ông tìm một chỗ trống để vẽ tiếp.
 
-Theo lời Ando, bản phác giúp ông làm rõ và gọt giũa hình ảnh ban đầu, rồi mới gắn nó vào không gian và chi tiết. Cách làm ấy, cùng lý do một bản phác lem nhem vẫn có thể là bản phác tốt, mình có bàn ở bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
+Theo lời Ando, bản phác giúp ông làm rõ và gọt giũa hình ảnh ban đầu, rồi mới gắn nó vào không gian và chi tiết. Cách làm ấy, cùng lý do một bản phác lem nhem vẫn có thể là bản phác tốt, mình có bàn ở bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/).
 
 ## Mang về nhà mình
 
 Trước khi học theo, cũng nên dè dặt. Phần lớn lời khen dành cho Ando trong các sách mình đọc đều đến từ những nhà phê bình vốn quý trọng ông. Đem về nhà Việt lại càng khó: mình nghĩ kiểu sân trời của ông phải tính đến mưa, nóng và ẩm.
 
-Mình còn nghĩ thêm một điều: ở xứ nhiều nắng, một khe sáng hẹp trên bức tường kín rất dễ thành một điểm chói, một điểm nóng. Kahn từng gặp đúng bài toán ấy ở Luanda, và ông đặt một bức tường chắn nắng cách cửa sổ vài bước, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Nên có lẽ bạn chỉ cần đem về nhà mình mấy việc nhỏ: bớt cửa, giữ nền tối, và chỉ cho ánh sáng vào những chỗ đáng để nó vào.
+Mình còn nghĩ thêm một điều: ở xứ nhiều nắng, một khe sáng hẹp trên bức tường kín rất dễ thành một điểm chói, một điểm nóng. Kahn từng gặp đúng bài toán ấy ở Luanda, và ông đặt một bức tường chắn nắng cách cửa sổ vài bước, như mình đã kể ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Nên có lẽ bạn chỉ cần đem về nhà mình mấy việc nhỏ: bớt cửa, giữ nền tối, và chỉ cho ánh sáng vào những chỗ đáng để nó vào.
 
 Thử một buổi sáng nhé: kéo rèm kín, chừa lại một khe thôi. Rồi ngồi yên một lúc.
 

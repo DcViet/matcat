@@ -18,7 +18,7 @@ tags: ["đèn", "chiếu sáng nhà ở", "ánh sáng nhân tạo", "nhiệt đ�
 
 Thử hình dung một phòng khách mới xây, trần thạch cao phẳng, mười hai chiếc đèn âm trần xếp thành ba hàng thẳng tắp. Bật công tắc, cả phòng sáng trưng như một văn phòng. Sàn nhà sáng, đỉnh đầu sáng, còn hốc mắt người ngồi thì tối, bốn bức tường xam xám, và không ai biết nên ngồi vào góc nào. Tắt hết đi, bật riêng một cây đèn đứng cạnh ghế sofa, căn phòng bỗng có chỗ để ngồi. Chắc bạn đã gặp ở đâu đó rồi.
 
-Ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) mình nói về ánh sáng ngày. Bài này chỉ nói về đèn, viết cho bạn nào sắp ngồi với kiến trúc sư và thợ điện để chốt bản vẽ điện.
+Ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) mình nói về ánh sáng ngày. Bài này chỉ nói về đèn, viết cho bạn nào sắp ngồi với kiến trúc sư và thợ điện để chốt bản vẽ điện.
 
 ## Chọn đèn là việc sau cùng
 

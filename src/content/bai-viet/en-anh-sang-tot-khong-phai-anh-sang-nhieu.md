@@ -1,5 +1,5 @@
 ---
-title: "Good Light Is Not Plenty of Light"
+title: "For Good Light, Watch Where It Comes From"
 description: "Rasmussen and Gordon show that the direction of light and contrast matter more than the amount; Kahn shows that where the sun is harsh, glare control comes first."
 metaDescription: "Direction and contrast matter more than the amount of light, and where the sun is harsh, glare control comes first."
 date: 2026-11-11

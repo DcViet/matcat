@@ -1,6 +1,6 @@
 ---
-title: "Mái lưới sân Olympic Munich: hình mái tìm bằng mô hình, không vẽ trước"
-description: "Mái sân Olympic Munich 1972 không được vẽ ra: Frei Otto và Behnisch để lưới cáp tự tìm hình trong mô hình, rồi mới đo và tính. Kể theo từng mốc."
+title: "Mái lưới sân Olympic Munich bắt đầu từ một mảnh tất trùm lên que gỗ"
+description: "Frei Otto và Behnisch để lưới cáp tự tìm hình trong mô hình, rồi mới đo và tính ra mái sân Olympic Munich 1972. Kể theo từng mốc."
 date: 2027-01-20T20:00:00+07:00
 draft: false
 architect: "Behnisch & Partner, Frei Otto (tư vấn phát triển mái)"

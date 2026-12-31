@@ -62,7 +62,7 @@ Năm 1958, trả lời nhà phê bình Edouard Roditi, Morandi nói: "Không gì
 
 Morandi không quay lưng với thế giới. Tranh ông đi dự triển lãm ở Paris, San Francisco, New York, São Paulo, và ở Brazil năm 1957 ông nhận giải lớn về hội họa. Người họa sĩ thì vẫn về căn hộ cũ, với những món đồ cũ.
 
-Mình không nghĩ ai cũng cần sống lặng lẽ như thế. Nhưng trong nhà chúng ta hẳn đang có một chiếc ấm, một cái bát, một chiếc ghế đã nhiều năm không được ai ngắm cho tử tế. Hình dung sáng mai, bạn đặt chiếc ấm ấy bên cạnh hai chiếc ly, xê qua xê lại cho tới khi thấy thuận mắt, rồi ngồi yên với chúng trong lúc chờ trà ngấm. Chẳng cần vẽ cũng được! Muốn cầm thêm cây bút thì bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/) là một chỗ bắt đầu dễ chịu.
+Mình không nghĩ ai cũng cần sống lặng lẽ như thế. Nhưng trong nhà chúng ta hẳn đang có một chiếc ấm, một cái bát, một chiếc ghế đã nhiều năm không được ai ngắm cho tử tế. Hình dung sáng mai, bạn đặt chiếc ấm ấy bên cạnh hai chiếc ly, xê qua xê lại cho tới khi thấy thuận mắt, rồi ngồi yên với chúng trong lúc chờ trà ngấm. Chẳng cần vẽ cũng được! Muốn cầm thêm cây bút thì bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/) là một chỗ bắt đầu dễ chịu.
 
 Còn những vòng tròn trên mặt bàn kia, mình thích nghĩ chúng là dấu vết của một người đã hỏi đi hỏi lại cùng một câu rất nhỏ: đặt ở đây, hay nhích thêm một chút nữa?
 

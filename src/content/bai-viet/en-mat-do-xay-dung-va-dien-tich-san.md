@@ -50,7 +50,7 @@ Small townhouses usually sit at the first end. MIA Design Studio's Townhouse 3 Ã
 
 ## More Floor Area Does Not Mean a More Comfortable Home
 
-High coverage means little open ground is left, and that open ground is where a townhouse gets light, air, and plants. In the model, keep the front setback at 2 m and drag "Rear setback" from 0 to 3 m: coverage falls from 90% to 75%. Every meter of setback gives up some floor area on every floor, but in return the whole house gets room to breathe. [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) shows how courtyards and skylights once did that job, and [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) explains why that open space needs to sit in the right place.
+High coverage means little open ground is left, and that open ground is where a townhouse gets light, air, and plants. In the model, keep the front setback at 2 m and drag "Rear setback" from 0 to 3 m: coverage falls from 90% to 75%. Every meter of setback gives up some floor area on every floor, but in return the whole house gets room to breathe. [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) shows how courtyards and skylights once did that job, and [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) explains why that open space needs to sit in the right place.
 
 ## Three Questions to Ask Before Drawing
 

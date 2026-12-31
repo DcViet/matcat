@@ -1,5 +1,5 @@
 ---
-title: "Võ Trọng Nghĩa và mái vòm tre: chọn nối bằng dây, không nối bằng thép"
+title: "Mái vòm tre của Võ Trọng Nghĩa: vì sao lại buộc dây thay cho thép?"
 description: "Ở Bình Dương, Võ Trọng Nghĩa dựng một mái vòm tre mà không dùng thép. Lựa chọn nhỏ ở chỗ mối nối dạy chủ nhà điều gì về khí hậu nóng ẩm?"
 date: 2026-12-22
 draft: false

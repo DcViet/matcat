@@ -58,7 +58,7 @@ Mình rút ra bốn điều, và bạn dùng được ngay khi bàn với kiến
 3. **Có một vật điều chỉnh.** Tấm rèm vàng trong tranh cân làm một việc rất thực tế: hạ bớt ánh sáng. Rèm, cánh chớp hay lam che nắng đều là cách chỉnh liều lượng.
 4. **Cho phép phòng có chỗ tối.** Chỗ ngồi đọc sách, chỗ ngủ trưa không cần sáng như chỗ nấu ăn. Bóng tối có chủ ý là một phần của thiết kế.
 
-Nếu bạn muốn biết vì sao cánh chớp và hướng phòng đổi màu sắc trong tranh Vermeer, mình đã kể riêng trong bài [Cánh chớp Hà Lan: vì sao phòng trong tranh Vermeer sáng dịu](/nghe-thuat/vermeer-cua-chop-va-anh-sang/). Còn chuyện ánh sáng tốt khác ánh sáng nhiều ra sao, bạn có thể đọc [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Nếu bạn muốn biết vì sao cánh chớp và hướng phòng đổi màu sắc trong tranh Vermeer, mình đã kể riêng trong bài [Cánh chớp Hà Lan: vì sao phòng trong tranh Vermeer sáng dịu](/nghe-thuat/vermeer-cua-chop-va-anh-sang/). Còn chuyện ánh sáng tốt khác ánh sáng nhiều ra sao, bạn có thể đọc [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Sáng mai bạn thử nhé
 

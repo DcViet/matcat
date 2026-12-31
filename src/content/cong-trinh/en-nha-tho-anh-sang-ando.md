@@ -70,13 +70,13 @@ In an earlier piece, I told the story of Kahn and [Kimbell](/en/cong-trinh/kimbe
 
 Smith also mentions Ando's sketch of the Church of the Light: drawn with a marker on washi paper, dark ink standing out against white, with several plans and axonometric views stacked on the same sheet. He does not erase. When he needs to draw more, he looks for an empty spot to continue.
 
-In Ando's own words, the sketch helps him clarify and refine his first image, and only then does he tie it to space and detail. I wrote about this way of working, and why a messy sketch can still be a good one, in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/).
+In Ando's own words, the sketch helps him clarify and refine his first image, and only then does he tie it to space and detail. I wrote about this way of working, and why a messy sketch can still be a good one, in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/).
 
 ## Bringing It Home
 
 Before copying any of this, a bit of caution is in order. Most of the praise for Ando in the books I read comes from critics who already admire him. Taking it to a Vietnamese house is harder still: I think his kind of open-sky courtyard must account for rain, heat, and humidity.
 
-One more thought: in a place with a lot of sun, a narrow slit in a closed wall can easily become a point of glare and heat. Kahn faced exactly this problem in Luanda, and he placed a sun-blocking wall a few steps from the window, as I described in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). So what we can take home may be just a few small things: fewer openings, a dark ground, and light only where it deserves to enter.
+One more thought: in a place with a lot of sun, a narrow slit in a closed wall can easily become a point of glare and heat. Kahn faced exactly this problem in Luanda, and he placed a sun-blocking wall a few steps from the window, as I described in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). So what we can take home may be just a few small things: fewer openings, a dark ground, and light only where it deserves to enter.
 
 Try it one morning: close the curtains and leave a single gap. Then sit still for a while.
 

@@ -44,7 +44,7 @@ Mô hình trên vẽ đúng tỉ lệ, từ các số đo ở phần về cái v
 
 ## Một nguồn sáng, và bóng đổ thật
 
-Rasmussen xếp Pantheon vào loại phòng kín các phía, chỉ mở ở mái. Ánh sáng đến từ một nguồn duy nhất nên có hướng rõ ràng, nhờ vậy bóng đổ ra bóng. Ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) mình đã kể ý này của ông: phòng sáng đều từ mọi phía thì hình khối bẹt đi, còn ánh sáng có hướng mới làm khối nổi lên.
+Rasmussen xếp Pantheon vào loại phòng kín các phía, chỉ mở ở mái. Ánh sáng đến từ một nguồn duy nhất nên có hướng rõ ràng, nhờ vậy bóng đổ ra bóng. Ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) mình đã kể ý này của ông: phòng sáng đều từ mọi phía thì hình khối bẹt đi, còn ánh sáng có hướng mới làm khối nổi lên.
 
 Khi nắng chiếu xiên, ánh sáng rơi qua ô tròn thành một chùm hình trụ. Sàn đền lát đá theo ô vuông và ô tròn, hắt sáng ngược vào các góc, nên theo Rasmussen trong phòng không có chỗ nào tối đen.
 

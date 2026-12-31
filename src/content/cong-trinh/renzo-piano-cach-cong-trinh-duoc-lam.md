@@ -1,5 +1,5 @@
 ---
-title: "Renzo Piano: mỗi nơi một cách làm, không theo công thức"
+title: "Renzo Piano đến mỗi nơi lại tìm một cách làm riêng"
 description: "Từ Pompidou ở Paris đến lều gỗ ở Nouméa và vòm đá ở Foggia, Renzo Piano gần như không lặp lại vật liệu. Con nhà thợ xây ấy hỏi gì trước khi vẽ?"
 date: 2026-11-19
 draft: false

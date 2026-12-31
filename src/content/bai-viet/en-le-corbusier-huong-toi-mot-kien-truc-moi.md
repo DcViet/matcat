@@ -29,7 +29,7 @@ The English translator, Frederick Etchells, even opens with a note asking Britis
 
 ## The Airplane Teaches How to State a Problem
 
-In the chapter on airplanes he tells of two approaches. Ader wanted to fly like a bird, so he built the "Bat," and it never left the ground. Wright and Farman posed a different problem: lifting a solid body in the air. The result was harsh to look at, but it flew. The lesson, in his view, is not in the shape of the plane. It lies in the fact that when the problem is stated correctly, the solution finds itself.
+In the chapter on airplanes he tells of two approaches. Ader wanted to fly like a bird, so he built the "Bat," and it never left the ground. Wright and Farman posed a different problem: lifting a solid body in the air. The result was harsh to look at, but it flew. To him, the airplane teaches that once the problem is stated correctly, the solution finds itself.
 
 Then he says the problem of the house has not yet been stated. He tries. A house is a shelter against heat, cold, rain, thieves, and the curious; it is a container for light and sun. Inside there are cells for cooking, working, and private life. The minimum number of rooms he lists is four: one for cooking and eating, one for work, one for washing, one for sleeping.
 

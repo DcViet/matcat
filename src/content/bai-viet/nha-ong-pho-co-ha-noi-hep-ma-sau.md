@@ -44,7 +44,7 @@ Thứ tự các phần theo nhà 87 Mã Mây, còn độ rộng từng phần ch
 
 Sân trời làm hai việc. Việc thứ nhất dễ thấy: ánh sáng từ trên rọi xuống, nên các gian sâu bên trong có sáng ban ngày. Việc thứ hai khó thấy hơn: không khí. Phần trên sân nóng lên thì nhẹ đi và bay lên cao, không khí mát hơn ở chỗ khác tràn vào thế chỗ. Cách chạy này mình đã nói kỹ hơn ở bài [nhà liền kề Jalan Elok](/bai-viet/lat-nguoc-nha-lien-ke-jalan-elok/), một ngôi nhà ở Singapore cũng hẹp và sâu. Mình chưa có số đo để nói gió trong một ngôi nhà ống thật mạnh hay yếu. Điều nói được chắc chắn là hướng đi: ba bức tường kín chặn gió, còn sân trời chừa cho không khí một lối thoát.
 
-Cái hay còn nằm ở chỗ khác. Ánh sáng lọt vào từ trên cao, qua một ô trời hẹp, thường dịu hơn so với ánh sáng đập thẳng vào mặt tiền. Mình bàn chuyện đó ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Cái hay còn nằm ở chỗ khác. Ánh sáng lọt vào từ trên cao, qua một ô trời hẹp, thường dịu hơn so với ánh sáng đập thẳng vào mặt tiền. Mình bàn chuyện đó ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Khi sân bị lấn
 

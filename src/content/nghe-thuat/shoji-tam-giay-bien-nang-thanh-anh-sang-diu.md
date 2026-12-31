@@ -30,7 +30,7 @@ Mình rất thích điều này. Một cánh cửa được làm ra với sẵn 
 
 ## Giấy làm gì với nắng
 
-Tấm kính cho nắng đi thẳng vào, nên chỗ được chiếu thì rực lên, chỗ bên cạnh lại tối sầm. Sợi giấy thì bẻ tia sáng ra trăm ngả. Cả cánh cửa trở thành một nguồn sáng rộng và đều, đưa ánh sáng vào sâu hơn mà không làm ai phải chói mắt. Chuyện sáng đẹp chẳng cần sáng nhiều, mình đã kể trong bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Tấm kính cho nắng đi thẳng vào, nên chỗ được chiếu thì rực lên, chỗ bên cạnh lại tối sầm. Sợi giấy thì bẻ tia sáng ra trăm ngả. Cả cánh cửa trở thành một nguồn sáng rộng và đều, đưa ánh sáng vào sâu hơn mà không làm ai phải chói mắt. Chuyện sáng đẹp chẳng cần sáng nhiều, mình đã kể trong bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ![Sơ đồ mái đua chặn nắng trưa, nắng xiên chạm vào giấy shoji rồi tỏa đều vào phòng](/images/shoji-tam-giay-bien-nang-thanh-anh-sang-diu.svg)
 

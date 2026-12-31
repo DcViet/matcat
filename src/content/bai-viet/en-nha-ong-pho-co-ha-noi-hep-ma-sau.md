@@ -46,7 +46,7 @@ The order of parts follows 87 Ma May, and the widths are only for illustration.
 
 A courtyard does two jobs. The first is easy to see: daylight drops in from above, so the deep rooms are bright by day. The second is harder to see: air. The air above a yard warms up, gets lighter and rises, and cooler air from elsewhere flows in to replace it. I explained this more fully in the piece on [the Jalan Elok terrace house](/en/bai-viet/lat-nguoc-nha-lien-ke-jalan-elok/), a narrow, deep house in Singapore. I have no measurements to say how strong the breeze in a real tube house is. What I can say with confidence is the direction: three solid walls block the wind, and a courtyard leaves the air an exit.
 
-There is another benefit. Light that enters from high up through a narrow opening is usually softer than light hitting a street front head-on. I wrote about that in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+There is another benefit. Light that enters from high up through a narrow opening is usually softer than light hitting a street front head-on. I wrote about that in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## When the yards get built over
 

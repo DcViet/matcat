@@ -55,6 +55,6 @@ Finally, the building is still in use because people looked after it. When the r
 
 The Opera House stands in the French quarter, a world apart from the Old Quarter's tube houses, and that mismatch is what makes it interesting to me. In the same years, the tube houses of the Old Quarter handled heat and damp in a very different way, as I describe in [The Tube House of Hanoi's Old Quarter: Narrow Across, Deep Within](/en/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). If you are curious how the French later rethought sun and rain in this country, read [Ernest Hebrard and a Different Way to See the Indochinese Style](/en/cong-trinh/ernest-hebrard-phong-cach-dong-duong/).
 
-The lesson I take for people building a house is not in the columns. It is that bringing home a ready-made model means changing its size, its materials, how it sheds water. Try it one afternoon: go to the roundabout, look up at the loggia and columns, then ask how far the eaves of your own house shelter you from rain and sun.
+The lesson I take for people building a house is that bringing home a ready-made model means changing its size, its materials, how it sheds water. Try it one afternoon: go to the roundabout, look up at the loggia and columns, then ask how far the eaves of your own house shelter you from rain and sun.
 
 > **Note.** The information comes from my research in books, together with my personal discussion. The diagrams are drawn to illustrate ideas and are for reference only.

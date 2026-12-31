@@ -58,7 +58,7 @@ Việc đầu tiên: hỏi "ai nhìn xuống" trước khi hỏi "sáng được
 
 Kế đến, chia phòng theo mức bạn chịu được bị nhìn. Phòng ngủ và phòng tắm thường cần kín nhất. Ở Ladyhill, phòng làm việc và khu ăn là những chỗ quay vào sân trong. Bạn có thể đảo lại nếu nhà bạn khác.
 
-Cuối cùng, nhớ rằng ánh sáng và sự kín đáo không tự đi cùng nhau. Muốn có cả hai thì phải thiết kế thêm một lớp ngăn, như tấm kính ở Ladyhill, chứ giếng càng to càng chưa chắc tốt. Bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nói thêm về chuyện này. Và nếu nhà bạn là nhà ống sâu, bài [Nhà ống phố cổ Hà Nội: hẹp ngang mà sâu hun hút](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) cho thấy vì sao khúc giữa nhà hay tối.
+Cuối cùng, nhớ rằng ánh sáng và sự kín đáo không tự đi cùng nhau. Muốn có cả hai thì phải thiết kế thêm một lớp ngăn, như tấm kính ở Ladyhill, chứ giếng càng to càng chưa chắc tốt. Bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nói thêm về chuyện này. Và nếu nhà bạn là nhà ống sâu, bài [Nhà ống phố cổ Hà Nội: hẹp ngang mà sâu hun hút](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/) cho thấy vì sao khúc giữa nhà hay tối.
 
 Mình cũng phải nói thẳng về giới hạn. Sách do chính kiến trúc sư cùng làm nên giọng thiên về khen. Sách không có số đo ánh sáng thật ở các căn hộ, không cho biết giếng rộng bao nhiêu, cao bao nhiêu, cũng không nói khối kính có mở ra để thông gió hay không. Quy định phòng cháy thì mỗi nơi một khác: kính chịu lửa ở Singapore không thể chép nguyên sang một ngôi nhà ở Việt Nam mà không hỏi lại kiến trúc sư và cơ quan phòng cháy.
 

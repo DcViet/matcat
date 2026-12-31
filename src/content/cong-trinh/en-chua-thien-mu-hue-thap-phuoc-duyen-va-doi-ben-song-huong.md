@@ -67,7 +67,7 @@ The tower stayed. Emperor Thieu Tri also placed the sound of the pagoda's bell i
 
 ## If you are choosing a plot of land
 
-The lesson I take for someone about to build a house has nothing to do with worship or geomancy. It is that people in the past *stood on the land* and looked for a long time before laying the first brick. When you go to see a plot, try asking three questions:
+For someone about to build a house, the lesson I take is a simple one: people in the past *stood on the land* and looked for a long time before laying the first brick. When you go to see a plot, try asking three questions:
 
 - How much higher is this spot than its surroundings, and where does rain water run from here?
 - Looking in from the gate, how many layers does your eye pass through before it reaches the front door?

@@ -37,7 +37,7 @@ Bạn thử để ý thứ tự của mấy điều ấy. Đoạn hẹp đến t
 
 ![Bốn chặng đi vào theo thứ tự: hẻm hẹp và râm, miệng hẻm sáng lộ dần, sân nhỏ mở và đầy nắng, mái hiên và cửa râm trở lại, kèm phần tương ứng ở lối vào một ngôi nhà](/images/santa-maria-della-pace-san-nho-nhu-san-khau.svg)
 
-Qua khoảng sân sáng, bạn lại chui vào bóng râm dưới mái hiên rồi mới qua cửa. Mắt được nghỉ một nhịp trước khi vào trong. Chuyện sáng và tối nâng đỡ nhau thế nào, mình có kể thêm trong bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Qua khoảng sân sáng, bạn lại chui vào bóng râm dưới mái hiên rồi mới qua cửa. Mắt được nghỉ một nhịp trước khi vào trong. Chuyện sáng và tối nâng đỡ nhau thế nào, mình có kể thêm trong bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Mặt tiền như một tấm phông nhiều lớp
 

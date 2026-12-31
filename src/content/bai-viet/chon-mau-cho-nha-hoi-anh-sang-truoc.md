@@ -26,7 +26,7 @@ Theo Gordon (*Interior Lighting for Designers*, 2003), màu ta thấy là kết 
 
 Mỗi nguồn sáng có một "nhiệt độ màu" riêng, đo bằng kelvin. Khoảng 2800 K là trắng vàng ấm, như đèn sợi đốt. Khoảng 5000 K là trắng như ban ngày. Lên 8000 K thì ngả trắng xanh. Ánh sáng giàu đỏ làm da người hồng hào, nguồn lạnh làm da xanh xao, và tường nhà bạn cũng theo đúng quy luật ấy.
 
-Vì vậy mẫu sơn phải được thử dưới đúng loại đèn sẽ dùng. Gordon dặn: nếu chưa biết sẽ lắp đèn nào, hãy thử dưới hai nguồn, một thiên xanh (huỳnh quang ánh ngày) và một thiên đỏ (sợi đốt). Ông còn nhắc một chỗ dễ nhầm. Chỉ số hoàn màu CRI chỉ so sánh được giữa hai đèn có nhiệt độ màu gần nhau, chênh khoảng 100 đến 300 K. Đèn 3000 K và đèn 6500 K cùng CRI 75 vẫn cho màu vật khác nhau (tr. 45–50). Chuyện ánh sáng tốt nên là gì, mình có kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Vì vậy mẫu sơn phải được thử dưới đúng loại đèn sẽ dùng. Gordon dặn: nếu chưa biết sẽ lắp đèn nào, hãy thử dưới hai nguồn, một thiên xanh (huỳnh quang ánh ngày) và một thiên đỏ (sợi đốt). Ông còn nhắc một chỗ dễ nhầm. Chỉ số hoàn màu CRI chỉ so sánh được giữa hai đèn có nhiệt độ màu gần nhau, chênh khoảng 100 đến 300 K. Đèn 3000 K và đèn 6500 K cùng CRI 75 vẫn cho màu vật khác nhau (tr. 45–50). Chuyện ánh sáng tốt nên là gì, mình có kể ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Phòng của bạn quay về hướng nào
 

@@ -27,7 +27,7 @@ Một nút buộc nhỏ xíu, vậy mà nó giữ một mái nhà cao có khi t�
 
 Trong bài nghiên cứu về nhà sàn của người Ba Na ở Gia Lai (Tạp chí Kiến trúc, số 10 năm 2013), kiến trúc sư Nguyễn Hồng Hà ghi rằng thanh kèo và dầm được buộc bằng dây mây, kết hợp với khoét mộng để gỗ ngàm vào nhau. Những ngôi nhà trong nghiên cứu ấy là nhà ở thường của gia đình, song cách nối thì cùng một họ với nhà rông.
 
-Mây dẻo, còn đinh sắt thì cứng. Một số bài viết về nhà rông giải thích rằng nhờ vậy cả khung nhà có độ đàn hồi: gió bão làm nhà rung lắc mà không toạc ra. Mình nghĩ cách hiểu này hợp lý, vì khung gỗ cao như thế sẽ luôn có chút xê dịch, và một mối nối chịu được xê dịch bao giờ cũng sống lâu hơn mối nối chống lại nó. Nếu bạn đã đọc bài [Võ Trọng Nghĩa và mái vòm tre: chọn nối bằng dây, không nối bằng thép](/cong-trinh/vo-trong-nghia-tre-va-mai-nha-nhiet-doi/), bạn sẽ nhận ra cùng một ý tưởng, chỉ khác là người Tây Nguyên đã làm điều ấy từ lâu.
+Mây dẻo, còn đinh sắt thì cứng. Một số bài viết về nhà rông giải thích rằng nhờ vậy cả khung nhà có độ đàn hồi: gió bão làm nhà rung lắc mà không toạc ra. Mình nghĩ cách hiểu này hợp lý, vì khung gỗ cao như thế sẽ luôn có chút xê dịch, và một mối nối chịu được xê dịch bao giờ cũng sống lâu hơn mối nối chống lại nó. Nếu bạn đã đọc bài [Mái vòm tre của Võ Trọng Nghĩa: vì sao lại buộc dây thay cho thép?](/cong-trinh/vo-trong-nghia-tre-va-mai-nha-nhiet-doi/), bạn sẽ nhận ra cùng một ý tưởng, chỉ khác là người Tây Nguyên đã làm điều ấy từ lâu.
 
 ## Tám cột, và cả làng cùng đứng vào việc
 

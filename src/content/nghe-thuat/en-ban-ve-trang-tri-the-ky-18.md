@@ -61,7 +61,7 @@ The third stage matters most. A working drawing needs enough measurement that th
 
 Someone might ask what hand drawings from the eighteenth century have to do with building a house now. I think the answer is more than it seems.
 
-In [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), I argued that a sketch helps the person drawing see something that does not exist yet. These old drawings do one more thing: they help other people see the same thing. A good presentation sheet lets a client feel safe spending money, and a good working drawing spares the builder from guessing.
+In [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/), I argued that a sketch helps the person drawing see something that does not exist yet. These old drawings do one more thing: they help other people see the same thing. A good presentation sheet lets a client feel safe spending money, and a good working drawing spares the builder from guessing.
 
 In [Loos and Giving Up Ornament: A House Is Beautiful Because It Doesn't Show Off](/en/bai-viet/loos-ngoi-nha-khong-trang-tri/), I wrote about an architect who gave up ornament. Looking at eighteenth-century sheets shows that ornament once had a clear place. It told something to clients and craftsmen, and the person drawing knew what they were telling.
 

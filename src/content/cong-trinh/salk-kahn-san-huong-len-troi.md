@@ -78,7 +78,7 @@ Mặt bê tông ở Salk không ốp hay sơn. Theo bài nói ở Boston, Kahn t
 
 ## Mang về nhà mình
 
-Nếu đem Salk về nhà Việt, thì khó nhất là phần Barragán. Ông nói bỏ hết cây, nhưng ở xứ nhiều nắng, sân đá không có bóng cây rất dễ chói và nóng. Muốn làm vậy thì phải có nước, bóng đổ của nhà và vật liệu nhạt màu để giữ sân mát. Ở nhà mình còn thêm mưa nhiều và ẩm, nên cần tính lại. Kahn từng gặp bài toán chắn nắng ở Luanda, như mình kể trong bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Nếu đem Salk về nhà Việt, thì khó nhất là phần Barragán. Ông nói bỏ hết cây, nhưng ở xứ nhiều nắng, sân đá không có bóng cây rất dễ chói và nóng. Muốn làm vậy thì phải có nước, bóng đổ của nhà và vật liệu nhạt màu để giữ sân mát. Ở nhà mình còn thêm mưa nhiều và ẩm, nên cần tính lại. Kahn từng gặp bài toán chắn nắng ở Luanda, như mình kể trong bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 Còn cái mang về được thì nhỏ hơn. Một là tách rõ chỗ phục vụ và chỗ được phục vụ, như bếp và phòng khách, ống nước và phòng ngủ. Hai là chừa một khoảng trống giữa hai phần khác tính nhau, và đừng vội lấp nó. Một giếng trời nhỏ cũng được. Còn chuyện một khoảng trời cho cả căn phòng, mình có kể ở bài [Pantheon](/cong-trinh/pantheon-anh-sang-tu-tren/).
 

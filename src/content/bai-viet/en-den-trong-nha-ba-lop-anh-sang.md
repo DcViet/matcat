@@ -19,7 +19,7 @@ English edition of the Vietnamese article of the same slug.
 
 Picture a newly built living room with a flat drywall ceiling and twelve recessed lights lined up in three neat rows. Flip the switch and the whole room is as bright as an office. The floor is bright, the tops of heads are bright, the eye sockets of anyone sitting down are dark, the four walls are grayish, and nobody knows which corner to settle in. Turn everything off and switch on a single floor lamp beside the sofa, and the room suddenly has a place to sit.
 
-In [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) I wrote about daylight. This piece is only about lamps, for anyone about to sit down with an architect and an electrician to settle the electrical drawings.
+In [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) I wrote about daylight. This piece is only about lamps, for anyone about to sit down with an architect and an electrician to settle the electrical drawings.
 
 ## Choosing Fixtures Comes Last
 

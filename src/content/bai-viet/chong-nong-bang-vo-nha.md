@@ -48,7 +48,7 @@ Trong *Kiến trúc sư Việt Nam* (LiBA, 2009), Khatoco Liberty là khối nh�
 
 Trong tuyển *D+A Annual 2013* về nhà ở Singapore, Wind Vault House của Wallflower Architecture + Design có tường bê tông đặc ở hai đầu đông và tây để chống nhiệt, còn mặt bắc nam phủ lam gỗ có góc chỉnh để đón gió nam từ biển. Courtyard House của Formwerkz Architects, cũng ở Singapore, dùng tường bê tông đục lỗ để chắn nắng tây, kèm lam gỗ trượt.
 
-Với lam che nắng, sách Watts cho biết lam nên cách mặt kính ít nhất khoảng 60 cm, đủ chỗ để người bảo trì đi lại. Kahn ở Luanda cũng chắn nắng bằng một bức tường đặt trước cửa sổ, như mình đã kể ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Với lam che nắng, sách Watts cho biết lam nên cách mặt kính ít nhất khoảng 60 cm, đủ chỗ để người bảo trì đi lại. Kahn ở Luanda cũng chắn nắng bằng một bức tường đặt trước cửa sổ, như mình đã kể ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Lớp phòng thủ: đừng trông vào một lớp
 

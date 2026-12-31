@@ -34,7 +34,7 @@ Trong *Atmospheres* (Birkhäuser, 2006), bản in bài nói ông đọc ngày 1 
 
 Điều thứ hai là tương hợp vật liệu. Theo ông, mỗi cặp vật liệu có một khoảng cách tới hạn. Quá xa thì chúng chẳng nói chuyện với nhau, quá gần thì chúng triệt tiêu nhau. Ông tả lại một lần lo xa: tưởng gỗ tuyết tùng quá mềm khi đặt cạnh bê tông trần. Ra công trường nhìn tận mắt thì lại thấy hợp, nên ông còn thêm gỗ sẫm màu và cứng hơn vào sau. Cùng một viên đá, cưa, mài, chẻ hay đánh bóng đều cho ra một vật khác. Cách làm của ông giản dị: để mẫu vật liệu thật lên bàn, đặt cạnh nhau, nhìn và sờ, rồi hỏi cả thợ lẫn nhà thầu như hỏi người cùng làm. Ảnh bìa là nhà nguyện Saint Benedict ở Graubünden (1987 đến 1989), vỏ ngoài chỉ là những mảnh ván nhỏ xếp lớp, và nhìn ảnh cũng thấy đó là một thứ vật liệu được chọn kỹ.
 
-Điều thứ chín là ánh sáng trên vật. Ông có hai ý ưa thích: thiết kế công trình như một khối bóng tối nguyên khối rồi khoét ánh sáng vào, và chọn vật liệu theo cách chúng phản xạ ánh sáng. Chuyện ánh sáng trong nhà ở mình đã bàn ở bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); ý của Zumthor bổ sung cho nó một điều: sáng rơi lên chất liệu nào thì quan trọng không kém sáng bao nhiêu.
+Điều thứ chín là ánh sáng trên vật. Ông có hai ý ưa thích: thiết kế công trình như một khối bóng tối nguyên khối rồi khoét ánh sáng vào, và chọn vật liệu theo cách chúng phản xạ ánh sáng. Chuyện ánh sáng trong nhà ở mình đã bàn ở bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/); ý của Zumthor bổ sung cho nó một điều: sáng rơi lên chất liệu nào thì quan trọng không kém sáng bao nhiêu.
 
 ## Thứ ta cảm mà không nhìn
 

@@ -62,7 +62,7 @@ Also in *Designing Exhibitions*, the table of conservation conditions (pp. 124-1
 
 A home is not a museum, and nobody measures lux for every picture. But the numbers point the way. An oil painting tolerates more than a watercolor, a photograph, or a print on paper. For the latter, avoid the wall where the sun falls straight on at some hour of the day. Daylight is lovely and true in color, but it is exactly what does damage if left unfiltered. Many homes in Vietnam also have a damp season when humidity runs above the reference level (my own remark), so works on paper deserve extra attention then.
 
-To see a building that handles sun for pictures, [Kimbell: Making the Sun Take a Detour Before It Touches the Paintings](/en/cong-trinh/kimbell-kahn/) shows how Louis Kahn made light take a roundabout path. And for the idea that good light need not be plentiful, there is [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+To see a building that handles sun for pictures, [Kimbell: Making the Sun Take a Detour Before It Touches the Paintings](/en/cong-trinh/kimbell-kahn/) shows how Louis Kahn made light take a roundabout path. And for the idea that good light need not be plentiful, there is [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Try It This Weekend
 

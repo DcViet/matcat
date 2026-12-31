@@ -1,6 +1,6 @@
 ---
-title: "The Munich Olympic Net Roof: Found With Models, Not Drawn First"
-description: "The 1972 Munich Olympic roof was not drawn first. Frei Otto and Behnisch let a cable net find its shape in models, then measured and calculated it."
+title: "The Munich Olympic Net Roof Began as a Stocking on Wooden Sticks"
+description: "For the 1972 Munich Olympic roof, Frei Otto and Behnisch let a cable net find its shape in models, then measured and calculated it."
 date: 2027-01-20T20:00:00+07:00
 draft: false
 lang: "en"

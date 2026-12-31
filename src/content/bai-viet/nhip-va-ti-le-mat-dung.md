@@ -50,7 +50,7 @@ George Markowsky, trong bài "Misconceptions about the Golden Ratio" (*The Colle
 
 ## Ô cửa còn là chuyện nắng, gió và sáng
 
-Phần trăm ô cửa trên mặt tiền còn là chuyện khác ngoài hình dáng. Cửa nhiều thì sáng và thoáng hơn, nhưng cũng nhận nhiều nắng hơn. Bài [Chống nóng bằng vỏ nhà: trước khi mua máy lạnh, nhìn mái và tường](/bai-viet/chong-nong-bang-vo-nha/) nói về chuyện nóng, còn bài [Ánh sáng tốt không phải ánh sáng nhiều](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nhắc rằng cửa to chưa chắc cho ánh sáng tốt. Mô hình này chỉ cho bạn nhìn tỉ lệ và nhịp. Khi chốt kích thước cửa thật, hãy nghe kiến trúc sư tính cả hướng nhà và khí hậu. Bài [Mặt bằng, mặt đứng, mặt cắt: ba cách nhìn cùng một ngôi nhà](/bai-viet/ba-ban-ve-ba-cach-nhin-mot-ngoi-nha/) cũng giúp bạn đọc mặt đứng khi được đưa bản vẽ.
+Phần trăm ô cửa trên mặt tiền còn là chuyện khác ngoài hình dáng. Cửa nhiều thì sáng và thoáng hơn, nhưng cũng nhận nhiều nắng hơn. Bài [Chống nóng bằng vỏ nhà: trước khi mua máy lạnh, nhìn mái và tường](/bai-viet/chong-nong-bang-vo-nha/) nói về chuyện nóng, còn bài [Muốn sáng đẹp, hãy nhìn xem ánh sáng đến từ đâu](/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/) nhắc rằng cửa to chưa chắc cho ánh sáng tốt. Mô hình này chỉ cho bạn nhìn tỉ lệ và nhịp. Khi chốt kích thước cửa thật, hãy nghe kiến trúc sư tính cả hướng nhà và khí hậu. Bài [Mặt bằng, mặt đứng, mặt cắt: ba cách nhìn cùng một ngôi nhà](/bai-viet/ba-ban-ve-ba-cach-nhin-mot-ngoi-nha/) cũng giúp bạn đọc mặt đứng khi được đưa bản vẽ.
 
 ## Bài tập năm phút
 

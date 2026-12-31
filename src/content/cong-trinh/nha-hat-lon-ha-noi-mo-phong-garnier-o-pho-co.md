@@ -61,6 +61,6 @@ Cuối cùng, nhà hát này còn dùng được là nhờ có người chăm. K
 
 Nhà hát đứng trong khu phố Pháp, giữa một khung cảnh rất khác với phố cổ nhà ống, và chính sự lệch ấy khiến mình thấy nó thú vị. Cùng thời, nhà ống ở phố cổ cũng phải xử lý nóng và ẩm theo cách khác hẳn, như mình kể ở bài [Nhà ống phố cổ Hà Nội: hẹp mà sâu](/bai-viet/nha-ong-pho-co-ha-noi-hep-ma-sau/). Còn nếu bạn tò mò người Pháp về sau đã nghĩ lại chuyện nắng mưa xứ này thế nào, mời đọc tiếp [Ernest Hébrard và một cách nhìn khác về phong cách Đông Dương](/cong-trinh/ernest-hebrard-phong-cach-dong-duong/).
 
-Bài học mình mang về cho người làm nhà không nằm ở hàng cột. Nó là chuyện đem một mẫu có sẵn về nhà mình thì phải đổi cỡ, đổi vật liệu, đổi cách thoát nước. Thử một buổi nhé: đến bùng binh trước nhà hát, ngước nhìn hiên và hàng cột, rồi hỏi mình hiên nhà bạn che mưa nắng được bao xa.
+Bài học mình mang về cho người làm nhà là khi đem một mẫu có sẵn về nhà mình thì phải đổi cỡ, đổi vật liệu, đổi cách thoát nước. Thử một buổi nhé: đến bùng binh trước nhà hát, ngước nhìn hiên và hàng cột, rồi hỏi mình hiên nhà bạn che mưa nắng được bao xa.
 
 > **Lưu ý.** Các thông tin mình tra cứu trong sách và kèm với nội dung bàn luận cá nhân. Sơ đồ vẽ để minh họa ý tưởng, chỉ dùng để tham khảo.

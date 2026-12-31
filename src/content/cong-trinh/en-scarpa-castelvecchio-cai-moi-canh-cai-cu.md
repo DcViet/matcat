@@ -64,7 +64,7 @@ The AVA book defines a threshold as a recognizable boundary between inside and o
 
 Smith quotes Scarpa in *Architects' Drawings* (2005): he trusted only what he could see, and he saw an image only when he drew it. Smith also cites Merleau-Ponty, that a line does not imitate what has been seen but makes it appear (introduction, pp. 1–5). The exhibition book by Bertron and colleagues quotes the same line in its design section (pp. 34–70). Both books connect the exact detail of a building to hand sketching.
 
-Among the six jobs a sketch can do in [Drawing to See, Not to Show Off](/en/nghe-thuat/ve-de-thay/), one is "evaluate," which means trying it for size. To me that fits the problem of setting new beside old: draw both on one sheet, see whether they sit well together, then adjust. Smith does not write it. For a building you cannot test at full size, there is no cheaper test.
+Among the six jobs a sketch can do in [Drawing to See What Isn't There Yet](/en/nghe-thuat/ve-de-thay/), one is "evaluate," which means trying it for size. To me that fits the problem of setting new beside old: draw both on one sheet, see whether they sit well together, then adjust. Smith does not write it. For a building you cannot test at full size, there is no cheaper test.
 
 ## Try It Once
 

@@ -59,7 +59,7 @@ Hình dưới là cách mình xếp các bản vẽ này thành chuỗi. Trình 
 
 Có người hỏi: vẽ tay thế kỷ 18 thì liên quan gì đến chuyện xây nhà hôm nay? Mình nghĩ liên quan nhiều hơn ta tưởng.
 
-Bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/) của trang này nói rằng bản phác giúp người vẽ nhìn ra điều chưa có. Các bản vẽ thế kỷ 18 làm thêm một việc: giúp người khác nhìn ra cùng điều đó. Một bản trình bày tốt khiến khách yên tâm chi tiền, và một bản thi công tốt khiến thợ khỏi phải đoán.
+Bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/) của trang này nói rằng bản phác giúp người vẽ nhìn ra điều chưa có. Các bản vẽ thế kỷ 18 làm thêm một việc: giúp người khác nhìn ra cùng điều đó. Một bản trình bày tốt khiến khách yên tâm chi tiền, và một bản thi công tốt khiến thợ khỏi phải đoán.
 
 Ở bài [Loos và chuyện bỏ trang trí](/bai-viet/loos-ngoi-nha-khong-trang-tri/), mình kể chuyện một kiến trúc sư bỏ trang trí. Đọc các bản vẽ thế kỷ 18 thì thấy trang trí từng có chỗ đứng rất rõ: nó kể điều gì đó với khách và với thợ, và người vẽ biết mình đang kể gì.
 

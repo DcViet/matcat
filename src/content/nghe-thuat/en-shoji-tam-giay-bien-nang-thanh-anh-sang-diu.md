@@ -32,7 +32,7 @@ I love this. A door made with the expectation that it will age, and that someone
 
 ## What Paper Does to Sunlight
 
-Glass lets the sun straight in, so whatever it hits blazes while the space beside it falls into gloom. The fibers in paper scatter each ray in many directions. The whole door becomes a broad, even source of light that reaches deeper into the house without hurting anyone's eyes. I wrote about why good light need not be a lot of light in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+Glass lets the sun straight in, so whatever it hits blazes while the space beside it falls into gloom. The fibers in paper scatter each ray in many directions. The whole door becomes a broad, even source of light that reaches deeper into the house without hurting anyone's eyes. I wrote about why good light need not be a lot of light in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ![Diagram of a deep eave stopping noon sun while low sun strikes the shoji paper and spreads into the room](/images/shoji-tam-giay-bien-nang-thanh-anh-sang-diu-en.svg)
 

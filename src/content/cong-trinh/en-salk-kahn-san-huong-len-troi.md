@@ -79,7 +79,7 @@ Set Salk next to Ando's [The Church of the Light: A Dark Room with Just One Slit
 
 ## Bringing It Home
 
-If you bring Salk home to a Vietnamese house, the hardest part is Barragán's. He said to take out every tree, but in a sunny climate a stone plaza with no shade easily turns glaring and hot. To do it you need water, the shadow the buildings cast, and light-colored materials to keep the plaza cool. In our climate there is also heavy rain and humidity, so it needs rethinking. Kahn met the sun-shading problem in Luanda, as I told in the post [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+If you bring Salk home to a Vietnamese house, the hardest part is Barragán's. He said to take out every tree, but in a sunny climate a stone plaza with no shade easily turns glaring and hot. To do it you need water, the shadow the buildings cast, and light-colored materials to keep the plaza cool. In our climate there is also heavy rain and humidity, so it needs rethinking. Kahn met the sun-shading problem in Luanda, as I told in the post [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 What can be brought home is smaller. One is to separate the places that serve from the places that are served, like kitchen and living room, plumbing and bedroom. Two is to leave an empty space between two parts that think differently, and not rush to fill it. A small light well will do. As for a patch of sky for a whole room, I told that in [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/cong-trinh/pantheon-anh-sang-tu-tren/).
 

@@ -57,7 +57,7 @@ Smith (tr. 27) nhận ra tờ này có những lỗ chấm trùng với tờ f. 
 
 Chuyện này vẫn còn được bàn cãi. Học giả Carmen Bambach cho rằng hai tờ không được chấm trực tiếp từ nhau, còn Smith nêu ý kiến ấy trong phần chú thích (tr. 44) và vẫn giữ cách đọc của mình.
 
-Dù ai đúng về hai tờ giấy, những lỗ kim vẫn cho ta thấy một lối làm việc rất đáng yêu. Leonardo giữ lại phần đã chắc chắn, để dành sức cho phần còn đang phân vân. Tờ giấy lúc ấy giống một mặt bàn thí nghiệm, nơi một cấu trúc nặng nề hàng bao nhiêu tấn đá được tháo ra lắp vào mà chẳng tốn viên nào. Còn những việc khác mà một bản phác gánh vác được, mình đã bày ra trong bài [Vẽ để thấy, không để khoe](/nghe-thuat/ve-de-thay/).
+Dù ai đúng về hai tờ giấy, những lỗ kim vẫn cho ta thấy một lối làm việc rất đáng yêu. Leonardo giữ lại phần đã chắc chắn, để dành sức cho phần còn đang phân vân. Tờ giấy lúc ấy giống một mặt bàn thí nghiệm, nơi một cấu trúc nặng nề hàng bao nhiêu tấn đá được tháo ra lắp vào mà chẳng tốn viên nào. Còn những việc khác mà một bản phác gánh vác được, mình đã bày ra trong bài [Vẽ để nhìn ra điều chưa có](/nghe-thuat/ve-de-thay/).
 
 ## Mượn lại khi bàn mặt bằng nhà mình
 

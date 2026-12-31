@@ -61,7 +61,7 @@ The lesson I draw is a simple one. Van Eyck used a room to speak about the peopl
 3. **A well-placed mirror doubles the depth of a small room.** The mirror in the painting shows even the part of the room behind the viewer.
 4. **One window on one side, light running at a slant.** It lets materials and cloth show their texture better than light shining straight from behind.
 
-For more on why good light is not the same as plenty of light, read [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+For more on why good light is not the same as plenty of light, read [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## Next time you open the painting
 

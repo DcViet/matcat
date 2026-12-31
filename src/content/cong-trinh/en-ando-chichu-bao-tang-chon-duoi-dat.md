@@ -70,7 +70,7 @@ I think that explains why the building needs no furniture and no windows onto th
 
 Chichu is a museum, but one small move of it can come home. In a narrow row house or a deep room, the side walls are usually solid and windows exist only at the front. Light from overhead is the natural way out: a light well, a pane in the ceiling, a thin slot beside a wall. The idea is very old. At the [The Pantheon: A Whole Room with One Round Hole Looking Up at the Sky](/en/cong-trinh/pantheon-anh-sang-tu-tren/) a single round opening at the top of the dome is the only source of light.
 
-In a hot, humid climate, though, an opening high up also invites harsh sun and rain. Good light is not the same as plenty of light, as I argued in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Chichu handles this with gridded glass and a diffusing panel; at home you would probably need deep eaves, louvers or frosted glass to do the same job.
+In a hot, humid climate, though, an opening high up also invites harsh sun and rain. Plenty of light does not guarantee good light, as I argued in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/). Chichu handles this with gridded glass and a diffusing panel; at home you would probably need deep eaves, louvers or frosted glass to do the same job.
 
 If the deepest room in your house could have one small opening overhead, where would you put it, and where would you want it to land at ten in the morning? Try circling it with a pencil on your plan, then check whether that patch of light falls where you want to linger, or only on an empty floor.
 

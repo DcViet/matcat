@@ -38,7 +38,7 @@ Notice the order of things. The squeeze comes first and the opening second. Shad
 
 ![Four stages of arrival in order: a narrow shaded lane, light appearing at its mouth, a small open square full of sun, then shade again at the porch and door, each paired with a part of the way into a house](/images/santa-maria-della-pace-san-nho-nhu-san-khau-en.svg)
 
-After the bright square you slip back into shade under the porch before going through the door. Your eyes get one beat of rest before the interior. I wrote more about how light and shade hold each other up in [Good Light Is Not Plenty of Light](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
+After the bright square you slip back into shade under the porch before going through the door. Your eyes get one beat of rest before the interior. I wrote more about how light and shade hold each other up in [For Good Light, Watch Where It Comes From](/en/bai-viet/anh-sang-tot-khong-phai-anh-sang-nhieu/).
 
 ## A front built like layers of scenery
 
