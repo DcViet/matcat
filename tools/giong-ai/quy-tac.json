@@ -49,9 +49,27 @@
       "goiY": "Câu 'X không chỉ là Y' thường là lời dọn đường. Viết X là gì."
     },
     {
+      "id": "la-a-khong-phai-b",
+      "nhom": "Đối lập giả",
+      "muc": "vua",
+      "mau": [
+        "(,\\s*|\\bchứ\\s+)không phải(?! bản vẽ thực tế)\\s"
+      ],
+      "goiY": "Kiểu 'là A, không phải B': bỏ vế bị phủ định, nói thẳng điều đúng và lý do."
+    },
+    {
+      "id": "va-do-la",
+      "nhom": "Câu chốt",
+      "muc": "vua",
+      "mau": [
+        "(?<=[.!?,:]\\s)(và\\s+)?(đó|đấy)\\s+(chính\\s+|mới\\s+)?là\\s"
+      ],
+      "goiY": "Câu chốt kiểu 'và đó là...': nhập ý vào câu trước hoặc viết lại với chủ ngữ cụ thể."
+    },
+    {
       "id": "khong-phai-ma-la",
       "nhom": "Đối lập giả",
-      "muc": "nhe",
+      "muc": "vua",
       "mau": [
         "không phải (là )?[^.!?\\n,]{1,50}, (mà|mà là|mà chính là)\\s"
       ],
