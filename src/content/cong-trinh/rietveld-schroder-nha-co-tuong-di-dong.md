@@ -37,7 +37,7 @@ Gerrit Rietveld (1888–1964) học nghề làm đồ gỗ trước khi thành k
 
 Ngôi nhà nằm ở số 50 đường Prins Hendriklaan, ngay đầu một dãy nhà gạch nối liền, dùng chung một bức tường với căn cuối dãy. Lúc mới xây, phía trước còn là đồng cỏ thấp ở rìa thành phố. Bà Schröder ở đó từ 1925 đến khi mất năm 1985. Rietveld cũng sống ở đây những năm cuối đời. Nhà hiện là bảo tàng do Centraal Museum cùng một quỹ riêng trông coi, và UNESCO đưa vào danh sách Di sản thế giới năm 2000.
 
-## Tầng trên: tường biết trượt
+## Tầng trên: tường có thể di chuyển
 
 Tầng dưới khá quen. Một cầu thang ở giữa nối bếp với mấy phòng ngồi, phòng ngủ. Cái lạ nằm ở trên.
 
