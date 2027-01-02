@@ -18,6 +18,13 @@ Most people think of the Japanese garden as a miniature copy of nature. Once the
 
 This story gets told less often than the dry gardens or the boat-ride ponds. The reason is simple. It begins after the Meiji era (1868–1912), when Japan opened to the West and daily life changed quickly. In *Japanese Gardens* (Taschen, 2003), Günter Nitschke writes a final section on the period from Meiji to the present (pp. 206–238). Reading it, I found this to be where the way of seeing a garden changes most.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=NeYAEiZUbkM" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-vuon-nhat-hien-dai-tu-meiji-den-mindscape.jpg" alt="A white-model film about the garden of Tofuku-ji: seven posts from an old toilet that form the Big Dipper" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## The garden becomes a park
 
 After the Meiji era, old gardens were turned into parks, and the knowledge behind them began to fade. New gardens were often made by ueki-ya, nursery men who worked to the taste of the owner. Nitschke describes this as naturalism: the garden is a copy of nature, and the closer the copy, the better.

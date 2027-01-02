@@ -17,6 +17,13 @@ Người ta thường nghĩ vườn Nhật là bản sao thu nhỏ của thiên 
 
 Chuyện này ít được kể hơn vườn khô hay vườn đi thuyền. Lý do khá đơn giản: nó nằm sau thời Minh Trị (1868–1912), khi Nhật Bản mở cửa với phương Tây và nếp sống đổi nhanh. Trong *Japanese Gardens* (Taschen, 2003), Günter Nitschke viết phần cuối cùng về giai đoạn từ Minh Trị đến nay (tr. 206–238). Đọc phần ấy, mình thấy đây là chỗ cách nhìn vườn đổi nhiều nhất.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=NeYAEiZUbkM" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-vuon-nhat-hien-dai-tu-meiji-den-mindscape.jpg" alt="Phim mô hình trắng về vườn chùa Tofuku-ji: bảy trụ đá từ nhà vệ sinh cũ xếp thành chòm sao Bắc Đẩu" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Vườn trở thành công viên
 
 Trước thời Minh Trị, vườn cổ bị biến thành công viên, và tri thức làm vườn cũng mai một dần. Vườn mới thường do thợ ueki-ya làm theo thị hiếu của chủ nhà. Nitschke gọi cách làm này là naturalism: vườn là một bản sao của thiên nhiên, và càng giống càng tốt.

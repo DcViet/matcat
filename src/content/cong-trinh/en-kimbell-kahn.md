@@ -27,6 +27,13 @@ And yet in Fort Worth, Texas, people wanted the opposite. Kay Kimbell left his c
 
 Asking for daylight without letting the sun touch the paintings sounds like two demands arguing. Kahn, who began the design in 1966, did not pick a side. He sent the sun on a detour.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=IuDVV9bPXFo" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-kimbell-kahn.jpg" alt="An engraved film about the Kimbell Art Museum: the slit at the top of each vault and the reflector that sends the sun on a detour" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## A flash pointed at the ceiling
 
 Photographers know a familiar trick: do not aim the flash straight at your subject, point it at a white ceiling. The light hits the ceiling and spreads back down, much softer, with no hard glare. It is the closest thing to how the Kimbell works: use the whole ceiling as the reflector, and use the sun as the flash.

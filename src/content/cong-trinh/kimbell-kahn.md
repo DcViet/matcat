@@ -26,6 +26,13 @@ Vậy mà ở Fort Worth, Texas, người ta lại muốn đúng thứ ngược 
 
 Đòi sáng ngày mà không cho nắng chạm tranh nghe như hai yêu cầu cãi nhau. Kahn, người bắt đầu thiết kế năm 1966, không chọn bên nào. Ông cho nắng đi đường vòng.
 
+<figure style="margin:1.5rem auto;">
+<a href="https://www.youtube.com/watch?v=IuDVV9bPXFo" target="_blank" rel="noopener" style="display:block;position:relative;">
+<img src="/images/phim-kimbell-kahn.jpg" alt="Phim khắc đồng về Bảo tàng Kimbell: khe sáng trên đỉnh vòm và tấm phản quang bắt nắng đi đường vòng" width="1280" height="720" loading="lazy" style="width:100%;height:auto;margin:0;border:0;border-radius:6px;" />
+<svg viewBox="0 0 64 64" aria-hidden="true" style="position:absolute;top:50%;left:50%;width:14%;max-width:84px;transform:translate(-50%,-50%);"><circle cx="32" cy="32" r="31" fill="#1c1b19" fill-opacity="0.72" /><path d="M26 20 L46 32 L26 44 Z" fill="#fff" /></svg>
+</a>
+</figure>
+
 ## Bật đèn flash lên trần
 
 Người chụp ảnh có một mẹo quen thuộc: đừng chiếu đèn flash thẳng vào người mẫu, hãy hướng nó lên trần trắng. Ánh sáng đập vào trần rồi tỏa xuống, mềm hẳn, và không còn một điểm chói nào. Nó gần nhất với cách làm của Kimbell: lấy cả cái trần làm tấm phản xạ, và lấy mặt trời làm đèn flash.
